@@ -1,30 +1,30 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T03:39:12Z",
- "built_at": "2026-12-01T03:39:26Z",
+ "generated_at": "2026-12-01T03:43:18Z",
+ "built_at": "2026-12-01T03:43:37Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3756414853641,
+  "total_usd": 3757339853641,
   "contingent_usd": 211321000000,
-  "headline_usd": 2472510000000,
-  "broad_usd": 6440245853641,
-  "confirmed_usd": 2454497853641,
+  "headline_usd": 2472310000000,
+  "broad_usd": 6440970853641,
+  "confirmed_usd": 2455422853641,
   "reported_usd": 1301917000000,
-  "binding_usd": 3708614853641,
-  "deals": 448,
-  "deals_with_amount": 294,
+  "binding_usd": 3709539853641,
+  "deals": 449,
+  "deals_with_amount": 295,
   "companies": 149,
   "new_7d": {
-   "count": 3,
-   "usd": 7500000000
+   "count": 4,
+   "usd": 8425000000
   },
   "new_30d": {
-   "count": 33,
-   "usd": 374716162382
+   "count": 34,
+   "usd": 375641162382
   },
   "announced_30d": {
-   "count": 27,
-   "usd": 239816162382
+   "count": 28,
+   "usd": 240741162382
   },
   "latest_announced": "2026-11-25"
  },
@@ -202,6 +202,12 @@
    "name_zh": "Coherent（光器件制造商）",
    "group": "other",
    "ticker": "COHR"
+  },
+  "core-scientific": {
+   "name": "Core Scientific",
+   "name_zh": "Core Scientific",
+   "group": "datacenter",
+   "ticker": "CORZ"
   },
   "coreweave": {
    "name": "CoreWeave",
@@ -508,20 +514,20 @@
   {
    "id": "morgan-stanley-coreweave-2026-11-meta-gpu-loan",
    "kind": "debt",
-   "subkind": "GPU-backed term loan (being arranged)",
-   "subkind_zh": "以 GPU 为抵押的定期贷款（安排中）",
+   "subkind": "GPU-backed term loan (launched, not priced)",
+   "subkind_zh": "以 GPU 为抵押的定期贷款（已推介，尚未定价）",
    "from": "morgan-stanley",
    "to": "coreweave",
    "amount_usd": null,
    "counted_usd": 0,
    "contingent_usd": 0,
-   "headline_usd": 4500000000,
-   "amount_text": "Up to ~$4.5B (at least $4B) reported by Bloomberg; banks plan to sell the loan to investors as soon as the week of 30 Nov 2026 at an early yield talk of ~7%–7.5%; not yet priced or closed, so not counted",
+   "headline_usd": 4300000000,
+   "amount_text": "$4.3B six-year secured term loan launched to investors on 30 Nov 2026 (first reported at up to ~$4.5B), offered at 3.25 percentage points over a benchmark rate at 98.5–99 cents, orders due Thursday 3 Dec; not yet priced or closed, so not counted",
    "announced": "2026-11-25",
    "status": "reported",
    "confidence": "reported",
-   "title_en": "CoreWeave's ~$4.5B Meta-backed GPU loan, arranged by Morgan Stanley and MUFG (being arranged)",
-   "title_zh": "CoreWeave 约 45 亿美元以 Meta 合同为支持的 GPU 贷款，由摩根士丹利和三菱日联金融集团安排（安排中）",
+   "title_en": "CoreWeave's $4.3B Meta-backed GPU loan, arranged by Morgan Stanley and MUFG (launched)",
+   "title_zh": "CoreWeave 43 亿美元以 Meta 合同为支持的 GPU 贷款，由摩根士丹利和三菱日联金融集团安排（已推介）",
    "summary_en": "Bloomberg reported on 25 November 2026 that Morgan Stanley and MUFG are preparing to sell a loan of up to about $4.5 billion for CoreWeave, secured by the GPUs it will run for Meta at a data centre in Dalton, Georgia, and backed by its service agreement with Meta, so the loan…",
    "summary_zh": "彭博于 2026 年 11 月 25 日报道，摩根士丹利和三菱日联金融集团正准备为 CoreWeave 出售一笔最高约 45 亿美元的贷款，以其在佐治亚州多尔顿数据中心为 Meta 运行的 GPU 为抵押，并以其与 Meta 的服务协议为支持，因此尽管 CoreWeave 本身…",
    "source": {
@@ -593,6 +599,35 @@
     "new",
     "changed",
     "recent"
+   ]
+  },
+  {
+   "id": "morgan-stanley-core-scientific-2026-11-bridge-loan",
+   "kind": "debt",
+   "subkind": "364-day delayed-draw bridge term loan",
+   "subkind_zh": "364 天延迟提款过桥定期贷款",
+   "from": "morgan-stanley",
+   "to": "core-scientific",
+   "amount_usd": 925000000,
+   "counted_usd": 925000000,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "$925M drawn on 23 Nov 2026 of a $1.125B senior secured delayed-draw bridge facility (Term SOFR + 3.50%, stepping up every 90 days); the remaining $200M can be drawn only once specified conditions are met, so only the drawn $925M is counted",
+   "announced": "2026-11-23",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Morgan Stanley-led $1.125B bridge loan to Core Scientific ($925M drawn)",
+   "title_zh": "摩根士丹利牵头向 Core Scientific 提供 11.25 亿美元过桥贷款（已提取 9.25 亿美元）",
+   "summary_en": "On 23 November 2026 Core Scientific signed a 364-day delayed-draw bridge credit agreement with Morgan Stanley Senior Funding as administrative agent, for up to $1.125B secured on substantially all its assets, and drew $925M at closing. Proceeds fund the development of its…",
+   "summary_zh": "Core Scientific 于 2026 年 11 月 23 日签订 364 天延迟提款过桥信贷协议，摩根士丹利为行政代理行，额度最高 11.25 亿美元，以其几乎全部资产作担保，交割时提取 9.25 亿美元。所得资金用于开发其数据中心资产（用于得州佩科斯县项目的不超过一半…",
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+    "publisher": "Core Scientific (SEC Form 8-K)",
+    "date": "2026-11-30"
+   },
+   "added": "2026-12-01",
+   "tags": [
+    "new"
    ]
   },
   {
@@ -4645,6 +4680,7 @@
   "bond-investors-apollo-spacex-gpu-lessor-2026-11-notes",
   "amazon-decart-2026-11-technology-acquisition",
   "bond-investors-alphabet-2026-11-notes-2",
+  "morgan-stanley-core-scientific-2026-11-bridge-loan",
   "clickhouse-amazon-2026-11-aws-collaboration",
   "morgan-stanley-coreweave-2026-11-meta-gpu-loan"
  ],
@@ -4879,8 +4915,8 @@
   },
   {
    "kind": "debt",
-   "count": 140,
-   "usd": 1170442571259,
+   "count": 141,
+   "usd": 1171367571259,
    "undisclosed": 9
   },
   {
@@ -4910,8 +4946,8 @@
   },
   {
    "status": "signed",
-   "usd": 1794673571259,
-   "count": 148
+   "usd": 1795598571259,
+   "count": 149
   },
   {
    "status": "in_progress",
@@ -5223,12 +5259,12 @@
   },
   {
    "month": "2026-11",
-   "count": 26,
-   "usd": 239816162382,
+   "count": 27,
+   "usd": 240741162382,
    "by_kind": {
     "order": 0,
     "investment": 146078162382,
-    "debt": 93738000000,
+    "debt": 94663000000,
     "lease": 0,
     "vendor_financing": 0,
     "guarantee": 0
@@ -5537,8 +5573,8 @@
  ],
  "debt": {
   "recent_90d": {
-   "count": 29,
-   "usd": 376136000000
+   "count": 30,
+   "usd": 377061000000
   },
   "top_borrowers": [
    {

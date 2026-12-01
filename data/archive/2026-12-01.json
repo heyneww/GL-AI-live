@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T03:39:12Z",
+ "generated_at": "2026-12-01T03:43:18Z",
  "monitor": {
   "last_run": "2026-12-01T03:38:39Z",
   "sec_items": 253,
@@ -3610,7 +3610,7 @@
     "inflow_usd": {
      "order": 0,
      "investment": 0,
-     "debt": 3300000000,
+     "debt": 4225000000,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0
@@ -3626,7 +3626,7 @@
     "inflow_count": {
      "order": 0,
      "investment": 1,
-     "debt": 3,
+     "debt": 4,
      "lease": 1,
      "vendor_financing": 0,
      "guarantee": 1
@@ -3641,28 +3641,33 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 6,
-    "degree_curated": 6,
+    "degree": 7,
+    "degree_curated": 7,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 0,
+     "signed": 925000000,
      "in_progress": 0,
      "completed": 3300000000,
      "reported": 0
     },
-    "confirmed_usd": 3300000000,
-    "binding_usd": 3300000000,
-    "last_edge": "2026-07-28",
-    "last_source": "2026-11-05",
+    "confirmed_usd": 4225000000,
+    "binding_usd": 4225000000,
+    "last_edge": "2026-11-23",
+    "last_source": "2026-11-30",
     "counterparties": 5,
-    "inflow_total_usd": 3300000000,
+    "inflow_total_usd": 4225000000,
     "outflow_total_usd": 0,
     "top_counterparties": [
      {
       "id": "bond-investors",
       "usd": 3300000000,
-      "share": 1.0
+      "share": 0.7810650887573964
+     },
+     {
+      "id": "morgan-stanley",
+      "usd": 925000000,
+      "share": 0.21893491124260356
      }
     ],
     "concentration_top3": 1.0
@@ -3724,7 +3729,7 @@
     "confirmed_usd": 112709500000,
     "binding_usd": 139849500000,
     "last_edge": "2026-11-25",
-    "last_source": "2026-11-25",
+    "last_source": "2026-11-30",
     "counterparties": 17,
     "inflow_total_usd": 125909500000,
     "outflow_total_usd": 13940000000,
@@ -7253,7 +7258,7 @@
     "outflow_usd": {
      "order": 0,
      "investment": 0,
-     "debt": 38299000000,
+     "debt": 39224000000,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0
@@ -7269,58 +7274,58 @@
     "outflow_count": {
      "order": 0,
      "investment": 0,
-     "debt": 10,
+     "debt": 11,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 10,
-    "degree_curated": 10,
+    "degree": 11,
+    "degree_curated": 11,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 38299000000,
+     "signed": 39224000000,
      "in_progress": 0,
      "completed": 0,
      "reported": 0
     },
-    "confirmed_usd": 22699000000,
-    "binding_usd": 38299000000,
+    "confirmed_usd": 23624000000,
+    "binding_usd": 39224000000,
     "last_edge": "2026-11-25",
-    "last_source": "2026-11-25",
+    "last_source": "2026-11-30",
     "counterparties": 8,
     "inflow_total_usd": 0,
-    "outflow_total_usd": 38299000000,
+    "outflow_total_usd": 39224000000,
     "top_counterparties": [
      {
       "id": "nexus-data-centers",
       "usd": 15600000000,
-      "share": 0.40732133998276715
+      "share": 0.3977156842749337
      },
      {
       "id": "anthropic",
       "usd": 15000000000,
-      "share": 0.39165513459881457
+      "share": 0.38241892718743625
      },
      {
       "id": "coreweave",
       "usd": 5700000000,
-      "share": 0.14882895114754954
+      "share": 0.14531919233122578
      },
      {
       "id": "lambda",
       "usd": 926000000,
-      "share": 0.024178176975900155
+      "share": 0.02360799510503773
      },
      {
-      "id": "riot-platforms",
-      "usd": 573000000,
-      "share": 0.014961226141674718
+      "id": "core-scientific",
+      "usd": 925000000,
+      "share": 0.023582500509891902
      }
     ],
-    "concentration_top3": 0.9478054257291313
+    "concentration_top3": 0.9254538037935958
    }
   },
   {
@@ -11089,23 +11094,23 @@
   {
    "id": "morgan-stanley-coreweave-2026-11-meta-gpu-loan",
    "kind": "debt",
-   "subkind": "GPU-backed term loan (being arranged)",
-   "subkind_zh": "以 GPU 为抵押的定期贷款（安排中）",
+   "subkind": "GPU-backed term loan (launched, not priced)",
+   "subkind_zh": "以 GPU 为抵押的定期贷款（已推介，尚未定价）",
    "from": "morgan-stanley",
    "to": "coreweave",
    "amount_usd": null,
-   "headline_usd": 4500000000,
-   "amount_text": "Up to ~$4.5B (at least $4B) reported by Bloomberg; banks plan to sell the loan to investors as soon as the week of 30 Nov 2026 at an early yield talk of ~7%–7.5%; not yet priced or closed, so not counted",
-   "amount_text_zh": "据彭博报道最高约 45 亿美元（至少 40 亿美元）；银行计划最早于 2026 年 11 月 30 日当周向投资者出售该笔贷款，初步收益率指引约 7%–7.5%；尚未定价或完成，因此不计入总额",
+   "headline_usd": 4300000000,
+   "amount_text": "$4.3B six-year secured term loan launched to investors on 30 Nov 2026 (first reported at up to ~$4.5B), offered at 3.25 percentage points over a benchmark rate at 98.5–99 cents, orders due Thursday 3 Dec; not yet priced or closed, so not counted",
+   "amount_text_zh": "43 亿美元六年期有担保定期贷款，于 2026 年 11 月 30 日向投资者推介（最初报道最高约 45 亿美元），利率为基准利率加 3.25 个百分点、发行价 98.5 至 99 美分，认购截止 12 月 3 日；尚未定价或完成，因此不计入总额",
    "announced": "2026-11-25",
-   "term": "Not disclosed",
-   "term_zh": "未披露",
+   "term": "6 years",
+   "term_zh": "6 年",
    "status": "reported",
    "confidence": "reported",
-   "title_en": "CoreWeave's ~$4.5B Meta-backed GPU loan, arranged by Morgan Stanley and MUFG (being arranged)",
-   "title_zh": "CoreWeave 约 45 亿美元以 Meta 合同为支持的 GPU 贷款，由摩根士丹利和三菱日联金融集团安排（安排中）",
-   "summary_en": "Bloomberg reported on 25 November 2026 that Morgan Stanley and MUFG are preparing to sell a loan of up to about $4.5 billion for CoreWeave, secured by the GPUs it will run for Meta at a data centre in Dalton, Georgia, and backed by its service agreement with Meta, so the loan is expected to be rated investment grade although CoreWeave itself is junk rated. Proceeds would be drawn from an escrow account; terms and timing are not final.",
-   "summary_zh": "彭博于 2026 年 11 月 25 日报道，摩根士丹利和三菱日联金融集团正准备为 CoreWeave 出售一笔最高约 45 亿美元的贷款，以其在佐治亚州多尔顿数据中心为 Meta 运行的 GPU 为抵押，并以其与 Meta 的服务协议为支持，因此尽管 CoreWeave 本身为垃圾级评级，该贷款预计将获投资级评级。贷款资金将从托管账户中提取；条款和时间尚未最终确定。",
+   "title_en": "CoreWeave's $4.3B Meta-backed GPU loan, arranged by Morgan Stanley and MUFG (launched)",
+   "title_zh": "CoreWeave 43 亿美元以 Meta 合同为支持的 GPU 贷款，由摩根士丹利和三菱日联金融集团安排（已推介）",
+   "summary_en": "Bloomberg reported on 25 November 2026 that Morgan Stanley and MUFG are preparing to sell a loan of up to about $4.5 billion for CoreWeave, secured by the GPUs it will run for Meta at a data centre in Dalton, Georgia, and backed by its service agreement with Meta, so the loan is expected to be rated investment grade although CoreWeave itself is junk rated. Proceeds would be drawn from an escrow account; terms and timing are not final. On 30 November the banks launched a $4.3B six-year loan to investors at 3.25 percentage points over a benchmark rate, with orders due on Thursday 3 December.",
+   "summary_zh": "彭博于 2026 年 11 月 25 日报道，摩根士丹利和三菱日联金融集团正准备为 CoreWeave 出售一笔最高约 45 亿美元的贷款，以其在佐治亚州多尔顿数据中心为 Meta 运行的 GPU 为抵押，并以其与 Meta 的服务协议为支持，因此尽管 CoreWeave 本身为垃圾级评级，该贷款预计将获投资级评级。贷款资金将从托管账户中提取；条款和时间尚未最终确定。11 月 30 日，银行向投资者推介 43 亿美元六年期贷款，利率为基准利率加 3.25 个百分点，认购截止 12 月 3 日。",
    "sources": [
     {
      "url": "https://www.bloomberg.com/news/articles/2026-11-25/coreweave-s-banks-to-sell-4-5-billion-meta-tied-loan-next-week",
@@ -11119,6 +11124,13 @@
      "publisher": "Quartz",
      "date": "2026-11-25",
      "title": "CoreWeave's banks are preparing a $4.5 billion Meta-backed loan sale",
+     "type": "news"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-kicks-off-sale-4-131011926.html",
+     "publisher": "Bloomberg (via Yahoo Finance)",
+     "date": "2026-11-30",
+     "title": "CoreWeave Kicks Off Sale of $4.3 Billion Loan Tied to Meta",
      "type": "news"
     }
    ],
@@ -11232,6 +11244,36 @@
      "date": "2026-11-24",
      "title": "ClickHouse expands AWS deal with USD $1.5 billion plan",
      "type": "news"
+    }
+   ],
+   "origin": "curated"
+  },
+  {
+   "id": "morgan-stanley-core-scientific-2026-11-bridge-loan",
+   "kind": "debt",
+   "subkind": "364-day delayed-draw bridge term loan",
+   "subkind_zh": "364 天延迟提款过桥定期贷款",
+   "from": "morgan-stanley",
+   "to": "core-scientific",
+   "amount_usd": 925000000,
+   "amount_text": "$925M drawn on 23 Nov 2026 of a $1.125B senior secured delayed-draw bridge facility (Term SOFR + 3.50%, stepping up every 90 days); the remaining $200M can be drawn only once specified conditions are met, so only the drawn $925M is counted",
+   "amount_text_zh": "2026 年 11 月 23 日已提取 9.25 亿美元，属 11.25 亿美元优先有担保延迟提款过桥贷款（利率为 Term SOFR 加 3.50%，每 90 天上调）；其余 2 亿美元须满足特定条件后方可提取，因此仅计入已提取的 9.25 亿美元",
+   "announced": "2026-11-23",
+   "term": "364 days (matures November 2027)",
+   "term_zh": "364 天（2027 年 11 月到期）",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Morgan Stanley-led $1.125B bridge loan to Core Scientific ($925M drawn)",
+   "title_zh": "摩根士丹利牵头向 Core Scientific 提供 11.25 亿美元过桥贷款（已提取 9.25 亿美元）",
+   "summary_en": "On 23 November 2026 Core Scientific signed a 364-day delayed-draw bridge credit agreement with Morgan Stanley Senior Funding as administrative agent, for up to $1.125B secured on substantially all its assets, and drew $925M at closing. Proceeds fund the development of its data-centre assets (no more than half for its Pecos County, Texas sites) and cannot be used to repay other debt.",
+   "summary_zh": "Core Scientific 于 2026 年 11 月 23 日签订 364 天延迟提款过桥信贷协议，摩根士丹利为行政代理行，额度最高 11.25 亿美元，以其几乎全部资产作担保，交割时提取 9.25 亿美元。所得资金用于开发其数据中心资产（用于得州佩科斯县项目的不超过一半），不得用于偿还其他债务。",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+     "publisher": "Core Scientific (SEC Form 8-K)",
+     "date": "2026-11-30",
+     "title": "Form 8-K: Delayed-Draw Bridge Credit Agreement dated 23 November 2026",
+     "type": "filing"
     }
    ],
    "origin": "curated"
@@ -27283,8 +27325,8 @@
  ],
  "stats": {
   "entities": 149,
-  "edges": 448,
-  "curated_edges": 448,
+  "edges": 449,
+  "curated_edges": 449,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
@@ -27302,8 +27344,8 @@
     "superseded": 1
    },
    "debt": {
-    "count": 140,
-    "usd": 1170442571259,
+    "count": 141,
+    "usd": 1171367571259,
     "undisclosed": 9,
     "cancelled": 0,
     "superseded": 4
@@ -27356,20 +27398,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3756414853641,
+  "total_usd": 3757339853641,
   "contingent_usd": 211321000000,
-  "headline_usd": 2472510000000,
-  "broad_usd": 6440245853641,
+  "headline_usd": 2472310000000,
+  "broad_usd": 6440970853641,
   "by_status_usd": {
    "announced": 9000000000,
-   "signed": 1794673571259,
+   "signed": 1795598571259,
    "in_progress": 341136000000,
    "completed": 1572805282382,
    "reported": 38800000000
   },
-  "confirmed_usd": 2454497853641,
+  "confirmed_usd": 2455422853641,
   "reported_usd": 1301917000000,
-  "binding_usd": 3708614853641,
+  "binding_usd": 3709539853641,
   "announced_usd": 47800000000,
   "circular": [
    {
@@ -29452,13 +29494,13 @@
    },
    {
     "month": "2026-11",
-    "count": 26,
-    "usd": 239816162382,
-    "cumulative_usd": 3756414853641,
+    "count": 27,
+    "usd": 240741162382,
+    "cumulative_usd": 3757339853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
-     "debt": 93738000000,
+     "debt": 94663000000,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0
@@ -29468,7 +29510,7 @@
     "month": "2026-12",
     "count": 0,
     "usd": 0,
-    "cumulative_usd": 3756414853641,
+    "cumulative_usd": 3757339853641,
     "by_kind": {
      "order": 0,
      "investment": 0,

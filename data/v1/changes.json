@@ -1,8 +1,74 @@
 {
- "generated_at": "2026-12-01T03:39:11Z",
+ "generated_at": "2026-12-01T03:43:36Z",
  "history_complete": true,
- "last_commit": "7fea6ba90503ecede9fa111c1bc607d4aca44b67",
+ "last_commit": "62fb6f273da782ed0665746f78fae002d3b5be42",
  "changes": [
+  {
+   "date": "2026-12-01T03:43:18Z",
+   "commit": "62fb6f273da782ed0665746f78fae002d3b5be42",
+   "edge": "morgan-stanley-coreweave-2026-11-meta-gpu-loan",
+   "kind": "changed",
+   "fields": {
+    "amount_text": {
+     "from": "Up to ~$4.5B (at least $4B) reported by Bloomberg; banks plan to sell the loan to investors as soon as the week of 30 Nov 2026 at an early yield talk of ~7%–7.5%; not yet priced or closed, so not counted",
+     "to": "$4.3B six-year secured term loan launched to investors on 30 Nov 2026 (first reported at up to ~$4.5B), offered at 3.25 percentage points over a benchmark rate at 98.5–99 cents, orders due Thursday 3 Dec; not yet priced or closed, so not counted"
+    },
+    "amount_text_zh": {
+     "from": "据彭博报道最高约 45 亿美元（至少 40 亿美元）；银行计划最早于 2026 年 11 月 30 日当周向投资者出售该笔贷款，初步收益率指引约 7%–7.5%；尚未定价或完成，因此不计入总额",
+     "to": "43 亿美元六年期有担保定期贷款，于 2026 年 11 月 30 日向投资者推介（最初报道最高约 45 亿美元），利率为基准利率加 3.25 个百分点、发行价 98.5 至 99 美分，认购截止 12 月 3 日；尚未定价或完成，因此不计入总额"
+    },
+    "headline_usd": {
+     "from": 4500000000,
+     "to": 4300000000
+    },
+    "sources": {
+     "from": 2,
+     "to": 3
+    },
+    "subkind": {
+     "from": "GPU-backed term loan (being arranged)",
+     "to": "GPU-backed term loan (launched, not priced)"
+    },
+    "subkind_zh": {
+     "from": "以 GPU 为抵押的定期贷款（安排中）",
+     "to": "以 GPU 为抵押的定期贷款（已推介，尚未定价）"
+    },
+    "summary_en": {
+     "from": "Bloomberg reported on 25 November 2026 that Morgan Stanley and MUFG are preparing to sell a loan of up to about $4.5 billion for CoreWeave, secured by the GPUs it will run for Meta at a data centre in Dalton, Georgia, and backed by its service agreement with Meta, so the loan is expected to be rated investment grade although CoreWeave itself is junk rated. Proceeds would be drawn from an escrow account; terms and timing are not final.",
+     "to": "Bloomberg reported on 25 November 2026 that Morgan Stanley and MUFG are preparing to sell a loan of up to about $4.5 billion for CoreWeave, secured by the GPUs it will run for Meta at a data centre in Dalton, Georgia, and backed by its service agreement with Meta, so the loan is expected to be rated investment grade although CoreWeave itself is junk rated. Proceeds would be drawn from an escrow account; terms and timing are not final. On 30 November the banks launched a $4.3B six-year loan to investors at 3.25 percentage points over a benchmark rate, with orders due on Thursday 3 December."
+    },
+    "summary_zh": {
+     "from": "彭博于 2026 年 11 月 25 日报道，摩根士丹利和三菱日联金融集团正准备为 CoreWeave 出售一笔最高约 45 亿美元的贷款，以其在佐治亚州多尔顿数据中心为 Meta 运行的 GPU 为抵押，并以其与 Meta 的服务协议为支持，因此尽管 CoreWeave 本身为垃圾级评级，该贷款预计将获投资级评级。贷款资金将从托管账户中提取；条款和时间尚未最终确定。",
+     "to": "彭博于 2026 年 11 月 25 日报道，摩根士丹利和三菱日联金融集团正准备为 CoreWeave 出售一笔最高约 45 亿美元的贷款，以其在佐治亚州多尔顿数据中心为 Meta 运行的 GPU 为抵押，并以其与 Meta 的服务协议为支持，因此尽管 CoreWeave 本身为垃圾级评级，该贷款预计将获投资级评级。贷款资金将从托管账户中提取；条款和时间尚未最终确定。11 月 30 日，银行向投资者推介 43 亿美元六年期贷款，利率为基准利率加 3.25 个百分点，认购截止 12 月 3 日。"
+    },
+    "term": {
+     "from": "Not disclosed",
+     "to": "6 years"
+    },
+    "term_zh": {
+     "from": "未披露",
+     "to": "6 年"
+    },
+    "title_en": {
+     "from": "CoreWeave's ~$4.5B Meta-backed GPU loan, arranged by Morgan Stanley and MUFG (being arranged)",
+     "to": "CoreWeave's $4.3B Meta-backed GPU loan, arranged by Morgan Stanley and MUFG (launched)"
+    },
+    "title_zh": {
+     "from": "CoreWeave 约 45 亿美元以 Meta 合同为支持的 GPU 贷款，由摩根士丹利和三菱日联金融集团安排（安排中）",
+     "to": "CoreWeave 43 亿美元以 Meta 合同为支持的 GPU 贷款，由摩根士丹利和三菱日联金融集团安排（已推介）"
+    }
+   },
+   "title_en": "CoreWeave's $4.3B Meta-backed GPU loan, arranged by Morgan Stanley and MUFG (launched)",
+   "title_zh": "CoreWeave 43 亿美元以 Meta 合同为支持的 GPU 贷款，由摩根士丹利和三菱日联金融集团安排（已推介）"
+  },
+  {
+   "date": "2026-12-01T03:43:18Z",
+   "commit": "62fb6f273da782ed0665746f78fae002d3b5be42",
+   "edge": "morgan-stanley-core-scientific-2026-11-bridge-loan",
+   "kind": "added",
+   "title_en": "Morgan Stanley-led $1.125B bridge loan to Core Scientific ($925M drawn)",
+   "title_zh": "摩根士丹利牵头向 Core Scientific 提供 11.25 亿美元过桥贷款（已提取 9.25 亿美元）"
+  },
   {
    "date": "2026-11-30T22:44:57Z",
    "commit": "7fea6ba90503ecede9fa111c1bc607d4aca44b67",

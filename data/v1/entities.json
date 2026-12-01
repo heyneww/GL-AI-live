@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T03:39:12Z",
+ "generated_at": "2026-12-01T03:43:18Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-01, https://heyneww.github.io/GL-AI-live/",
@@ -3569,7 +3569,7 @@
     "inflow_usd": {
      "order": 0,
      "investment": 0,
-     "debt": 3300000000,
+     "debt": 4225000000,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0
@@ -3585,7 +3585,7 @@
     "inflow_count": {
      "order": 0,
      "investment": 1,
-     "debt": 3,
+     "debt": 4,
      "lease": 1,
      "vendor_financing": 0,
      "guarantee": 1
@@ -3600,28 +3600,33 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 6,
-    "degree_curated": 6,
+    "degree": 7,
+    "degree_curated": 7,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 0,
+     "signed": 925000000,
      "in_progress": 0,
      "completed": 3300000000,
      "reported": 0
     },
-    "confirmed_usd": 3300000000,
-    "binding_usd": 3300000000,
-    "last_edge": "2026-07-28",
-    "last_source": "2026-11-05",
+    "confirmed_usd": 4225000000,
+    "binding_usd": 4225000000,
+    "last_edge": "2026-11-23",
+    "last_source": "2026-11-30",
     "counterparties": 5,
-    "inflow_total_usd": 3300000000,
+    "inflow_total_usd": 4225000000,
     "outflow_total_usd": 0,
     "top_counterparties": [
      {
       "id": "bond-investors",
       "usd": 3300000000,
-      "share": 1.0
+      "share": 0.7810650887573964
+     },
+     {
+      "id": "morgan-stanley",
+      "usd": 925000000,
+      "share": 0.21893491124260356
      }
     ],
     "concentration_top3": 1.0
@@ -3683,7 +3688,7 @@
     "confirmed_usd": 112709500000,
     "binding_usd": 139849500000,
     "last_edge": "2026-11-25",
-    "last_source": "2026-11-25",
+    "last_source": "2026-11-30",
     "counterparties": 17,
     "inflow_total_usd": 125909500000,
     "outflow_total_usd": 13940000000,
@@ -7212,7 +7217,7 @@
     "outflow_usd": {
      "order": 0,
      "investment": 0,
-     "debt": 38299000000,
+     "debt": 39224000000,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0
@@ -7228,58 +7233,58 @@
     "outflow_count": {
      "order": 0,
      "investment": 0,
-     "debt": 10,
+     "debt": 11,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 10,
-    "degree_curated": 10,
+    "degree": 11,
+    "degree_curated": 11,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 38299000000,
+     "signed": 39224000000,
      "in_progress": 0,
      "completed": 0,
      "reported": 0
     },
-    "confirmed_usd": 22699000000,
-    "binding_usd": 38299000000,
+    "confirmed_usd": 23624000000,
+    "binding_usd": 39224000000,
     "last_edge": "2026-11-25",
-    "last_source": "2026-11-25",
+    "last_source": "2026-11-30",
     "counterparties": 8,
     "inflow_total_usd": 0,
-    "outflow_total_usd": 38299000000,
+    "outflow_total_usd": 39224000000,
     "top_counterparties": [
      {
       "id": "nexus-data-centers",
       "usd": 15600000000,
-      "share": 0.40732133998276715
+      "share": 0.3977156842749337
      },
      {
       "id": "anthropic",
       "usd": 15000000000,
-      "share": 0.39165513459881457
+      "share": 0.38241892718743625
      },
      {
       "id": "coreweave",
       "usd": 5700000000,
-      "share": 0.14882895114754954
+      "share": 0.14531919233122578
      },
      {
       "id": "lambda",
       "usd": 926000000,
-      "share": 0.024178176975900155
+      "share": 0.02360799510503773
      },
      {
-      "id": "riot-platforms",
-      "usd": 573000000,
-      "share": 0.014961226141674718
+      "id": "core-scientific",
+      "usd": 925000000,
+      "share": 0.023582500509891902
      }
     ],
-    "concentration_top3": 0.9478054257291313
+    "concentration_top3": 0.9254538037935958
    }
   },
   {
