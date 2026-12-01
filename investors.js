@@ -283,6 +283,9 @@
     set: function (k, v) { try { window.localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } }
   };
   function initialLang() {
+    /* ?lang=zh (the links of the Chinese pages and of search results) wins and is remembered */
+    var ql = /[?&]lang=(en|zh)(?:&|$)/.exec(location.search);
+    if (ql) { store.set(LS_LANG, ql[1]); return ql[1]; }
     var s = store.get(LS_LANG);
     if (s === "en" || s === "zh") return s;
     var nl = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
@@ -313,11 +316,14 @@
     } catch (e) { /* ignore */ }
     return null;
   }
-  var start = hashRows() || loadRows() || { mode: "amt", rows: [{ id: "", w: null }] };
+  var start = hashRows() || loadRows();
+  /* a first visit (nothing saved, no shared link) opens on a hypothetical example, so the result is on screen before anything is typed */
+  var SAMPLE = !start;
+  start = start || { mode: "amt", rows: [{ id: "", w: null }] };
 
   var state = { lang: initialLang(), content: null, ref: null, graph: null, metrics: null, vars: {}, ents: {}, edges: {}, ndeals: {},
                 comps: null, index: [], rows: start.rows, mode: start.mode, fillOther: true, open: {}, loaded: false, scrolled: false,
-                cb: { row: -1, opts: [], active: -1 }, liveTimer: null };
+                cb: { row: -1, opts: [], active: -1 }, liveTimer: null, sample: SAMPLE };
 
   function $(id) { return document.getElementById(id); }
   function el(tag, attrs, kids) {
@@ -647,6 +653,8 @@
 
   /* ---------- holdings ---------- */
   function saveRows() {
+    state.sample = false;   // the reader's own list now
+    var sn = $("sample-note"); if (sn) sn.hidden = true;
     store.set(LS_HOLD, JSON.stringify(state.rows.map(function (r) { return { id: r.id || "", w: r.w, u: state.mode }; })));
   }
   function rowSum() { var s = 0; state.rows.forEach(function (r) { if (isAmount(r.w) && r.w > 0) s += r.w; }); return s; }
@@ -1015,6 +1023,15 @@
       pr.appendChild(c);
     });
     $("presets-row").hidden = !pr.childNodes.length || !state.ref;
+    var sample = arr("examples").filter(function (x) { return x && x.sample && Array.isArray(x.holdings); })[0];
+    if (state.sample === true && state.ref && sample) {
+      state.sample = "shown";
+      state.rows = exampleRows(sample.holdings).map(function (r) { return { id: String(r.id || ""), w: r.w }; });
+      state.mode = "pct";
+      renderMode(); renderRows(); compute();
+    }
+    var sn = $("sample-note");
+    if (sn) { sn.hidden = state.sample !== "shown"; sn.textContent = t("sampleNote"); }
   }
 
   /* ---------- the result ---------- */

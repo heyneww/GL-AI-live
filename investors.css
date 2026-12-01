@@ -343,3 +343,22 @@ html[lang^="zh"] body.inv .footer__disc[lang="en"], html[lang="en"] body.inv .fo
 
 /* "on the map mainly as a buyer": under a Low band word */
 .inv-h__note { display: block; font-size: .8em; color: var(--ink-2); font-weight: 400; }
+
+/* the note over the hypothetical example a first visit opens on */
+.inv-sample { margin: 0 0 8px; padding: 8px 10px; border-radius: 6px; border: 1px dashed var(--line); background: var(--accent-wash); font-size: 13px; }
+
+/* "If one company pays less, who is hit?" (whatif.js) */
+.wi-controls { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: flex-end; margin: 10px 0 12px; }
+.wi-field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--ink-2); }
+.wi-field select { height: 40px; min-width: 240px; padding: 0 10px; border: 1px solid var(--control-border); border-radius: 6px; background: var(--surface); color: var(--ink); font: inherit; font-size: 15px; }
+.wi-cut { display: flex; align-items: center; gap: 12px; height: 40px; }
+.wi-cut input { width: min(320px, 56vw); accent-color: var(--accent); }
+.wi-cut output { font-size: 20px; font-weight: 700; color: var(--ink); min-width: 3.2em; font-variant-numeric: tabular-nums; }
+.wi-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); margin-top: 10px; }
+.wi-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.wi-table th, .wi-table td { padding: 9px 12px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
+.wi-table thead th { border-top: 0; font-size: 12px; font-weight: 600; color: var(--muted); background: var(--surface-2); white-space: nowrap; }
+.wi-table .n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.wi-table td small { display: block; color: var(--muted); font-size: 12px; }
+.wi-table tbody th { font-weight: 600; white-space: nowrap; }
+.wi-short { font-weight: 700; }

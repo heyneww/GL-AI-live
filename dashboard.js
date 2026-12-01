@@ -138,6 +138,9 @@
 
   /* ---------------------------------------------------------------- state */
   function initialLang() {
+    /* ?lang=zh (the links of the Chinese pages and of search results) wins and is remembered */
+    var ql = /[?&]lang=(en|zh)(?:&|$)/.exec(location.search);
+    if (ql) { store.set(LS_LANG, ql[1]); return ql[1]; }
     var s = store.get(LS_LANG);
     if (s === "en" || s === "zh") return s;
     var nl = "en";
@@ -346,7 +349,7 @@
     $("h-sub").textContent = T("sub");
     var a = clear($("asof"));
     if (D && D.generated_at) {
-      var age = parseTs(D.generated_at), stale = age && (Date.now() - age.getTime()) > 36 * 3600e3;
+      var age = parseTs(D.generated_at), stale = age && (Date.now() - age.getTime()) > 8 * 3600e3;  /* the map's STALE_MS: the monitor runs every 3 hours */
       add(a, el("span", "adot" + (stale ? " stale" : "")), el("span", null, T("asof", { t: fmtTs(D.generated_at) }) + " · " + ago(D.generated_at)));
     }
     $("lang-group").setAttribute("aria-label", T("lang"));
@@ -849,7 +852,7 @@
     loops.forEach(function (l) {
       var n = arr(l.entities).length || arr(l.legs).length;
       var card = el("div", "loop"), h = el("div", "loop__h");
-      add(h, el("span", null, n === 2 ? T("loop_2") : n === 3 ? T("loop_3") : T("loop_n", { n: n })), el("span", null, T("loop_min", { v: usdOr(l.min_usd) })));
+      add(h, el("span", null, n === 2 ? T("loop_2") : n === 3 ? T("loop_3") : T("loop_n", { n: n })), el("span", null, T("loop_min", { v: usdOr(l.legs.some(function (g) { return !isNum(g.usd) || !(g.usd > 0); }) ? null : l.min_usd) })));
       var ch = el("div"), path = [];
       l.legs.forEach(function (leg, i) {
         if (i === 0) path.push(name(leg.from));

@@ -6,14 +6,22 @@
 <!-- Everything the page runs is served next to it: investors.js reads data/graph.json, investors-content.json and
      investors-reference.json from this site and nothing else. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
-<title>AI Deal Map for Investors · AI 交易关系图投资者指南</title>
-<meta name="description" content="Check how exposed your portfolio is to the AI deal boom, with an exposure scorecard computed from the live AI orders and debt map. English / 中文. Not investment advice. 用实时关系图检查你的组合在 AI 交易热潮中的暴露程度，不构成投资建议。">
+<title>Investor Guide · AI Orders &amp; Debt Map</title>
+<meta name="description" content="Check how exposed your portfolio is to the AI deal boom, with an exposure scorecard computed from the live AI orders and debt map. Not investment advice.">
 <link rel="canonical" href="https://heyneww.github.io/GL-AI-live/investors.html">
+<link rel="alternate" hreflang="en" href="https://heyneww.github.io/GL-AI-live/investors.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://heyneww.github.io/GL-AI-live/zh/investors.html">
+<link rel="alternate" hreflang="x-default" href="https://heyneww.github.io/GL-AI-live/investors.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AI Orders &amp; Debt Map">
-<meta property="og:title" content="AI Deal Map for Investors · AI 交易关系图投资者指南">
-<meta property="og:description" content="How exposed is your portfolio to the AI deal boom? An exposure scorecard from the live map. Not investment advice. 不构成投资建议。">
+<meta property="og:title" content="Investor Guide · AI Orders &amp; Debt Map">
+<meta property="og:description" content="How exposed is your portfolio to the AI deal boom? An exposure scorecard from the live map. Not investment advice.">
 <meta property="og:url" content="https://heyneww.github.io/GL-AI-live/investors.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://heyneww.github.io/GL-AI-live/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://heyneww.github.io/GL-AI-live/share.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
@@ -25,6 +33,7 @@
 <meta name="apple-mobile-web-app-title" content="AI Deal Map">
 <link rel="stylesheet" href="nav.css">
 <link rel="stylesheet" href="investors.css">
+<link rel="alternate" type="application/atom+xml" title="AI Orders &amp; Debt Map: changes" href="data/feed.xml">
 </head>
 <body class="inv">
 <a class="skip" href="#main" data-t="skip">Skip to content · 跳到正文</a>
@@ -78,6 +87,7 @@
             </span>
           </div>
         </div>
+        <p class="inv-sample" id="sample-note" hidden></p>
         <p class="inv-hint" id="mode-note"></p>
         <div class="inv-rows" id="rows"></div>
         <ul class="inv-cb" id="cb-list" role="listbox" hidden></ul>
@@ -134,13 +144,18 @@
       </div>
     </details>
 
-    <details class="inv-sec" id="big-picture">
+    <details class="inv-sec" id="big-picture" open>
       <summary><h3 data-t="bigH"></h3></summary>
       <div class="inv-sec__body">
         <p class="inv-asof inv-asof--note" data-t="asofNote"></p>
         <div class="inv-takeaways" id="takeaways"></div>
         <div class="inv-box" id="not-box"><h4 data-t="notH"></h4><ul id="not-list"></ul></div>
       </div>
+    </details>
+
+    <details class="inv-sec" id="whatif">
+      <summary><h3 id="whatif-h">If one company pays less, who is hit?</h3></summary>
+      <div class="inv-sec__body" id="whatif-body"></div>
     </details>
 
     <details class="inv-sec" id="examples-sec">
@@ -201,7 +216,9 @@
   <p class="footer__disc" lang="zh-CN">本页内容仅供参考，不构成任何投资建议。</p>
 </footer>
 
+<script src="lang-url.js"></script>
 <script src="investors-exposure.js"></script>
 <script src="investors.js"></script>
+<script src="whatif.js"></script>
 </body>
 </html>

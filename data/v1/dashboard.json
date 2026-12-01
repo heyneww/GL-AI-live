@@ -1,30 +1,30 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-28T00:25:17Z",
- "built_at": "2026-11-28T00:25:31Z",
+ "generated_at": "2026-12-01T03:39:12Z",
+ "built_at": "2026-12-01T03:39:26Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3755309523641,
+  "total_usd": 3756414853641,
   "contingent_usd": 211321000000,
   "headline_usd": 2472510000000,
-  "broad_usd": 6439140523641,
-  "confirmed_usd": 2450592523641,
-  "reported_usd": 1304717000000,
-  "binding_usd": 3707509523641,
-  "deals": 447,
-  "deals_with_amount": 293,
+  "broad_usd": 6440245853641,
+  "confirmed_usd": 2454497853641,
+  "reported_usd": 1301917000000,
+  "binding_usd": 3708614853641,
+  "deals": 448,
+  "deals_with_amount": 294,
   "companies": 149,
   "new_7d": {
-   "count": 4,
-   "usd": 11688000000
+   "count": 3,
+   "usd": 7500000000
   },
   "new_30d": {
-   "count": 35,
-   "usd": 390516162382
+   "count": 33,
+   "usd": 374716162382
   },
   "announced_30d": {
-   "count": 29,
-   "usd": 344816162382
+   "count": 27,
+   "usd": 239816162382
   },
   "latest_announced": "2026-11-25"
  },
@@ -281,6 +281,12 @@
    "group": "financier",
    "ticker": "JPM"
   },
+  "kling-ai": {
+   "name": "Kling AI (Kuaishou)",
+   "name_zh": "可灵 AI（快手旗下）",
+   "group": "model_lab",
+   "ticker": null
+  },
   "kyec": {
    "name": "King Yuan Electronics (KYEC)",
    "name_zh": "京元电子",
@@ -298,12 +304,6 @@
    "name_zh": "Lumentum（光器件制造商）",
    "group": "other",
    "ticker": "LITE"
-  },
-  "mediatek": {
-   "name": "MediaTek",
-   "name_zh": "联发科",
-   "group": "chip",
-   "ticker": "2454.TW"
   },
   "meta": {
    "name": "Meta",
@@ -341,6 +341,12 @@
    "group": "financier",
    "ticker": "MS"
   },
+  "naver": {
+   "name": "NAVER",
+   "name_zh": "NAVER（韩国互联网公司）",
+   "group": "hyperscaler",
+   "ticker": "035420.KS"
+  },
   "nebius": {
    "name": "Nebius",
    "name_zh": "Nebius",
@@ -351,12 +357,6 @@
    "name": "Nexus Data Centers",
    "name_zh": "Nexus 数据中心",
    "group": "datacenter",
-   "ticker": null
-  },
-  "nscale": {
-   "name": "Nscale",
-   "name_zh": "Nscale",
-   "group": "neocloud",
    "ticker": null
   },
   "nvidia": {
@@ -376,12 +376,6 @@
    "name_zh": "甲骨文",
    "group": "hyperscaler",
    "ticker": "ORCL"
-  },
-  "pimco": {
-   "name": "PIMCO",
-   "name_zh": "PIMCO（品浩）",
-   "group": "financier",
-   "ticker": null
   },
   "powerhouse-data-centers": {
    "name": "PowerHouse Data Centers",
@@ -460,12 +454,6 @@
    "name_zh": "腾讯",
    "group": "hyperscaler",
    "ticker": "0700.HK"
-  },
-  "tensorwave": {
-   "name": "TensorWave",
-   "name_zh": "TensorWave（AMD GPU 云服务商）",
-   "group": "neocloud",
-   "ticker": null
   },
   "terawulf": {
    "name": "TeraWulf",
@@ -702,35 +690,6 @@
    ]
   },
   {
-   "id": "openai-tensorwave-2026-11-amd-capacity",
-   "kind": "order",
-   "subkind": "dedicated AI compute capacity (AMD GPUs)",
-   "subkind_zh": "专用 AI 算力容量（AMD GPU）",
-   "from": "openai",
-   "to": "tensorwave",
-   "amount_usd": null,
-   "counted_usd": 0,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "Value undisclosed; 457 MW of IT capacity on AMD Instinct MI455X GPUs (Helios racks) at several US sites, dedicated single-tenant, for six years",
-   "announced": "2026-11-16",
-   "status": "signed",
-   "confidence": "confirmed",
-   "title_en": "OpenAI six-year AMD GPU capacity deal with TensorWave (457 MW)",
-   "title_zh": "OpenAI 与 TensorWave 签署六年 AMD GPU 算力协议（457 兆瓦）",
-   "summary_en": "TensorWave, an AMD-backed GPU cloud, agreed on 16 November 2026 to provide OpenAI with 457 MW of dedicated capacity on AMD Instinct MI455X GPUs for six years, coming online from the first half of 2027. It is the first neocloud named as a provider under the AMD–OpenAI…",
-   "summary_zh": "获 AMD 投资的 GPU 云服务商 TensorWave 于 2026 年 11 月 16 日同意在六年内为 OpenAI 提供 457 兆瓦基于 AMD Instinct MI455X GPU 的专用算力，自 2027 年上半年起陆续上线。这是首家被公开列为 AMD 与 O…",
-   "source": {
-    "url": "https://www.businesswire.com/news/home/20261116130015/en/",
-    "publisher": "TensorWave (Business Wire)",
-    "date": "2026-11-16"
-   },
-   "added": "2026-11-16",
-   "tags": [
-    "new"
-   ]
-  },
-  {
    "id": "bond-investors-alphabet-2026-11-hkd-sgd-notes",
    "kind": "debt",
    "subkind": "senior notes (HKD and SGD)",
@@ -756,37 +715,7 @@
    },
    "added": "2026-11-14",
    "tags": [
-    "new",
     "recent"
-   ]
-  },
-  {
-   "id": "amazon-blackstone-2026-11-sale-leaseback",
-   "kind": "lease",
-   "subkind": "data-centre sale-leaseback (75.1% JV stake, triple-net leases)",
-   "subkind_zh": "数据中心售后回租（合资公司 75.1% 权益，三净租约）",
-   "from": "amazon",
-   "to": "blackstone",
-   "amount_usd": null,
-   "counted_usd": 0,
-   "contingent_usd": 0,
-   "headline_usd": 5000000000,
-   "amount_text": "Portfolio gross value $5.0B at a 7.0% initial cap rate; BXDC contributes $1.9B of cash for 75.1% and the joint venture borrows ~$2.5B of non-recourse mortgage loans, AWS keeping 24.9% (~$0.6B) plus a cash distribution; rent not disclosed; 13 data centres, 647 MW",
-   "announced": "2026-11-11",
-   "status": "signed",
-   "confidence": "confirmed",
-   "title_en": "AWS sells 75.1% of 13 data centres to Blackstone's BXDC and leases them back ($5.0B portfolio)",
-   "title_zh": "AWS 将 13 座数据中心 75.1% 权益出售给黑石旗下 BXDC 并回租（资产组合 50 亿美元）",
-   "summary_en": "Blackstone Digital Infrastructure Trust (BXDC) agreed on 11 November 2026 to take 75.1% of two joint ventures that will own 13 new AWS data centres in northern Indiana and Mississippi (647 MW), valued at $5.0 billion; AWS leases all of them back on long-term triple-net leases…",
-   "summary_zh": "黑石数字基础设施信托（BXDC）于 2026 年 11 月 11 日同意取得两家合资公司 75.1% 的权益，合资公司将持有 AWS 位于印第安纳州北部和密西西比州的 13 座新建数据中心（647 兆瓦），估值 50 亿美元；AWS 以长期三净租约回租全部设施，亚马逊为其子公司…",
-   "source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526461954/d115778d8k.htm",
-    "publisher": "Blackstone Digital Infrastructure Trust (SEC 8-K)",
-    "date": "2026-11-16"
-   },
-   "added": "2026-11-16",
-   "tags": [
-    "new"
    ]
   },
   {
@@ -971,64 +900,6 @@
     "changed",
     "circular",
     "recent"
-   ]
-  },
-  {
-   "id": "tsmc-anthropic-2026-11-ipo-placement",
-   "kind": "investment",
-   "subkind": "concurrent private placement (Class N common stock)",
-   "subkind_zh": "同步私募配售（N 类普通股）",
-   "from": "tsmc",
-   "to": "anthropic",
-   "amount_usd": 500000000,
-   "counted_usd": 500000000,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "~$0.5B of Class N common stock at the IPO price (about 6,024,096 shares at the $83 IPO price set on 18 Nov 2026) through TSMC Partners, part of a $26.0B private placement by seven suppliers that closes immediately after the IPO and is contingent on its completion, per Anthropic's S-1/A; TSMC's board approved up to $500M on 10 Nov 2026",
-   "announced": "2026-11-10",
-   "status": "completed",
-   "confidence": "confirmed",
-   "title_en": "TSMC to buy $0.5B of Anthropic stock alongside its IPO",
-   "title_zh": "台积电将在 Anthropic IPO 同时认购 5 亿美元股票",
-   "summary_en": "Anthropic's amended S-1 of 10 November 2026 says TSMC, through TSMC Partners, will buy about $0.5B of non-voting Class N common stock at the IPO price in a private placement closing right after the IPO; TSMC's board approved the investment the same day. The seven buyers…",
-   "summary_zh": "Anthropic 2026 年 11 月 10 日的修订版 S-1 显示，台积电将通过 TSMC Partners 以 IPO 价格认购约 5 亿美元的无投票权 N 类普通股，该私募配售于 IPO 完成后立即交割；台积电董事会同日批准该项投资。七家认购方（谷歌、英伟达、AMD…",
-   "source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
-    "publisher": "Anthropic (SEC Form 8-K)",
-    "date": "2026-11-25"
-   },
-   "added": "2026-11-10",
-   "tags": [
-    "changed"
-   ]
-  },
-  {
-   "id": "tsmc-openai-2026-11-preferred-stock",
-   "kind": "investment",
-   "subkind": "preferred stock purchase (board approval)",
-   "subkind_zh": "优先股认购（董事会批准）",
-   "from": "tsmc",
-   "to": "openai",
-   "amount_usd": null,
-   "counted_usd": 0,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "not to exceed US$500M of OpenAI Group PBC preferred stock, per TSMC's board resolutions of 10 Nov 2026; a cap, not a purchase: the final amount, price and timing are not disclosed",
-   "announced": "2026-11-10",
-   "status": "announced",
-   "confidence": "confirmed",
-   "title_en": "TSMC board approves up to $500M of OpenAI preferred stock",
-   "title_zh": "台积电董事会批准认购最多 5 亿美元 OpenAI 优先股",
-   "summary_en": "TSMC's board approved on 10 November 2026 an investment of no more than US$500 million to buy preferred stock of OpenAI Group PBC, alongside up to US$500 million of Anthropic shares at its IPO price. TSMC has not said when the purchase will be made, at what price, or whether it…",
-   "summary_zh": "台积电董事会于 2026 年 11 月 10 日批准以不超过 5 亿美元认购 OpenAI Group PBC 的优先股，同时批准按 IPO 价格认购不超过 5 亿美元的 Anthropic 股票。台积电未说明认购时间、价格，也未说明是否属于 OpenAI 本轮融资，因此金额不…",
-   "source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000797/tsm-boardx202611xx.htm",
-    "publisher": "TSMC (SEC 6-K)",
-    "date": "2026-11-10"
-   },
-   "added": "2026-11-15",
-   "tags": [
-    "new"
    ]
   },
   {
@@ -1599,35 +1470,6 @@
    "added": "2026-11-02",
    "tags": [
     "recent"
-   ]
-  },
-  {
-   "id": "pimco-apollo-spacex-gpu-lessor-2026-10-a2-notes",
-   "kind": "debt",
-   "subkind": "144A notes funding a GPU lessor (A2 mezzanine tranche)",
-   "subkind_zh": "为 GPU 出租实体融资的 144A 票据（A2 夹层档）",
-   "from": "pimco",
-   "to": "apollo-spacex-gpu-lessor",
-   "amount_usd": null,
-   "counted_usd": 0,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "$4B of the A2 (mezzanine) tranche of the 144A notes that fund the Apollo-managed lessor behind the ~$40B SpaceX GPU lease (Bloomberg); size of the whole note programme not stated",
-   "announced": "2026-10-26",
-   "status": "reported",
-   "confidence": "reported",
-   "title_en": "PIMCO buys $4B of notes funding SpaceX's Apollo GPU lessor",
-   "title_zh": "PIMCO 认购 40 亿美元票据，为 SpaceX 的阿波罗 GPU 出租实体融资",
-   "summary_en": "Bloomberg reported that PIMCO bought $4B of the A2 (mezzanine) tranche of the 144A notes issued by the Apollo-managed entity that buys Nvidia chips and servers and leases them to SpaceX (xAI) under the ~$40B GPU financing disclosed on 26 October 2026. The lease itself is…",
-   "summary_zh": "据彭博报道，PIMCO（品浩）认购了 40 亿美元的 A2（夹层）档 144A 票据，发行方是阿波罗管理的实体，该实体购买英伟达芯片和服务器并租给 SpaceX（xAI），对应 2026 年 10 月 26 日披露的约 400 亿美元 GPU 融资。租约本身另列为一条租赁边。",
-   "source": {
-    "url": "https://www.investing.com/news/stock-market-news/pimco-buys-4-billion-of-spacex-ai-debt-package-led-by-apollo--bloomberg-93CH-4973850",
-    "publisher": "Investing.com (Bloomberg)",
-    "date": "2026-10-26"
-   },
-   "added": "2026-10-29",
-   "tags": [
-    "changed"
    ]
   },
   {
@@ -2365,122 +2207,6 @@
    ]
   },
   {
-   "id": "anthropic-lambda-2026-09-cloud",
-   "kind": "order",
-   "subkind": "cloud compute rental",
-   "subkind_zh": null,
-   "from": "anthropic",
-   "to": "lambda",
-   "amount_usd": 6400000000,
-   "counted_usd": 6400000000,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "~$6.4B counted: the May and June 2026 agreements, which are non-cancelable except for Lambda's uncured breach. The August agreement (~$34.9B of the ~$41.3B total, the ~350 MW Hut 8 Texas site first reported by the WSJ/Reuters) is currently terminable by either party because Lambda did not secure the facility lease by the agreed date, so it is not counted; neither side had given notice as of the S-1/A (Nov 2026)",
-   "announced": "2026-09-01",
-   "status": "signed",
-   "confidence": "confirmed",
-   "title_en": "Anthropic commits ~$41.3B to Lambda cloud compute",
-   "title_zh": "Anthropic 向 Lambda 承诺约 413 亿美元云算力",
-   "summary_en": "Anthropic's S-1 shows three 2026 agreements with Nvidia-backed Lambda for Nvidia GPU compute worth about $41.3B over terms into 2034. The largest, signed in August (~$34.9B), is the roughly $35B deal for about 350 MW at a Hut 8 site in Texas first reported by the WSJ and…",
-   "summary_zh": "Anthropic 的 S-1 显示，其于 2026 年与英伟达支持的 Lambda 签署三份英伟达 GPU 算力协议，合计约 413 亿美元，期限至 2034 年。其中最大的一份于 8 月签署（约 349 亿美元），即《华尔街日报》和路透社最早报道的 Hut 8 得州站点约…",
-   "source": {
-    "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-35bn-cloud-agreement-with-lambda-report/",
-    "publisher": "DatacenterDynamics (citing WSJ)",
-    "date": "2026-09-01"
-   },
-   "added": "2026-10-27",
-   "tags": [
-    "recent"
-   ]
-  },
-  {
-   "id": "private-investors-nscale-2026-09-convertible-loan-notes",
-   "kind": "debt",
-   "subkind": "unsecured convertible loan notes (convert at IPO)",
-   "subkind_zh": "无担保可转换贷款票据（IPO 时转股）",
-   "from": "private-investors",
-   "to": "nscale",
-   "amount_usd": 2360000000,
-   "counted_usd": 2360000000,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "$2.36B of unsecured convertible loan notes issued to several investors including Nvidia, part of a $3.36B subscription agreement signed in September 2026 (day not given); the notes convert automatically into shares when Nscale's IPO completes; the other $1.0B is Nvidia's own purchase (its own edge)",
-   "announced": "2026-09-01",
-   "status": "completed",
-   "confidence": "confirmed",
-   "title_en": "Nscale $2.36B convertible loan notes ahead of its IPO",
-   "title_zh": "Nscale 在 IPO 前发行 23.6 亿美元可转换贷款票据",
-   "summary_en": "Nscale's amended IPO filing of 12 November 2026 says it signed a $3.36B subscription agreement in September 2026, issuing $2.36B of unsecured convertible loan notes to several investors including Nvidia; the notes convert into shares automatically when the IPO completes. A…",
-   "summary_zh": "Nscale 2026 年 11 月 12 日的修订版 IPO 文件显示，其于 2026 年 9 月签署 33.6 亿美元认购协议，向包括英伟达在内的多名投资者发行 23.6 亿美元无担保可转换贷款票据，IPO 完成时自动转换为股份；另有 10 亿美元将单独发行给英伟达。",
-   "source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
-    "publisher": "Nscale (SEC S-1/A)",
-    "date": "2026-11-12"
-   },
-   "added": "2026-11-13",
-   "tags": [
-    "recent"
-   ]
-  },
-  {
-   "id": "nvidia-nscale-2026-09-share-purchase",
-   "kind": "investment",
-   "subkind": "convertible notes or non-voting shares (the \"NVIDIA Sale\")",
-   "subkind_zh": "可转换票据或无投票权股份（“英伟达认购”）",
-   "from": "nvidia",
-   "to": "nscale",
-   "amount_usd": 1000000000,
-   "counted_usd": 1000000000,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "$1.0B of unsecured convertible loan notes or non-voting shares to be issued to Nvidia under Nscale's September 2026 subscription agreement (day not given), closing on or around 16 Nov 2026; converts into non-voting shares at the IPO",
-   "announced": "2026-09-01",
-   "status": "signed",
-   "confidence": "confirmed",
-   "title_en": "Nvidia to invest $1.0B more in Nscale",
-   "title_zh": "英伟达将再向 Nscale 投资 10 亿美元",
-   "summary_en": "Under the $3.36B subscription agreement Nscale signed in September 2026, Nvidia is to receive a further $1.0B of convertible loan notes or non-voting shares, closing around 16 November 2026, on top of its share of the $2.36B convertible notes (their own edge). Nscale supplies…",
-   "summary_zh": "根据 Nscale 2026 年 9 月签署的 33.6 亿美元认购协议，英伟达将另获 10 亿美元可转换贷款票据或无投票权股份，约于 2026 年 11 月 16 日交割，此外英伟达还认购了 23.6 亿美元可转换票据中的一部分（另列为一条边）。Nscale 向微软和 Ant…",
-   "source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
-    "publisher": "Nscale (SEC S-1/A)",
-    "date": "2026-11-12"
-   },
-   "added": "2026-11-13",
-   "tags": [
-    "recent"
-   ]
-  },
-  {
-   "id": "nvidia-mediatek-2026-08-convertible-bonds",
-   "kind": "debt",
-   "subkind": "convertible notes",
-   "subkind_zh": "可转换票据",
-   "from": "nvidia",
-   "to": "mediatek",
-   "amount_usd": 3500000000,
-   "counted_usd": 3500000000,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "$3.5B of MediaTek's $3.9B overseas convertible bond offering (the largest ever by a Taiwanese company); Alphabet bought part of the rest, size undisclosed. Coupon, maturity and conversion terms not confirmed by the companies",
-   "announced": "2026-08-31",
-   "status": "signed",
-   "confidence": "reported",
-   "title_en": "NVIDIA buys $3.5B of MediaTek convertible bonds",
-   "title_zh": "英伟达认购联发科 35 亿美元可转换债券",
-   "summary_en": "NVIDIA invested $3.5 billion in MediaTek through convertible bonds that can later convert into MediaTek shares, taking most of a $3.9 billion overseas offering in which Alphabet also took part. Alongside the investment, MediaTek will adopt NVIDIA's NVLink Fusion for the custom…",
-   "summary_zh": "英伟达通过可转换债券向联发科投资 35 亿美元，该债券日后可转换为联发科股票；英伟达认购了这笔 39 亿美元海外发行的大部分，谷歌 / Alphabet 也参与认购。作为合作的一部分，联发科将在为数据中心运营商设计的定制 AI 加速器中采用英伟达的 NVLink Fusion…",
-   "source": {
-    "url": "https://www.thestar.com.my/tech/tech-news/2026/08/31/nvidia-invests-35-billion-in-mediatek-convertible-bonds",
-    "publisher": "The Star (Reuters)",
-    "date": "2026-08-31"
-   },
-   "added": "2026-11-02",
-   "tags": [
-    "recent"
-   ]
-  },
-  {
    "id": "public-equity-investors-alibaba-2026-08-placement",
    "kind": "investment",
    "subkind": "share placement (new H shares)",
@@ -2655,6 +2381,35 @@
    ]
   },
   {
+   "id": "nvidia-naver-2026-07-equity",
+   "kind": "investment",
+   "subkind": "equity investment",
+   "subkind_zh": null,
+   "from": "nvidia",
+   "to": "naver",
+   "amount_usd": 1000000000,
+   "counted_usd": 1000000000,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "$1B strategic equity investment: Nvidia paid ₩1,341,199,957,500 for 6,558,435 new Naver shares on 6 Nov 2026 (third-party allotment; ~4.1% stake), making it Naver's third-largest shareholder; the precondition (the Brookfield financing) was met on 2026-10-27",
+   "announced": "2026-07-25",
+   "status": "completed",
+   "confidence": "confirmed",
+   "title_en": "Nvidia to invest $1B in Naver's AI factory buildout",
+   "title_zh": "英伟达拟为 NAVER 的 AI 工厂建设投资 10 亿美元",
+   "summary_en": "In the joint release with Brookfield, Nvidia said it will invest $1B in Naver toward the roughly $10B expansion of Naver's GAK Sejong AI factory from 55 MW to 200 MW. Naver's signing of the Brookfield deal on 27 October 2026 met the condition for the investment; once the new…",
+   "summary_zh": "在与布鲁克菲尔德的联合新闻稿中，英伟达表示将向 NAVER 投资 10 亿美元，用于 NAVER 世宗 GAK AI 工厂从 55 兆瓦扩建至 200 兆瓦（总投资约 100 亿美元）。NAVER 于 2026 年 10 月 27 日与布鲁克菲尔德签约，满足了这笔投资的前提条件…",
+   "source": {
+    "url": "https://navercorp.com/en/media/pressReleasesDetail?seq=10034518",
+    "publisher": "NAVER (newsroom)",
+    "date": "2026-07-25"
+   },
+   "added": "2026-10-27",
+   "tags": [
+    "changed"
+   ]
+  },
+  {
    "id": "broadcom-samsung-2026-07-memory-foundry-mou",
    "kind": "order",
    "subkind": "memory, foundry and packaging MOU",
@@ -2797,6 +2552,35 @@
    "added": "2026-10-28",
    "tags": [
     "big"
+   ]
+  },
+  {
+   "id": "private-investors-kling-ai-2026-07-pre-ipo-round",
+   "kind": "investment",
+   "subkind": "equity investment (funding round)",
+   "subkind_zh": "股权投资（融资轮）",
+   "from": "private-investors",
+   "to": "kling-ai",
+   "amount_usd": 2905330000,
+   "counted_usd": 2905330000,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "RMB 19,801.84M paid in full (~US$2,905.33M as stated by Kuaishou), completed 30 Oct 2026 per Kuaishou's HKEX announcement; down from the RMB 20.45B ceiling after two investors failed to pay; ~$15B pre-money valuation; investors include Tencent, Alibaba and Baidu",
+   "announced": "2026-07-02",
+   "status": "completed",
+   "confidence": "confirmed",
+   "title_en": "Kling AI raises ~$2.8B pre-IPO round at ~$18B valuation",
+   "title_zh": "可灵 AI 完成约 28 亿美元上市前融资，估值约 180 亿美元",
+   "summary_en": "Kuaishou disclosed on 2 July 2026 that investors had committed about RMB 19.05B (~$2.8B) to its video-generation unit Kling AI at a post-money valuation of about $18B, with room to reach $3B if more investors join within 60 days. Dozens of investors took part, including…",
+   "summary_zh": "快手于 2026 年 7 月 2 日披露，投资者已向其视频生成子公司可灵 AI 承诺出资约 190.5 亿元人民币（约 28 亿美元），投后估值约 180 亿美元；若 60 天内有更多投资者加入，融资额最高可达 30 亿美元。数十家投资者参与，包括腾讯、阿里巴巴和百度；快手计划…",
+   "source": {
+    "url": "https://www.caixinglobal.com/2026-07-03/kuaishou-secures-nearly-3-billion-for-ai-video-unit-102460466.html",
+    "publisher": "Caixin Global",
+    "date": "2026-07-03"
+   },
+   "added": "2026-11-02",
+   "tags": [
+    "changed"
    ]
   },
   {
@@ -4861,10 +4645,6 @@
   "bond-investors-apollo-spacex-gpu-lessor-2026-11-notes",
   "amazon-decart-2026-11-technology-acquisition",
   "bond-investors-alphabet-2026-11-notes-2",
-  "bond-investors-alphabet-2026-11-hkd-sgd-notes",
-  "tsmc-openai-2026-11-preferred-stock",
-  "amazon-blackstone-2026-11-sale-leaseback",
-  "openai-tensorwave-2026-11-amd-capacity",
   "clickhouse-amazon-2026-11-aws-collaboration",
   "morgan-stanley-coreweave-2026-11-meta-gpu-loan"
  ],
@@ -4891,6 +4671,38 @@
   "jpmorgan-vantage-2025-10-oracle-loans"
  ],
  "changes": [
+  {
+   "id": "private-investors-kling-ai-2026-07-pre-ipo-round",
+   "date": "2026-11-30",
+   "title_en": "Kling AI raises ~$2.8B pre-IPO round at ~$18B valuation",
+   "title_zh": "可灵 AI 完成约 28 亿美元上市前融资，估值约 180 亿美元",
+   "fields": {
+    "amount_usd": {
+     "from": 2800000000,
+     "to": 2905330000
+    },
+    "confidence": {
+     "from": "reported",
+     "to": "confirmed"
+    },
+    "status": {
+     "from": "signed",
+     "to": "completed"
+    }
+   }
+  },
+  {
+   "id": "nvidia-naver-2026-07-equity",
+   "date": "2026-11-29",
+   "title_en": "Nvidia to invest $1B in Naver's AI factory buildout",
+   "title_zh": "英伟达拟为 NAVER 的 AI 工厂建设投资 10 亿美元",
+   "fields": {
+    "status": {
+     "from": "signed",
+     "to": "completed"
+    }
+   }
+  },
   {
    "id": "bond-investors-oracle-2026-11-notes",
    "date": "2026-11-24",
@@ -5050,30 +4862,6 @@
      "to": "completed"
     }
    }
-  },
-  {
-   "id": "tsmc-anthropic-2026-11-ipo-placement",
-   "date": "2026-11-21",
-   "title_en": "TSMC to buy $0.5B of Anthropic stock alongside its IPO",
-   "title_zh": "台积电将在 Anthropic IPO 同时认购 5 亿美元股票",
-   "fields": {
-    "status": {
-     "from": "signed",
-     "to": "completed"
-    }
-   }
-  },
-  {
-   "id": "pimco-apollo-spacex-gpu-lessor-2026-10-a2-notes",
-   "date": "2026-11-20",
-   "title_en": "PIMCO buys $4B of notes funding SpaceX's Apollo GPU lessor",
-   "title_zh": "PIMCO 认购 40 亿美元票据，为 SpaceX 的阿波罗 GPU 出租实体融资",
-   "fields": {
-    "amount_usd": {
-     "from": 4000000000,
-     "to": null
-    }
-   }
   }
  ],
  "by_kind": [
@@ -5085,8 +4873,8 @@
   },
   {
    "kind": "investment",
-   "count": 146,
-   "usd": 969961952382,
+   "count": 147,
+   "usd": 971067282382,
    "undisclosed": 46
   },
   {
@@ -5122,8 +4910,8 @@
   },
   {
    "status": "signed",
-   "usd": 1798473571259,
-   "count": 150
+   "usd": 1794673571259,
+   "count": 148
   },
   {
    "status": "in_progress",
@@ -5132,8 +4920,8 @@
   },
   {
    "status": "completed",
-   "usd": 1567899952382,
-   "count": 182
+   "usd": 1572805282382,
+   "count": 185
   },
   {
    "status": "cancelled",
@@ -5147,19 +4935,6 @@
   }
  ],
  "timeline": [
-  {
-   "month": "2024-12",
-   "count": 3,
-   "usd": 6000000000,
-   "by_kind": {
-    "order": 0,
-    "investment": 6000000000,
-    "debt": 0,
-    "lease": 0,
-    "vendor_financing": 0,
-    "guarantee": 0
-   }
-  },
   {
    "month": "2025-01",
    "count": 7,
@@ -5331,11 +5106,11 @@
   },
   {
    "month": "2026-02",
-   "count": 20,
-   "usd": 309700000000,
+   "count": 21,
+   "usd": 310700000000,
    "by_kind": {
     "order": 101400000000,
-    "investment": 138450000000,
+    "investment": 139450000000,
     "debt": 69850000000,
     "lease": 0,
     "vendor_financing": 0,
@@ -5397,10 +5172,10 @@
   {
    "month": "2026-07",
    "count": 29,
-   "usd": 133104100000,
+   "usd": 133209430000,
    "by_kind": {
     "order": 2500000000,
-    "investment": 45397100000,
+    "investment": 45502430000,
     "debt": 56407000000,
     "lease": 28800000000,
     "vendor_financing": 0,
@@ -5454,6 +5229,19 @@
     "order": 0,
     "investment": 146078162382,
     "debt": 93738000000,
+    "lease": 0,
+    "vendor_financing": 0,
+    "guarantee": 0
+   }
+  },
+  {
+   "month": "2026-12",
+   "count": 0,
+   "usd": 0,
+   "by_kind": {
+    "order": 0,
+    "investment": 0,
+    "debt": 0,
     "lease": 0,
     "vendor_financing": 0,
     "guarantee": 0
@@ -5749,8 +5537,8 @@
  ],
  "debt": {
   "recent_90d": {
-   "count": 31,
-   "usd": 381996000000
+   "count": 29,
+   "usd": 376136000000
   },
   "top_borrowers": [
    {
@@ -5888,13 +5676,50 @@
    ]
   },
   {
+   "id": "loop-anthropic-broadcom",
+   "entities": [
+    "anthropic",
+    "broadcom"
+   ],
+   "min_usd": 1000000000,
+   "max_usd": 161200000000,
+   "legs": [
+    {
+     "from": "anthropic",
+     "to": "broadcom",
+     "kinds": [
+      "lease",
+      "order"
+     ],
+     "usd": 161200000000,
+     "edge_ids": [
+      "anthropic-broadcom-2026-10-equipment-leases",
+      "anthropic-broadcom-2025-ironwood"
+     ]
+    },
+    {
+     "from": "broadcom",
+     "to": "anthropic",
+     "kinds": [
+      "investment",
+      "vendor_financing"
+     ],
+     "usd": 1000000000,
+     "edge_ids": [
+      "broadcom-anthropic-2026-11-ipo-placement",
+      "broadcom-anthropic-2026-03-convertible-note-facility"
+     ]
+    }
+   ]
+  },
+  {
    "id": "loop-anthropic-broadcom-samsung",
    "entities": [
     "anthropic",
     "broadcom",
     "samsung"
    ],
-   "min_usd": 161200000000,
+   "min_usd": null,
    "max_usd": 161200000000,
    "legs": [
     {
@@ -5930,43 +5755,6 @@
      "usd": null,
      "edge_ids": [
       "samsung-anthropic-2026-05-series-h"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "loop-anthropic-broadcom",
-   "entities": [
-    "anthropic",
-    "broadcom"
-   ],
-   "min_usd": 1000000000,
-   "max_usd": 161200000000,
-   "legs": [
-    {
-     "from": "anthropic",
-     "to": "broadcom",
-     "kinds": [
-      "lease",
-      "order"
-     ],
-     "usd": 161200000000,
-     "edge_ids": [
-      "anthropic-broadcom-2026-10-equipment-leases",
-      "anthropic-broadcom-2025-ironwood"
-     ]
-    },
-    {
-     "from": "broadcom",
-     "to": "anthropic",
-     "kinds": [
-      "investment",
-      "vendor_financing"
-     ],
-     "usd": 1000000000,
-     "edge_ids": [
-      "broadcom-anthropic-2026-11-ipo-placement",
-      "broadcom-anthropic-2026-03-convertible-note-facility"
      ]
     }
    ]
@@ -6054,7 +5842,7 @@
     "broadcom",
     "anthropic"
    ],
-   "min_usd": 1000000000,
+   "min_usd": null,
    "max_usd": 121300000000,
    "legs": [
     {

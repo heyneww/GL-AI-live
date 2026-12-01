@@ -1,0 +1,81 @@
+/* The generated company pages (monitor/pages.py): plain HTML, no script. Tokens, masthead, buttons and footer
+   come from style.css and nav.css; this file only lays out the page body. */
+.pg .masthead__right .btn { text-decoration: none; display: inline-flex; align-items: center; }
+.pg-main { padding-block: 18px 8px; }
+.pg-lede { margin: 0; font-size: 19px; line-height: 1.45; max-width: 72ch; color: var(--ink); text-wrap: pretty; }
+.pg-lede2 { margin: 8px 0 0; font-size: 16px; max-width: 78ch; }
+.pg-caveat { color: var(--muted); font-size: 13.5px; }
+.pg-note { margin: 6px 0 0; color: var(--muted); font-size: 13.5px; max-width: 86ch; }
+.pg-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); overflow: hidden; }
+.pg-tile { display: flex; flex-direction: column; gap: 2px; padding: 12px 16px; border-left: 1px solid var(--line); min-width: 0; }
+.pg-tile:first-child { border-left: 0; }
+.pg-tile__l { font-family: var(--f-mono); font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.pg-tile__v { font-size: 28px; font-weight: 750; font-stretch: 85%; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.pg-tile__n { font-size: 12.5px; color: var(--muted); }
+.pg-cta { margin: 14px 0 0; }
+.pg-cta .btn { text-decoration: none; display: inline-flex; align-items: center; color: var(--accent); border-color: var(--accent); }
+.pg-sec { margin-top: 28px; }
+.pg-sec h2 { margin: 0; font-size: 20px; font-stretch: 90%; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.pg-count { font-size: 13px; font-weight: 500; color: var(--muted); font-stretch: 100%; }
+.pg-scroll { overflow-x: auto; margin-top: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.pg-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.pg-table th, .pg-table td { padding: 9px 12px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); }
+.pg-table thead th { border-top: 0; font-family: var(--f-mono); font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; background: var(--surface-2); }
+.pg-table tbody th { font-weight: 600; }
+.pg-table .pg-n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; }
+.pg-table thead .pg-n { font-weight: 600; }
+.pg-table .pg-d { white-space: nowrap; color: var(--ink-2); }
+.pg-deal { min-width: 260px; max-width: 520px; }
+.pg-deal a { font-weight: 600; }
+.pg-src { font-size: 13px; min-width: 120px; }
+.pg-sub { display: block; margin-top: 2px; font-size: 12.5px; font-weight: 400; color: var(--muted); white-space: normal; }
+.pg-off td { color: var(--muted); }
+.pg-off .pg-n { text-decoration: line-through; }
+.pg-off .pg-n .pg-sub { text-decoration: none; }
+.pg-list { margin: 8px 0 0; padding-left: 18px; font-size: 14.5px; }
+.pg-list li { margin: 4px 0; }
+.pg-table--idx { max-width: 900px; }
+@media (max-width: 760px) {
+  .pg-lede { font-size: 17px; }
+  .pg-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pg-tile:nth-child(3) { border-left: 0; }
+  .pg-tile:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .pg-tile__v { font-size: 23px; }
+  .pg-deal { min-width: 220px; }
+}
+@media print {
+  .sitenav, .pg-cta, .masthead__right { display: none; }
+  .pg-scroll { overflow: visible; border: 0; }
+  body { background: #fff; }
+}
+@media (max-width: 760px) {
+  /* style.css flattens the masthead for the app's controls; here it is a title and one language link */
+  .pg .masthead__inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .pg .brand, .pg .masthead__right { display: block; }
+  .pg .masthead__right { flex: none; padding-top: 4px; }
+  .pg .brand__kicker { display: block; }
+}
+
+/* commitments next to the company's accounts; amounts by year */
+.pg-acc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 10px; }
+.pg-acc__col { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: 12px 16px; }
+.pg-acc h3, .pg-chart h3 { margin: 0 0 6px; font-family: var(--f-mono); font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.pg-kv { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+.pg-kv th, .pg-kv td { padding: 8px 0; border-top: 1px solid var(--line); vertical-align: top; text-align: left; font-weight: 400; }
+.pg-kv tr:first-child th, .pg-kv tr:first-child td { border-top: 0; }
+.pg-kv .pg-n { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; padding-left: 16px; }
+.pg-kv .pg-sub { font-weight: 400; }
+.pg-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 10px; }
+.pg-chart { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); padding: 12px 16px; }
+.pg-bars { list-style: none; margin: 0; padding: 0; font-size: 13.5px; }
+.pg-bars li { display: grid; grid-template-columns: 7.5em minmax(0, 1fr) 6.5em; gap: 10px; align-items: center; padding: 3px 0; }
+.pg-bar__y { color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pg-bar__t { height: 12px; }
+.pg-bar__t i { display: block; height: 100%; min-width: 2px; border-radius: 2px; background: var(--k-order); }
+.pg-chart--debt .pg-bar__t i { background: var(--k-debt); }
+.pg-bar__v { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pg-list--sm { font-size: 13.5px; color: var(--ink-2); margin-top: 4px; }
+@media (max-width: 760px) { .pg-acc { grid-template-columns: 1fr; } }
+.pg-follow { margin-left: 14px; font-size: 14px; white-space: nowrap; }
+.pg-cta .pg-caveat { margin-left: 8px; }
+@media (max-width: 760px) { .pg-follow { display: inline-block; margin: 10px 0 0; } .pg-cta .pg-caveat { display: block; margin: 2px 0 0; } }

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh" data-page="dashboard.html">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Everything the page runs is served next to it (the typefaces alone come from Google Fonts, as on the map): dashboard.js reads data/v1/dashboard.json from this site (rebuilt
+     with the map at every publish, monitor/dashboard.py) and nothing else. The map's Dashboard tab draws the same
+     data with the same script. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>重点交易 · AI 巨头订单与债务关系图</title>
+<meta name="description" content="一页看完重要的 AI 交易：AI 巨头之间的订单、投资与债务，本周新增与重要变动，与实时关系图同步更新。">
+<link rel="canonical" href="https://heyneww.github.io/GL-AI-live/zh/dashboard.html">
+<link rel="alternate" hreflang="en" href="https://heyneww.github.io/GL-AI-live/dashboard.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://heyneww.github.io/GL-AI-live/zh/dashboard.html">
+<link rel="alternate" hreflang="x-default" href="https://heyneww.github.io/GL-AI-live/dashboard.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Orders &amp; Debt Map">
+<meta property="og:title" content="重点交易 · AI 巨头订单与债务关系图">
+<meta property="og:description" content="AI 巨头之间的重点交易、本周新增与重要变动。">
+<meta property="og:url" content="https://heyneww.github.io/GL-AI-live/zh/dashboard.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://heyneww.github.io/GL-AI-live/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://heyneww.github.io/GL-AI-live/share.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f141b">
+<meta name="apple-mobile-web-app-title" content="AI Deal Map">
+<link rel="stylesheet" href="nav.css">
+<link rel="stylesheet" href="dashboard.css">
+<link rel="alternate" type="application/atom+xml" title="AI Orders &amp; Debt Map: changes" href="data/feed.xml">
+</head>
+<body class="dash dash--page">
+<noscript><p style="padding:16px">This dashboard needs JavaScript. The data is at <a href="data/v1/dashboard.json">data/v1/dashboard.json</a>. 本看板需要启用 JavaScript。</p></noscript>
+<script src="lang-url.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

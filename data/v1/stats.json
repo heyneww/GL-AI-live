@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-28T00:25:17Z",
+ "generated_at": "2026-12-01T03:39:12Z",
  "version": 1,
  "licence": "CC BY 4.0",
- "citation": "AI Orders & Debt Map, heyneww, 2026-11-28, https://heyneww.github.io/GL-AI-live/",
+ "citation": "AI Orders & Debt Map, heyneww, 2026-12-01, https://heyneww.github.io/GL-AI-live/",
  "stats": {
   "entities": 149,
-  "edges": 447,
-  "curated_edges": 447,
+  "edges": 448,
+  "curated_edges": 448,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
@@ -17,8 +17,8 @@
     "superseded": 0
    },
    "investment": {
-    "count": 146,
-    "usd": 969961952382,
+    "count": 147,
+    "usd": 971067282382,
     "undisclosed": 46,
     "cancelled": 3,
     "superseded": 1
@@ -78,20 +78,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3755309523641,
+  "total_usd": 3756414853641,
   "contingent_usd": 211321000000,
   "headline_usd": 2472510000000,
-  "broad_usd": 6439140523641,
+  "broad_usd": 6440245853641,
   "by_status_usd": {
    "announced": 9000000000,
-   "signed": 1798473571259,
+   "signed": 1794673571259,
    "in_progress": 341136000000,
-   "completed": 1567899952382,
+   "completed": 1572805282382,
    "reported": 38800000000
   },
-  "confirmed_usd": 2450592523641,
-  "reported_usd": 1304717000000,
-  "binding_usd": 3707509523641,
+  "confirmed_usd": 2454497853641,
+  "reported_usd": 1301917000000,
+  "binding_usd": 3708614853641,
   "announced_usd": 47800000000,
   "circular": [
    {
@@ -211,6 +211,62 @@
     "undisclosed_legs": 0
    },
    {
+    "id": "loop-anthropic-broadcom",
+    "entities": [
+     "anthropic",
+     "broadcom"
+    ],
+    "legs": [
+     {
+      "from": "anthropic",
+      "to": "broadcom",
+      "edge_ids": [
+       "anthropic-broadcom-2026-10-equipment-leases",
+       "anthropic-broadcom-2025-ironwood"
+      ],
+      "kinds": [
+       "lease",
+       "order"
+      ],
+      "usd": 161200000000,
+      "undisclosed": 1
+     },
+     {
+      "from": "broadcom",
+      "to": "anthropic",
+      "edge_ids": [
+       "broadcom-anthropic-2026-11-ipo-placement",
+       "broadcom-anthropic-2026-03-convertible-note-facility"
+      ],
+      "kinds": [
+       "investment",
+       "vendor_financing"
+      ],
+      "usd": 1000000000,
+      "undisclosed": 1
+     }
+    ],
+    "edges": [
+     "anthropic-broadcom-2026-10-equipment-leases",
+     "anthropic-broadcom-2025-ironwood",
+     "broadcom-anthropic-2026-11-ipo-placement",
+     "broadcom-anthropic-2026-03-convertible-note-facility"
+    ],
+    "kinds": [
+     "lease",
+     "order",
+     "investment",
+     "vendor_financing"
+    ],
+    "usd": [
+     161200000000,
+     1000000000
+    ],
+    "min_usd": 1000000000,
+    "max_usd": 161200000000,
+    "undisclosed_legs": 0
+   },
+   {
     "id": "loop-anthropic-broadcom-samsung",
     "entities": [
      "anthropic",
@@ -274,65 +330,9 @@
      null,
      null
     ],
-    "min_usd": 161200000000,
+    "min_usd": null,
     "max_usd": 161200000000,
     "undisclosed_legs": 2
-   },
-   {
-    "id": "loop-anthropic-broadcom",
-    "entities": [
-     "anthropic",
-     "broadcom"
-    ],
-    "legs": [
-     {
-      "from": "anthropic",
-      "to": "broadcom",
-      "edge_ids": [
-       "anthropic-broadcom-2026-10-equipment-leases",
-       "anthropic-broadcom-2025-ironwood"
-      ],
-      "kinds": [
-       "lease",
-       "order"
-      ],
-      "usd": 161200000000,
-      "undisclosed": 1
-     },
-     {
-      "from": "broadcom",
-      "to": "anthropic",
-      "edge_ids": [
-       "broadcom-anthropic-2026-11-ipo-placement",
-       "broadcom-anthropic-2026-03-convertible-note-facility"
-      ],
-      "kinds": [
-       "investment",
-       "vendor_financing"
-      ],
-      "usd": 1000000000,
-      "undisclosed": 1
-     }
-    ],
-    "edges": [
-     "anthropic-broadcom-2026-10-equipment-leases",
-     "anthropic-broadcom-2025-ironwood",
-     "broadcom-anthropic-2026-11-ipo-placement",
-     "broadcom-anthropic-2026-03-convertible-note-facility"
-    ],
-    "kinds": [
-     "lease",
-     "order",
-     "investment",
-     "vendor_financing"
-    ],
-    "usd": [
-     161200000000,
-     1000000000
-    ],
-    "min_usd": 1000000000,
-    "max_usd": 161200000000,
-    "undisclosed_legs": 0
    },
    {
     "id": "loop-amazon-openai",
@@ -518,7 +518,7 @@
      1000000000,
      121300000000
     ],
-    "min_usd": 1000000000,
+    "min_usd": null,
     "max_usd": 121300000000,
     "undisclosed_legs": 1
    },
@@ -690,7 +690,7 @@
      40000000000,
      3000000000
     ],
-    "min_usd": 3000000000,
+    "min_usd": null,
     "max_usd": 40000000000,
     "undisclosed_legs": 1
    },
@@ -758,8 +758,72 @@
      3000000000,
      35200000000
     ],
-    "min_usd": 3000000000,
+    "min_usd": null,
     "max_usd": 35200000000,
+    "undisclosed_legs": 1
+   },
+   {
+    "id": "loop-coreweave-nvidia-openai",
+    "entities": [
+     "coreweave",
+     "nvidia",
+     "openai"
+    ],
+    "legs": [
+     {
+      "from": "coreweave",
+      "to": "nvidia",
+      "edge_ids": [
+       "coreweave-nvidia-2025-03-gpu-purchases"
+      ],
+      "kinds": [
+       "order"
+      ],
+      "usd": null,
+      "undisclosed": 1
+     },
+     {
+      "from": "nvidia",
+      "to": "openai",
+      "edge_ids": [
+       "nvidia-openai-2026-02-equity"
+      ],
+      "kinds": [
+       "investment"
+      ],
+      "usd": 30000000000,
+      "undisclosed": 0
+     },
+     {
+      "from": "openai",
+      "to": "coreweave",
+      "edge_ids": [
+       "openai-coreweave-2025-cloud"
+      ],
+      "kinds": [
+       "order"
+      ],
+      "usd": 22400000000,
+      "undisclosed": 0
+     }
+    ],
+    "edges": [
+     "coreweave-nvidia-2025-03-gpu-purchases",
+     "nvidia-openai-2026-02-equity",
+     "openai-coreweave-2025-cloud"
+    ],
+    "kinds": [
+     "order",
+     "investment",
+     "order"
+    ],
+    "usd": [
+     null,
+     30000000000,
+     22400000000
+    ],
+    "min_usd": null,
+    "max_usd": 30000000000,
     "undisclosed_legs": 1
    },
    {
@@ -822,73 +886,9 @@
      null,
      null
     ],
-    "min_usd": 30000000000,
+    "min_usd": null,
     "max_usd": 30000000000,
     "undisclosed_legs": 2
-   },
-   {
-    "id": "loop-coreweave-nvidia-openai",
-    "entities": [
-     "coreweave",
-     "nvidia",
-     "openai"
-    ],
-    "legs": [
-     {
-      "from": "coreweave",
-      "to": "nvidia",
-      "edge_ids": [
-       "coreweave-nvidia-2025-03-gpu-purchases"
-      ],
-      "kinds": [
-       "order"
-      ],
-      "usd": null,
-      "undisclosed": 1
-     },
-     {
-      "from": "nvidia",
-      "to": "openai",
-      "edge_ids": [
-       "nvidia-openai-2026-02-equity"
-      ],
-      "kinds": [
-       "investment"
-      ],
-      "usd": 30000000000,
-      "undisclosed": 0
-     },
-     {
-      "from": "openai",
-      "to": "coreweave",
-      "edge_ids": [
-       "openai-coreweave-2025-cloud"
-      ],
-      "kinds": [
-       "order"
-      ],
-      "usd": 22400000000,
-      "undisclosed": 0
-     }
-    ],
-    "edges": [
-     "coreweave-nvidia-2025-03-gpu-purchases",
-     "nvidia-openai-2026-02-equity",
-     "openai-coreweave-2025-cloud"
-    ],
-    "kinds": [
-     "order",
-     "investment",
-     "order"
-    ],
-    "usd": [
-     null,
-     30000000000,
-     22400000000
-    ],
-    "min_usd": 22400000000,
-    "max_usd": 30000000000,
-    "undisclosed_legs": 1
    },
    {
     "id": "loop-anthropic-coreweave-nvidia",
@@ -954,7 +954,7 @@
      null,
      10000000000
     ],
-    "min_usd": 10000000000,
+    "min_usd": null,
     "max_usd": 10000000000,
     "undisclosed_legs": 2
    },
@@ -1010,7 +1010,7 @@
      null,
      8300000000
     ],
-    "min_usd": 8300000000,
+    "min_usd": null,
     "max_usd": 8300000000,
     "undisclosed_legs": 1
    },
@@ -1058,7 +1058,7 @@
      null,
      3000000000
     ],
-    "min_usd": 3000000000,
+    "min_usd": null,
     "max_usd": 3000000000,
     "undisclosed_legs": 1
    },
@@ -1110,7 +1110,7 @@
      2500000000,
      null
     ],
-    "min_usd": 2500000000,
+    "min_usd": null,
     "max_usd": 2500000000,
     "undisclosed_legs": 1
    },
@@ -1162,7 +1162,7 @@
      1000000000,
      null
     ],
-    "min_usd": 1000000000,
+    "min_usd": null,
     "max_usd": 1000000000,
     "undisclosed_legs": 1
    },
@@ -1226,7 +1226,7 @@
      null,
      null
     ],
-    "min_usd": 1000000000,
+    "min_usd": null,
     "max_usd": 1000000000,
     "undisclosed_legs": 2
    },
@@ -1290,7 +1290,7 @@
      500000000,
      null
     ],
-    "min_usd": 500000000,
+    "min_usd": null,
     "max_usd": 500000000,
     "undisclosed_legs": 2
    },
@@ -2048,12 +2048,12 @@
    },
    {
     "month": "2026-02",
-    "count": 20,
-    "usd": 309700000000,
-    "cumulative_usd": 1712653071259,
+    "count": 21,
+    "usd": 310700000000,
+    "cumulative_usd": 1713653071259,
     "by_kind": {
      "order": 101400000000,
-     "investment": 138450000000,
+     "investment": 139450000000,
      "debt": 69850000000,
      "lease": 0,
      "vendor_financing": 0,
@@ -2064,7 +2064,7 @@
     "month": "2026-03",
     "count": 23,
     "usd": 187917500000,
-    "cumulative_usd": 1900570571259,
+    "cumulative_usd": 1901570571259,
     "by_kind": {
      "order": 55800000000,
      "investment": 20000000000,
@@ -2078,7 +2078,7 @@
     "month": "2026-04",
     "count": 23,
     "usd": 346180690000,
-    "cumulative_usd": 2246751261259,
+    "cumulative_usd": 2247751261259,
     "by_kind": {
      "order": 258300000000,
      "investment": 46740690000,
@@ -2092,7 +2092,7 @@
     "month": "2026-05",
     "count": 24,
     "usd": 124150000000,
-    "cumulative_usd": 2370901261259,
+    "cumulative_usd": 2371901261259,
     "by_kind": {
      "order": 7600000000,
      "investment": 64850000000,
@@ -2106,7 +2106,7 @@
     "month": "2026-06",
     "count": 20,
     "usd": 263732000000,
-    "cumulative_usd": 2634633261259,
+    "cumulative_usd": 2635633261259,
     "by_kind": {
      "order": 0,
      "investment": 136200000000,
@@ -2119,11 +2119,11 @@
    {
     "month": "2026-07",
     "count": 29,
-    "usd": 133104100000,
-    "cumulative_usd": 2767737361259,
+    "usd": 133209430000,
+    "cumulative_usd": 2768842691259,
     "by_kind": {
      "order": 2500000000,
-     "investment": 45397100000,
+     "investment": 45502430000,
      "debt": 56407000000,
      "lease": 28800000000,
      "vendor_financing": 0,
@@ -2134,7 +2134,7 @@
     "month": "2026-08",
     "count": 24,
     "usd": 125649000000,
-    "cumulative_usd": 2893386361259,
+    "cumulative_usd": 2894491691259,
     "by_kind": {
      "order": 10000000000,
      "investment": 38100000000,
@@ -2148,7 +2148,7 @@
     "month": "2026-09",
     "count": 29,
     "usd": 164769000000,
-    "cumulative_usd": 3058155361259,
+    "cumulative_usd": 3059260691259,
     "by_kind": {
      "order": 34400000000,
      "investment": 45209000000,
@@ -2162,7 +2162,7 @@
     "month": "2026-10",
     "count": 29,
     "usd": 457338000000,
-    "cumulative_usd": 3515493361259,
+    "cumulative_usd": 3516598691259,
     "by_kind": {
      "order": 6400000000,
      "investment": 59200000000,
@@ -2176,11 +2176,25 @@
     "month": "2026-11",
     "count": 26,
     "usd": 239816162382,
-    "cumulative_usd": 3755309523641,
+    "cumulative_usd": 3756414853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
      "debt": 93738000000,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    }
+   },
+   {
+    "month": "2026-12",
+    "count": 0,
+    "usd": 0,
+    "cumulative_usd": 3756414853641,
+    "by_kind": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0

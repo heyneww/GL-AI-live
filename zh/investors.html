@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN" data-lang="zh" data-page="investors.html">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Everything the page runs is served next to it: investors.js reads data/graph.json, investors-content.json and
+     investors-reference.json from this site and nothing else. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<title>投资者指南 · AI 巨头订单与债务关系图</title>
+<meta name="description" content="用实时关系图检查你的组合在 AI 交易热潮中的暴露程度：依据订单与债务关系图计算的暴露评分。不构成投资建议。">
+<link rel="canonical" href="https://heyneww.github.io/GL-AI-live/zh/investors.html">
+<link rel="alternate" hreflang="en" href="https://heyneww.github.io/GL-AI-live/investors.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://heyneww.github.io/GL-AI-live/zh/investors.html">
+<link rel="alternate" hreflang="x-default" href="https://heyneww.github.io/GL-AI-live/investors.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AI Orders &amp; Debt Map">
+<meta property="og:title" content="投资者指南 · AI 巨头订单与债务关系图">
+<meta property="og:description" content="你的组合在 AI 交易热潮中的暴露程度有多大？依据实时关系图计算。不构成投资建议。">
+<meta property="og:url" content="https://heyneww.github.io/GL-AI-live/zh/investors.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://heyneww.github.io/GL-AI-live/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://heyneww.github.io/GL-AI-live/share.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f141b">
+<meta name="apple-mobile-web-app-title" content="AI Deal Map">
+<link rel="stylesheet" href="nav.css">
+<link rel="stylesheet" href="investors.css">
+<link rel="alternate" type="application/atom+xml" title="AI Orders &amp; Debt Map: changes" href="data/feed.xml">
+</head>
+<body class="inv">
+<a class="skip" href="zh/investors.html#main" data-t="skip">Skip to content · 跳到正文</a>
+
+<header class="masthead inv-bar">
+  <nav class="sitenav" aria-label="Pages · 页面">
+    <a class="sitenav__tab" href="zh/" data-t="nav_map">Deal Map · 关系图</a>
+    <a class="sitenav__tab" href="zh/dashboard.html" data-t="nav_dash">Key Deals · 重点交易</a>
+    <a class="sitenav__tab" href="zh/investors.html" aria-current="page" data-t="nav_inv">Investor Guide · 投资者指南</a>
+  </nav>
+  <div class="masthead__inner">
+    <div class="brand">
+      <p class="brand__kicker" data-t="eyebrow"></p>
+      <p class="inv-brand" data-t="brand">AI Deal Map for Investors</p>
+    </div>
+    <div class="masthead__right">
+      <div class="lang" role="group" aria-label="Language / 语言">
+        <button type="button" id="lang-en" class="lang__btn" lang="en" aria-pressed="true">English</button>
+        <button type="button" id="lang-zh" class="lang__btn" lang="zh-CN" aria-pressed="false">中文</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<p class="banner" id="loading-banner" role="status"><span data-t="loading">Loading… · 加载中…</span></p>
+<div class="banner banner--error" id="error-banner" role="alert" hidden>
+  <span id="error-text"><span lang="en">Some of this page's data could not be loaded, so parts of it are empty. Check your connection and try again.</span>
+    <span lang="zh-CN">本页部分数据未能加载，部分内容为空。请检查网络后重试。</span></span>
+  <button type="button" class="btn btn--sm" id="retry" data-t="retry">Retry · 重试</button>
+</div>
+
+<main id="main" tabindex="-1">
+  <header class="inv-wrap inv-hero">
+    <h1 class="inv-h1" data-k="headline">AI Deal Map for Investors · AI 交易关系图投资者指南</h1>
+    <p class="inv-lede" data-k="intro"></p>
+    <p class="inv-asof"><span id="asof-deals"></span><span id="asof-ref"></span></p>
+    <p class="inv-notadv" data-t="heroNote"></p>
+  </header>
+
+  <section class="inv-wrap" id="check" aria-labelledby="h-check">
+    <p class="banner banner--error" id="ref-error" role="alert" hidden data-t="refError"></p>
+    <div class="inv-tool" id="tool">
+      <div class="inv-in inv-panel" id="input">
+        <div class="inv-in__head">
+          <h2 id="h-check" data-t="checkH"></h2>
+          <div class="inv-mode" role="group" aria-labelledby="mode-l">
+            <span class="inv-mode__l" id="mode-l" data-t="modeL"></span>
+            <span class="seg seg--sm">
+              <button type="button" class="seg__btn" id="mode-amt" aria-pressed="true" data-t="modeAmt"></button>
+              <button type="button" class="seg__btn" id="mode-pct" aria-pressed="false" data-t="modePct"></button>
+            </span>
+          </div>
+        </div>
+        <p class="inv-sample" id="sample-note" hidden></p>
+        <p class="inv-hint" id="mode-note"></p>
+        <div class="inv-rows" id="rows"></div>
+        <ul class="inv-cb" id="cb-list" role="listbox" hidden></ul>
+        <div class="inv-other" id="other-line" hidden></div>
+        <p class="inv-hint" id="weight-note"></p>
+        <div class="inv-tool__actions">
+          <button type="button" class="btn" id="add-row" data-t="addRow"></button>
+          <button type="button" class="btn btn--ghost" id="paste-btn" aria-expanded="false" aria-controls="paste-box" data-t="pasteBtn"></button>
+          <button type="button" class="btn btn--ghost" id="share-btn" data-t="shareBtn"></button>
+          <button type="button" class="btn btn--ghost" id="clear-rows" data-t="clearRows"></button>
+        </div>
+        <div class="inv-share" id="share-box" hidden>
+          <p class="inv-hint" id="share-status" role="status"></p>
+          <input type="text" id="share-url" readonly aria-labelledby="share-status">
+        </div>
+        <p class="inv-hint" data-t="shareNote"></p>
+        <div class="inv-paste" id="paste-box" hidden>
+          <label for="paste-text" class="inv-hint" data-t="pasteL"></label>
+          <textarea id="paste-text" rows="5" spellcheck="false" autocapitalize="characters"></textarea>
+          <p class="inv-hint" id="paste-sum"></p>
+          <ul class="inv-paste__list" id="paste-preview"></ul>
+          <div class="inv-tool__actions">
+            <button type="button" class="btn" id="paste-apply" data-t="pasteApply"></button>
+            <button type="button" class="btn btn--ghost" id="paste-cancel" data-t="pasteCancel"></button>
+          </div>
+        </div>
+        <div class="inv-quick" id="presets-row">
+          <span class="inv-quick__l" data-t="quickL"></span>
+          <div class="chips" id="presets"></div>
+        </div>
+      </div>
+      <div class="inv-res inv-panel" id="results"></div>
+      <div class="inv-detail" id="detail"></div>
+    </div>
+    <p class="sr-only" id="live" aria-live="polite" aria-atomic="true"></p>
+  </section>
+
+  <section class="inv-wrap inv-learn" id="learn" aria-labelledby="h-learn">
+    <h2 id="h-learn" data-t="learnH"></h2>
+
+    <details class="inv-sec" id="method">
+      <summary><h3 data-t="methodH"></h3></summary>
+      <div class="inv-sec__body">
+        <p data-k="tool.method"></p>
+        <h4 data-t="thH"></h4>
+        <div class="inv-th" id="th-table"></div>
+        <h4 data-t="rulesH"></h4>
+        <p data-k="tool.company_rule"></p>
+        <p data-k="tool.portfolio_rule"></p>
+        <p data-k="tool.evidence"></p>
+        <h4 data-t="limitsH"></h4>
+        <ul id="limits-list"></ul>
+        <p class="inv-notadv" data-k="tool.not_advice"></p>
+      </div>
+    </details>
+
+    <details class="inv-sec" id="big-picture" open>
+      <summary><h3 data-t="bigH"></h3></summary>
+      <div class="inv-sec__body">
+        <p class="inv-asof inv-asof--note" data-t="asofNote"></p>
+        <div class="inv-takeaways" id="takeaways"></div>
+        <div class="inv-box" id="not-box"><h4 data-t="notH"></h4><ul id="not-list"></ul></div>
+      </div>
+    </details>
+
+    <details class="inv-sec" id="whatif">
+      <summary><h3 id="whatif-h">If one company pays less, who is hit?</h3></summary>
+      <div class="inv-sec__body" id="whatif-body"></div>
+    </details>
+
+    <details class="inv-sec" id="examples-sec">
+      <summary><h3 data-t="exH"></h3></summary>
+      <div class="inv-sec__body">
+        <p class="inv-note" data-t="exIntro"></p>
+        <div class="inv-examples" id="examples"></div>
+      </div>
+    </details>
+
+    <details class="inv-sec" id="do">
+      <summary><h3 data-t="doH"></h3></summary>
+      <div class="inv-sec__body">
+        <p class="inv-note" data-t="doP"></p>
+        <ol class="inv-steps" id="do-steps"></ol>
+        <div class="inv-twocol">
+          <div><h4 data-t="watchH"></h4><div class="inv-minis" id="watch-list"></div></div>
+          <div><h4 data-t="avoidH"></h4><div class="inv-minis inv-minis--avoid" id="avoid-list"></div></div>
+        </div>
+        <div class="inv-box" id="q-box"><h4 data-t="qH"></h4><ul id="q-list"></ul></div>
+      </div>
+    </details>
+
+    <details class="inv-sec" id="hand">
+      <summary><h3 data-t="handH"></h3></summary>
+      <div class="inv-sec__body"><ol class="inv-steps inv-steps--small" id="hand-steps"></ol></div>
+    </details>
+
+    <details class="inv-sec" id="map-howto">
+      <summary><h3 data-t="mapH"></h3></summary>
+      <div class="inv-sec__body"><ol class="inv-steps inv-steps--small" id="map-steps"></ol></div>
+    </details>
+
+    <details class="inv-sec" id="faq">
+      <summary><h3 data-t="faqH"></h3></summary>
+      <div class="inv-sec__body"><div class="inv-faq" id="faq-list"></div></div>
+    </details>
+
+    <details class="inv-sec" id="glossary">
+      <summary><h3 data-t="glossH"></h3></summary>
+      <div class="inv-sec__body"><dl class="inv-gloss" id="gloss-list"></dl></div>
+    </details>
+  </section>
+</main>
+
+<footer class="footer inv-wrap">
+  <p data-k="footer"></p>
+  <p data-t="foot_sources"></p>
+  <p class="footer__links">
+    <a href="zh/" data-t="foot_map">Open the live map · 打开实时关系图</a>
+    <span class="footer__sep" aria-hidden="true">·</span>
+    <a href="data/v1/README.md" data-t="foot_api"></a>
+    <span class="footer__sep" aria-hidden="true">·</span>
+    <span data-t="foot_licence"></span>
+  </p>
+  <p class="footer__meta" data-t="foot_cite"></p>
+  <p class="footer__disc" lang="en">For information only, not investment advice.</p>
+  <p class="footer__disc" lang="zh-CN">本页内容仅供参考，不构成任何投资建议。</p>
+</footer>
+
+<script src="lang-url.js"></script>
+<script src="investors-exposure.js"></script>
+<script src="investors.js"></script>
+<script src="whatif.js"></script>
+</body>
+</html>
