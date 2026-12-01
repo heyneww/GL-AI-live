@@ -7,7 +7,7 @@
     "example_placeholders": {"ex_label": "the example's overall exposure word (Limited / Notable / Concentrated), in the page language", "ex_high": "share of the example's money in High-exposure companies", "ex_elev": "share in Elevated-exposure companies", "ex_off": "share not on the map (off the map, not in our data, funds we cannot look through)", "ex_nodata": "share in companies on the map without sales or market value", "ex_names": "names of the High-exposure companies the example holds, largest first (max 4), or 'none'"},
     "example_weights": "examples[].holdings[].weight is a percent of the portfolio (adds up to 100). Fund ids are those of investors-reference.json: NDX-HIGH-EST, NDX-LOW-EST, AI-BASKET-EST (its aliases NDX-22-EST and NDX-EQUAL-EST also resolve); anything else is a ticker.",
     "tool_funds": "tool.funds gives the display name and note of each fund id; name_one / note_one are used when the Nasdaq-100 estimate covers every member (no low / high range). tool.dims gives each exposure measure's name, what it measures, its reference line (anchor) and source links; the numbers come from InvestorsExposure.THRESHOLDS. A fund estimate with method top_holdings shows ui.fundTop ({n} holdings, {date}, {pct} of the fund covered) and a link to its source_url; its unlisted rest (ticker <FUND>:REST) counts as other.",
-    "placeholders_page": "ui strings take page parameters filled by investors.js: {date}, {n}, {pct}, {lo}, {hi}, {label}, {name}, {names}, {high}, {elev}, {both}. Example texts take ex_label, ex_high, ex_elev, ex_off, ex_nodata, ex_names, each also with _lo / _hi (low / high Nasdaq-100 estimate; equal to the plain value when there is no range)."
+    "placeholders_page": "ui strings take page parameters filled by investors.js: {date}, {n}, {pct}, {lo}, {hi}, {label}, {name}, {names}, {high}, {elev}, {both}, {usd}, {year}; the result in three sentences and the watch list (investors-brief.js) add {to}, {cut}, {bp}, {date0}; the two-payer paragraph (pictureP) takes {a}, {b}, {a_year}, {b_year}, {a_in}, {b_in}. Example texts take ex_label, ex_high, ex_elev, ex_off, ex_nodata, ex_names, each also with _lo / _hi (low / high Nasdaq-100 estimate; equal to the plain value when there is no range)."
   },
   "ui": {
     "title": {"en": "AI Deal Map for Investors", "zh": "AI 交易关系图 · 投资者指南"},
@@ -25,8 +25,7 @@
     "nav_inv": {"en": "Investor Guide", "zh": "投资者指南"},
     "bigH": {"en": "The big picture in two minutes", "zh": "两分钟看懂整体情况"},
     "notH": {"en": "What this is not", "zh": "这份指南不是什么"},
-    "doH": {"en": "What you could do after reading", "zh": "读完之后你可以做什么"},
-    "doP": {"en": "This part answers a simple question: what could an ordinary investor do next? The steps below are general education, not advice about your own money. They help you understand what you own, check it against the map and ask better questions. None of them says to buy, sell or keep any stock or fund, and nothing here predicts prices.", "zh": "读完关系图，接下来普通投资者可以做些什么？本部分给出一般性的学习步骤，而不是针对你个人资金的建议。这些步骤帮助你弄清自己持有什么、对照关系图核实，并提出更好的问题。它们都不建议买入、卖出或继续持有任何股票或基金，也不预测股价。"},
+    "doH": {"en": "Signs to watch, common misreadings and questions to ask", "zh": "值得留意的信号、常见误读和可以提出的问题"},
     "watchH": {"en": "Signs worth watching over time", "zh": "值得长期留意的信号"},
     "avoidH": {"en": "Common misreadings", "zh": "常见误读"},
     "qH": {"en": "Questions to ask yourself, your fund provider or an adviser", "zh": "可以问自己、基金公司或顾问的问题"},
@@ -106,8 +105,8 @@
     "lab_limited": {"en": "Limited", "zh": "有限"},
     "lab_notable": {"en": "Notable", "zh": "值得关注"},
     "lab_concentrated": {"en": "Concentrated", "zh": "集中"},
-    "sentConc": {"en": "{high} of your money is in companies with High exposure: two or more High flags, or a High credit-market quote. Concentrated starts at 25%.", "zh": "你的资金中有 {high} 落在高暴露公司（有两项或以上为“高”，或信用市场一项为“高”）。“集中”从 25% 起。"},
-    "sentNotableHigh": {"en": "{high} of your money is in companies with High exposure: two or more High flags, or a High credit-market quote. Notable starts at 10%.", "zh": "你的资金中有 {high} 落在高暴露公司（有两项或以上为“高”，或信用市场一项为“高”）。“值得关注”从 10% 起。"},
+    "sentConc": {"en": "{high} of your money is in companies with High exposure: two or more of the seven measures High. Concentrated starts at 25%.", "zh": "你的资金中有 {high} 落在高暴露公司（七项衡量中有两项或以上为“高”）。“集中”从 25% 起。"},
+    "sentNotableHigh": {"en": "{high} of your money is in companies with High exposure: two or more of the seven measures High. Notable starts at 10%.", "zh": "你的资金中有 {high} 落在高暴露公司（七项衡量中有两项或以上为“高”）。“值得关注”从 10% 起。"},
     "sentNotableBoth": {"en": "{both} of your money is in companies with High or Elevated exposure ({high} High). Notable starts at 40% in the two together.", "zh": "你的资金中有 {both} 落在高或较高暴露的公司（其中高暴露 {high}）。两者合计达到 40% 即为“值得关注”。"},
     "sentLimited": {"en": "{high} of your money is in companies with High exposure and {elev} in companies with Elevated exposure: below the lines for Notable (10% High, or 40% the two together).", "zh": "你的资金中有 {high} 落在高暴露公司，{elev} 落在较高暴露公司，低于“值得关注”的分界线（高暴露 10%，或两者合计 40%）。"},
     "rangeLine": {"en": "A Nasdaq-100 fund is shown with our low and high estimates, so the result is a range: {lo} with the low estimate, {hi} with the high one. A real fund probably sits in between. The figures below use the high estimate.", "zh": "纳斯达克 100 基金按我们的低位和高位估算显示，所以结果是一个区间：低位估算为“{lo}”，高位估算为“{hi}”。真实基金很可能介于两者之间。下面的数字按高位估算。"},
@@ -186,10 +185,41 @@
     "fundTop": {"en": "top {n} holdings as of {date}, covering {pct} of the fund (estimate)", "zh": "截至 {date} 的前 {n} 大持仓，占基金的 {pct}（估算）"},
     "fundSource": {"en": "source", "zh": "来源"},
     "shareShort": {"en": "Share", "zh": "占比"},
+    "leadH": {"en": "Your result in three sentences", "zh": "三句话看你的结果"},
+    "lead1": {"en": "{pct} of your money is in {n} companies that the map flags High on two or more of its seven measures: {names}.", "zh": "你的资金中有 {pct} 落在 {n} 家公司，它们在关系图的七项衡量中有两项或以上为“高”：{names}。"},
+    "lead1One": {"en": "{pct} of your money is in one company that the map flags High on two or more of its seven measures: {names}.", "zh": "你的资金中有 {pct} 落在一家公司，它在关系图的七项衡量中有两项或以上为“高”：{names}。"},
+    "andMore": {"en": " and {n} more", "zh": "，另有 {n} 家"},
+    "lead1None": {"en": "None of the companies you hold is flagged High on two or more of the map's seven measures. {pct} of your money is in companies with one High flag or two Elevated ones.", "zh": "你持有的公司中，没有一家在关系图的七项衡量中有两项或以上为“高”。你的资金中有 {pct} 落在有一项为“高”或两项为“较高”的公司。"},
+    "lead2": {"en": "The largest single name behind your holdings is {name}: counting only the deals on the map, it is linked as a buyer, investor or lender to about {pct} of your money, through {names}.", "zh": "你的持仓背后最大的单一名字是 {name}：仅按图上收录的交易计算，它作为买方、投资方或放贷方，与你约 {pct} 的资金相关，经由 {names}。"},
+    "lead3": {"en": "If {name} paid {cut} less on its mapped orders and leases, {to} would receive about {usd} a year less: {pct} of its sales over the last year.", "zh": "如果 {name} 在图上的订单与租赁上少付 {cut}，{to} 每年将少收约 {usd}，相当于其最近一年营收的 {pct}。"},
+    "lead3NoRev": {"en": "If {name} paid {cut} less on its mapped orders and leases, {to} would receive about {usd} a year less (our reference data has no sales figure for it).", "zh": "如果 {name} 在图上的订单与租赁上少付 {cut}，{to} 每年将少收约 {usd}（我们的参考数据中没有它的营收）。"},
+    "lead3None": {"en": "No company you hold is paid by {name} under an order or lease with a disclosed amount, so there is no payment cut to work out here.", "zh": "你持有的公司中，没有一家在图上有来自 {name} 且已披露金额的订单或租赁，因此这里没有可计算的少付情形。"},
+    "lead3Link": {"en": "See every company it would reach, or change the cut", "zh": "查看所有受影响的公司，或调整少付比例"},
+    "watchYouH": {"en": "Your watch list", "zh": "你的关注清单"},
+    "watchYouP": {"en": "What would change this picture, taken from the map for the companies you hold and the names behind them. A rising CDS level means lenders see more chance of trouble; the levels are quotes from news articles, not a price series.", "zh": "哪些变化会改变上面的结果：取自关系图，针对你持有的公司及其背后的名字。CDS 水平上升说明放贷方认为出问题的可能更大；这些水平只是媒体报道中的报价，不是完整的价格走势。"},
+    "wCds": {"en": "{name}: 5-year credit default swap (CDS) quoted at {bp} on {date}.", "zh": "{name}：5 年期信用违约互换（CDS）在 {date} 报 {bp}。"},
+    "wCdsWas": {"en": "{name}: 5-year credit default swap (CDS) quoted at {bp} on {date}, against {lo} on {date0}.", "zh": "{name}：5 年期信用违约互换（CDS）在 {date} 报 {bp}，此前在 {date0} 报 {lo}。"},
+    "wCdsNone": {"en": "The map holds no news-quoted CDS level for your holdings or the names behind them.", "zh": "关系图上没有你的持仓或其背后名字的 CDS 报价。"},
+    "wUnconf": {"en": "Largest deal bringing money in to your holdings that no party has confirmed ({usd}, reported in the news):", "zh": "为你的持仓带来资金流入、但尚无任何一方确认的最大一笔交易（{usd}，仅有媒体报道）："},
+    "wChecked": {"en": "Status last checked {date}.", "zh": "状态最近核对于 {date}。"},
+    "wUnconfNone": {"en": "Every counted deal bringing money in to your holdings is backed by a company filing or an official release.", "zh": "为你的持仓带来资金流入的已计入交易，都有公司文件或官方公告佐证。"},
+    "wFollowP": {"en": "Follow {names} on the map: its Follow updates list then shows their new and changed deals.", "zh": "在关系图上关注 {names}：“订阅更新”列表会显示它们新增和变更的交易。"},
+    "wFollowBtn": {"en": "Add to my watchlist", "zh": "加入我的关注列表"},
+    "wFollowDone": {"en": "Added, in this browser only.", "zh": "已加入（仅保存在本浏览器）。"},
+    "wFollowMap": {"en": "Open the map", "zh": "打开关系图"},
+    "scoreH": {"en": "How this is scored: the overall label and the seven measures", "zh": "评分方法：总体标签与七项衡量"},
+    "unpricedNote": {"en": "Incoming orders or leases with no counted amount: {n}", "zh": "未计入金额的流入订单或租赁：{n} 笔"},
+    "unpricedHead": {"en": "Incoming orders or leases with no counted amount: {n} (announced at {usd} in all)", "zh": "未计入金额的流入订单或租赁：{n} 笔（公布的金额合计 {usd}）"},
+    "unpricedWhy": {"en": "These count as zero in every measure, so a Low band here can mean undisclosed, not small.", "zh": "这些交易在各项衡量中按零计算，因此这里的“低”可能只是金额未披露，而不是金额小。"},
+    "cdsLine": {"en": "Latest 5-year CDS quoted in the news: {bp} on {date}.", "zh": "媒体报道的最新 5 年期 CDS：{date} 报 {bp}。"},
+    "pictureH": {"en": "The whole map in one paragraph", "zh": "一段话看懂整张图"},
+    "pictureP": {"en": "{a} and {b} are the two largest payers on the map. Between them they have signed {usd} of orders and leases, {pct} of all those counted. Spread evenly over each contract's term (five years when none is stated), that is about {a_year} a year for {a} and {b_year} a year for {b}. Against that, all the investment and lending the map has recorded going into them, to date, is {a_in} for {a} and {b_in} for {b}.", "zh": "{a} 和 {b} 是图上最大的两家付款方。两家合计签下 {usd} 的订单和租赁，占全部已计入订单和租赁的 {pct}。按各合同期限平均摊开（未写明期限时按五年），{a} 每年约 {a_year}，{b} 每年约 {b_year}。与之相对，关系图迄今记录到的流入两家的全部投资和贷款，{a} 为 {a_in}，{b} 为 {b_in}。"},
+    "pictureNoAcc": {"en": "Our reference data has no sales or market-value figure for either: the map shows the bill, not the ability to pay it.", "zh": "我们的参考数据中没有这两家的营收或市值：关系图显示的是账单，而不是支付能力。"},
+    "pictureLink": {"en": "If one of them pays less, who is hit?", "zh": "如果其中一家少付款，谁会受影响？"},
     "legendP": {"en": "Each company you hold is placed in one band, from what the live map records against its own sales and market value:", "zh": "你持有的每家公司会根据实时关系图上的记录、对照它自身的营收和市值，归入以下一档："}
   },
   "headline": {"en": "How exposed is your portfolio to the AI deal boom?", "zh": "你的投资组合在 AI 交易热潮中的暴露有多大？"},
-  "intro": {"en": "The live map tracks {total_usd} of AI deals as of {asof}: who buys computing power from whom, who invests and who lends. Enter what you hold to see how much of your money sits in companies whose mapped deals are large next to their own size.", "zh": "截至 {asof}，实时关系图追踪了约 {total_usd} 的 AI 交易：谁向谁采购算力、谁投资、谁放贷。输入你的持仓，看看你的资金中有多少落在“图上交易相对自身规模很大”的公司。"},
+  "intro": {"en": "Enter what you hold. In a few minutes you will know three things: how much of your money sits in companies whose AI deals are large next to their own size, which single buyer, investor or lender stands behind most of your holdings, and what to watch from here. All of it is worked out from the {total_usd} of AI deals the live map tracks as of {asof}.", "zh": "输入你的持仓，几分钟内弄清三件事：你的资金有多少落在“AI 交易相对自身规模很大”的公司；你的持仓背后最主要的买方、投资方或放贷方是谁；接下来该留意什么。以上均根据实时关系图截至 {asof} 追踪的约 {total_usd} AI 交易计算。"},
   "takeaways": [
     {
       "title": {"en": "Two private companies sit at the paying end", "zh": "两家未上市公司处在付款的一端"},
@@ -216,44 +246,8 @@
     {"en": "Not a stock tip. The map describes deals; it does not say whether any share or fund is cheap, expensive, safe or risky, and it is not personal advice. For decisions about your own money, consider talking to a licensed financial adviser.", "zh": "这不是荐股。关系图只描述交易，不判断任何股票或基金是便宜还是贵、安全还是有风险，也不是针对个人的建议。涉及你自己的资金决定，可以考虑咨询持牌的理财顾问。"},
     {"en": "Big numbers are spread over many years. As recorded on 10 Nov 2026, for example, Oracle's $300B contract with OpenAI runs about five years from 2027, and TeraWulf's $19B lease with Anthropic runs about 20 years, roughly $0.95B a year. A contract total is not one year's sales, and some figures are ceilings ('up to') or press reports.", "zh": "大数字往往分摊在很多年里。例如，按 2026 年 11 月 10 日的记录，甲骨文与 OpenAI 的 3000 亿美元合同从 2027 年起约执行五年；TeraWulf 与 Anthropic 的 190 亿美元租约约 20 年，每年约 9.5 亿美元。合同总额不等于一年的销售额，有些数字只是上限（“最多”）或媒体报道。"},
     {"en": "It can be late or incomplete. In our check of 10 Nov 2026, half of recent deals reached the map within 2 days, but 133 older deals were only added later: half of them more than 174 days after they were announced. Some loans still count at full size even though only part was used or some was paid back. And 38 of the 55 AI-infrastructure stocks we checked had no customer deal with an amount on the map; 25 of them were not on the map at all.", "zh": "它可能滞后，也可能不完整。在我们 2026 年 11 月 10 日的核对中，近期的交易有一半在 2 天内上图；但有 133 笔较早的交易是后来才补录的，其中一半是在公布 174 天以后。有些贷款即使只用了一部分或已经还了一部分，仍按全额计入。我们核对的 55 只 AI 基础设施股票中，有 38 只在图上没有带金额的客户交易，其中 25 只根本不在图上。"},
-    {"en": "Share prices did not react in a reliable way. In our analysis of 10 Nov 2026 we looked at 60 share-price moves after deals of $10B or more. Over three days, after allowing for the market as a whole, the average move was about zero (+0.04%). Months with more deals were not months when chip stocks did better. And companies linked by a deal did not move together more than similar companies without one.", "zh": "股价并没有稳定的反应。在我们 2026 年 11 月 10 日的分析中，我们观察了 100 亿美元以上交易之后的 60 次股价变动：扣除大盘整体涨跌后，三天平均变动约为零（+0.04%）。交易多的月份，并不是芯片股表现更好的月份。有交易往来的公司，股价也没有比类似但没有往来的公司更同步。"}
-  ],
-  "steps": [
-    {
-      "title": {"en": "List what you own, including what is inside your funds", "zh": "列出你持有的全部资产，包括基金里的持仓"},
-      "text": {"en": "Write down each stock and fund in your accounts and roughly how much of your total each one is. For each fund, open the fund provider's website or fact sheet and copy its top 10 holdings. Many people find they own the same companies several times: once directly and again through an index fund and a tech fund. For example, NVIDIA, Microsoft, Alphabet, Amazon, Meta and Broadcom are among the largest Nasdaq-100 members, and all of them are on the map.", "zh": "写下账户里的每只股票和基金，以及每项大约占你总资产的多少。对每只基金，打开基金公司的网站或产品资料，抄下前十大持仓。很多人会发现自己多次持有同一家公司：自己直接买了一次，指数基金和科技基金里又各有一份。例如，英伟达、微软、谷歌、亚马逊、Meta 和博通都是纳斯达克 100 指数中规模最大的成分股之一，也都出现在关系图上。"},
-      "time": {"en": "About 15 minutes", "zh": "约 15 分钟"}
-    },
-    {
-      "title": {"en": "Look up your biggest holdings on the map", "zh": "在关系图上查一查你最大的几项持仓"},
-      "text": {"en": "Open the live map, type a ticker or name into the search box (for example ORCL or 甲骨文) and click the company. Its panel shows money in, money out, the companies it deals with most (the panel calls them counterparties) and each deal with its sources. For each holding, write down three things: its biggest customer; what share of its mapped deals its top three counterparties make up; and whether it also lends, invests or gives guarantees. If a company is not on the map, note that too: it may simply be outside the map's scope (for example makers of chip equipment, optical parts and storage).", "zh": "打开实时关系图，在搜索框输入股票代码或名称（例如 ORCL 或 甲骨文），点击这家公司。它的面板会显示资金流入、资金流出、与它往来最多的公司（面板上叫“对手方”），以及每笔交易和来源。为每项持仓记下三件事：最大的客户是谁；前三大对手方占它已披露交易的比例；它是否还对外放款、投资或提供担保。如果某家公司不在图上，也记下来：它可能只是不在关系图的收录范围内（例如芯片设备、光通信和存储厂商）。"},
-      "time": {"en": "About 5 minutes per company", "zh": "每家公司约 5 分钟"}
-    },
-    {
-      "title": {"en": "Notice whether many of them depend on the same few payers", "zh": "留意它们是否依赖同几家付款方"},
-      "text": {"en": "On the map, {n_big_one_source} of the {n_big} companies with at least $5B of mapped money coming in get more than half of it from one single company (a customer, a lender or an investor). Two private companies, OpenAI and Anthropic, are due to pay {labs_orders_share} of all the order and lease money on the map (about {labs_orders_usd}), and their full accounts are not public. The check further down shows, for each company you enter, how much of its mapped money comes from OpenAI and Anthropic and which company is its largest source. Look at your notes from step 2: if several of your holdings share the same top customer, that is worth understanding. It is not a verdict on any company, only a fact about where their mapped money comes from.", "zh": "在关系图上，流入至少 50 亿美元的 {n_big} 家公司中，有 {n_big_one_source} 家一半以上的流入来自同一家公司（客户、贷款方或投资者）。OpenAI 和 Anthropic 这两家未上市公司，要支付图上 {labs_orders_share} 的订单和租赁资金（约 {labs_orders_usd}），而它们的完整财务数据并不公开。下面的检查工具会显示你输入的每家公司在图上的资金有多少来自 OpenAI 和 Anthropic，以及最大的来源是哪家公司。回看第 2 步的记录：如果你的几项持仓最大的客户是同一家，这一点值得弄清楚。这不是对任何公司的评判，只是说明它们在图上的资金从哪里来。"},
-      "time": {"en": "About 10 minutes", "zh": "约 10 分钟"}
-    },
-    {
-      "title": {"en": "Read the big numbers carefully", "zh": "仔细读懂那些很大的数字"},
-      "text": {"en": "Ask three things of any large figure. First, over how many years is it paid? Oracle's counted orders from OpenAI ({oracle_openai_orders_usd}) equal about {oracle_openai_years} years of Oracle's yearly sales, but they are paid over several years: the $300B contract runs about five years from 2027 (as recorded on 10 Nov 2026). Second, is it committed money or a headline? The map counts {total_usd} of committed deals; its broad view shows a larger figure, because it also adds guarantees and 'up to' or announced figures. Third, is it confirmed or only reported? Confirmed means a company filing or official release backs it. As of 10 Nov 2026, Oracle's $300B figure came from a press report (WSJ) that neither company had confirmed.", "zh": "遇到任何大数字，先问三个问题。第一，分几年支付？甲骨文在图上计入的来自 OpenAI 的订单（{oracle_openai_orders_usd}）约相当于甲骨文 {oracle_openai_years} 年的营收，但要分多年支付：按 2026 年 11 月 10 日的记录，其中 3000 亿美元的合同从 2027 年起约执行五年。第二，是承诺金额还是公布数字？关系图计入的承诺交易为 {total_usd}；宽口径另外加上担保和“最高可达”或公布的数字，所以显示的数字更大。第三，是已确认还是仅有报道？已确认表示有公司申报文件或官方公告支持；截至 2026 年 11 月 10 日，甲骨文这 3000 亿美元只来自媒体报道（《华尔街日报》），两家公司都没有确认。"},
-      "time": {"en": "About 10 minutes", "zh": "约 10 分钟"}
-    },
-    {
-      "title": {"en": "Decide what you want to keep an eye on", "zh": "想清楚你要持续关注什么"},
-      "text": {"en": "Pick the two or three companies that matter most in your list and the one or two facts you want to follow, such as a top customer's share or new borrowing. Note today's figures and the date, so you can compare later. Once a week, a quick look at the map's weekly summary or its Changes tab is enough to see what moved. In the week to 8 Nov 2026, for example, it showed 14 new deals worth $197.65B and one cancellation (Tencent's reported $7B GPU rental from Oracle).", "zh": "从清单里挑出对你最重要的两三家公司，以及你想跟踪的一两个事实，例如最大客户的占比或新增借款。记下今天的数字和日期，方便以后对比。每周看一眼关系图的“每周摘要”或“变更”标签页，就足以了解有什么变化。例如在截至 2026 年 11 月 8 日的一周，它显示新增 14 笔交易、合计 1976.5 亿美元，以及一笔取消（媒体报道的腾讯向甲骨文租用 GPU、金额 70 亿美元的交易）。"},
-      "time": {"en": "About 5 minutes, then a few minutes a week", "zh": "约 5 分钟，之后每周几分钟"}
-    },
-    {
-      "title": {"en": "Write down your questions", "zh": "把你的问题写下来"},
-      "text": {"en": "Turn what you found into questions rather than conclusions, for example: 'How much of my total savings is in companies whose biggest customer is the same lab?' or 'Does my fund publish its full holdings?' The question list further down is a starting point. A company's own annual report often says how much of its sales comes from its largest customers, which helps check the map's picture.", "zh": "把发现变成问题，而不是结论，例如：“我的全部积蓄里，有多少放在最大客户是同一家实验室的公司上？”或者“我的基金是否公布全部持仓？”下面的问题清单可以作为起点。公司自己的年报通常会说明最大客户占营收的比例，可以用来核对关系图呈现的情况。"},
-      "time": {"en": "About 10 minutes", "zh": "约 10 分钟"}
-    },
-    {
-      "title": {"en": "Talk to a licensed adviser if you are unsure", "zh": "如有疑问，请咨询持牌理财顾问"},
-      "text": {"en": "What concentration means for you depends on your goals, how long you invest, your other savings and how much of a fall you could live with. A common general principle is that money spread across different kinds of investments and many companies depends less on any single customer or sector. Whether and how that applies to you is a question for a licensed financial adviser who knows your whole situation. Bring your list and your questions.", "zh": "集中度对你意味着什么，取决于你的目标、投资期限、其他储蓄，以及你能承受多大的下跌。一个常见的一般原则是：分散在不同类别资产和众多公司上的资金，对任何单一客户或行业的依赖会更小。这是否适用于你、如何适用，应当请教了解你整体情况的持牌理财顾问。带上你的清单和问题去谈。"},
-      "time": {"en": "One conversation", "zh": "一次谈话"}
-    }
+    {"en": "Share prices did not react in a reliable way. In our analysis of 10 Nov 2026 we looked at 60 share-price moves after deals of $10B or more. Over three days, after allowing for the market as a whole, the average move was about zero (+0.04%). Months with more deals were not months when chip stocks did better. And companies linked by a deal did not move together more than similar companies without one.", "zh": "股价并没有稳定的反应。在我们 2026 年 11 月 10 日的分析中，我们观察了 100 亿美元以上交易之后的 60 次股价变动：扣除大盘整体涨跌后，三天平均变动约为零（+0.04%）。交易多的月份，并不是芯片股表现更好的月份。有交易往来的公司，股价也没有比类似但没有往来的公司更同步。"},
+    {"en": "Not a list of balances. Totals add up deals made, not money still owed: a repaid loan stays counted unless a later deal on the map refinanced it, and a contract total includes the years already paid.", "zh": "这不是余额清单。总额加总的是已达成的交易，而不是尚未偿还的金额：已还清的贷款仍然计入，除非图上有后续交易为其再融资；合同总额也包含已经付过的年份。"}
   ],
   "watch": [
     {
@@ -509,7 +503,7 @@
       {"en": "Add up the percent of your portfolio in companies with two or more High figures. For a fund, multiply your fund amount by the company's weight in the fund.", "zh": "把你的组合中落在两项或以上为“高”的公司的百分比加起来。如果是基金，用你在这只基金上的金额乘以该公司在基金中的权重。"},
       {"en": "Open the sources behind the biggest deals: is each one in a company filing or only in the news, and how old is it? Write down your questions; if you want help applying this to your own situation, consider a licensed financial adviser.", "zh": "打开最大几笔交易背后的来源：它们出自公司文件还是只是新闻报道？是多久以前的？把你的问题记下来；如果想把这些应用到自己的情况，可以考虑咨询持牌理财顾问。"}
     ],
-    "company_rule": {"en": "A company has High exposure when two or more measures are High, or when the credit-market measure alone is High; Elevated when one measure is High or two are Elevated; Low otherwise. Rating on the single worst measure was tested and rejected: it marked most big technology companies on one moderate figure. Lenders such as banks and asset managers are not rated: the map records the money they lend, not what they depend on.", "zh": "一家公司在两项或以上为“高”，或仅信用市场一项为“高”时，为高暴露；一项为“高”或两项为“较高”时，为较高暴露；其余为低暴露。我们也测试过按最差一项评定，但这样大多数大型科技公司会因一个中等数字被标出，所以没有采用。银行、资产管理公司等放贷方不评级：关系图记录的是它们借出的钱，而不是它们依赖谁。"},
+    "company_rule": {"en": "A company has High exposure when two or more measures are High; Elevated when one measure is High or two are Elevated; Low otherwise. The credit-market measure counts as one measure like the others: a CDS level quoted in the news never sets the band alone, and a company with no sales or market value in our reference data shows 'no data' whatever its CDS. Rating on the single worst measure was tested and rejected: it marked most big technology companies on one moderate figure. Lenders such as banks and asset managers are not rated: the map records the money they lend, not what they depend on.", "zh": "一家公司在两项或以上为“高”时，为高暴露；一项为“高”或两项为“较高”时，为较高暴露；其余为低暴露。信用市场一项与其他各项同等计数：媒体报道的 CDS 水平不会单独决定档位；参考数据中没有营收或市值的公司，无论 CDS 高低，都显示“无数据”。我们也测试过按最差一项评定，但这样大多数大型科技公司会因一个中等数字被标出，所以没有采用。银行、资产管理公司等放贷方不评级：关系图记录的是它们借出的钱，而不是它们依赖谁。"},
     "portfolio_rule": {"en": "Your portfolio's exposure is Concentrated when 25% or more of your money is in High-exposure companies; Notable when 10% or more is in High, or 40% or more is in High and Elevated together; Limited otherwise. The 25% line follows the US fund diversification test (no more than 25% in one issuer) and the Basel large-exposure limit; 10% and 40% follow the EU fund rule (UCITS 5/10/40). Money in companies that are not on the map, or have no data, is shown separately and never counted as Low.", "zh": "当你的资金有 25% 或以上落在高暴露公司时，组合暴露为“集中”；高暴露达 10% 或以上，或高与较高合计达 40% 或以上时，为“值得关注”；其余为“有限”。25% 这条线参照美国基金分散投资检验（单一发行人不超过 25%）和巴塞尔大额风险暴露限额；10% 和 40% 参照欧盟基金规则（UCITS 5/10/40）。不在图上或无数据的公司中的资金单独列出，绝不算作“低”。"},
     "evidence": {"en": "Next to each company the check also shows how much of its mapped money is only reported in the news rather than confirmed by a company filing or release. This is a note on the evidence, not a measure of exposure.", "zh": "检查还会在每家公司旁边显示：它的已上图资金中有多少只有媒体报道、没有公司文件或公告确认。这是对依据的说明，不是暴露衡量。"},
     "not_advice": {"en": "The check describes; it does not judge. 'High exposure' means a deal figure is large next to a reference line, not that a company is risky, cheap or expensive, and not that you should buy, sell or hold anything. It is general information, not personal investment advice. If you are unsure what suits you, consider talking to a licensed financial adviser.", "zh": "本检查只描述，不评判。“高暴露”是指某个交易数字相对参考线很大，并不表示公司有风险、便宜或昂贵，也不表示你应该买入、卖出或持有任何东西。它是一般信息，不是针对个人的投资建议。如果不确定什么适合自己，可以考虑咨询持牌理财顾问。"},

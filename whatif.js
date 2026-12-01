@@ -195,5 +195,11 @@
       if (location.hash === "#whatif") { var d = $("whatif"); if (d) { d.open = true; d.scrollIntoView(); } }
     }).catch(function () { st.failed = true; render(); });
   }
+  /* the guide's own result opens the section on the payer behind the reader's holdings */
+  root.WhatIf.show = function (payer, cut) {
+    if (typeof payer === "string" && payer) st.payer = payer;
+    if (isNum(cut)) st.cut = Math.max(0, Math.min(100, Math.round(cut / 5) * 5));
+    render();
+  };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot); else boot();
 })(typeof window !== "undefined" ? window : globalThis);

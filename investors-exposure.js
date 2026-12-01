@@ -161,13 +161,20 @@
     var inflow = {}, reported = {}, cust = {}, custEdges = {}, ann = {}, annEdges = {};
     var borrow = {}, borrowEdges = {}, guar = {}, guarEdges = {}, byid = {};
     var placed = {}, placedEdges = {}, placedNominal = {}, placedUsd = {}, undisclosed = {}, outflow = {};
+    var unpricedN = {}, unpricedHead = {};
 
     edges.forEach(function (e) {
       if (typeof e.id === "string") byid[e.id] = e;
       var f = e.from, t = e.to, k = e.kind, a = e.amount_usd, eid = e.id === undefined ? null : e.id;
       if (C.liveGuarantee(e)) { addTo(guar, f, t, a); push(guarEdges, f, [eid, a]); return; }
       if (!C.counted(e)) {
-        if (C.isLive(e) && inList(CUSTOMER_KINDS, k) && !num(a) && typeof f === "string") undisclosed[f] = (has(undisclosed, f) ? undisclosed[f] : 0) + 1;
+        if (C.isLive(e) && inList(CUSTOMER_KINDS, k) && !num(a)) {
+          if (typeof f === "string") undisclosed[f] = (has(undisclosed, f) ? undisclosed[f] : 0) + 1;
+          if (typeof t === "string") {   // an order or lease it is due to receive, with no counted amount
+            unpricedN[t] = (has(unpricedN, t) ? unpricedN[t] : 0) + 1;
+            if (num(e.headline_usd) && e.headline_usd > 0) unpricedHead[t] = (has(unpricedHead, t) ? unpricedHead[t] : 0) + e.headline_usd;
+          }
+        }
         return;
       }
       addTo(inflow, t, f, a);
@@ -264,13 +271,13 @@
       });
 
       var status;
-      if (group[i] === "financier" && dims.cds.band !== "high") status = "lender";   // rated when the credit market flags it
+      if (group[i] === "financier") status = "lender";
       else if (tin <= 0 && sum(g) <= 0 && sum(has(placedUsd, i) ? placedUsd[i] : {}) <= 0) status = "off_map";
-      else if (R === null && M === null && dims.cds.band !== "high") status = "no_data";
+      else if (R === null && M === null) status = "no_data";   // a credit-market quote alone never rates a company
       else status = "rated";
       var overall = null;
       if (status === "rated") {
-        if (nHigh >= 2 || dims.cds.band === "high") overall = "high";
+        if (nHigh >= 2) overall = "high";   // the credit market is one flag like the others
         else if (nHigh === 1 || nElev >= 2) overall = "elevated";
         else overall = "low";
       }
@@ -292,6 +299,7 @@
                  dims: dims, evidence: evidence, sources: sources,
                  placed: { usd: sum(pu), per_year: sum(pc), n_undisclosed: has(undisclosed, i) ? undisclosed[i] : 0,
                            edges: topEdges(has(placedNominal, i) ? placedNominal[i] : []) },
+                 unpriced: { n: has(unpricedN, i) ? unpricedN[i] : 0, headline_usd: has(unpricedHead, i) ? unpricedHead[i] : 0 },
                  mainly_pays: sum(ow) > tin, pays_as: role };
     });
     return out;

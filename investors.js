@@ -264,8 +264,10 @@
 
   /* ============================================================================================== the page */
   /* The exposure scorecard comes from window.InvestorsExposure (investors-exposure.js, loaded first; its Python
-     twin is monitor/exposure.py). This part only draws: the holdings input, the overall badge, the measures, the
-     treemap / stacked bar, who the portfolio depends on and the holdings list. Without the engine it says so and
+     twin is monitor/exposure.py) and the reader's result in plain facts from window.InvestorsBrief
+     (investors-brief.js). This part only draws: the holdings input, the result in three sentences, the watch list,
+     who the portfolio depends on, the holdings list and, folded away under "How this is scored", the overall label,
+     the measures and the treemap / stacked bar. Without the engine it says so and
      shows the share of the money on the map. Nothing typed here leaves the browser. */
   var DATA_PATHS = ["data/graph.json", "../data/graph.json"];
   var LS_LANG = "aod.lang";                 // shared with the map, so the language carries over
@@ -276,7 +278,8 @@
   var ICON = { high: "■", elevated: "▲", low: "●", no_data: "?", lender: "–", off_map: "○", unknown: "○",
                concentrated: "■", notable: "▲", limited: "●" };
   var DIMS_FALLBACK = ["who_pays", "size", "borrowed", "circular", "guarantees", "cds"];
-  var SECTION_ALIAS = { "method-box": "method", "big": "big-picture", "examples": "examples-sec" };
+  var SECTION_ALIAS = { "method-box": "method", "big": "big-picture", "examples": "examples-sec", "map-howto": "hand" };
+  var LS_WATCH = "aod.watch";               // the map's watchlist: company ids, this browser only (app.js)
 
   var store = {
     get: function (k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } },
@@ -930,6 +933,20 @@
     });
     host.appendChild(el("table", null, [el("thead", null, [hr]), tb]));
   }
+  /* the two largest payers of the map, their yearly bill and what they have raised: stated once, from live data */
+  function renderPicture() {
+    var sec = $("picture"), B = window.InvestorsBrief;
+    if (!sec) return;
+    var pic = B && state.comps && state.metrics ? B.picture(state.comps, state.metrics) : null;
+    sec.hidden = !pic || pic.payers.length < 2 || !hasT("pictureP");
+    if (sec.hidden) return;
+    var a = pic.payers[0], b = pic.payers[1];
+    setText($("picture-p"), t("pictureP", { a: entName(a.id), b: entName(b.id), usd: usd(pic.usd), pct: pct(pic.share),
+      a_year: usd(a.per_year_usd), b_year: usd(b.per_year_usd), a_in: usd(a.raised_usd), b_in: usd(b.raised_usd) }));
+    var note = $("picture-note");
+    setText(note, a.no_accounts && b.no_accounts ? t("pictureNoAcc") : "");
+    note.hidden = !note.textContent;
+  }
   function renderText() {
     document.title = t("title") || "AI Deal Map for Investors · AI 交易关系图投资者指南";
     Array.prototype.forEach.call(document.querySelectorAll("[data-t]"), function (n) { setText(n, t(n.getAttribute("data-t"))); });
@@ -948,7 +965,7 @@
         el("h4", { text: LT(x.title) }), el("p", { text: LT(x.text) })]));
     });
     $("not-box").hidden = !list("not-list", arr("what_it_is_not"));
-    steps("do-steps", arr("steps"));
+    renderPicture();
     minis("watch-list", arr("watch"));
     minis("avoid-list", arr("avoid"));
     $("q-box").hidden = !list("q-list", arr("questions"));
@@ -1050,6 +1067,71 @@
     host.appendChild(el("p", { class: "inv-sent", id: "summary", text: sent }));
     if (lo && hi) host.appendChild(el("p", { class: "inv-sent inv-sent--range", text: t("rangeLine", { lo: labWord(lo.label), hi: labWord(hi.label) }) }));
     return word + (zh() ? "。" : ". ") + sent;
+  }
+  /* the result in three sentences: the money in flagged companies, the name behind most of it, what a cut by that
+     name would take from a company the reader holds. Returns the text for the live region. */
+  function nameList(ids) { return ids.join(zh() ? "、" : ", "); }
+  function renderLead(host, p, b) {
+    var f = b.flagged, said = [];
+    var names = nameList(f.ids.map(entName)) + (f.n > f.ids.length ? t("andMore", { n: String(f.n - f.ids.length) }) : "");
+    var s1 = f.n ? t(f.n === 1 ? "lead1One" : "lead1", { pct: pct(f.w), n: String(f.n), names: names }) : t("lead1None", { pct: pct(f.elevated_w) });
+    var s2 = !b.payer ? t("depNone")
+      : b.payer.via.length ? t("lead2", { name: entName(b.payer.id), pct: pct(b.payer.w), names: nameList(b.payer.via) })
+      : t("depSentence", { name: entName(b.payer.id), pct: pct(b.payer.w) });
+    var w = b.whatif, s3 = null, more = null;
+    if (w) {
+      s3 = t(w.share_of_revenue === null ? "lead3NoRev" : "lead3", { name: entName(w.payer), cut: pct(w.cut), to: entName(w.to),
+        usd: usdShort(w.per_year_usd), pct: pct(w.share_of_revenue) });
+      more = el("a", { href: "#whatif", class: "inv-lead__more", text: t("lead3Link") });
+      more.addEventListener("click", function () {
+        if (window.WhatIf && typeof window.WhatIf.show === "function") window.WhatIf.show(w.payer, Math.round(w.cut * 100));
+        openSection("whatif");
+      });
+    } else if (b.payer) s3 = t("lead3None", { name: entName(b.payer.id) });
+    var ol = el("ol", { class: "inv-lead", id: "lead" });
+    [s1, s2, s3].forEach(function (s, i) {
+      if (!s) return;
+      said.push(s);
+      ol.appendChild(el("li", null, [el("span", { text: s }), i === 2 && more ? " " : null, i === 2 ? more : null]));
+    });
+    host.appendChild(el("div", null, [el("h3", { class: "inv-sub inv-sub--lead", text: t("leadH") }), ol]));
+    return said.join(" ");
+  }
+  function watchIds() {
+    try {
+      var a = JSON.parse(store.get(LS_WATCH) || "[]");
+      return Array.isArray(a) ? a.filter(function (x) { return typeof x === "string"; }) : [];
+    } catch (e) { return []; }
+  }
+  /* the reader's watch list: news-quoted CDS levels, the largest unconfirmed deal, and companies to follow */
+  function renderWatch(host, b) {
+    var w = b.watch, ul = el("ul", { class: "inv-watch", id: "watch-you" });
+    w.cds.forEach(function (q) {
+      var a = { name: entName(q.id), bp: bp(q.bp), date: day(q.as_of) };
+      ul.appendChild(el("li", null, [q.first_bp === null ? t("wCds", a) : t("wCdsWas", { name: a.name, bp: a.bp, date: a.date, lo: bp(q.first_bp), date0: day(q.first_as_of) })]));
+    });
+    if (!w.cds.length) ul.appendChild(el("li", { text: t("wCdsNone") }));
+    var u = w.unconfirmed;
+    if (u) {
+      ul.appendChild(el("li", null, [t("wUnconf", { usd: usdShort(u.amount_usd) }), zh() ? "" : " ",
+        el("a", { href: "./#e-" + encodeURIComponent(u.id), title: t("openDeal") || null, text: edgeTitle(u.id) }),
+        (zh() ? "。" : ". ") + (u.last_checked ? t("wChecked", { date: day(u.last_checked) }) : "")]));
+    } else ul.appendChild(el("li", { text: t("wUnconfNone") }));
+    var ids = w.follow.filter(function (i) { return /^[a-z0-9][a-z0-9-]*$/.test(i) && state.ents[i]; });
+    if (ids.length) {
+      var status = el("span", { class: "inv-watch__st", role: "status" });
+      var btn = el("button", { type: "button", class: "btn btn--sm", id: "follow-btn", text: t("wFollowBtn") });
+      btn.addEventListener("click", function () {
+        var cur = watchIds();
+        ids.forEach(function (i) { if (cur.indexOf(i) < 0) cur.push(i); });
+        store.set(LS_WATCH, JSON.stringify(cur.slice(0, 60)));
+        clear(status);
+        status.appendChild(document.createTextNode(t("wFollowDone") + " "));
+        status.appendChild(el("a", { href: "./", text: t("wFollowMap") }));
+      });
+      ul.appendChild(el("li", { class: "inv-watch__follow" }, [el("span", { text: t("wFollowP", { names: nameList(ids.map(entName)) }) }), btn, status]));
+    }
+    host.appendChild(el("div", null, [el("h3", { class: "inv-sub", text: t("watchYouH") }), el("p", { class: "inv-hint", text: t("watchYouP") }), ul]));
   }
   function renderShares(host, p) {
     var s = p.share || {}, dl = el("dl", { class: "inv-shares" });
@@ -1181,9 +1263,17 @@
     sec.appendChild(ol);
   }
   function edgeTitle(id) { var e = state.edges[id]; return e ? (zh() ? e.title_zh || e.title_en : e.title_en || e.title_zh) || id : id; }
+  /* orders and leases the company is due to receive that carry no counted amount: said beside its band */
+  function unpricedText(c) {
+    var u = c && c.unpriced;
+    if (!u || !(u.n > 0)) return "";
+    return u.headline_usd > 0 ? t("unpricedHead", { n: String(u.n), usd: usdShort(u.headline_usd) }) : t("unpricedNote", { n: String(u.n) });
+  }
   function holdingMore(h, c, cls) {
     var box = [], st = c ? c.status : h.status;
     if (st !== "rated") box.push(el("p", { text: t("st_" + (st === "no_data" || st === "lender" || st === "off_map" ? st : "unknown")) }));
+    var cq = c && c.dims && c.dims.cds ? c.dims.cds : null;
+    if (st === "lender" && cq && isAmount(cq.value)) box.push(el("p", { text: t("cdsLine", { bp: bp(cq.value), date: day(cq.as_of) }) }));
     if (c && (st === "rated" || st === "no_data")) {
       if (st === "rated") box.push(el("p", { text: t("nHigh", { n: String(c.n_high || 0) }) }));
       var hr = el("tr");
@@ -1219,6 +1309,7 @@
             e && isAmount(e.amount_usd) ? " · " + usdShort(e.amount_usd) : ""]);
         })));
       }
+      if (unpricedText(c)) box.push(el("p", null, [el("b", { text: unpricedText(c) + (zh() ? "" : " ") }), t("unpricedWhy")]));
       if (c.evidence && hasT("ev_" + c.evidence)) box.push(el("p", null, [el("b", { text: t("evidenceL") + " " }), t("ev_" + c.evidence)]));
     }
     if (h.entity && state.ents[h.entity]) {
@@ -1248,7 +1339,8 @@
         swatch(cls), el("span", { class: "nm" }, [el("b", { class: "tk", text: h.ticker }), nm && nm !== h.ticker ? " " + nm : ""]),
         el("span", { class: "num", text: pct(h.w) }),
         el("span", { class: "bwc" }, [el("span", { class: "bw " + inkClass(cls) }, [bandLabel(cls)]),
-          role && hasT("roleNote_" + role) ? el("span", { class: "inv-h__note", text: t("roleNote_" + role) }) : null]),
+          role && hasT("roleNote_" + role) ? el("span", { class: "inv-h__note", text: t("roleNote_" + role) }) : null,
+          cls !== "unknown" && unpricedText(c) ? el("span", { class: "inv-h__note inv-h__note--unpriced", text: unpricedText(c) }) : null]),
         el("span", { class: "src", text: src }), el("span", { class: "chev", "aria-hidden": "true", text: "›" })]);
       var more = el("div", { class: "inv-h__more", id: "hm-" + i }, holdingMore(h, c, cls));
       more.hidden = !open;
@@ -1313,21 +1405,41 @@
       out.appendChild(el("p", { class: "inv-empty", text: t("engineError") }));
       return;
     }
-    var said = renderBadge(out, p, lo, hi);
-    renderShares(out, p);
-    renderDims(out, p);
+    var B = window.InvestorsBrief, WI = window.WhatIf, b = null;
+    try {
+      if (B) b = B.brief(p, state.comps, state.graph, ref, { whatIf: WI && WI.compute, termYears: X.termYears });
+    } catch (err2) { if (window.console) console.warn("investors: brief", err2 && err2.message); }
+    var said = "";
+    if (b) { said = renderLead(out, p, b); renderWatch(out, b); }
+    out.appendChild(el("p", { class: "inv-res__foot" }, [el("span", { text: t("resultNote") })]));
+
+    renderDeps(det, p);
+    renderList(det, p, range);
+
+    /* the labels and the measures behind the result: folded away, a sort order and a method, not the headline */
+    var body = el("div", { class: "inv-sec__body inv-res" });
+    var word = renderBadge(body, p, lo, hi);
+    if (!b) { said = word; out.insertBefore(el("p", { class: "inv-sent", text: sentence(p) }), out.firstChild); }
+    renderShares(body, p);
+    renderDims(body, p);
     var a = el("a", { href: "#method", text: t("howLink") });
     a.addEventListener("click", function () { openSection("method"); });
-    out.appendChild(el("p", { class: "inv-res__foot" }, [a, el("span", { text: t("resultNote") })]));
-
-    var groups = vizGroups(p), viz = el("div", { class: "inv-viz" });
-    det.appendChild(viz);
-    var tm = el("section", { "aria-labelledby": "tree-h" }, [el("h3", { class: "inv-sub", id: "tree-h", text: t("treeH") }), el("p", { class: "inv-hint", text: t("treeP") })]);
-    viz.appendChild(tm);
-    renderTree(tm, groups);
-    renderSbar(tm, groups);
-    renderDeps(viz, p);
-    renderList(det, p, range);
+    body.appendChild(el("p", { class: "inv-res__foot" }, [a]));
+    var groups = vizGroups(p);
+    var tm = el("section", { "aria-labelledby": "tree-h" });
+    function drawTree() {
+      clear(tm);
+      tm.appendChild(el("h3", { class: "inv-sub", id: "tree-h", text: t("treeH") }));
+      tm.appendChild(el("p", { class: "inv-hint", text: t("treeP") }));
+      renderTree(tm, groups);
+      renderSbar(tm, groups);
+    }
+    body.appendChild(tm);
+    var sc = el("details", { class: "inv-sec inv-score", id: "scoring" }, [el("summary", null, [el("h3", { text: t("scoreH") })]), body]);
+    sc.open = !!state.scoreOpen;
+    sc.addEventListener("toggle", function () { state.scoreOpen = sc.open; if (sc.open) drawTree(); });   // the treemap is sized when it shows
+    det.appendChild(sc);
+    drawTree();
     if (t("toolDisclaimer")) det.appendChild(el("p", { class: "inv-hint", text: t("toolDisclaimer") }));
     state.rows.forEach(function (r, i) { rowInfo(i); });
     announce(said);

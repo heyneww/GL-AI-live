@@ -125,6 +125,15 @@
     <p class="sr-only" id="live" aria-live="polite" aria-atomic="true"></p>
   </section>
 
+  <section class="inv-wrap" id="picture" aria-labelledby="h-picture" hidden>
+    <div class="inv-box inv-picture">
+      <h2 id="h-picture" data-t="pictureH"></h2>
+      <p id="picture-p"></p>
+      <p class="inv-hint" id="picture-note" hidden></p>
+      <p class="inv-hint"><a href="#whatif" data-t="pictureLink"></a></p>
+    </div>
+  </section>
+
   <section class="inv-wrap inv-learn" id="learn" aria-labelledby="h-learn">
     <h2 id="h-learn" data-t="learnH"></h2>
 
@@ -144,7 +153,7 @@
       </div>
     </details>
 
-    <details class="inv-sec" id="big-picture" open>
+    <details class="inv-sec" id="big-picture">
       <summary><h3 data-t="bigH"></h3></summary>
       <div class="inv-sec__body">
         <p class="inv-asof inv-asof--note" data-t="asofNote"></p>
@@ -169,8 +178,6 @@
     <details class="inv-sec" id="do">
       <summary><h3 data-t="doH"></h3></summary>
       <div class="inv-sec__body">
-        <p class="inv-note" data-t="doP"></p>
-        <ol class="inv-steps" id="do-steps"></ol>
         <div class="inv-twocol">
           <div><h4 data-t="watchH"></h4><div class="inv-minis" id="watch-list"></div></div>
           <div><h4 data-t="avoidH"></h4><div class="inv-minis inv-minis--avoid" id="avoid-list"></div></div>
@@ -181,12 +188,11 @@
 
     <details class="inv-sec" id="hand">
       <summary><h3 data-t="handH"></h3></summary>
-      <div class="inv-sec__body"><ol class="inv-steps inv-steps--small" id="hand-steps"></ol></div>
-    </details>
-
-    <details class="inv-sec" id="map-howto">
-      <summary><h3 data-t="mapH"></h3></summary>
-      <div class="inv-sec__body"><ol class="inv-steps inv-steps--small" id="map-steps"></ol></div>
+      <div class="inv-sec__body">
+        <ol class="inv-steps inv-steps--small" id="hand-steps"></ol>
+        <h4 data-t="mapH"></h4>
+        <ol class="inv-steps inv-steps--small" id="map-steps"></ol>
+      </div>
     </details>
 
     <details class="inv-sec" id="faq">
@@ -218,6 +224,7 @@
 
 <script src="lang-url.js"></script>
 <script src="investors-exposure.js"></script>
+<script src="investors-brief.js"></script>
 <script src="investors.js"></script>
 <script src="whatif.js"></script>
 </body>

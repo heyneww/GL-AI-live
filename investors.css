@@ -362,3 +362,21 @@ html[lang^="zh"] body.inv .footer__disc[lang="en"], html[lang="en"] body.inv .fo
 .wi-table td small { display: block; color: var(--muted); font-size: 12px; }
 .wi-table tbody th { font-weight: 600; white-space: nowrap; }
 .wi-short { font-weight: 700; }
+
+/* the result in three sentences, the reader's watch list, the two-payer paragraph (investors-brief.js) */
+.inv-sub--lead { font-size: 15px; }
+.inv-lead { margin: 6px 0 0; padding-left: 24px; display: grid; gap: 10px; font-size: 16px; line-height: 1.5; text-wrap: pretty; }
+.inv-lead li::marker { font: 700 14px/1 var(--f-mono, monospace); color: var(--ink-2); }
+.inv-lead__more { font-size: 14px; font-weight: 600; white-space: nowrap; }
+.inv-watch { margin: 6px 0 0; padding-left: 18px; display: grid; gap: 8px; font-size: 14.5px; line-height: 1.5; }
+.inv-watch__follow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.inv-watch__st { font-size: 13px; color: var(--ink-2); }
+.inv-watch__st a { font-weight: 600; }
+.inv-h__note--unpriced { font-style: italic; }
+.inv-picture { margin: 22px 0 0; }
+.inv-picture h2 { margin: 0 0 6px; font: 750 19px/1.25 var(--f-display); font-stretch: 88%; }
+.inv-picture p { margin: 0 0 6px; max-width: 90ch; line-height: 1.55; text-wrap: pretty; }
+.inv-picture p:last-child { margin-bottom: 0; }
+details.inv-score { border: 1px solid var(--line); border-radius: var(--r); padding: 0 14px; background: var(--surface); }
+details.inv-score > .inv-sec__body { padding-bottom: 14px; }
+@media (max-width: 640px) { .inv-lead__more { white-space: normal; } }
