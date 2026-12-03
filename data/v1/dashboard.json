@@ -1,32 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T08:58:16Z",
- "built_at": "2026-12-03T08:58:32Z",
+ "generated_at": "2026-12-03T10:45:11Z",
+ "built_at": "2026-12-03T10:45:35Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3757339853641,
+  "total_usd": 3770339853641,
   "contingent_usd": 211321000000,
   "headline_usd": 2472310000000,
-  "broad_usd": 6440970853641,
-  "confirmed_usd": 2455422853641,
+  "broad_usd": 6453970853641,
+  "confirmed_usd": 2468422853641,
   "reported_usd": 1301917000000,
-  "binding_usd": 3709539853641,
-  "deals": 449,
-  "deals_with_amount": 295,
+  "binding_usd": 3722539853641,
+  "deals": 450,
+  "deals_with_amount": 296,
   "companies": 149,
   "new_7d": {
-   "count": 2,
-   "usd": 925000000
+   "count": 3,
+   "usd": 13925000000
   },
   "new_30d": {
-   "count": 29,
-   "usd": 268741162382
+   "count": 30,
+   "usd": 281741162382
   },
   "announced_30d": {
-   "count": 25,
-   "usd": 220741162382
+   "count": 26,
+   "usd": 233741162382
   },
-  "latest_announced": "2026-11-25"
+  "latest_announced": "2026-12-01"
  },
  "entities": {
   "aip": {
@@ -511,6 +511,37 @@
   }
  },
  "deals": [
+  {
+   "id": "bond-investors-amazon-2026-12-convertible-notes",
+   "kind": "debt",
+   "subkind": "convertible senior notes",
+   "subkind_zh": "可转换优先票据",
+   "from": "bond-investors",
+   "to": "amazon",
+   "amount_usd": 13000000000,
+   "counted_usd": 13000000000,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "$13.0B of 0.75% convertible senior notes due 15 Jan 2030, priced 1 Dec 2026 (initial conversion price ~$341.23, a ~30% premium); initial purchasers may buy up to $2.0B more (not counted); ~$12.96B net proceeds; closing expected 4 Dec 2026",
+   "announced": "2026-12-01",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Amazon's $13B convertible notes due 2030",
+   "title_zh": "亚马逊 130 亿美元可转换票据（2030 年到期）",
+   "summary_en": "Amazon priced a $13.0 billion private offering of 0.75% convertible senior notes due 2030 on 1 December 2026, its first convertible bond since the dot-com era, as it funds AI and AWS capital spending of about $220 billion this year. Part of the proceeds pays for capped-call…",
+   "summary_zh": "亚马逊于 2026 年 12 月 1 日为 130 亿美元 0.75% 可转换优先票据（2030 年到期）私募发行定价，这是其自互联网泡沫时期以来首次发行可转换债券，用于支持今年约 2200 亿美元的 AI 与 AWS 资本支出。部分所得用于购买限制股权稀释的上限看涨期权，其余…",
+   "source": {
+    "url": "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes",
+    "publisher": "Amazon (press release)",
+    "date": "2026-12-01"
+   },
+   "added": "2026-12-03",
+   "tags": [
+    "new",
+    "big",
+    "recent"
+   ]
+  },
   {
    "id": "morgan-stanley-coreweave-2026-11-meta-gpu-loan",
    "kind": "debt",
@@ -4676,6 +4707,7 @@
  "new_ids": [
   "public-equity-investors-anthropic-2026-11-ipo",
   "bond-investors-apollo-spacex-gpu-lessor-2026-11-notes",
+  "bond-investors-amazon-2026-12-convertible-notes",
   "amazon-decart-2026-11-technology-acquisition",
   "bond-investors-alphabet-2026-11-notes-2",
   "morgan-stanley-core-scientific-2026-11-bridge-loan",
@@ -4913,8 +4945,8 @@
   },
   {
    "kind": "debt",
-   "count": 141,
-   "usd": 1171367571259,
+   "count": 142,
+   "usd": 1184367571259,
    "undisclosed": 9
   },
   {
@@ -4944,8 +4976,8 @@
   },
   {
    "status": "signed",
-   "usd": 1795598571259,
-   "count": 149
+   "usd": 1808598571259,
+   "count": 150
   },
   {
    "status": "in_progress",
@@ -5270,12 +5302,12 @@
   },
   {
    "month": "2026-12",
-   "count": 0,
-   "usd": 0,
+   "count": 1,
+   "usd": 13000000000,
    "by_kind": {
     "order": 0,
     "investment": 0,
-    "debt": 0,
+    "debt": 13000000000,
     "lease": 0,
     "vendor_financing": 0,
     "guarantee": 0
@@ -5304,9 +5336,9 @@
   {
    "id": "amazon",
    "out_usd": 88400000000,
-   "in_usd": 458860000000,
-   "borrowed_usd": 210860000000,
-   "deals": 29,
+   "in_usd": 471860000000,
+   "borrowed_usd": 223860000000,
+   "deals": 30,
    "group": "hyperscaler",
    "cds": {
     "bp": 80,
@@ -5571,14 +5603,14 @@
  ],
  "debt": {
   "recent_90d": {
-   "count": 30,
-   "usd": 377061000000
+   "count": 31,
+   "usd": 390061000000
   },
   "top_borrowers": [
    {
     "id": "amazon",
-    "usd": 210860000000,
-    "count": 8
+    "usd": 223860000000,
+    "count": 9
    },
    {
     "id": "alphabet",
