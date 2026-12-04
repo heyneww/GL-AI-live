@@ -1,8 +1,66 @@
 {
- "generated_at": "2026-12-04T04:45:58Z",
+ "generated_at": "2026-12-04T22:44:53Z",
  "history_complete": true,
- "last_commit": "3c7aecf6d0db8d43b71816afadd4ef3ed9f43b9a",
+ "last_commit": "07da4230cdab20d7d52ea418a8cc31f0673af4f0",
  "changes": [
+  {
+   "date": "2026-12-04T22:44:39Z",
+   "commit": "07da4230cdab20d7d52ea418a8cc31f0673af4f0",
+   "edge": "spacex-apollo-2026-10-gpu-finance-lease",
+   "kind": "changed",
+   "fields": {
+    "amount_text": {
+     "from": "~$40B binding commitment; Apollo-managed entity buys the chips and servers and leases them to SpaceX on ~5-5.25-year leases; closing expected by year-end 2026",
+     "to": "Definitive Master Equipment Lease signed 1 Dec 2026 (8-K): the lessor buys GPU pods and equipment for up to ~$51.3B; SpaceX expects rent attributable to the financed cost to total ~$43.6B (counted), plus an initial rent of 15% of each tranche (~$7.7B if all equipment is bought) and interest at a weighted ~8.28%; first reported in October as a ~$40B binding commitment"
+    },
+    "amount_text_zh": {
+     "from": null,
+     "to": "2026 年 12 月 1 日签署正式主设备租赁协议（8-K）：出租方以最高约 513 亿美元购买 GPU 机柜及设备；SpaceX 预计与融资成本对应的租金合计约 436 亿美元（计入），另需按每批设备 15% 支付初始租金（若全部购入约 77 亿美元），加权平均利率约 8.28%；10 月首次披露时为约 400 亿美元的有约束力承诺"
+    },
+    "amount_usd": {
+     "from": 40000000000,
+     "to": 43600000000
+    },
+    "confidence": {
+     "from": "reported",
+     "to": "confirmed"
+    },
+    "last_checked": {
+     "from": null,
+     "to": "2026-12-04"
+    },
+    "sources": {
+     "from": 4,
+     "to": 5
+    },
+    "summary_en": {
+     "from": "SpaceX, xAI's parent, disclosed in a regulatory filing a binding commitment of about $40B under which an Apollo-managed entity buys Nvidia AI chips and data-centre equipment and leases them to SpaceX; it called it the largest committed GPU financing. The lessor funds itself with 144A notes; Bloomberg reported PIMCO bought a $4B slice of the A2 (mezzanine) tranche (its own edge, pimco-apollo-spacex-gpu-lessor-2026-10-a2-notes). On 4 November 2026 Bloomberg reported that Goldman Sachs (which led the loans) and Apollo had begun offering pieces of the financing to other investors ahead of formal syndication; with a $7B lease prepayment it funds about $47.3B of GPU equipment, and SpaceX gives no residual-value guarantee.",
+     "to": "SpaceX, xAI's parent, disclosed in a regulatory filing a binding commitment of about $40B under which an Apollo-managed entity buys Nvidia AI chips and data-centre equipment and leases them to SpaceX; it called it the largest committed GPU financing. The lessor funds itself with 144A notes; Bloomberg reported PIMCO bought a $4B slice of the A2 (mezzanine) tranche (its own edge, pimco-apollo-spacex-gpu-lessor-2026-10-a2-notes). On 4 November 2026 Bloomberg reported that Goldman Sachs (which led the loans) and Apollo had begun offering pieces of the financing to other investors ahead of formal syndication; with a $7B lease prepayment it funds about $47.3B of GPU equipment, and SpaceX gives no residual-value guarantee. On 1 December 2026 SpaceX signed the definitive Master Equipment Lease: up to about $51.3B of GPU pods delivered in tranches, each on a lease of about five years at a weighted rate of about 8.28%, with SpaceX able to buy the equipment for a nominal sum at the end."
+    },
+    "summary_zh": {
+     "from": "xAI 母公司 SpaceX 在监管文件中披露约 400 亿美元的有约束力承诺：由阿波罗管理的实体购买英伟达 AI 芯片和数据中心设备并租给 SpaceX，租期约 5 至 5.25 年，SpaceX 称其为最大的已承诺 GPU 融资。出租方通过 144A 票据融资；据彭博报道，PIMCO（品浩）认购了其中 A2（夹层）档 40 亿美元（另列为一条债务边）。据彭博 2026 年 11 月 4 日报道，牵头贷款的高盛与阿波罗已在正式银团分销前向其他投资者推介该融资的份额；连同 70 亿美元的租金预付款，该融资支持约 473 亿美元的 GPU 设备，SpaceX 不提供余值担保。",
+     "to": "xAI 母公司 SpaceX 在监管文件中披露约 400 亿美元的有约束力承诺：由阿波罗管理的实体购买英伟达 AI 芯片和数据中心设备并租给 SpaceX，租期约 5 至 5.25 年，SpaceX 称其为最大的已承诺 GPU 融资。出租方通过 144A 票据融资；据彭博报道，PIMCO（品浩）认购了其中 A2（夹层）档 40 亿美元（另列为一条债务边）。据彭博 2026 年 11 月 4 日报道，牵头贷款的高盛与阿波罗已在正式银团分销前向其他投资者推介该融资的份额；连同 70 亿美元的租金预付款，该融资支持约 473 亿美元的 GPU 设备，SpaceX 不提供余值担保。2026 年 12 月 1 日，SpaceX 签署正式主设备租赁协议：最高约 513 亿美元的 GPU 机柜分批交付，每批租期约 5 年，加权平均利率约 8.28%，租期结束时 SpaceX 可以象征性价格购买设备。"
+    },
+    "term": {
+     "from": "Leases start H1 2027 as each tranche is delivered; ~5-5.25 years",
+     "to": "About 5 years per tranche from each commencement date; rent paid quarterly"
+    },
+    "term_zh": {
+     "from": null,
+     "to": "每批设备自起租日起约 5 年；按季度支付租金"
+    },
+    "title_en": {
+     "from": "SpaceX (xAI) signs $40B Apollo-led GPU lease financing",
+     "to": "SpaceX (xAI) GPU master finance lease with an Apollo-managed lessor (up to $51.3B of equipment)"
+    },
+    "title_zh": {
+     "from": "SpaceX（xAI）签署阿波罗牵头的 400 亿美元 GPU 租赁融资",
+     "to": "SpaceX（xAI）与阿波罗管理的出租方签订 GPU 主融资租赁（设备最高约 513 亿美元）"
+    }
+   },
+   "title_en": "SpaceX (xAI) GPU master finance lease with an Apollo-managed lessor (up to $51.3B of equipment)",
+   "title_zh": "SpaceX（xAI）与阿波罗管理的出租方签订 GPU 主融资租赁（设备最高约 513 亿美元）"
+  },
   {
    "date": "2026-12-03T22:44:43Z",
    "commit": "3c7aecf6d0db8d43b71816afadd4ef3ed9f43b9a",

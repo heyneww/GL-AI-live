@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:42:49Z",
+ "generated_at": "2026-12-04T22:44:39Z",
  "monitor": {
   "last_run": "2026-12-04T22:42:04Z",
   "sec_items": 264,
@@ -1192,7 +1192,7 @@
      "order": 0,
      "investment": 0,
      "debt": 44000000000,
-     "lease": 40000000000,
+     "lease": 43600000000,
      "vendor_financing": 0,
      "guarantee": 0
     },
@@ -1227,28 +1227,28 @@
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 84000000000,
+     "signed": 87600000000,
      "in_progress": 0,
      "completed": 0,
      "reported": 0
     },
-    "confirmed_usd": 44000000000,
-    "binding_usd": 84000000000,
+    "confirmed_usd": 87600000000,
+    "binding_usd": 87600000000,
     "last_edge": "2026-11-20",
-    "last_source": "2026-11-20",
+    "last_source": "2026-12-04",
     "counterparties": 3,
-    "inflow_total_usd": 84000000000,
+    "inflow_total_usd": 87600000000,
     "outflow_total_usd": 0,
     "top_counterparties": [
      {
       "id": "bond-investors",
       "usd": 44000000000,
-      "share": 0.5238095238095238
+      "share": 0.502283105022831
      },
      {
       "id": "spacex",
-      "usd": 40000000000,
-      "share": 0.47619047619047616
+      "usd": 43600000000,
+      "share": 0.4977168949771689
      }
     ],
     "concentration_top3": 1.0
@@ -9468,7 +9468,7 @@
      "order": 0,
      "investment": 0,
      "debt": 0,
-     "lease": 40000000000,
+     "lease": 43600000000,
      "vendor_financing": 0,
      "guarantee": 0
     },
@@ -9495,33 +9495,33 @@
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 40000000000,
+     "signed": 43600000000,
      "in_progress": 0,
      "completed": 111250000000,
      "reported": 0
     },
-    "confirmed_usd": 111250000000,
-    "binding_usd": 151250000000,
+    "confirmed_usd": 154850000000,
+    "binding_usd": 154850000000,
     "last_edge": "2026-10-26",
-    "last_source": "2026-11-26",
+    "last_source": "2026-12-04",
     "counterparties": 8,
     "inflow_total_usd": 111250000000,
-    "outflow_total_usd": 40000000000,
+    "outflow_total_usd": 43600000000,
     "top_counterparties": [
      {
       "id": "public-equity-investors",
       "usd": 86250000000,
-      "share": 0.5702479338842975
+      "share": 0.5569906360994511
      },
      {
       "id": "apollo-spacex-gpu-lessor",
-      "usd": 40000000000,
-      "share": 0.2644628099173554
+      "usd": 43600000000,
+      "share": 0.2815628027123022
      },
      {
       "id": "bond-investors",
       "usd": 25000000000,
-      "share": 0.1652892561983471
+      "share": 0.16144656118824668
      }
     ],
     "concentration_top3": 1.0
@@ -13105,16 +13105,19 @@
    "subkind": "GPU master finance lease",
    "from": "spacex",
    "to": "apollo-spacex-gpu-lessor",
-   "amount_usd": 40000000000,
-   "amount_text": "~$40B binding commitment; Apollo-managed entity buys the chips and servers and leases them to SpaceX on ~5-5.25-year leases; closing expected by year-end 2026",
+   "amount_usd": 43600000000,
+   "amount_text_zh": "2026 年 12 月 1 日签署正式主设备租赁协议（8-K）：出租方以最高约 513 亿美元购买 GPU 机柜及设备；SpaceX 预计与融资成本对应的租金合计约 436 亿美元（计入），另需按每批设备 15% 支付初始租金（若全部购入约 77 亿美元），加权平均利率约 8.28%；10 月首次披露时为约 400 亿美元的有约束力承诺",
+   "amount_text": "Definitive Master Equipment Lease signed 1 Dec 2026 (8-K): the lessor buys GPU pods and equipment for up to ~$51.3B; SpaceX expects rent attributable to the financed cost to total ~$43.6B (counted), plus an initial rent of 15% of each tranche (~$7.7B if all equipment is bought) and interest at a weighted ~8.28%; first reported in October as a ~$40B binding commitment",
    "announced": "2026-10-26",
-   "term": "Leases start H1 2027 as each tranche is delivered; ~5-5.25 years",
+   "term": "About 5 years per tranche from each commencement date; rent paid quarterly",
+   "term_zh": "每批设备自起租日起约 5 年；按季度支付租金",
    "status": "signed",
-   "confidence": "reported",
-   "title_en": "SpaceX (xAI) signs $40B Apollo-led GPU lease financing",
-   "title_zh": "SpaceX（xAI）签署阿波罗牵头的 400 亿美元 GPU 租赁融资",
-   "summary_en": "SpaceX, xAI's parent, disclosed in a regulatory filing a binding commitment of about $40B under which an Apollo-managed entity buys Nvidia AI chips and data-centre equipment and leases them to SpaceX; it called it the largest committed GPU financing. The lessor funds itself with 144A notes; Bloomberg reported PIMCO bought a $4B slice of the A2 (mezzanine) tranche (its own edge, pimco-apollo-spacex-gpu-lessor-2026-10-a2-notes). On 4 November 2026 Bloomberg reported that Goldman Sachs (which led the loans) and Apollo had begun offering pieces of the financing to other investors ahead of formal syndication; with a $7B lease prepayment it funds about $47.3B of GPU equipment, and SpaceX gives no residual-value guarantee.",
-   "summary_zh": "xAI 母公司 SpaceX 在监管文件中披露约 400 亿美元的有约束力承诺：由阿波罗管理的实体购买英伟达 AI 芯片和数据中心设备并租给 SpaceX，租期约 5 至 5.25 年，SpaceX 称其为最大的已承诺 GPU 融资。出租方通过 144A 票据融资；据彭博报道，PIMCO（品浩）认购了其中 A2（夹层）档 40 亿美元（另列为一条债务边）。据彭博 2026 年 11 月 4 日报道，牵头贷款的高盛与阿波罗已在正式银团分销前向其他投资者推介该融资的份额；连同 70 亿美元的租金预付款，该融资支持约 473 亿美元的 GPU 设备，SpaceX 不提供余值担保。",
+   "last_checked": "2026-12-04",
+   "confidence": "confirmed",
+   "title_en": "SpaceX (xAI) GPU master finance lease with an Apollo-managed lessor (up to $51.3B of equipment)",
+   "title_zh": "SpaceX（xAI）与阿波罗管理的出租方签订 GPU 主融资租赁（设备最高约 513 亿美元）",
+   "summary_en": "SpaceX, xAI's parent, disclosed in a regulatory filing a binding commitment of about $40B under which an Apollo-managed entity buys Nvidia AI chips and data-centre equipment and leases them to SpaceX; it called it the largest committed GPU financing. The lessor funds itself with 144A notes; Bloomberg reported PIMCO bought a $4B slice of the A2 (mezzanine) tranche (its own edge, pimco-apollo-spacex-gpu-lessor-2026-10-a2-notes). On 4 November 2026 Bloomberg reported that Goldman Sachs (which led the loans) and Apollo had begun offering pieces of the financing to other investors ahead of formal syndication; with a $7B lease prepayment it funds about $47.3B of GPU equipment, and SpaceX gives no residual-value guarantee. On 1 December 2026 SpaceX signed the definitive Master Equipment Lease: up to about $51.3B of GPU pods delivered in tranches, each on a lease of about five years at a weighted rate of about 8.28%, with SpaceX able to buy the equipment for a nominal sum at the end.",
+   "summary_zh": "xAI 母公司 SpaceX 在监管文件中披露约 400 亿美元的有约束力承诺：由阿波罗管理的实体购买英伟达 AI 芯片和数据中心设备并租给 SpaceX，租期约 5 至 5.25 年，SpaceX 称其为最大的已承诺 GPU 融资。出租方通过 144A 票据融资；据彭博报道，PIMCO（品浩）认购了其中 A2（夹层）档 40 亿美元（另列为一条债务边）。据彭博 2026 年 11 月 4 日报道，牵头贷款的高盛与阿波罗已在正式银团分销前向其他投资者推介该融资的份额；连同 70 亿美元的租金预付款，该融资支持约 473 亿美元的 GPU 设备，SpaceX 不提供余值担保。2026 年 12 月 1 日，SpaceX 签署正式主设备租赁协议：最高约 513 亿美元的 GPU 机柜分批交付，每批租期约 5 年，加权平均利率约 8.28%，租期结束时 SpaceX 可以象征性价格购买设备。",
    "sources": [
     {
      "url": "https://www.investing.com/news/stock-market-news/pimco-buys-4-billion-of-spacex-ai-debt-package-led-by-apollo--bloomberg-93CH-4973850",
@@ -13140,6 +13143,13 @@
      "date": "2026-11-05",
      "title": "Goldman, Apollo seek buyers for $40 billion SpaceX AI chip deal, Bloomberg News reports",
      "type": "news"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+     "publisher": "SpaceX (SEC Form 8-K)",
+     "date": "2026-12-04",
+     "title": "Form 8-K Item 2.03: Master Equipment Lease Agreement dated 1 December 2026",
+     "type": "filing"
     }
    ],
    "origin": "curated"
@@ -29636,7 +29646,7 @@
    },
    "lease": {
     "count": 30,
-    "usd": 339716000000,
+    "usd": 343316000000,
     "undisclosed": 9,
     "cancelled": 0,
     "superseded": 0
@@ -29682,20 +29692,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3774639853641,
+  "total_usd": 3778239853641,
   "contingent_usd": 211321000000,
   "headline_usd": 2468010000000,
-  "broad_usd": 6453970853641,
+  "broad_usd": 6457570853641,
   "by_status_usd": {
    "announced": 9000000000,
-   "signed": 1812898571259,
+   "signed": 1816498571259,
    "in_progress": 341136000000,
    "completed": 1572805282382,
    "reported": 38800000000
   },
-  "confirmed_usd": 2468422853641,
-  "reported_usd": 1306217000000,
-  "binding_usd": 3726839853641,
+  "confirmed_usd": 2512022853641,
+  "reported_usd": 1266217000000,
+  "binding_usd": 3730439853641,
   "announced_usd": 47800000000,
   "circular": [
    {
@@ -31765,13 +31775,13 @@
    {
     "month": "2026-10",
     "count": 29,
-    "usd": 457338000000,
-    "cumulative_usd": 3516598691259,
+    "usd": 460938000000,
+    "cumulative_usd": 3520198691259,
     "by_kind": {
      "order": 6400000000,
      "investment": 59200000000,
      "debt": 162538000000,
-     "lease": 229200000000,
+     "lease": 232800000000,
      "vendor_financing": 0,
      "guarantee": 0
     }
@@ -31780,7 +31790,7 @@
     "month": "2026-11",
     "count": 27,
     "usd": 245041162382,
-    "cumulative_usd": 3761639853641,
+    "cumulative_usd": 3765239853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
@@ -31794,7 +31804,7 @@
     "month": "2026-12",
     "count": 1,
     "usd": 13000000000,
-    "cumulative_usd": 3774639853641,
+    "cumulative_usd": 3778239853641,
     "by_kind": {
      "order": 0,
      "investment": 0,
