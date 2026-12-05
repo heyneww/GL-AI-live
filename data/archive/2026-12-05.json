@@ -1,43 +1,41 @@
 {
- "generated_at": "2026-12-05T10:44:01Z",
+ "generated_at": "2026-12-05T18:22:59Z",
  "monitor": {
-  "last_run": "2026-12-05T08:58:48Z",
+  "last_run": "2026-12-05T18:22:26Z",
   "sec_items": 265,
-  "news_items": 3193,
+  "news_items": 3158,
   "candidates": 0,
   "claude_enabled": false,
   "model": null,
   "sources": {
    "sec": {
-    "last_run": "2026-12-05T08:58:48Z",
+    "last_run": "2026-12-05T18:22:26Z",
     "ok": true,
     "tickers": 32,
     "fetched": 32,
-    "matched": 185,
-    "added": 1,
+    "matched": 190,
+    "added": 0,
     "total": 265,
-    "fulltext_hits": 5,
-    "fulltext_errors": [
-     "fulltext \"Anthropic\" (agreement OR notes OR lease: https://efts.sec.gov/LATEST/search-index?q=%22Anthropic%22+%28agreement+OR+notes+OR+lease+OR+investment%29&dateRange=custom&startdt=2026-12-02&enddt=2026-12-05&forms=8-K%2C6-K%2CS-1%2CF-1%2C424B2%2C424B5: 500 Internal Server Error"
-    ],
+    "fulltext_hits": 11,
+    "fulltext_errors": [],
     "errors": []
    },
    "news": {
-    "last_run": "2026-12-05T08:58:48Z",
+    "last_run": "2026-12-05T18:22:26Z",
     "ok": true,
     "feeds": 23,
     "fetched": 23,
-    "items": 743,
-    "added": 20,
-    "evicted": 0,
-    "unread": 193,
+    "items": 703,
+    "added": 151,
+    "evicted": 186,
+    "unread": 158,
     "retagged": 0,
     "matcher_version": "3.2",
-    "total": 3193,
+    "total": 3158,
     "errors": []
    },
    "claude": {
-    "last_run": "2026-12-05T08:58:48Z",
+    "last_run": "2026-12-05T18:22:26Z",
     "enabled": false,
     "ok": true,
     "model": "claude-opus-5-5",
