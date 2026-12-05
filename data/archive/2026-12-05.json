@@ -1,43 +1,46 @@
 {
- "generated_at": "2026-12-05T00:24:44Z",
+ "generated_at": "2026-12-05T08:22:25Z",
  "monitor": {
-  "last_run": "2026-12-04T22:42:04Z",
+  "last_run": "2026-12-05T08:20:58Z",
   "sec_items": 264,
-  "news_items": 3517,
+  "news_items": 3173,
   "candidates": 0,
   "claude_enabled": false,
   "model": null,
   "sources": {
    "sec": {
-    "last_run": "2026-12-04T22:42:04Z",
+    "last_run": "2026-12-05T08:20:58Z",
     "ok": true,
     "tickers": 32,
     "fetched": 32,
-    "matched": 193,
+    "matched": 184,
     "added": 0,
     "total": 264,
-    "fulltext_hits": 14,
+    "fulltext_hits": 5,
     "fulltext_errors": [
-     "fulltext \"data center\" (lease OR \"take-or-pay\") \": https://efts.sec.gov/LATEST/search-index?q=%22data+center%22+%28lease+OR+%22take-or-pay%22%29+%22megawatts%22+hyperscaler&dateRange=custom&startdt=2026-12-01&enddt=2026-12-04&forms=8-K%2C6-K%2CS-1%2CF-1%2C424B2%2C424B5: 500 Internal Server Error"
+     "fulltext \"Anthropic\" (agreement OR notes OR lease: https://efts.sec.gov/LATEST/search-index?q=%22Anthropic%22+%28agreement+OR+notes+OR+lease+OR+investment%29&dateRange=custom&startdt=2026-12-02&enddt=2026-12-05&forms=8-K%2C6-K%2CS-1%2CF-1%2C424B2%2C424B5: 500 Internal Server Error",
+     "fulltext \"xAI\" (agreement OR lease OR financing): https://efts.sec.gov/LATEST/search-index?q=%22xAI%22+%28agreement+OR+lease+OR+financing%29&dateRange=custom&startdt=2026-12-02&enddt=2026-12-05&forms=8-K%2C6-K%2CS-1%2CF-1%2C424B2%2C424B5: 500 Internal Server Error",
+     "fulltext \"data center\" (lease OR \"take-or-pay\") \": https://efts.sec.gov/LATEST/search-index?q=%22data+center%22+%28lease+OR+%22take-or-pay%22%29+%22megawatts%22+hyperscaler&dateRange=custom&startdt=2026-12-02&enddt=2026-12-05&forms=8-K%2C6-K%2CS-1%2CF-1%2C424B2%2C424B5: 500 Internal Server Error",
+     "fulltext \"AI infrastructure\" (financing OR \"joint: https://efts.sec.gov/LATEST/search-index?q=%22AI+infrastructure%22+%28financing+OR+%22joint+venture%22+OR+%22senior+notes%22%29&dateRange=custom&startdt=2026-12-02&enddt=2026-12-05&forms=8-K%2C6-K%2CS-1%2CF-1%2C424B2%2C424B5: 500 Internal Server Error"
     ],
     "errors": []
    },
    "news": {
-    "last_run": "2026-12-04T22:42:04Z",
+    "last_run": "2026-12-05T08:20:58Z",
     "ok": true,
     "feeds": 23,
     "fetched": 23,
-    "items": 758,
-    "added": 41,
-    "evicted": 1,
-    "unread": 517,
+    "items": 739,
+    "added": 110,
+    "evicted": 454,
+    "unread": 173,
     "retagged": 0,
     "matcher_version": "3.2",
-    "total": 3517,
+    "total": 3173,
     "errors": []
    },
    "claude": {
-    "last_run": "2026-12-04T22:42:04Z",
+    "last_run": "2026-12-05T08:20:58Z",
     "enabled": false,
     "ok": true,
     "model": "claude-opus-5-5",

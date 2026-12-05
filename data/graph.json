@@ -1,43 +1,46 @@
 {
- "generated_at": "2026-12-05T00:24:44Z",
+ "generated_at": "2026-12-05T08:22:25Z",
  "monitor": {
-  "last_run": "2026-12-04T22:42:04Z",
+  "last_run": "2026-12-05T08:20:58Z",
   "sec_items": 264,
-  "news_items": 3517,
+  "news_items": 3173,
   "candidates": 0,
   "claude_enabled": false,
   "model": null,
   "sources": {
    "sec": {
-    "last_run": "2026-12-04T22:42:04Z",
+    "last_run": "2026-12-05T08:20:58Z",
     "ok": true,
     "tickers": 32,
     "fetched": 32,
-    "matched": 193,
+    "matched": 184,
     "added": 0,
     "total": 264,
-    "fulltext_hits": 14,
+    "fulltext_hits": 5,
     "fulltext_errors": [
-     "fulltext \"data center\" (lease OR \"take-or-pay\") \": https://efts.sec.gov/LATEST/search-index?q=%22data+center%22+%28lease+OR+%22take-or-pay%22%29+%22megawatts%22+hyperscaler&dateRange=custom&startdt=2026-12-01&enddt=2026-12-04&forms=8-K%2C6-K%2CS-1%2CF-1%2C424B2%2C424B5: 500 Internal Server Error"
+     "fulltext \"Anthropic\" (agreement OR notes OR lease: https://efts.sec.gov/LATEST/search-index?q=%22Anthropic%22+%28agreement+OR+notes+OR+lease+OR+investment%29&dateRange=custom&startdt=2026-12-02&enddt=2026-12-05&forms=8-K%2C6-K%2CS-1%2CF-1%2C424B2%2C424B5: 500 Internal Server Error",
+     "fulltext \"xAI\" (agreement OR lease OR financing): https://efts.sec.gov/LATEST/search-index?q=%22xAI%22+%28agreement+OR+lease+OR+financing%29&dateRange=custom&startdt=2026-12-02&enddt=2026-12-05&forms=8-K%2C6-K%2CS-1%2CF-1%2C424B2%2C424B5: 500 Internal Server Error",
+     "fulltext \"data center\" (lease OR \"take-or-pay\") \": https://efts.sec.gov/LATEST/search-index?q=%22data+center%22+%28lease+OR+%22take-or-pay%22%29+%22megawatts%22+hyperscaler&dateRange=custom&startdt=2026-12-02&enddt=2026-12-05&forms=8-K%2C6-K%2CS-1%2CF-1%2C424B2%2C424B5: 500 Internal Server Error",
+     "fulltext \"AI infrastructure\" (financing OR \"joint: https://efts.sec.gov/LATEST/search-index?q=%22AI+infrastructure%22+%28financing+OR+%22joint+venture%22+OR+%22senior+notes%22%29&dateRange=custom&startdt=2026-12-02&enddt=2026-12-05&forms=8-K%2C6-K%2CS-1%2CF-1%2C424B2%2C424B5: 500 Internal Server Error"
     ],
     "errors": []
    },
    "news": {
-    "last_run": "2026-12-04T22:42:04Z",
+    "last_run": "2026-12-05T08:20:58Z",
     "ok": true,
     "feeds": 23,
     "fetched": 23,
-    "items": 758,
-    "added": 41,
-    "evicted": 1,
-    "unread": 517,
+    "items": 739,
+    "added": 110,
+    "evicted": 454,
+    "unread": 173,
     "retagged": 0,
     "matcher_version": "3.2",
-    "total": 3517,
+    "total": 3173,
     "errors": []
    },
    "claude": {
-    "last_run": "2026-12-04T22:42:04Z",
+    "last_run": "2026-12-05T08:20:58Z",
     "enabled": false,
     "ok": true,
     "model": "claude-opus-5-5",
@@ -27381,6 +27384,699 @@
  ],
  "news": [
   {
+   "id": "n9e57e2ccad6df82c",
+   "title": "Anthropic Investor Warns: AI Extinction Risk Within Years",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGI2NVJwRnBSQjMxTTlWSFhYSUZIQzZkZFpjNm9wRVlYdmpzelFtUXB4UEtHV0JhVGhHak9kVlNNQWFLejlGcjRiYjMwQUxLMXJoZGN6Z2E3SXZiaUxCQXRzTE1jMkRFZVZRYng0NW5iT0lfNS1IMzBzREVoOFByajZfZFdqQ0liLVkzV20xU2hIb2M?oc=5",
+   "publisher_url": null,
+   "publisher": "The Tech Buzz",
+   "published": "2026-12-05T07:30:51Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n3b5da1e4c0606b90",
+   "title": "As OpenAI gears up for IPO filing, the company in memo to employees: Make sure you resist any ...",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQMHc2WlhIQWZIOWtVSVllQ0VjRmFKc2VCamdfSnNtYzJGS2huTFEtUDZzWURUODNvMFVsQUVDcFY1U1BOc2hXMkdnSER2RmdPR3JBbmZyLTNMNzBrWHhBeVdJcXNRQUhjSm8yTkQxeXFSOEd3MFFUcG41NHQwSjZ2RjhfNnNqNVFRZHRJVHRwbkp0djlkbWRQRWE1a3NtNDBhdDNDR2xSd0VKTzdNVzJNWFRCNjRTMTBvVmdqOVJFZUdTYmRMMVdQVmN6bzYwTDQxZjRvQk1EYVhmTlJIMmxyc3FCSURUcEJ4cWlvRkhvNjFJcXZDclpYRdIB_gFBVV95cUxQd3h3OTZXLTlDLVBfQzFLLUgwT1k4R1NFR2prZzl1VTJMU2s4RmtiWTF6NFVnSzJYM0lWNjlGd3Qwc085UXhzSEQ4RnM1WDAzNExPTkhCUXZWa1ZwSktreVBtV3hrX21ZN2N3LWp0SkFMSkFha0RqLXgtNTFydjJHUXNnS3UtSm5PUmI2OEV5Mm51N0FRQzJMcXRxaFVlVmZ5WTgwT0RPTFI3UFpaVDlqUUdkNUs4ZVp1VnhQa1JqNElLSVY0QnIxSjBXQXhEUXdndDZTU2JxTGczZnhTMFIza29pdURjaWFKRzFRdk50R2tHYmlZQ2Rma3hJQnVEQQ?oc=5",
+   "publisher_url": null,
+   "publisher": "The Times of India",
+   "published": "2026-12-05T06:45:00Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "openai"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n25a624c4ba1a6cbc",
+   "title": "阶跃星辰漩涡：100亿估值背后，一场期权诉讼拖住港股IPO",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0OUh3Yl84NEwweTlZMDdNWmNjeGNMbXluZUxYbkh0UFdMLV85WGtpX1ZLT3cyQTdncC1aOUt0VUNfWnlrck9MOXRPWVhGUzFiSXVlYWItODhuMV9PQm1JQVNn?oc=5",
+   "publisher_url": null,
+   "publisher": "潮起网",
+   "published": "2026-12-05T06:37:27Z",
+   "date": "2026-12-05",
+   "lang": "zh-CN",
+   "query": "(DeepSeek OR 深度求索 OR 月之暗面 OR Kimi OR 智谱 OR MiniMax OR 阶跃星辰) (融资 OR 上市 OR IPO) when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n107e18beec59379d",
+   "title": "Researchers link blacklisted Zhipu’s AI training to a cloud firm reliant on Nvidia chips",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbkRlbFJUTF9aLWV2WmF0RkpWLVA2WkNTRHNJWU93VC1mbXUxT0pLRF9RR0VUNGc2dkFmMm5YOFJUQVV6TGhzcWtuZ2FZcWJldHJnY1VmX0JacWxNelJZQm85aEtiTnZFeHktMXdMM0RuSUNIZFZnajgwNUVHNW9JQVF2bWVNa0R2NV9OOWVvakJ6SmVqZ21NdmJqRU5xSmdqWkhEcE9UN0VsQnY1Q0NFazFrbktNUnFUMnBIRVJXQQ?oc=5",
+   "publisher_url": null,
+   "publisher": "Superpower Daily",
+   "published": "2026-12-05T06:29:00Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
+   "entities": [
+    "nvidia",
+    "zhipu"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "ncea230ed129b8b07",
+   "title": "Alibaba Opens the Door to Qwen4 With a Powerful Million-Token AI Model",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NVXZlTXd2blVWenBVUTQtai1ZTDFTaXhEZDdSLU1QWGJfRkEtWG13OVIwVUtzeFlYa09lZEZ6el9tcUV0LVJpUHNxUHFYTHFaeGx3bFQ5VzdkYWtxQU1FQ0NicGpuRmNwd0ZEcEJBTEpLdm8?oc=5",
+   "publisher_url": null,
+   "publisher": "Kingy AI",
+   "published": "2026-12-05T06:25:19Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(Alibaba OR Tencent OR ByteDance OR Baidu) (bond OR notes OR placement OR \"share sale\" OR loan) billion when:2d",
+   "entities": [
+    "alibaba"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n88deda4347c05c2c",
+   "title": "港股大模型“双雄”走高 MINIMAX",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xcmVHSFg5VExURWlMYVpIQk9qbEEwdFZEOHcya0Z1V24xdWRWSElLX00zYTR4TWllUXdPRGxrdVdHZlhuaUZtTE5pRlp0VEktOEtTMEdaV1F3VDFVSjMzcmhHaS1FRmx5bnloTU5feFBXSUpSeTFUaC1wSjI4Zw?oc=5",
+   "publisher_url": null,
+   "publisher": "新浪网",
+   "published": "2026-12-05T06:22:00Z",
+   "date": "2026-12-05",
+   "lang": "zh-CN",
+   "query": "(DeepSeek OR 深度求索 OR 月之暗面 OR Kimi OR 智谱 OR MiniMax OR 阶跃星辰) (融资 OR 上市 OR IPO) when:2d",
+   "entities": [
+    "minimax"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n904248a7555f3b90",
+   "title": "Blue Owl Capital (OWL) Could Be 24% Undervalued As Fee Earnings Growth Builds",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYnhYNmJ4aHh4aDdWYmNOUW5SVVlwT292UUROLUllWXppOTU4amx5djVUWGYtR1hsU0F4RFBDV0VLbGVGMGpuYVRaeTBvamdNZ2gtMG84dExCc2o0ZmlWQl9iZDExZV9fdHBtSEV2ZHJEbXlRRzEyUzFEYW1zWFNmOXZWdFNKT0Q4SHluM1lxRGFmb2MzWVFvMElLUy1VazdvVlJOczFxOGE0TFlIVXNERGNLbUVyTlBOMUhUOUx1QlprdEFGMVFhYUVfNGZxSXh0OVlmVTlWT1kzMFY1bEJz0gHkAUFVX3lxTE1xTXRWU05VX1NMRHZ5alNwSTdhcHZkOE13U09OS3dyR2l0YldYV0R3MEg5Z1FZbzl0Z0RybVcwd2lwcnRVaUstTW5vMGVyMEJSYThzYThTZHFOdFpKcmQ3RERJSnp1bHVSVzRDQVkwM216X3pPS2k5c0JPcERkQ0JoQk83MWU3MmFycDhWTmw2SURhcVNJdmE3TU01TDViT3VNSmNJa1lkVzNIc05MeVZOTVNQQzVNNWNCdU9JM0Z6TFBMNUFzX1JhT0FtSkZYS0ZhR2VlU3ZxZFlfRTZ3R3Y1VXlPdg?oc=5",
+   "publisher_url": null,
+   "publisher": "Simply Wall St",
+   "published": "2026-12-05T06:12:11Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(\"project finance\" OR \"private credit\") data center (Eagle Point OR Ares OR Macquarie OR KKR OR Brookfield OR \"Blue Owl\") when:2d",
+   "entities": [
+    "blue-owl"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n254ff992878b537e",
+   "title": "Riot Platforms (RIOT) Faces Fresh Valuation Questions Following Starboard Push Toward AI",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOXzFJWU9KeDJxWGZkMDNueHc2c0J3dG84OVJlX0xzSXlTczE1WjNhcWV3UWZZMXNxV0lOTHc0RDNtZmpJcU5qQVhhdEV1M3BLd3gyaW5idlZ1U2t3U2JNN09QalZkZ2k4NC1RQzBJb2ZoQjVKZ2tIVENrSVVyVVNzN1Mxck1IemNmYkM4bDNjbDUxQS15MTVJVVZRdk5COGh4VEYzZXQwQXRLbUtUSTNxVWFsWGlZa0JOeVJQTVJEOEhKX3NZcmRnVGRNZGhFdi10NXBz0gHTAUFVX3lxTE5fMUlZT0p4MnFYZmQwM254dzZzQnd0bzg5UmVfTHNJeVNzMTVaM2FxZXdRZlkxc3FXSU5MdzREM21maklxTmpBWGF0RXUzcEt3eDJpbmJ2VnVTa3dTYk03T1BqVmRnaTg0LVFDMElvZmhCNUpna0hUQ2tJVXJVU3M3UzFyTUh6Y2ZiQzhsM2NsNTFBLXkxNUlVVlF2TkI4aHhURjNldDBBdEttS1RJM3FVYWxYaVlrQk55UlBNUkQ4SEpfc1lyZGdUZE1kaEV2LXQ1cHM?oc=5",
+   "publisher_url": null,
+   "publisher": "Simply Wall St",
+   "published": "2026-12-05T04:15:11Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
+   "entities": [
+    "riot-platforms"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n285cd6b285a4e107",
+   "title": "Applied Digital (APLD) Stock May Trade Above Fair Value As Lease News Lands",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdy1kYjR4VEs3aHZlbEJlOG0tQklnaWFpVFRCNkNkMEVvOWpkNndQWWFsM2lJdGhWZ1BXVWdUTG5rTUVUaW9ZU1lMWmRvT1NPNGdjZnl5MHdvYUJVTzNzcmphWlVIRjI2ampyQWhUOFhQNm1vaGdkN01OZ0xYbThIUHM1T2ZNVEZzbi1iOGczei1tQTNlQm1BOHoxOFVlQjhLUGEzamdROEJCX3dnVkhsd0pSMnBUQjlxOFdjTjk5M1RCdmZ2MHp3ckxibkRtbV9GYTRFTNIB1AFBVV95cUxPdy1kYjR4VEs3aHZlbEJlOG0tQklnaWFpVFRCNkNkMEVvOWpkNndQWWFsM2lJdGhWZ1BXVWdUTG5rTUVUaW9ZU1lMWmRvT1NPNGdjZnl5MHdvYUJVTzNzcmphWlVIRjI2ampyQWhUOFhQNm1vaGdkN01OZ0xYbThIUHM1T2ZNVEZzbi1iOGczei1tQTNlQm1BOHoxOFVlQjhLUGEzamdROEJCX3dnVkhsd0pSMnBUQjlxOFdjTjk5M1RCdmZ2MHp3ckxibkRtbV9GYTRFTA?oc=5",
+   "publisher_url": null,
+   "publisher": "Simply Wall St",
+   "published": "2026-12-05T04:15:04Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
+   "entities": [
+    "applied-digital"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nf1743e3e7130b820",
+   "title": "Is Broadcom Stock a Buy After OpenAI Reportedly Fell Short of Its Sales Target?",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQb2NGTEV0bWNqaDY2RkFZcDVSZUtPNGNTWXZ2X2d3NHlINnp3bHlMV1ZyNEdjUVVyMWNRWlR2WWVLRlFRbDB1bjY1elBqdGZYMEJMQUY5Q3NHdW13Y1puMUFEQi1GeGp6RERPN0kxV0VsTWh1U2tlT0hzQ3dFdUNGLUZ1andtWE93M3BuVzNZWFFuZmtFUkU0RWZkZmg2RHJrWWs4czRhaGtsYUhoVFJ1SWJuRUhKQnZaVHRVRlhWSFZPOEZtaEZJLWd6UUxxNUt5WGdaamppQ2Q4elQ1dXVpZTBLa3ZwTjkwN0tmVElLdWxLalBO?oc=5",
+   "publisher_url": null,
+   "publisher": "The Globe and Mail",
+   "published": "2026-12-05T04:04:07Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
+   "entities": [
+    "broadcom",
+    "openai"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n6f9a39190ae6a70d",
+   "title": "Futurum’s Daniel Newman Says He’s a Buyer of Anthropic ‘Sub 40,’ Warns It’s Not a ‘$2 Trillion Company’",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTzUtbWtBZERoWUZfUFJuSW1pS2FTb2podDBDWTBycWFqNWFobVZwQ3c5Y3Z1YkN4UDVLcjhiSEtkRHpJVFBFRnhMZHFWaFo0eEpZb0YxOF92bDhyOEs2bTM0MjBPSFFYMVVaUFU5c2Y4WC1wWGlGZnh3Q0psUDZpZ25CaXh5YkljRkw0bW5fS1FEWXBRNUV3R0tYamJuZw?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-05T03:30:00Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n8d31e8c8ade3a706",
+   "title": "‘No more wafers’: TSMC CEO's joking remark flags AI chip supply crunch as company adds $100 billion to US investments",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMzRVbldhdjJZTXlwMFdoSmhlbmo3TFdrUTY0Rjk1dW9fQWtpZHlTRlBXbUdtMjlmMmhzNVktNnZjSmJpVFlNazJxZ1JHMUwxbThZLUZ6MlVhRVhlamZjajFkTlg3ODh0OE9xdGtWZVE5emFwNEtPLVRiSFdZSUQ2QVFzSXZQTlc2a3J5clRGRjJub3BWNVEtTDBjWVFpdGhrX3FlZ2xvaTJFX3ltbTVieFBwYldoZm13ekcyTjYwbE04QW1Kc1VOVE1wQy1rNFhQWC1DQ1BxQ1dSRV9LWjFtYUIyYkcySmpQc3NlbGxHY1F6emRySzJDX204ZTlyQVlSSWfSAYcCQVVfeXFMTVBYS2NTaXNYa1JmWHVpa3A3TDRpOTc2VE5VRVpKZHFrbDEzX0Q0QTdJQmI1emxwYnY0eEQ3U0lDTHgybmhIOTgyZHh2LTVEWkY1UVczdXNLSGNVRUotX2NxNHFzcVZyem5iM25RWF9DcU5icHZJb0JWbENKSjNKdmJEOURUTDVHSmJoejJJVzNqekpsdmZkb2wtSmk4ZmJKczhyQ2dLMHVaX2JvZ3hCWjJuMlFpZ19jSFdjczg5eWEyLUtQS3ZnSlRlT3BTaHlXTGpGY2pKM2FvMGswX1pOZk54S05BVkdzN2ZEOUhRSnlhSFBlaUZwQnMzbXVIT2l0SUtRX2NKZmc?oc=5",
+   "publisher_url": null,
+   "publisher": "Livemint",
+   "published": "2026-12-05T03:21:35Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "tsmc"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n8c858437aa319313",
+   "title": "Adam Smith, Karl Marx, Banks, Credit and the Artificial Intelligence Bubble",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORExlR2w0MHg2eXRpNHdGWjQ2M19BWjVFdEdXcktVVlBIdVEtYnpaY1dCbkplWE9BMXZwOFFjbVh3ZU5TdmpBWEtWeVV2SXlWUXNQdXpDUUlsTUwwRDc2LUxUZU1NbUpNMmp0RnczeEhKX1MyQk9mZ0JIWXhJWV95Zkp0UDE3TXhUMmhTMmh6YW16M0pDOVozS0R3?oc=5",
+   "publisher_url": null,
+   "publisher": "CADTM",
+   "published": "2026-12-05T03:05:02Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "private credit AI data center loan when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n1055d3789ff53801",
+   "title": "Why Is Google Looking to Expand Its AI Compute Rental Agreement With SpaceX?",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VVjUwejZDdlpOUVBKc2N1SnRDOUZ4d012b1JzQWR6Y3RpdWdJbVFTWTV4dF93U2pNYUJJbjc3MjFFcFA0NjZkS1BPNHFxLVFRUzNDamFfUlQzal9SR0tXclNtTlFkdS1iQi1uOXJ3V21JYTBpcGNDQg?oc=5",
+   "publisher_url": null,
+   "publisher": "KuCoin",
+   "published": "2026-12-05T02:42:48Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "alphabet",
+    "spacex"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nb27f558acf3f8ed9",
+   "title": "傳AI企業上市受陳吉寧案衝擊 印證大紀元報導",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Wdkh4eThhZUtBM2t2MXNLQU5jN0JiS0diRUdya3dOVzFFUWxfcVN6SHAyMGQyVVNXMWRoZlhsWHZCeC1mMG5FTFFUc3E4YmEyU3ZFYjlDMDlUWmpvOHllZDBlNWlPQdIBZkFVX3lxTE1Wdkh4eThhZUtBM2t2MXNLQU5jN0JiS0diRUdya3dOVzFFUWxfcVN6SHAyMGQyVVNXMWRoZlhsWHZCeC1mMG5FTFFUc3E4YmEyU3ZFYjlDMDlUWmpvOHllZDBlNWlPQQ?oc=5",
+   "publisher_url": null,
+   "publisher": "大紀元",
+   "published": "2026-12-05T02:39:00Z",
+   "date": "2026-12-05",
+   "lang": "zh-CN",
+   "query": "(DeepSeek OR 深度求索 OR 月之暗面 OR Kimi OR 智谱 OR MiniMax OR 阶跃星辰) (融资 OR 上市 OR IPO) when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n076ab88c30e28224",
+   "title": "ERock to supply generators for Texas AI data center campus",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRWE5RXFZQXZxazVqNFFWNEdDX0ZsajUzTzRGRnNIaVNkNTJhN2RTSkVfSk5kQ21vdUVzVDJuZWF1WlZObU5RLVRMWW5UaDVuc1R1MHAzVUlVNDNrMW5ic1RTcUc2S1lKY3BZVENVZ0swZDBKNzI1TzFnal84c0hDU1dUVlhTbkE4Z2lTM205MFFqTGM1OUdETG9jRXZVS3JieTRJanFEN1BtSjlKOVFuY2c2bEdfSDdFUFNYZi1qRkk1d0RxNTFZemxWeTVia1dMR2RueXdzY2tXTVVFQzdTa3FUVVJQN03SAewBQVVfeXFMT2tzd3B1aDJDLWtWUjJNS3FKeDVDVVBEam1Dbl9SM0drTGQ1OFA2UjRSQzQ4Q0RNVENsNGdudUxPVDhjcVAzRkpvVVVvaWdjdWZsWXhYMHdyaWdacmd6R0s0LWhiSDhaeF9rMnhwNmQwWDk2OGg1LTZuay15dUFkWkFmUGtaZ3NWYjFNUTBScVE3Yk1UTi04VDZ6RTkycURvMEFsblBtbEQxY2tfYzVTLWRFWldaQ1EtU0RPcXdQTVpxTlR2OExMUWpKRVFEeXBFZDBXMkpaUWhYd1M0cWFDNVRFcVA5ZXo5UGYyX1Y?oc=5",
+   "publisher_url": null,
+   "publisher": "ET Datacenters",
+   "published": "2026-12-05T02:27:54Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(Constellation OR Vistra OR Talen OR NextEra OR \"GE Vernova\" OR Oklo) power agreement data center (Microsoft OR Amazon OR Google OR Meta) when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nbb5419756763548c",
+   "title": "SpaceX Signs Deal for Up to $51.3 Billion in AI Hardware",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObkRaWDFqSFhYQ2U4eEJrOGpJWjNSUDlKMVRvSEFaWnYzZ1MzdnZDZGhVa3JnU05RaVVMVVY0LXgzbFdLZzBQVVFZOVBKWGMwN25LZjZWQkNFdldUNHNxRm9Zd29oN1NZNVY5ZTJSbWxsRnlYRjYwYU9vTmVocnEySkd2dw?oc=5",
+   "publisher_url": null,
+   "publisher": "TeslaNorth.com",
+   "published": "2026-12-05T02:06:01Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(Blue Owl OR Apollo OR Blackstone OR KKR OR Brookfield) data center financing when:2d",
+   "entities": [
+    "spacex"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n55d410801ad9a5af",
+   "title": "TeraWulf (WULF) Investors Are Losing Appetite Over This Multi-Billion-Dollar Plan",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbTljTmZJRkZSRGxYeGswejFnVVlzZVhCWTAySkRJR1hBM2Q1dUZDOUtyWDY4TnE3MXVLamhLX2FzeVU1MVg2a0pXcm1uNmRFdFRoN0ZXbFc0ekxXN0pqRDhmVVBRcGVXT0hZeUo0eUxaU0FLbW0zVTFoOHVvZzhta01FRi1SZVJGQmhUc2JPWWljTEZBTVBZNEl5Q0hGTXRTR1U4emU3Yw?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-05T01:58:00Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "AI data center financing debt when:2d",
+   "entities": [
+    "terawulf"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nfc3f3635eb15679f",
+   "title": "Anthropic IPO: Impact on Amazon, Google & Nvidia Stocks",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY3VEREZZcnNIU0FLaDhXR1ZZRUI3SnZ0V1NBbUR6dXpPWXlYaWtZeTZJY01tQVh3TjUzYWhWeUwzQkFwckEwMmFnR2JmbHVqSWdmT2JoN1d2cmxyMVNOa1NjUVd0VDROVnlfNW5TVDNSWnA5SThIYzlQR2ltU0hyRTZiblZtTjdtbmw1c3NRVUNVcTdsRlNZMW16TjJxYWx2Y3c?oc=5",
+   "publisher_url": null,
+   "publisher": "www.equiti.com",
+   "published": "2026-12-05T01:51:57Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
+   "entities": [
+    "alphabet",
+    "amazon",
+    "anthropic",
+    "nvidia"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "naafa0d319275420d",
+   "title": "Trump Touts Tariff Success As TSMC Pumps Another $100 Billion Into US Chip Manufacturing",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeVBRcXUxdDlZcTNsZWtQS2NyUFkzOFdGRmdDaWgyQUVyOTYtQXpJcWN0M2M0N0xwYmJ3enRCMXlhQ2YzWDBBcnppRVh4S21CdmtNZW5XSk1KbFplajl1ci1fVy1DSTNBclIwbFkyVDhpNnplYV9wMFJVRFZLREhCMENYTnRId2VoQmw3YXpGVklzVjZqbDV1LUZxaXJvdXdROWRSaENHOW9YV3BPb2pQcFhKQzFzbl9aSi0wQXBKZG8zTE1sUkVCTDVfeFZFdFU5cEh0MlQ2aXVlR2tEcWxsZNIB5gFBVV95cUxQNGdkME1jZm9tRUh4Z0FnTWljZktMREhyUE14LUgzLUVOdGIzM2VHM0d0eTJtVFBYQUJjaUtOVjEyTW16bnZYVzBZVHgwNi1Xb0VXY1E0M0IwYU9DemtmamZ5UnJ0ZUdhc1hqUzk5eFY5RkptVVdBSjNlcHhQb1M0aHlmdlpDMTM4Z0Z5czlibXBPQVFTY19ESDdTcXc4Q3kwUUhtb0NOWC10SlkwbklzMDRvQ3h5aVp5TGp6ZGU5R0txaU95eEl6QURSeUFDUS1FZ0liUUF3WTNuMEtxcnZHVzNmYy0wUQ?oc=5",
+   "publisher_url": null,
+   "publisher": "Republic World",
+   "published": "2026-12-05T01:35:17Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "tsmc"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n33c57ca53d2d4466",
+   "title": "Amazon and QTS sign legally binding data center agreements with Pa. DEP",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMDVIUHBiWTQweTR0VW1kVXROSl9kVzQtVlk2U1V4TVE3MjZnUzQwX1BHSnl3QWR5d0ZHV0FxTnBFR3dXREZqYUs3RWdGdjBCVk5SMjByeU1vNk9QOTBjTnZrajI2ckxWQ0dIVHRoZnhuaHdBTllQbjBzNGhWU2RzbFN0Y0w0b1lKa1BEX2N3YTN1RGoyUi1kaFVRU01VbXpGWkp4bnZB?oc=5",
+   "publisher_url": null,
+   "publisher": "Audacy",
+   "published": "2026-12-05T01:27:00Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(Constellation OR Vistra OR Talen OR NextEra OR \"GE Vernova\" OR Oklo) power agreement data center (Microsoft OR Amazon OR Google OR Meta) when:2d",
+   "entities": [
+    "amazon"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n26b96d7f1cdc8e2a",
+   "title": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFZjUkh1TGg2RVctU2dQeml1ZlZYSEdRSDd5LVBUYk1JR0FBNVJ2SjZJZk5uTXhlVVJBUXhmOTVsTTd5ZTdLbGp6X2pGbkRGOE9QNERfNFRlSnBlNnRneVhqSG1nUGtQQ3FRT2JzWnpqbnRjbXVRcmdfRjR4b1cwQU53?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo News Singapore",
+   "published": "2026-12-05T01:21:00Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
+   "entities": [
+    "nvidia"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n0391fef848d3e28f",
+   "title": "英伟达推迟10-Q报告，股价暴跌！整个AI资金链更危险！",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ENTJjNktNVi02S0I0VHhWS0RuZmIwZkJrdnVDNl80UUdhdm5MN3NwVk9FTkp4b2I2YXRveDFxOENuVmcxTW55TmY5NmVLSS1LeExr?oc=5",
+   "publisher_url": null,
+   "publisher": "FX168财经",
+   "published": "2026-12-05T01:14:09Z",
+   "date": "2026-12-05",
+   "lang": "zh-CN",
+   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
+   "entities": [
+    "nvidia"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n1a969fe025684648",
+   "title": "陈吉宁落马 把两家企业干到暂停上市",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBURkMyU1kzTjlVYU9acTkybWlqbTR6Ykc1SWNBMHlHX0VGV1FDNmpyRjMwVmpLWldaOWt4d0xFWDZFaUpiOUVSSUY0enhHcUFzemZRbnlFVmdMa2gwM1E?oc=5",
+   "publisher_url": null,
+   "publisher": "阿波罗新闻网",
+   "published": "2026-12-05T01:13:34Z",
+   "date": "2026-12-05",
+   "lang": "zh-CN",
+   "query": "(DeepSeek OR 深度求索 OR 月之暗面 OR Kimi OR 智谱 OR MiniMax OR 阶跃星辰) (融资 OR 上市 OR IPO) when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n83148afb77071f9a",
+   "title": "周报:智元估值超600亿 12轮融资或延后港股上市",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zeHZLYWM3dHBBdlNNdi13T1ZXVnp0Ukg2TEE3cXduaGJyX2xjT1hKX05xYXhDMjVOcmVBQ1BuQmcxY0RFSTF6dVJNU2dmdmNoNktQWmF6ZVJZbjg?oc=5",
+   "publisher_url": null,
+   "publisher": "汽车之家",
+   "published": "2026-12-05T01:12:30Z",
+   "date": "2026-12-05",
+   "lang": "zh-CN",
+   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n9fd5788ce9887e6e",
+   "title": "Micron revenue soars 379% amid AI data center build-out",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sZ1FmY1ZjX2lndWl3R1lpNVBIa0xWNW80Z0t0LWQ2QmdPZVdqU0xiS1Y0TmVpRG5Yd3U0RjdCb1h6My1yLXJWamxiOXRuYjlZWU5kY2FiOFJJNDRqZ0JCdWY5M08wN2VFLTdMZ3g3ZnBHOWoxUGJJ?oc=5",
+   "publisher_url": null,
+   "publisher": "Crypto Briefing",
+   "published": "2026-12-05T01:07:42Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(SK hynix OR Samsung OR Micron) HBM supply agreement when:2d",
+   "entities": [
+    "micron"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nb6e20e9f49f001c0",
+   "title": "OpenAI Has a New North Star, and It’s Not More Users",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN0Rwd0k0VnQxblhZb2xJVVN2cjA1QnFEUFpDMEJFQkpONjFZYmJ1TVptaExvNUF0S1lFZlpTalZqa21Ed2s0QkNYNTF1aG5hT0VxT3lZZkV6XzdSdlAtXzdSM1pvRE1jcXhvRXN6ZURMbTlvVXJHQ0lDY193TUlmZ19aM21GVTFo?oc=5",
+   "publisher_url": null,
+   "publisher": "Gizmodo",
+   "published": "2026-12-05T00:59:02Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "openai"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nd147ad58045d4679",
+   "title": "Could $25,000 Invested in Anthropic Help You Retire Early?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzFUbS16a1htZHlhNllpd2haRFMzWW5PMUJKcWNfaUFrTG03eF9vcl9oRDhzbnV0b0l4bFVOS0FFQjdIX1FXNHU5bkFsSHRBZmZtRXpTSEdZVnZFNlJtMXo3a2tXRDNHWHltZ3BScUF4c1Y2VUFMX3QwMHB2MkZTRTZhakNtY2J4aV9jWXIyVkNYT0tTNl9raXNsejA?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-05T00:52:00Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "ne826bfb0b7ddcc92",
+   "title": "河南奶茶兄弟，5亿元投了梁文锋-证券之星",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pdXJ6YXh5eVhyaUVITjBhaFl3djdTVExTUHV5dVk1OU1qQlhmOHhFa3k4OXlRYVhVZkRYcjA5Tk44Yld6aXNmTVpTeWdUUDRqQmFNN2JZZjZVZ0U3QVE?oc=5",
+   "publisher_url": null,
+   "publisher": "证券之星",
+   "published": "2026-12-05T00:48:03Z",
+   "date": "2026-12-05",
+   "lang": "zh-CN",
+   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n582bd21bec3432de",
+   "title": "SpaceX discloses $51.3 billion Apollo GPU lease at 8.28%, up from the $40 billion first announced",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYktJTU9CT2c2X2pvYU5mMWdsaEx3TDhadHIzeW9WaGZuVFg5d3ZjOU5ZNk1hZEVMZ0NqSVhscERkbm1XRERHNTRQbHdkSmtZQmFtVzVOX1FidE5VUk5UTk85UjdVTzAtczJYTVo4WTVYUTNpUG05ZDRadUlHWXZkelE1MGhxT1lSa3YzdUNTSmRfb2F4WkI2eHdrNlBwc1RLYXB2QjZn?oc=5",
+   "publisher_url": null,
+   "publisher": "Quantisnow",
+   "published": "2026-12-05T00:36:18Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
+   "entities": [
+    "apollo",
+    "spacex"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nd781afa8d08333a5",
+   "title": "比特币见顶的标志：MSTR 股价从543 跌到64，浮亏260 亿|MSTR|阿里巴巴|比特币_新浪新闻",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XM1VhLUxPdmNCMk5WT1ROZU5vZFZXQnA5YmpvSUk5dGFNSkZ4VzZkeEVIOFdTbFBEbExBMnItT1JkNXRITjd0VU9vdlo1X2lrdWhxWWxteHEyaGN4M3dYM3p6Zw?oc=5",
+   "publisher_url": null,
+   "publisher": "新浪网",
+   "published": "2026-12-05T00:26:00Z",
+   "date": "2026-12-05",
+   "lang": "zh-CN",
+   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
+   "entities": [
+    "alibaba"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n761d951043cbe1f3",
+   "title": "融资周报 | 智元完成数十亿元融资；光象科技完成数亿元融资",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdTA4QXhxQUJvTGhCbHJoZV9abGFvNWFaejhzN1REVEdQT2xvTTJkd0s4WjRTeS1ja3lhY0gtY2ZOTFBOMV9tS2p0b1NJcy1NelhRdnVPWDZRZlBhdDNtR05UVXhzdU54SGk3djVXTy1JUzFsOHNUUXBoRl9wQ0tid0VfdW1UWEZ4bm1BaTVGOXljSDZtQk5vVGxJck9scVpTNFFEbnJ1OUk3Q3NOWXB0aDhHZW1nYTVadWlNYXVGQU1NblVFUzNKYndTRE1PVXh4djR2OXBkcE1DU0JxVUR2eXRVYjRtamw4RFRiVXJYeTNXYTdHUHhPQjRON1lzZDVQ?oc=5",
+   "publisher_url": null,
+   "publisher": "www.gasgoo.com",
+   "published": "2026-12-05T00:08:07Z",
+   "date": "2026-12-05",
+   "lang": "zh-CN",
+   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nb741c0d4ecaa541a",
+   "title": "IonQ posts 336% revenue growth, raises 2026 sales outlook to $505M–$515M",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1QUs0aWc0MkJoQ3dIZkc3MlJLWHdTY00wT2Z5QVBoUWFsRGhzbDdpVXZDVExIcVhQd2lUQWpLd2Z4VlQzT1ZSczhtRXRnWDF4NTNKNl96bDllc2pCQkd6M2VhVDhVLVBMTjFlX0hXc2JfV3I4R3c?oc=5",
+   "publisher_url": null,
+   "publisher": "Crypto Briefing",
+   "published": "2026-12-05T00:07:30Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n27ca899b06366fcb",
+   "title": "Zhipu Trained on Nvidia-Heavy Cloud? CNN + Tesari Dec 4",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNnhrY2lQMEQ0bEU5VThjWGtxRzB1RUhETXhOeVRqQ0FGOUFvYW1PdnRUbXFwY0swd2tUVnhUcG9wb251VjdIMDVDdkZVb3c4STFOSTRXVEF4WEtCTG5rYmkyVngtOF9scTdkdk0tdUVfYzFhbnExa3owZldlRFJFWE9rMHlvRzZETl9VTkppckozU3J4U1Zwcjd4dw?oc=5",
+   "publisher_url": null,
+   "publisher": "explainx.ai",
+   "published": "2026-12-05T00:00:00Z",
+   "date": "2026-12-05",
+   "lang": "en-US",
+   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
+   "entities": [
+    "nvidia",
+    "zhipu"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nf507000e5283b0f8",
+   "title": "CoreWeave borrows like a blue chip as its bonds trade like junk",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQN1I5dmVCN0VMTFJGQXBXRlZUY2pUMVR6U2xGam1wUzNwMmJvc2x0dDMtdGYya0pHYzdWUVZZd1BFc3o2dXNtN2J2WnFNZjF6ekUxMDJycGpjdU9ubVlXMTV4Tzgta0hlRFNOdEZlZkpOUmJYbDBWMkJIZm1ldzZWQTRCSQ?oc=5",
+   "publisher_url": null,
+   "publisher": "AOL.com",
+   "published": "2026-12-04T23:37:00Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
+   "entities": [
+    "coreweave"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nb6df89303fd36b44",
+   "title": "TSMC to Add $100 Billion to US Chip Production, Bringing Total Investment to $365 Billion",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93UGEzOWU3c2ZSODNkUS1pM2VuSkJQdVcwWWgyWUhDblpGX1haUGo2YTZGWHozR1ZEeUs0Sjh1RTFSMDNZZEk2MFIzcGR1aTZOZy12OQ?oc=5",
+   "publisher_url": null,
+   "publisher": "bloomingbit",
+   "published": "2026-12-04T23:31:48Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "tsmc"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n132c2ac4d778a355",
+   "title": "Oracle Shares Fall as OpenAI Revenue Concerns Pressure AI Spending",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5EMTZHN0dPVVpNUHNKSXBBVHdhMFQ5UUNCR0t0TWJPZG5HM0wyRDVRSW5wQTBiVFhKaUdOcmhNRWRzZ2tUOUFrSnNjZ1BoZ2xPM0xzZVRkY09Wd3pfU3RMdGxsc1lJcUlQOUgwU0FhbWhYNnc?oc=5",
+   "publisher_url": null,
+   "publisher": "Demokratis.co.id",
+   "published": "2026-12-04T23:23:00Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "openai",
+    "oracle"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nf3f7204fbc3f07b9",
+   "title": "TSMC will invest $100B more in a fifth chip factory in Arizona",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM21fbzJpTldVbWZMd3VtYnZQcWMzaW1yRGJ1bjRjMWJxX3d2NXFlOFh4dGxOdXhLTkV6Z1VUSkVkeGEyMEZhOTk0Q2F3VEZTVTJncjNaMVpIZHNkTHhCeUFxQUdxMjRWUDViclgwYnd3dVVOMlVLeGVpQXF5ZGwwREZEejBpVUZnWDlKMA?oc=5",
+   "publisher_url": null,
+   "publisher": "GamesBeat",
+   "published": "2026-12-04T23:13:19Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "tsmc"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nf9a7f375707c3364",
+   "title": "AI: Tech Giants Invest $3 Trillion",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVTZrTGxVVGFPVXl0eEhEZGhaSEZTLWE5R3R5UFhNbVZIdzhzazFsN0Uxdkw0YUZlQUQwOUFyOHYtSnhqeE1kQ1RSbTVyUVdHdTg0MC1nN3o1am1tNGhMZUcxR2dXcmR1RUZ2R2x0OGJOUkR6T1pxZlNac3NTN0wyRTQyUmR0akJvUjhRdko4cHVtV0NTOWY2UUhn?oc=5",
+   "publisher_url": null,
+   "publisher": "Brief IA",
+   "published": "2026-12-04T23:09:16Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "private credit AI data center loan when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n9d4b31bca5844007",
+   "title": "TSMC Doubles Down on Arizona with $100B Boost to $265B Chip Bet",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNV3VQV3FLblc3Z09OQ3hLZms4YVdhWVJES3pFa3FXbDQwV3B5NU43ZW9Gb2xkc2JBSEo0cWQ5TE0tZGlaYWlxeW8wV3ZUQzZiV2xWVThMTGJieVRFX2pYNkJCWUdaaWM4SVdsb04zTzlBOHdISV94LWpjOS14Q0xibVZiS3hkRTE1bm8xOFVmWG5POHcxR0pyckZR?oc=5",
+   "publisher_url": null,
+   "publisher": "The Tech Buzz",
+   "published": "2026-12-04T23:02:47Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "tsmc"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nc31a50bb0953f376",
+   "title": "SpaceX signs lease for up to $51.3 billion of AI computing gear",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUDhOaXUtNVBjR21oWUh3MVhTbkR2djE2VXVyUFUtXzc1YXlCbTVSZktGYWVfX2NpOTBjakpCMUJ1ajFPeWFkT0ZlSkFSSFA2ZnBXNGdMRWFLb2JhZ1ZlSEx3ZmtzVEVfYWxETmp5UTdYaF9wZUJNSDVyck5qbFVvaGpxSjJ5SVZJaGc?oc=5",
+   "publisher_url": null,
+   "publisher": "MLQ.ai",
+   "published": "2026-12-04T22:41:59Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(Blue Owl OR Apollo OR Blackstone OR KKR OR Brookfield) data center financing when:2d",
+   "entities": [
+    "spacex"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n8e4f4aa88cd0ca9f",
+   "title": "OpenAI IPO odds drop after leaked November revenue disappoints",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUWxzbmR3d0lQRFNrQkJHT1U0dE4tdmoyMHdjX08yX3puUVFYa0RBYV9SblhON2ZsbHozYlNPU2VzV2RzSGhQZkF5UHVRT0ZGOEZRUGRrUldoN2pLZ2wwOUlsWmctbWNwZ0V3WXA3YXFzSVZzSTJjcWcxV181dFpCRVQ0aGpNQVNuVmtNRDVMQ24yeVBveXlpektR?oc=5",
+   "publisher_url": null,
+   "publisher": "Blockspace Media",
+   "published": "2026-12-04T22:41:15Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "openai"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n14ff52ea3298bcb3",
+   "title": "Trump: TSMC to Raise U.S. Investment Commitment to $365 Billion",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdi1kQ1J0bnhJT1Rtd1lvb29WdnBHOUNYcE9pOUY2bU9WNWdObFMwZEE5ZDFwckZqa0toUVhZLUx6dmVEZHA4cTZ4a3ZWdVEtNlREZmQ0YlR2bDJ3Z1JCdEdZa3otWnQ4RHgzMVhkNjV0b3NaS1FrR3F1bVdYdEVGV1J2bTB1X3ZZZUFNd1d1QVJtNHRLbENDVF91QVJReGtLYklQa09fdDRUek1TV1ZkQjR1RjVDZHAxZ1FObDkwRWs?oc=5",
+   "publisher_url": null,
+   "publisher": "TradingView",
+   "published": "2026-12-04T22:39:12Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "tsmc"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n7f9116fb53ce8e29",
+   "title": "Nvidia delays 10-Q filing as stock falls 7.8%",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUjZWSzI0bHBjbnc3WUl6djB1X1A3ZXZCVDRFMkw4ZGhMZVpxcHNJaUlISzVhSnY1YXRXZmxSdGVMNHZySjFlck9SakFXZTdObjBfaWRrb2JqZ2xzVFZRWjhyWkJaUWxOQ3A1c2w4d0xSMDBSR0pNZzZqaDBsVng5QQ?oc=5",
+   "publisher_url": null,
+   "publisher": "Opening Bell Daily",
+   "published": "2026-12-04T22:37:24Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(Blue Owl OR Apollo OR Blackstone OR KKR OR Brookfield) data center financing when:2d",
+   "entities": [
+    "nvidia"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "na7dcdb3dd1512ad1",
    "title": "Anthropic's $1.7 Trillion Value Pushes Past Tesla as Nasdaq 100 Entry Nears",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kSlJ5RFppenRhNUlVNFE2VmpVNmx4Q3JEWjl2MDhBekltOUlhVTRXdFZiaVdyOVI0RUx3SC1WSlgwbXFHTVg4UElkMEdiZElwXzVLck9hejZBNTdpSEZlOW12aVRkTWtySE5zU1V6eTNKc0Y0YkE?oc=5",
@@ -27413,6 +28109,22 @@
     "coreweave"
    ],
    "fetched_at": "2026-12-04T22:42:31Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n2ff9ea7a39664468",
+   "title": "TSMC Commits Another $100 Billion to Arizona Chip Expansion",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa05zMm84YVFEcHBPSDBmTVF4UUExWGo5Sm53dTdfQnVTV3FJQnRqNXFBVzdKMHRpQmNlNE1rZVJjU2UyM0ZoWDdQRHBiYmtTQjdveTRLSkVDWGZCUGRjcVNjeEgwWGhDdHl5dmVyeDFwN3cwVHBlYmxGUW1palc5ZEdyTzctY3ZHZ3ZBN09n?oc=5",
+   "publisher_url": null,
+   "publisher": "Securities.io",
+   "published": "2026-12-04T22:23:01Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "tsmc"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
    "matcher_version": "3.2"
   },
   {
@@ -27460,6 +28172,38 @@
     "oracle"
    ],
    "fetched_at": "2026-12-04T22:42:31Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n6043549cd4d24ca4",
+   "title": "DeepSeek Order Raises Stakes For AI Supply Chain Diligence",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXT1Vtd3FRWFhlaEN6Z0h4TXFHc2pjbkpoeWFnY1hJUy1nNUV4VWx4VHI1b2tMOUEzbmtBM0kwdUlCaFpYU2VSWWliblFvU1NOS050WVJB0gFWQVVfeXFMUFdPVW13cVFYWGVoQ3pnSHhNcUdzamNuSmh5YWdjWElTLWc1RXhVbHhUcjVva0w5QTNua0EzSTB1SUJoWlhTZVJZaWJuUW9TU05LTnRZUkE?oc=5",
+   "publisher_url": null,
+   "publisher": "Law360",
+   "published": "2026-12-04T22:11:00Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
+   "entities": [
+    "deepseek"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n6e31af0cfe4491ab",
+   "title": "TSMC Expands Arizona Chip Investment to 265 Billion Dollars",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlJHTE9MazFiT1AxMUZZRkhmZ0tOcjlqdWhubWk1XzdMd1B2ZmFYNHlhSHV2N2J6RlJPcVJfbVZiMzk1bFU1TFg0UGJHOXlrVDBXUDRzSTBvYm9haUJaYXFzWElnTzdCY19lT1MwOFFIUjdtNDJZQmQ3M2Jrb2NZQktaZnRpZm5r?oc=5",
+   "publisher_url": null,
+   "publisher": "bsinews.id",
+   "published": "2026-12-04T22:09:00Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "tsmc"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
    "matcher_version": "3.2"
   },
   {
@@ -27525,6 +28269,22 @@
    "matcher_version": "3.2"
   },
   {
+   "id": "n8cb23bf454fc18c1",
+   "title": "TSMC Raises Arizona Chip Investment to 365 Billion Dollars",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ybUczeTB6em9wejUwYjlzVlZnV1o2ekFVelBIQzVvUi0tc21KQ2padmNvNDN1S2NxUWxMNHRtRy0yeGlvLU5UN09hS01QSno0WEotZkZKU0l3WHhLVklZaDBMcG9DU3JMOEM2ejlubHlqb0U?oc=5",
+   "publisher_url": null,
+   "publisher": "Limapagi",
+   "published": "2026-12-04T21:55:00Z",
+   "date": "2026-12-04",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "tsmc"
+   ],
+   "fetched_at": "2026-12-05T08:22:10Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n4473ba16d7ea96a6",
    "title": "Why Is Oracle (NYSE:ORCL) Stock Plunging Today? OpenAI Revenue Shortfall Raises US$300 Billion Deal Concerns",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UdmJnZFIxWk5GdjFXdVZZZGo3c0RuVF9HZXl3REI5ZDNDODFCVGpQUWNQVzRGRG9HV0VYVS1fZWs1bUl3U2NRTHNmVUF2dkE1NjV6bVMtOFdsZTFhRkpfVzAxUW9oVXhVWURaVUlfNGlsYV9xcDA3VS1ySFdLMlU?oc=5",
@@ -27571,758 +28331,6 @@
     "oklo"
    ],
    "fetched_at": "2026-12-04T22:42:31Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nc80fc216e9987f7d",
-   "title": "TSMC (TSM) Stock: Drops as $100 Billion US Chip Investment Expansion Takes Shape in Arizona",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc05GWHdNSW5GemVCUUx2cUFSRFFrbndGN2t3eU1takhsSktGa0xyWEZYTDN1T2JtS0hMOXZEX2dXcHVQd0xzWVNTQkFvNG1KTGR3T0UyWVdpWFB6TFV4VFNrYTN2UUMtU2pTdGk5MEpVWE1WZHJIN1NGQ1NHb3B0eGdoVXRQQS1IVVdpNzdjMHhRUHJfU3JsdEk2dzZWbmVVcWZzdEFORnpteFcxOWhGSg?oc=5",
-   "publisher_url": null,
-   "publisher": "Blockonomi",
-   "published": "2026-12-04T21:45:53Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "tsmc"
-   ],
-   "fetched_at": "2026-12-04T22:42:31Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n56a9978320cffa1b",
-   "title": "SpaceX shares sink below IPO price as Tesla chair says no merger deal struck with Musk's rocket company",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMXA2d1dvY1ZUSWZRSDU3ZGxJUUZCdTRMWDVmclotTWVBSkk1OEQ2MExRQjFMTERMblhJLUptOFYwUlBXYjdDZ3FXQ2FMWVpnU0RPLWRXY3hFeVd5TW5YZ3YyOTRfQjlQUGRiek1YNUg4NEdoOWZLZTRtNXdObEh0V3pDRks1dEJjTXB5Q1B6TWNQU2ViQjdmZC16VkZFUXZBRkE?oc=5",
-   "publisher_url": null,
-   "publisher": "CEO Economy",
-   "published": "2026-12-04T21:44:02Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "spacex",
-    "tesla"
-   ],
-   "fetched_at": "2026-12-04T22:42:31Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n2d43108b169ea8ec",
-   "title": "SpaceX Secures Up to $51.3 Billion GPU Financing Deal",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5COHRJMWd0N3JWZklVR1lJWm11Uzc0SmpzRnViU202eWJHb2QyWHFzYTg2V2ZZZjhpSkg0NDI3WDVxWXg1RHVGcXZOV2REZkM1VzFWWUcteTU?oc=5",
-   "publisher_url": null,
-   "publisher": "www.tokenpost.com",
-   "published": "2026-12-04T21:31:23Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
-   "entities": [
-    "spacex"
-   ],
-   "fetched_at": "2026-12-04T22:42:31Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n1461b9b03d78b97a",
-   "title": "SpaceX Stock Faces Pressure as Investors Brace for a $900 Billion Lock-Up Expiry",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNek12ZHN6UDIzZnI4MDZkWDFubk9qY3Q2R1ZFWDRteEZJRzZQNG9sX2tLOFVzQklOQWhuQUFzNFlUWEdGVmxTRl9IVXYwVjdxMERFVjVZUHJEdkJKb1JjRk1EbkpiWU9RZGw3MnJkZ1Nnbk1wZ3BMZ05jbkZlRk5nT1d3ZDNodG9pZ2w4YmxWTnFNTnVUOG8xN0tNUFdrLTRDWlY1aDFsOF9LbE8tc08wMm5wVVV1aFpmRlQ2MElOQ0o?oc=5",
-   "publisher_url": null,
-   "publisher": "The Market Periodical",
-   "published": "2026-12-04T21:30:01Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
-   "entities": [
-    "spacex"
-   ],
-   "fetched_at": "2026-12-04T22:42:31Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nc198d4aeee55b7c2",
-   "title": "SpaceX finalizes GPU financing deal with Apollo, bigger than initially announced",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObldEeWtEMWE4QTc0NGhmbjM3MFpqMWFjUXhxU2pKQUVmY3owZTdiOXk2dklLNUgxZmZ0VEFzY0VrZ1Y2Rm5BcGRTVHRoT0QzMHVQVnJYOTBpX19CZGxTVmU5RHJxcUhCSGNGb1dDX1k3eFhkQlVPUXNxOHRPZHM3bnhpOWYyWkJ2RWRCbzlOXzllLUtfaFFMS045XzhWZ0RUWE1lQllGQWFUaUU?oc=5",
-   "publisher_url": null,
-   "publisher": "Crypto Briefing",
-   "published": "2026-12-04T21:29:43Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
-   "entities": [
-    "apollo",
-    "spacex"
-   ],
-   "fetched_at": "2026-12-04T22:42:31Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nf0e85a928f7730c8",
-   "title": "DCF Signal | November 30–December 4, 2026",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNc1NlUWg3VFdKcGx1cXVMOG1LaklWLXgtU0VvT2EwUHdneEZ2bEJDd2VKMHRGdGdxU29DMFQzQ1ZjdUZNWktKUjBVaXNTX1pKR1VOMmQ4cG5sTHhvLXpnWWRyQWFERFhBa1oza1daLVJRX2oyUF9LU3RGTWVMUENhTGNqX0VObGVURXhGREM4RG51a3RaZTFFUHdfVVNtZEFPMTVV?oc=5",
-   "publisher_url": null,
-   "publisher": "Data Center Frontier",
-   "published": "2026-12-04T21:25:08Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(Constellation OR Vistra OR Talen OR NextEra OR \"GE Vernova\" OR Oklo) power agreement data center (Microsoft OR Amazon OR Google OR Meta) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n58baa8fbf73e40ef",
-   "title": "Amazon Web Services Expands Data Center Spending",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPenlXZkIwRUhvZGl5blFkQkRxbExIVzlQMHV3Wm94LXhJYWFQLWp4Snh2VW1CalZiUWgyZmM4c2wyZWhpMi1qYm1KNHZCbmNjdEd4c0o3S2g1aWx3NmZlWTRaOFZaMXpvZDliclhlQmlqZEJ2UlFEUm82V3RlQ21BMlhEaUNRdw?oc=5",
-   "publisher_url": null,
-   "publisher": "Wisevoter",
-   "published": "2026-12-04T21:17:39Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "amazon"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n8b9aa45558c551f5",
-   "title": "OpenAI Reportedly Asks Employees To Target Revenue Over User Base Ahead Of IPO",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS3ZGbkVJN3ZkaHBLNU1hb3hnZDkzNXdhcFQxWUJTSmw0azhmT19HNk14ME1jNk1UTGhFY3FqSHB0N0ZyTTVaVERZaU0tdF9qQkdscW9tbDh0dGppNGh3dW14ODF0ZmZJUmh6eDlxdV9kazVTSDU5eExub3hxckhZcUJZNHZIb3FpN2gwbnNDR195bS1HU2tSVU5RaVphdURqXzJVU3QyZUNuZHREUGtMR3NEdFdsa3Q3VXlqY2VuVWtfUFEyY3k5bUFRU1p4bG4xbmR3b2lB?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-04T21:15:24Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "openai"
-   ],
-   "fetched_at": "2026-12-04T22:42:31Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "na3c134d075b3900c",
-   "title": "OpenAI finances under pressure ahead of planned IPO: reports",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSUI2UXphbThqN3I2TmVMY2x0X0I4cGxuSlU3dllIVGRxZ2JsMW1Td0R3cXNleDdjUmROT0FlWG8tcHdpTC1KOEhMWTB4RFB6MDVNdkNnRnBrT3RmejhUVzMxWHZHeWNJZjZyOGxKWXczMk9rZGZGZG9vZmhWcmxhWjMtMU85cjYxaVlUbm9IRFU5d3UwMGU3b2RBRnNmVEVzcklHVQ?oc=5",
-   "publisher_url": null,
-   "publisher": "RTL Today",
-   "published": "2026-12-04T21:12:41Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "openai"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n8ec77648b009a0fa",
-   "title": "Bank First Corporation Announces Completion of Acquisition of PSB Holdings, Inc.",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTTE3YXVtdU15UUxwVE9BOE9LYjFxZUM0bTVpaE9DTlVYYXhsVWlaSXJGcjdYbmdHMld1NXduS2YxcnNhN3JSTmlIeVJUbHJSRlVqMmF3TjkzSmthbU9SazBaRGh4QldkUjdJdmdUZldUbTVNSG9fRXBDOGVPMVkwdW1VU0ZOMkU0S2k1ZnlvLTVuLW5zVm1rMFZUcElMeTFYNmZzYmR6S0QtdWlIRHZhdW9kRm51OHNIWnVxNnZ5NmdheFpaMjFnbzJaRkdFY0k?oc=5",
-   "publisher_url": null,
-   "publisher": "PR Newswire",
-   "published": "2026-12-04T21:10:00Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "\"announces\" agreement AI compute site:prnewswire.com OR site:businesswire.com when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n864211502907dfed",
-   "title": "OECD Flags $2.4 Trillion AI Financing Web as Threat to Multiply Market Losses",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2d1RHd01wdkV2QmtWU09felBWZGRESU95d2dPZXNSVXRyOGpSU3Q2RzQwUmZ6b0hoQVFhYS1IT2lTYjRMNHFJenI5WXdGVVF0ejBvQV9pQ2FVazFRVTVtZm9mXzE2Y2RDNFV0SWhpamtCRkwtTVE?oc=5",
-   "publisher_url": null,
-   "publisher": "BigGo Finance",
-   "published": "2026-12-04T21:05:00Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "AI data center financing debt when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n2873d7c17f3d2c41",
-   "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmgtcHVvTU9NRldUemh3dGlQNmlULVgxdmp3V3kwRmhwNlhndmFXbFJ0aHREaE9XZDA0OWFuLVpnZjVZVUhCRUNGcDZNbDY5eEpwMmR1OHN4anpuVkc2REY3cUx2Vk1FMThXU1JZSXF0VHdnRnkwWDZjLWhkM1VVdHA3UXMzbTFFT0VuQ094RFNTcEdWTmRxSl94MDJrYlFJcWtqenNTYWNUUERGNkE?oc=5",
-   "publisher_url": null,
-   "publisher": "TechCrunch",
-   "published": "2026-12-04T21:02:42Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(Blue Owl OR Apollo OR Blackstone OR KKR OR Brookfield) data center financing when:2d",
-   "entities": [
-    "apollo",
-    "openai"
-   ],
-   "fetched_at": "2026-12-04T22:42:31Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "ne2f22e492a34ef6c",
-   "title": "ERock Locks In 486-MW Gas Deal for Diamondback JV’s Bryant Ranch",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX05GTHh4X0pKc0pFNEc4bWx0ZnBsQWd3ck5VTktnSlY4UDBUSXpWeHZxX3FpOFpJOUNMdlFDRTV6NUtwSDBCeTA0VTZxX0prcFMxeU8xMElFNEJDRm5hNVVySnowU1I4N0E0cVB1MU1HUm53dUM3V0JJV2tPam1LVGxqVlFpaWtYNEdOS3lGRFRYZFJFdk1Nb1RR?oc=5",
-   "publisher_url": null,
-   "publisher": "Hart Energy",
-   "published": "2026-12-04T21:02:02Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(Constellation OR Vistra OR Talen OR NextEra OR \"GE Vernova\" OR Oklo) power agreement data center (Microsoft OR Amazon OR Google OR Meta) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n09d5e949cd1fd762",
-   "title": "Joint venture created to power data center near Midland",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSkJwSlQyb0tCM0U2OXZoXzRYaDZwbGpaNkthdnlXOU1fY0xEb1lZOGxTQXliT1hNdHl5UkRWWVpndTRYd2Z3QjhReTIzYmVJOURsa1g5aEdSMzI1UHFvQW8tVHBKSHF0Rk9CcUZ1SWVrbTg3U3ZDV3oyR1M1bVV2dVFTcHZGZThwX29BT3lSNlp1Z2t6UGhBX1FR?oc=5",
-   "publisher_url": null,
-   "publisher": "Midland Reporter-Telegram",
-   "published": "2026-12-04T21:01:01Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(Constellation OR Vistra OR Talen OR NextEra OR \"GE Vernova\" OR Oklo) power agreement data center (Microsoft OR Amazon OR Google OR Meta) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n661f7e6582671c48",
-   "title": "Curaleaf Announces Extension of Its Offer to Purchase the Shares of Aurora Cannabis",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcTduaVA3N2prUS1iV3FybDZaSFBpeklpdzlmRXdQQkxodzJsOG16Ymtnbk5TVV9tLVZGX1RibTNOd2c2XzhTMTJQU2xXaEFkRVdBV2FSNHRqRjFCQV9VdHdHM2xtS200bkZOVUFmQm15a090dlNhZTFueGp6dlg5eGhxTTlZUDNuT3RFVWlQRGlIZk85RC15VTN3MUIyLXFPcldzdFV4V3JlWm15Q1FqX0Q3U2Ryd294UUZxSml2amllR0tjYkZ5VHZaMk5nSVh5RXhMZGh3?oc=5",
-   "publisher_url": null,
-   "publisher": "PR Newswire",
-   "published": "2026-12-04T21:01:00Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "\"announces\" agreement AI compute site:prnewswire.com OR site:businesswire.com when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n097b513c465628f7",
-   "title": "5 Questions Every Investor Should Ask Before Buying Anthropic Stock",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQT2FVNXg1R043RXBXRXEzckl2emludTktcTZER2JRSGNJRDZQNjNtT284ZVkyVk5hYXZLX1FNQUNheWVhRE02MDE5dHhrcUtOWEZhMlpVcU9PNmM0UHU2elhCWWJtY3hvQ1dNQ2RORVEwdm1ZOVJPcmhrM01EZkZlMHhjMmw1WlNvdmI4amlpdzVaWkdxenFJY1VzMlhjdXozQVdHOTBLNHVYS1dSbXphQWxBTnBqMXZiZkZ2R2g3Ym9iR2h0Q09yNjh4c1pJaWRvRTRHYjY3S21lQWx5WGVFX3RQRWVNUVk?oc=5",
-   "publisher_url": null,
-   "publisher": "The Globe and Mail",
-   "published": "2026-12-04T20:47:27Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "anthropic"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nd25706fe0ad52dd8",
-   "title": "OpenAI warns employees of public scrutiny ahead of IPO",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPXzk0YU92Y0EyaVIzQXFGUmx4WEpTNG5mcml0eVBXUU9MOHVFdk84bzdYRGNFc3Z2T1lFZFpwemxWWGJ6bU1mRWRJR0Q4and5aklreUVyQnVPQ2ZUcVhfQlRZZmlDcFNxYUhNUWZNRTR5VWJBb1JLUWV0RXhmTko5SlhLcFd1X2lCUjJ4NkNNaHNJTjc4UHY1ZEt0RFN1cWdS?oc=5",
-   "publisher_url": null,
-   "publisher": "Breakingthenews.net",
-   "published": "2026-12-04T20:41:00Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "openai"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n74cb9aa2eccde0dc",
-   "title": "TSMC Doubles Down on Arizona With $100B Boost to $265B Total",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbXNFTGhHb18zQ0JyWUJ0eWx2VnlDZjJNdzU1VEJTSS1wYXRZT2dPc1ZqbEdER01QcjdBLVh4aHBwS01HWG5FSW42X2I2MVhhQTNSS0ZSOXVtTUlzZXhNWTVLOFNXQ0QxWG11eUMxOU1OUVkzRTYtaGltNUlONWVtUURtbnFubmhJbjk3ZEIxUlpSakdSNHc?oc=5",
-   "publisher_url": null,
-   "publisher": "The Tech Buzz",
-   "published": "2026-12-04T20:37:05Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "tsmc"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n764a96872ac4d442",
-   "title": "TSMC Adds 100 Billion Dollars to Arizona Chip Expansion",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91YnJra0w1ZzAyRG01eGctZldfTG5yZjB2M2plMUpEMkhULU9ZMXVLbElHSTNfbm9Mb1hfdjc3cHQyZExUM0QwU2FSTXJDd1h4UmlnT2UyTXplLUF5VjVv?oc=5",
-   "publisher_url": null,
-   "publisher": "cwibc.co.id",
-   "published": "2026-12-04T20:35:00Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "tsmc"
-   ],
-   "fetched_at": "2026-12-04T22:42:31Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n9e75eed61ea68143",
-   "title": "Trump to Tout TSMC Plant Even as Nvidia Scandal Clouds AI Bet",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVnR4ZHE2eU9GOEI0UlU5TWt3QUhfbkpDd3Zyc19VYlF3aXhuWVk4Wjd3T01HRU9uT29XZkhoQk9jT0NjUXVWdHp4UXRMWnUxU2dqZ19pQ3FSeVd5VUtEWk5XN2NJUE5lNGpVZXVTd1AydWdqajNEU3M3OHIyU0I3RERwU2RiZlpOa0FQMUJ1NFRRdjNCQ1hsMUVnMHozTnlqamFHNVlRM0tNR0U2ckhwS3N3?oc=5",
-   "publisher_url": null,
-   "publisher": "Bloomberg.com",
-   "published": "2026-12-04T20:32:32Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "nvidia",
-    "tsmc"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n6f110a1ce49d5dd4",
-   "title": "5 Top AI Semiconductor Stocks to Buy for 2027",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMHhZemNFSkpCMkVmTlpDbnJWMFVjWjZKT28yVDl0S0RVSVBQVFJxelRMSzBVTEJ2V2VfRzhMLWJfZWRqMFFFZWlUX1VWV1RrOTJRMEx6NVBsSGllSUhlU0FYdDRWRFJqRUg3andNWVY3eFNhS3JaRXBTMWJ5R1p1X2ROS0lqbGdVa1Z6b3luQW5vZEhyNDI4cVN0S196RzVWLWpwSHU5Zy1jSG8zZkFFUTY1bDM4QjhxZXlEeGdqZURvSV9xSzBrZ1hB?oc=5",
-   "publisher_url": null,
-   "publisher": "The Globe and Mail",
-   "published": "2026-12-04T20:32:27Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nb194e1b20e3916d0",
-   "title": "OpenAI prez shifts priority to revenue gains, efficiency ahead of IPO: report",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcDhiSnc0ME9KOUNhdTV0cEpXWFNxekUwMXhpaVJwa2xxak0tbjNhME11QndnaDI5NTl1bkJySVBaTGVRRkZseXZ4WTA3Wk9QQ1hSRTM2QnV5Tkk4YkdTc1cyYVE1T0RabDNWYlFuMnc5TnluLTA1cTNxS3o5TDU4M0Q2cUUxUUlnQ1hBNldJZlNKNUIyWTVzeThxYm16RnZYdkhWVnZkT1V1VTVIZXd0MXN3YW84ak5OQ0x4RXd6TFdHMUZFcTA2bm5pZUVlQVNSczRMag?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-04T20:32:01Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "openai"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nc11dee72c97b94e7",
-   "title": "AI Bubble: OECD Warns $2.4 Trillion Financing Loop Could Amplify Market Crash",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYzU3TUQ0QzNKSkxSV2l1MVluSnNEMm5SN01OREVFb2lvNERzSXNETGVUMC0tWmF0c2puOUVkMjAwZHUzaEJsOEdGRXNkOXBad015VW5wNkhYNnF3OVBRTUhZbHQ4RXA2RzRfZm1LRlZ4VWVzZVdpU2VCakp3VDhXd2tLWTBvV05ia0FSTmR0SG1DRk13WGpfVjBFbEJNZTFzYmxGa2xB?oc=5",
-   "publisher_url": null,
-   "publisher": "Coinpaper",
-   "published": "2026-12-04T20:30:24Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "AI data center financing debt when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n5185cea2a898e488",
-   "title": "Why is Oracle stock down today? OpenAI's stalled revenue hits its biggest cloud customer bet",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSTgwaHdPVzYwSlVqVW13V2ZLb1VkcUFGUE1sLXBGaDZreHJWS3NUOEJVWE5KODhsMWl0bDVQdzVyTE9STWdtbEcxQkZRdlFhWXNacEN3OVIwaVM3TEkwWG54b3BrVlZxbFo2TDRXbnp6ZGcxN0s4dXRLNkhKdEF1dUlKY1kyVThIWFh2NEFFODBpOFJjOHJtTlFFUnFvZXZaOFNZM3lRMWhFNm1RNGduY09MWGY?oc=5",
-   "publisher_url": null,
-   "publisher": "Nacionale",
-   "published": "2026-12-04T20:28:51Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
-   "entities": [
-    "openai",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "na508573c449def77",
-   "title": "TSMC ties $100 billion Arizona push to a 111,000-job promise",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhR2JzajQ1V1o4NHY1VEpLdGE1dUFMWDdZRnNPcm93c0VTajZNaHV5Mkhob0tSU0dpT19uRTE0cEg2c2VLUzJpWTJJRnpRR1NuZUJxb2pvTFVQdnFRa29fMTIwaC1iMmttdndwNmEyU2o?oc=5",
-   "publisher_url": null,
-   "publisher": "Crypto Briefing",
-   "published": "2026-12-04T20:28:19Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "tsmc"
-   ],
-   "fetched_at": "2026-12-04T22:42:31Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n91ca7278a32ee2ec",
-   "title": "TSMC Advances Arizona Chip Expansion With Fifth Phase",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14TkxWMHY2eGNTOGNZY3BYRkFHMjVQOG5ZT2w1OTFJNHJGclUtYkpIenozUl9qNlZHdEJTTTIyRTdWTkFRelBJY1pZZXFOVFRhb2xjdTJWMnpVeGpUTWc?oc=5",
-   "publisher_url": null,
-   "publisher": "bsinews.id",
-   "published": "2026-12-04T20:28:00Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "tsmc"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n41503e7dcf4abde7",
-   "title": "TSMC Expands Arizona Chipmaking With 265 Billion Dollar Plan",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBaa0R2MGt2eWltOGNUT0o1TVhtdGQ3TWIwMUdhc04wM2pXbGU2TVlzQ1ZjakUyanEzb0hJblBCTjJzRVNLMkdzVmFNZHQzaWd5T1JWVHBfQWFFVHJRcC1RQzJFSWY?oc=5",
-   "publisher_url": null,
-   "publisher": "Limapagi",
-   "published": "2026-12-04T20:28:00Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "tsmc"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nfc44c7d2330239c3",
-   "title": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-   "publisher_url": null,
-   "publisher": "Reuters",
-   "published": "2026-12-04T20:24:56Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "tsmc"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n66e7239a8af9367a",
-   "title": "Anthropic and OpenAI systems ‘vulnerable to Chinese state hackers’ – report",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdjI4MTJvRzB5TmRtTVNXYUZEemdMVGJFV1Y5T0d5STZyV1pieWRPNG5PWDNZSDI2TWIzSTVOQXBFX1ZDWEcyVDVZODZUdHRVaVpnNVFyWFljUGhpb1JCcFBSVU9iOXZOaUZuclFGT0VPZ0Q3MWItQldHSWROYXpUVmN1dEMtaG5mQl9YM3dnQ28?oc=5",
-   "publisher_url": null,
-   "publisher": "The Independent",
-   "published": "2026-12-04T20:20:00Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "anthropic",
-    "openai"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n5a18740370e0cba0",
-   "title": "Zeigler Kalamazoo Marathon announces new naming sponsors for its 5K and 10K: Parker Aerospace and Imperial Beverage",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNWxhanJzaFRWU21zSi16M0VqV09WeGQxc29uRE5JcGlFUkRXdnRHWUtNZXBVQVB1NlpzSnNfa216OVhVdnhkTjBMYkdkWlJoMVhSWS1CRXNyYThWdFV3QUdMZXNaSjdkWHB0MXBfanc2eEJROUgyeG1IaFNOZjBnNTYwLXBrVWR4clhWeVZaaGhGTXZDc3N4YW4yZGlrSEhLcWh3aWd5d1J0OWxaUUJUQTQwTzViTlVKWFN0c0JwNDBSaURod0o2cXhMU0g2dWpIYVFVZjdnc09SWlRzUnhiMXhRZlNEazVvbXp0RGNudWlSQ3JsTjl6N1QtaUd1TDg?oc=5",
-   "publisher_url": null,
-   "publisher": "PR Newswire",
-   "published": "2026-12-04T20:20:00Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "\"announces\" agreement AI compute site:prnewswire.com OR site:businesswire.com when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n09f7ea2d644668d6",
-   "title": "Amazon Talks With Samsung, SK hynix on Trainium4 Memory",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObUpWbGZMeUREcDJmeGdIa3RHc3VPTllBV1F2YjZUZUI4a2FnQ1F5X0dxM2FBZmRidXVIV3hraGhDU2d1WHRrS2pUOGFEUVhwanV1b3lJaTJMZzVQRGNWN0xjTEVyQlVIWGduN0dqT0N3YjR3X1pRcVZwV1ZBbE1xZTFkLTRSVzdNM18wc0NR?oc=5",
-   "publisher_url": null,
-   "publisher": "Wisevoter",
-   "published": "2026-12-04T20:17:08Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(SK hynix OR Samsung OR Micron) HBM supply agreement when:2d",
-   "entities": [
-    "amazon",
-    "samsung",
-    "sk-hynix"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n56cc54e4e1c120f9",
-   "title": "Google's Anthropic Bet Takes Another Surprising Turn",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON1o3ZnBaaVBJREFwSHlQSFl0a2wtSFp4RHNhbEJIT0hCWUtaWkxBT3V0ZkFYeGE5MElVREVodFRmZEU0MXkxVk5KSy1hSnlQYjAwWWp3Z3RhNVVTdGxtakhYbnZqVWtOXzVBZTJyTDRhUEhqQXRRWW9QZGpmZjZXTGpmV3hGQmI0NTdIdlkyUXg0Vi1pRDNNOUF2ZHVVOGM3c3ZtOE1lWDgtbXNYMVA2ckpn?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-04T20:12:42Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
-   "entities": [
-    "alphabet",
-    "anthropic"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "ne1a54362defcdd3a",
-   "title": "Dario Amodei Is Moving Up Billionaires List With Anthropic Stock Surge, Here’s His Rank",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcG5hcGpSMlhZRE1FclAzYVMxNVVhT3VVWHRLbGNsUGllUFhhemIyRXY2dl9jTFdLZjVTLTRHVnRIQzVUTk10dDJ5eV9mX2gwd1FkRzFZS3EycDJhSVc2N0pJS1FzbThuTGdXYlVuS1haSHVLVFZZZ2pqSXBRRTEwck1aaXVkZ21LNS1KSkNmLXB0N3hXRWl3ZHdYV3Y3QlQ4Q25uVTJ3X2hlcXcyMkV0MVR4dEVuWFlYZGhHN0VuSm12aG0wZGJLYkVFUlg2Z3oydzcySWxpendqSHM0OUZ3?oc=5",
-   "publisher_url": null,
-   "publisher": "Benzinga",
-   "published": "2026-12-04T20:06:21Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "anthropic"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nd72a15cedae7733f",
-   "title": "IREN Just Plunged 10% as OpenAI's Revenue Report Hits AI Cloud Stocks. Here's What It Means for a 66-Year-Old With $100,000 in IREN",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQWpIWjRlZVJfUjhFTzkzQnB4WGlkSW5qTDczMkktVERqMFUzWElfdWVCTXZNd2JSUmdMUThnMmtqZkdRWDRSTzlkZi1FOE1MYUxNdzBpcjJVcjk4MVBsTUZZbXpyV205bXBiZzNLSlotb3l5a19xQ2RTTzhneElnbzBkczkwMy1INXUtN2h1S2pMbjlRS09hU2ZBU01GTnBveGtlNVlDYlJVblhTU2ctbTBrUjBJY0o3My1RamJTSEU0ZHBYRUNVX2tVelREYTZEUGJVeXFLMlk3Z0ZVeWpmQVdBcnJKOE1pd1ZOTi1nQ1phUlJ3djRvdktaeklLQQ?oc=5",
-   "publisher_url": null,
-   "publisher": "24/7 Wall St.",
-   "published": "2026-12-04T20:05:00Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
-   "entities": [
-    "iren",
-    "openai"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nb6fdbdb21170228b",
-   "title": "Watch OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYWpUdDRoVkRzS05tbkZ0WlFYeHNLbUtSZFMwX2hjX0NEcjRNajNYcWVzUU5yMG90eS1hSDdFRGlhblh0MG5zTUt4LWozN0t1LXdUVUFCT01SV3dQVFhReS0td0c5WDR5bS04aURya2dwSWo1dUNqNXM0YTFmS2JSUWVCbm1fWHRJWkJDY0NVNV9CYmRZYkNDMXdFMU5kZm95eG12Nw?oc=5",
-   "publisher_url": null,
-   "publisher": "Bloomberg.com",
-   "published": "2026-12-04T20:04:31Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "openai"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nc594a0f508ecea7f",
-   "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXpuV0lKaThFQlVfZnhQZ255LXB2NlJMVm1OdnRiUzBtc2R5Z3FYOVoyeFd5MTdIYXZLeGRxSE4wSGl6UzdaSlR6a3NMbW5obHlKQUVvbmo1c1VJUFc3c1NsOUV2RGJjOVNWVkRaeGJuOG0xNzNaamFTYUpLVUlkOUVIejRzenc2bTNSNEVVWDlHU09KYmNQd2dDMS1xcV9yWDdIdlA5Zk95b3E5TFJvand4ei1FZ9IBuwFBVV95cUxQVHJNTHVVN09DYnVnY2hnMm0zWllpWFVjb1dfLXE3R1Z5YWFNbTVjTTE1Y0xXajRjd0VBQU1oVFQzSkVwa3pmTUdYdmZwSHl2UVNIT2taWXpDcXdGNnhwbFZkejA5em8tTzdGYzlhMWVBNGhGWFB3OUs3a2FIaHhQdXBVQWJWTUVIVlBhOS1xdFM4cWU1TWI1WC0xeTJRQUlfYUk0NERSNElBa3NLUGtkbVlQMHo5WGIyT3BB?oc=5",
-   "publisher_url": null,
-   "publisher": "CNBC",
-   "published": "2026-12-04T20:04:27Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "openai"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n63cadb6247a96ab5",
-   "title": "Credit Stress Hits AI Trade as Banks Pull Back",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQendpQmIwalRXaGV2WmVoVFNzNTU3cjFobHVnalhUN2dxTlF2aGNERFhDNUtpWEY1bHdDclVKeHpCcUlpU1JRU3RBNDVFZVlINWpKQWVDZ1JtYXQ1T2VYbnctbk8zWkJfZV9ERlRQaGtmNm5Yb0Y1Z0VFZldCc3FfT29zaw?oc=5",
-   "publisher_url": null,
-   "publisher": "Wisevoter",
-   "published": "2026-12-04T20:02:09Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "AI data center financing debt when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "na46302a5bd5f0214",
-   "title": "Oracle Stocks Slide 7.98% as OpenAI Revenue Stall Tests a $664 Billion Backlog",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYlFsdUR5SUpmaTdySVVvQkhMSXlFU3JiV2VEX0dUdnNWTGVBQjJ4YXZCdlBoU0p3RlFYNlE0dmRJaGQ5VDdsWmdQQ042dDZaMi1BSEw1Z08zUGF1eUIzck5DNEM3S2tOaEI4UGZNLWQ1dGRqUWc4Y2lXMXVXb3pqZXJaSUJKeHVJT0FfbTRsN1g1aDlQTm53SXAteEJFYzMzbDRaRHdkWC0xWlYtX0ZoQjFDOV8?oc=5",
-   "publisher_url": null,
-   "publisher": "GuruFocus",
-   "published": "2026-12-04T20:01:06Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
-   "entities": [
-    "openai",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nf6a9da2d692338d3",
-   "title": "FOFO Enters Embodied AI and Robotics Market with Up to US$3.0 Million Robot Training Data Agreement",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUTE2YzdENW5ZVERIZDNHMXJ3RFMzczBXSWFER3NFQlI5eW5sVHI3YzJLZlkyZmdCREMtckc0OFhjdU9adFV1enpYVmgyNVNZTWZiTXczTlNxRi1MM0xZOFgyeWNIUjRLeko5NWVBUEVNU0dPT3dPdDlsczlGX19rUmZFcVREYWw4VDJIWEFPeE1PMXZseE02UUdUbWxBXy03R1FXeV8tQnZ3UlZNUXFEV0REcmtXSWFxZUFUSUotQlpVWlYwSlNFMlhJSU92ZHBNYVBCNnJsMGhReV9MRk5uRlJaRWlqRlVZcUE?oc=5",
-   "publisher_url": null,
-   "publisher": "PR Newswire",
-   "published": "2026-12-04T20:00:00Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "\"announces\" agreement AI compute site:prnewswire.com OR site:businesswire.com when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n47a56aff10670049",
-   "title": "Video: Opinion | The A.I. Debt Pile, Explained",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVnZlQTJfSWlJSlJibDVKeGRuSWMtNXRPSU5xa1l6QWI4anl2TDhrTzFMaTZCYzZWdG50WW9TWkRabjk2UGRuQkZKdUtsV2kyaWhSZ1B3dkVaN2xBd3k1Um1nTTViNHoxT3VGZDBWeUh3RTFPVHU4WnFIaE9LbjdMdGlFdXRCX1NRUDJ6OE9B?oc=5",
-   "publisher_url": null,
-   "publisher": "The New York Times",
-   "published": "2026-12-04T19:58:37Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "AI data center financing debt when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n20358eb97d2eade4",
-   "title": "OpenAI makes revenue its ‘north star’ ahead of its planned IPO",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5DczVRMlZVV0ZmamRTN251LUlZNG1uenN0bzJqd29iMGhjN0xISHZHM0xISzBPejQweHJ6dVlPeE9DWE1IeWlmU1RkR3p6WGk5SHl1SF93WlZjVFB6X09pMk1Qa1V6UTlyN1IwNjA1a0JvV3BJVzVtLVQxMA?oc=5",
-   "publisher_url": null,
-   "publisher": "The Next Web",
-   "published": "2026-12-04T19:58:11Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "openai"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nfbcc7ee8c15584b5",
-   "title": "Why the VA Oracle Contract Grew From $10B to $27B",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51Wnp0MDgzSS1Xdm9NZC0zTDVVWWU1NkdLb282ei12OU9WbTRQY1l2LVdEbVpLMmV2eVZrWnU0b3Jxc3h2T0xhX1E4ejlzWjBNNXI3VVcwSkJiMzVXazhxaC1wZHB3T1k0YWs0?oc=5",
-   "publisher_url": null,
-   "publisher": "Sherafy.com",
-   "published": "2026-12-04T19:43:57Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
-   "entities": [
-    "oracle"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n81a8fdaf91c44f9c",
-   "title": "Oracle Shares Sink Below $100 as $125 Billion Debt Burden Tests AI Spending Bet",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96UVg2UDA4d1hWa19EclhSX1V1bU1XMWNyTExEanpTd3RXTWI5bWd1OWRpNnN3bURqeWU4Tkk5bXVCUnVxeTNVNUplVmtYai1PZlZ5TlBWZlZCT3lkMUdiYnlxRG5RUlVRTU93MHN4QmVrVktQTFE?oc=5",
-   "publisher_url": null,
-   "publisher": "BigGo Finance",
-   "published": "2026-12-04T19:40:09Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "AI data center financing debt when:2d",
-   "entities": [
-    "oracle"
-   ],
-   "fetched_at": "2026-12-04T22:42:31Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n7766e8d2d6efda9d",
-   "title": "An article projects a $10,000 investment split between SpaceX and Anthropic could reach about $35,500 by 2029.",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONzBmSkh4VUJjdmdnckRWODZaM29tdDFWcHNQOTg0WWtiRHJXeUtiVkljaGRZZGFkZGw4Tmt2LVRVd0pSNHpBVG5STk5DYVlwR1Z2ckdCdnV6VHItdUdPTGNOSllpeWtoUUhqbGtJTVhQc2pZbkZwdWVMX0NtcmxoZUVROWk?oc=5",
-   "publisher_url": null,
-   "publisher": "Pluang",
-   "published": "2026-12-04T19:32:21Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
-   "entities": [
-    "anthropic",
-    "spacex"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n43425ebf744625ae",
-   "title": "TSMC launches fifth phase of $265 billion chip campus in Arizona — CNBC",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSlFJV2JUc213MjB5UTJFOFZqM2tFaEdyVEMwMEZZN1VkbmZjS1V6WklOUXpianJ0dEZyRFdzd3pOenEzZ0hrYXM1RlpFckFocjlWbU11clIydXlQWnhZenRoc1RIcFJXTmtlZ1JVVTJ4WnJNdGI2UmNqZUI4U1VFUl9BU2lHdXRhRnFpRjNCRmh6dXZLRGJ1VEtVVDhHSkR4aUlNUzY3Yw?oc=5",
-   "publisher_url": null,
-   "publisher": "UA.NEWS",
-   "published": "2026-12-04T19:30:57Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "tsmc"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n67630665023221d3",
-   "title": "PGIM Jennison Utility Fund Q3 2026 Commentary (PRUAX)",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWGJHTm5faC1lQk5xVkFpTW9WemJ0VXV6cjhrdTRacm0xMjlLTHdPakNQSlVvRS1JVGRlV29na0tsTHhZZjFkenZva2JKdjZmN1VDWllZQTc5VmlON1IxdDh3WEFoRzhITl91WlJtNXBXLW56cXFqWHVtME5jcUN5MFN5MFNwc0ZDZF9YTkIyQlV5N0E0NVNGM0hVaWJyVFBKNWF5WTBBWkwyTFZacmx0OQ?oc=5",
-   "publisher_url": null,
-   "publisher": "Seeking Alpha",
-   "published": "2026-12-04T19:24:00Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(Constellation OR Vistra OR Talen OR NextEra OR \"GE Vernova\" OR Oklo) power agreement data center (Microsoft OR Amazon OR Google OR Meta) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n7bd9d6c08d26391f",
-   "title": "Colorado Adopts AI Rules Covering Loan Servicing And Debt Collection",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS1ZUUjFBYUtrdDdyd2VCTGtRMTl1MGY3elh3MjgxMEV5Z1ltMnJUcm5jbU1XdERPRkR4QjN5cGdHVk9GaUx3MzAxZG9LdlB3YjF4alpiRUMtdTc5OHdBVWlRUlotUTZmdVJrVlVhOFdTRkpjZEg0RlJyR1lCV0N4Vk04OWN0bnhfUGFqNXpKRFRkczUwemVhTkd2RjFTbWxrNkdtdTRqRnhkLWR4X0ZIeVNaZG5FblFqNjdoNTFjQlRobEVaUHJ2VEFHMA?oc=5",
-   "publisher_url": null,
-   "publisher": "Legal 500",
-   "published": "2026-12-04T19:19:02Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "AI data center financing debt when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-04T21:28:15Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n0c5bdb76039ee8ae",
-   "title": "OpenAI tells staff revenue is the North Star as IPO prep intensifies",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GZEg0cVNXcG5BNVJRanJEWk5CTHRLQ0s4c3Ftc05DeWJfRnl0dXU1dGJ2SUVwWG5Gd0ZOM1o4d3p2RDYxckpfanlVb2x6UUV1ZnpuSDJoOGNFdXJ0YlY3QXVSWmpBamJE?oc=5",
-   "publisher_url": null,
-   "publisher": "Crypto Briefing",
-   "published": "2026-12-04T19:15:42Z",
-   "date": "2026-12-04",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "openai"
-   ],
-   "fetched_at": "2026-12-04T21:28:15Z",
    "matcher_version": "3.2"
   }
  ],
