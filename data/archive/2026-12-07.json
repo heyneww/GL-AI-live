@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T10:44:17Z",
+ "generated_at": "2026-12-07T22:44:19Z",
  "monitor": {
   "last_run": "2026-12-07T09:45:03Z",
   "sec_items": 262,
@@ -668,7 +668,7 @@
     },
     "outflow_usd": {
      "order": 0,
-     "investment": 6400000000,
+     "investment": 5000000000,
      "debt": 0,
      "lease": 636000000,
      "vendor_financing": 0,
@@ -697,46 +697,46 @@
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 7900000000,
+     "signed": 5000000000,
      "in_progress": 636000000,
-     "completed": 8250000000,
+     "completed": 9750000000,
      "reported": 0
     },
-    "confirmed_usd": 16786000000,
-    "binding_usd": 16786000000,
+    "confirmed_usd": 15386000000,
+    "binding_usd": 15386000000,
     "last_edge": "2026-11-10",
     "last_source": "2026-11-25",
     "counterparties": 12,
     "inflow_total_usd": 9750000000,
-    "outflow_total_usd": 7036000000,
+    "outflow_total_usd": 5636000000,
     "top_counterparties": [
      {
       "id": "jpmorgan",
       "usd": 5000000000,
-      "share": 0.2978672703443346
+      "share": 0.3249707526322631
      },
      {
       "id": "bond-investors",
       "usd": 4750000000,
-      "share": 0.2829739068271178
-     },
-     {
-      "id": "taalas",
-      "usd": 2900000000,
-      "share": 0.17276301679971404
+      "share": 0.30872221500064995
      },
      {
       "id": "anthropic",
       "usd": 2500000000,
-      "share": 0.1489336351721673
+      "share": 0.16248537631613155
+     },
+     {
+      "id": "taalas",
+      "usd": 1500000000,
+      "share": 0.09749122578967893
      },
      {
       "id": "meta",
       "usd": 1000000000,
-      "share": 0.05957345406886691
+      "share": 0.06499415052645262
      }
     ],
-    "concentration_top3": 0.7536041939711664
+    "concentration_top3": 0.7961783439490446
    }
   },
   {
@@ -4396,13 +4396,13 @@
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 0,
+     "signed": 1300000000,
      "in_progress": 0,
      "completed": 0,
-     "reported": 1300000000
+     "reported": 0
     },
     "confirmed_usd": 0,
-    "binding_usd": 0,
+    "binding_usd": 1300000000,
     "last_edge": "2026-08-19",
     "last_source": "2026-08-20",
     "counterparties": 1,
@@ -7606,13 +7606,13 @@
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 15600000000,
+     "signed": 16900000000,
      "in_progress": 0,
      "completed": 0,
-     "reported": 1300000000
+     "reported": 0
     },
     "confirmed_usd": 0,
-    "binding_usd": 15600000000,
+    "binding_usd": 16900000000,
     "last_edge": "2026-08-19",
     "last_source": "2026-10-28",
     "counterparties": 3,
@@ -9809,7 +9809,7 @@
    "stats": {
     "inflow_usd": {
      "order": 0,
-     "investment": 2900000000,
+     "investment": 1500000000,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -9846,22 +9846,22 @@
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 2900000000,
+     "signed": 0,
      "in_progress": 0,
-     "completed": 0,
+     "completed": 1500000000,
      "reported": 0
     },
-    "confirmed_usd": 2900000000,
-    "binding_usd": 2900000000,
+    "confirmed_usd": 1500000000,
+    "binding_usd": 1500000000,
     "last_edge": "2026-08-06",
-    "last_source": "2026-11-04",
+    "last_source": "2026-11-17",
     "counterparties": 1,
-    "inflow_total_usd": 2900000000,
+    "inflow_total_usd": 1500000000,
     "outflow_total_usd": 0,
     "top_counterparties": [
      {
       "id": "amd",
-      "usd": 2900000000,
+      "usd": 1500000000,
       "share": 1.0
      }
     ],
@@ -14785,6 +14785,7 @@
    "announced": "2026-08-28",
    "term": null,
    "status": "signed",
+   "last_checked": "2026-12-07",
    "confidence": "confirmed",
    "title_en": "Blue Owl leads $2.4B GPU financing for IREN",
    "title_zh": "Blue Owl 牵头为 IREN 提供 24 亿美元 GPU 融资",
@@ -15010,7 +15011,8 @@
    "amount_text": "~$1.3B mezzanine loan led by Eagle Point Credit Management, part of a ~$16B project-finance package (≈$15B senior debt led by Morgan Stanley, reported to be guaranteed by Google); pricing undisclosed",
    "announced": "2026-08-19",
    "term": "undisclosed",
-   "status": "reported",
+   "status": "signed",
+   "last_checked": "2026-12-07",
    "confidence": "reported",
    "title_en": "Eagle Point $1.3B private-credit loan for Nexus Data Centers' Anthropic-anchored Texas campus",
    "title_zh": "Eagle Point 向 Nexus Data Centers 提供 13 亿美元私募信贷，用于以 Anthropic 为主租户的得州园区",
@@ -15046,6 +15048,7 @@
    "term": "Exercisable until 18 August 2033",
    "term_zh": "可行权至 2033 年 8 月 18 日",
    "status": "signed",
+   "last_checked": "2026-12-07",
    "confidence": "confirmed",
    "title_en": "Marvell warrant to Google tied to custom chip purchases",
    "title_zh": "迈威尔向谷歌发行与定制芯片采购挂钩的认股权证",
@@ -15076,6 +15079,7 @@
    "announced": "2026-08-17",
    "term": "20-year lease",
    "status": "signed",
+   "last_checked": "2026-12-07",
    "confidence": "confirmed",
    "title_en": "Nvidia guarantees up to $105B of OpenAI's Ohio lease payments to SB Energy",
    "title_zh": "英伟达为 OpenAI 向 SB Energy 支付的俄亥俄园区租金提供最高 1050 亿美元担保",
@@ -15146,6 +15150,7 @@
    "announced": "2026-08-12",
    "term": "to 2030-12-31",
    "status": "signed",
+   "last_checked": "2026-12-07",
    "confidence": "confirmed",
    "title_en": "Lambda $926M GPU loan backed by Nvidia lease-back",
    "title_zh": "Lambda 获 9.26 亿美元 GPU 贷款（以英伟达回租合同支撑）",
@@ -15231,7 +15236,7 @@
    "title_zh": "Riot 将 Rockdale 191 兆瓦租给 Anthropic（约 91 亿美元）",
    "summary_en": "Riot Platforms signed a 20-year lease of 191 MW of critical IT capacity at its Rockdale, Texas site with what it first called a leading frontier AI lab, worth about $9.1 billion; Bloomberg reported the tenant was Anthropic and Riot's Q3 2026 10-Q confirms it. A $573 million delayed-draw term loan funds the build-out.",
    "summary_zh": "Riot Platforms 与一家起初称为“领先的前沿 AI 实验室”的租户签订得州 Rockdale 园区 191 兆瓦关键 IT 容量、为期 20 年的租约，价值约 91 亿美元；彭博社报道租户为 Anthropic，Riot 2026 年第三季度 10-Q 予以确认。一笔 5.73 亿美元延迟提取定期贷款为建设提供资金。",
-   "last_checked": "2026-11-04",
+   "last_checked": "2026-12-07",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926122417/riot-20260930x10q.htm",
@@ -15272,6 +15277,7 @@
    "announced": "2026-08-10",
    "term": "~5 years",
    "status": "signed",
+   "last_checked": "2026-12-07",
    "confidence": "confirmed",
    "title_en": "CoreWeave $2.6B DDTL 5.5 loan",
    "title_zh": "CoreWeave 获 26 亿美元 DDTL 5.5 贷款",
@@ -15304,6 +15310,7 @@
    "announced": "2026-08-10",
    "term": "matures 2026-12-31",
    "status": "signed",
+   "last_checked": "2026-12-07",
    "confidence": "confirmed",
    "title_en": "Morgan Stanley $573M loan for Riot's 191 MW Rockdale AI build",
    "title_zh": "摩根士丹利向 Riot 提供 5.73 亿美元贷款，建设 Rockdale 191 兆瓦 AI 数据中心",
@@ -15369,18 +15376,19 @@
    "subkind_zh": "收购",
    "from": "amd",
    "to": "taalas",
-   "amount_usd": 2900000000,
-   "amount_text": "~$2.9B in cash and stock including up to ~$1.4B of contingent consideration, per AMD's Q3 2026 10-Q (not disclosed at announcement); closing expected by the end of 2026",
-   "amount_text_zh": "据 AMD 2026 年第三季度 10-Q，约 29 亿美元（现金加股票，含最多约 14 亿美元或有对价；宣布时未披露）；预计 2026 年底前完成",
+   "amount_usd": 1500000000,
+   "amount_text": "~$2.9B in cash and stock per AMD's Q3 2026 10-Q, of which up to ~$1.4B is contingent consideration; only the ~$1.5B firm part is counted (committed-amount rule); completed 17 Nov 2026",
+   "amount_text_zh": "据 AMD 2026 年第三季度 10-Q，以现金加股票支付约 29 亿美元，其中最多约 14 亿美元为或有对价；仅计入约 15 亿美元的确定部分（已承诺金额规则）；已于 2026 年 11 月 17 日完成",
    "announced": "2026-08-06",
    "term": "Closing expected by the end of 2026, subject to regulatory approvals",
    "term_zh": "预计 2026 年底前完成，须获监管批准",
-   "status": "signed",
+   "status": "completed",
+   "last_checked": "2026-12-07",
    "confidence": "confirmed",
    "title_en": "AMD to acquire AI inference chip start-up Taalas (~$2.9B)",
    "title_zh": "AMD 收购 AI 推理芯片初创公司 Taalas（约 29 亿美元）",
-   "summary_en": "AMD agreed to buy Taalas, a Toronto start-up that hard-wires AI models into specialised inference chips, to pair its silicon with AMD Instinct GPUs. AMD did not give a price at announcement; its Q3 2026 10-Q values the deal at about $2.9B in cash and stock, including up to about $1.4B of contingent payments.",
-   "summary_zh": "AMD 同意收购多伦多初创公司 Taalas，该公司将 AI 模型固化到专用推理芯片中，AMD 计划将其芯片与 AMD Instinct GPU 搭配。宣布时 AMD 未披露价格；其 2026 年第三季度 10-Q 显示交易价值约 29 亿美元（现金加股票），其中或有对价最多约 14 亿美元。",
+   "summary_en": "AMD agreed to buy Taalas, a Toronto start-up that hard-wires AI models into specialised inference chips, to pair its silicon with AMD Instinct GPUs. AMD did not give a price at announcement; its Q3 2026 10-Q values the deal at about $2.9B in cash and stock, including up to about $1.4B of contingent payments. AMD completed the acquisition on 17 November 2026.",
+   "summary_zh": "AMD 同意收购多伦多初创公司 Taalas，该公司将 AI 模型固化到专用推理芯片中，AMD 计划将其芯片与 AMD Instinct GPU 搭配。宣布时 AMD 未披露价格；其 2026 年第三季度 10-Q 显示交易价值约 29 亿美元（现金加股票），其中或有对价最多约 14 亿美元。AMD 已于 2026 年 11 月 17 日完成收购。",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
@@ -15395,6 +15403,13 @@
      "date": "2026-08-06",
      "title": "AMD Acquires Taalas to Advance Compute Solutions for Rapidly Growing AI Inference Market",
      "type": "official"
+    },
+    {
+     "url": "https://www.techpowerup.com/354943/amd-completes-acquisition-of-taalas-to-advance-ai-inference",
+     "publisher": "TechPowerUp",
+     "date": "2026-11-17",
+     "title": "AMD Completes Acquisition of Taalas to Advance AI Inference Innovation",
+     "type": "news"
     }
    ],
    "origin": "curated"
@@ -15446,6 +15461,7 @@
    "term": "Committed over five years",
    "term_zh": "五年内分期投入",
    "status": "signed",
+   "last_checked": "2026-12-07",
    "confidence": "reported",
    "title_en": "Ooredoo's $800M investment for 49% of Zankore",
    "title_zh": "Ooredoo 以 8 亿美元入股 Zankore 49%",
@@ -15473,6 +15489,7 @@
    "announced": "2026-08-05",
    "term": "2 years",
    "status": "signed",
+   "last_checked": "2026-12-07",
    "confidence": "reported",
    "title_en": "SoftBank $10B loan backed by its OpenAI stake",
    "title_zh": "软银以 OpenAI 股份质押获 100 亿美元贷款",
@@ -15538,6 +15555,7 @@
    "announced": "2026-08-04",
    "term": "16 years (+8-year option)",
    "status": "signed",
+   "last_checked": "2026-12-07",
    "confidence": "confirmed",
    "title_en": "Volta leases 121 MW at Bitdeer's Tydal, Norway campus (~$4.7B)",
    "title_zh": "Volta 租用 Bitdeer 挪威 Tydal 园区 121 兆瓦（约 47 亿美元）",
@@ -27410,7 +27428,7 @@
    },
    "investment": {
     "count": 147,
-    "usd": 971067282382,
+    "usd": 969667282382,
     "undisclosed": 46,
     "cancelled": 3,
     "superseded": 1
@@ -27470,21 +27488,21 @@
     "usd": 0
    }
   },
-  "total_usd": 3778239853641,
+  "total_usd": 3776839853641,
   "contingent_usd": 211321000000,
   "headline_usd": 2475010000000,
-  "broad_usd": 6464570853641,
+  "broad_usd": 6463170853641,
   "by_status_usd": {
    "announced": 9000000000,
-   "signed": 1816498571259,
+   "signed": 1814898571259,
    "in_progress": 341136000000,
-   "completed": 1572805282382,
-   "reported": 38800000000
+   "completed": 1574305282382,
+   "reported": 37500000000
   },
-  "confirmed_usd": 2512022853641,
+  "confirmed_usd": 2510622853641,
   "reported_usd": 1266217000000,
-  "binding_usd": 3730439853641,
-  "announced_usd": 47800000000,
+  "binding_usd": 3730339853641,
+  "announced_usd": 46500000000,
   "circular": [
    {
     "id": "loop-nvidia-openai-oracle",
@@ -29525,11 +29543,11 @@
    {
     "month": "2026-08",
     "count": 24,
-    "usd": 125649000000,
-    "cumulative_usd": 2894491691259,
+    "usd": 124249000000,
+    "cumulative_usd": 2893091691259,
     "by_kind": {
      "order": 10000000000,
-     "investment": 38100000000,
+     "investment": 36700000000,
      "debt": 63749000000,
      "lease": 13800000000,
      "vendor_financing": 0,
@@ -29540,7 +29558,7 @@
     "month": "2026-09",
     "count": 29,
     "usd": 164769000000,
-    "cumulative_usd": 3059260691259,
+    "cumulative_usd": 3057860691259,
     "by_kind": {
      "order": 34400000000,
      "investment": 45209000000,
@@ -29554,7 +29572,7 @@
     "month": "2026-10",
     "count": 29,
     "usd": 460938000000,
-    "cumulative_usd": 3520198691259,
+    "cumulative_usd": 3518798691259,
     "by_kind": {
      "order": 6400000000,
      "investment": 59200000000,
@@ -29568,7 +29586,7 @@
     "month": "2026-11",
     "count": 27,
     "usd": 245041162382,
-    "cumulative_usd": 3765239853641,
+    "cumulative_usd": 3763839853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
@@ -29582,7 +29600,7 @@
     "month": "2026-12",
     "count": 1,
     "usd": 13000000000,
-    "cumulative_usd": 3778239853641,
+    "cumulative_usd": 3776839853641,
     "by_kind": {
      "order": 0,
      "investment": 0,

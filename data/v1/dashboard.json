@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-07T10:44:17Z",
- "built_at": "2026-12-07T10:44:34Z",
+ "generated_at": "2026-12-07T22:44:19Z",
+ "built_at": "2026-12-07T22:44:35Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3778239853641,
+  "total_usd": 3776839853641,
   "contingent_usd": 211321000000,
   "headline_usd": 2475010000000,
-  "broad_usd": 6464570853641,
-  "confirmed_usd": 2512022853641,
+  "broad_usd": 6463170853641,
+  "confirmed_usd": 2510622853641,
   "reported_usd": 1266217000000,
-  "binding_usd": 3730439853641,
+  "binding_usd": 3730339853641,
   "deals": 450,
   "deals_with_amount": 297,
   "companies": 149,
@@ -197,12 +197,6 @@
    "group": "other",
    "ticker": null
   },
-  "coherent": {
-   "name": "Coherent",
-   "name_zh": "Coherent（光器件制造商）",
-   "group": "other",
-   "ticker": "COHR"
-  },
   "core-scientific": {
    "name": "Core Scientific",
    "name_zh": "Core Scientific",
@@ -231,6 +225,12 @@
    "name": "DeepSeek",
    "name_zh": "深度求索（DeepSeek）",
    "group": "model_lab",
+   "ticker": null
+  },
+  "eagle-point": {
+   "name": "Eagle Point Credit",
+   "name_zh": "Eagle Point Credit（鹰点信贷）",
+   "group": "financier",
    "ticker": null
   },
   "firmus": {
@@ -304,12 +304,6 @@
    "name_zh": "Lambda",
    "group": "neocloud",
    "ticker": null
-  },
-  "lumentum": {
-   "name": "Lumentum",
-   "name_zh": "Lumentum（光器件制造商）",
-   "group": "other",
-   "ticker": "LITE"
   },
   "meta": {
    "name": "Meta",
@@ -454,6 +448,12 @@
    "name_zh": "新思科技（Synopsys）",
    "group": "other",
    "ticker": "SNPS"
+  },
+  "taalas": {
+   "name": "Taalas",
+   "name_zh": "Taalas（AI 推理芯片初创公司）",
+   "group": "chip",
+   "ticker": null
   },
   "tencent": {
    "name": "Tencent",
@@ -2293,6 +2293,35 @@
    ]
   },
   {
+   "id": "eagle-point-nexus-data-centers-2026-08-mezzanine-loan",
+   "kind": "debt",
+   "subkind": "private credit mezzanine loan (project finance)",
+   "subkind_zh": null,
+   "from": "eagle-point",
+   "to": "nexus-data-centers",
+   "amount_usd": 1300000000,
+   "counted_usd": 1300000000,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "~$1.3B mezzanine loan led by Eagle Point Credit Management, part of a ~$16B project-finance package (≈$15B senior debt led by Morgan Stanley, reported to be guaranteed by Google); pricing undisclosed",
+   "announced": "2026-08-19",
+   "status": "signed",
+   "confidence": "reported",
+   "title_en": "Eagle Point $1.3B private-credit loan for Nexus Data Centers' Anthropic-anchored Texas campus",
+   "title_zh": "Eagle Point 向 Nexus Data Centers 提供 13 亿美元私募信贷，用于以 Anthropic 为主租户的得州园区",
+   "summary_en": "Eagle Point Credit Management led a roughly $1.3 billion mezzanine loan to Nexus Data Centers for its campus in Hubbard, Texas, where Anthropic is to be the primary tenant; the loan sits below about $15 billion of bank senior debt in a ~$16 billion project financing, according…",
+   "summary_zh": "据彭博报道，Eagle Point Credit Management 牵头向 Nexus Data Centers 提供约 13 亿美元夹层贷款，用于其位于得州 Hubbard、以 Anthropic 为主租户的园区；该贷款在约 160 亿美元项目融资中位列约 150 亿美元…",
+   "source": {
+    "url": "https://www.bloomberg.com/news/articles/2026-08-19/anthropic-tied-data-center-inks-1-3-billion-private-credit-loan",
+    "publisher": "Bloomberg",
+    "date": "2026-08-19"
+   },
+   "added": "2026-10-29",
+   "tags": [
+    "changed"
+   ]
+  },
+  {
    "id": "public-equity-investors-intel-2026-08-share-sale",
    "kind": "investment",
    "subkind": "public common stock offering",
@@ -2348,6 +2377,35 @@
    "added": "2026-10-27",
    "tags": [
     "big"
+   ]
+  },
+  {
+   "id": "amd-taalas-2026-08-acquisition",
+   "kind": "investment",
+   "subkind": "acquisition",
+   "subkind_zh": "收购",
+   "from": "amd",
+   "to": "taalas",
+   "amount_usd": 1500000000,
+   "counted_usd": 1500000000,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "~$2.9B in cash and stock per AMD's Q3 2026 10-Q, of which up to ~$1.4B is contingent consideration; only the ~$1.5B firm part is counted (committed-amount rule); completed 17 Nov 2026",
+   "announced": "2026-08-06",
+   "status": "completed",
+   "confidence": "confirmed",
+   "title_en": "AMD to acquire AI inference chip start-up Taalas (~$2.9B)",
+   "title_zh": "AMD 收购 AI 推理芯片初创公司 Taalas（约 29 亿美元）",
+   "summary_en": "AMD agreed to buy Taalas, a Toronto start-up that hard-wires AI models into specialised inference chips, to pair its silicon with AMD Instinct GPUs. AMD did not give a price at announcement; its Q3 2026 10-Q values the deal at about $2.9B in cash and stock, including up to…",
+   "summary_zh": "AMD 同意收购多伦多初创公司 Taalas，该公司将 AI 模型固化到专用推理芯片中，AMD 计划将其芯片与 AMD Instinct GPU 搭配。宣布时 AMD 未披露价格；其 2026 年第三季度 10-Q 显示交易价值约 29 亿美元（现金加股票），其中或有对价最多约…",
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
+    "publisher": "AMD (SEC 10-Q)",
+    "date": "2026-11-04"
+   },
+   "added": "2026-11-04",
+   "tags": [
+    "changed"
    ]
   },
   {
@@ -3402,64 +3460,6 @@
    "added": "2026-10-28",
    "tags": [
     "big"
-   ]
-  },
-  {
-   "id": "nvidia-lumentum-2026-03-equity",
-   "kind": "investment",
-   "subkind": "strategic equity investment",
-   "subkind_zh": "战略股权投资",
-   "from": "nvidia",
-   "to": "lumentum",
-   "amount_usd": 2000000000,
-   "counted_usd": 2000000000,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "$2B investment; the separate multi-billion-dollar Nvidia purchase commitment for advanced laser components and future capacity rights are not counted here",
-   "announced": "2026-03-02",
-   "status": "completed",
-   "confidence": "confirmed",
-   "title_en": "NVIDIA invests $2B in Lumentum",
-   "title_zh": "英伟达向 Lumentum 投资 20 亿美元",
-   "summary_en": "Nvidia agreed to invest $2B in the optical laser maker Lumentum to fund R&D, capacity and a new US fab, under a multi-year, non-exclusive deal that also includes a multi-billion-dollar Nvidia purchase commitment for laser components and future capacity rights. Nvidia made a…",
-   "summary_zh": "英伟达同意向光激光器制造商 Lumentum 投资 20 亿美元，用于研发、扩产和新建美国晶圆厂；这项多年期非独家协议还包括英伟达对激光器件的数十亿美元采购承诺和未来产能使用权。英伟达同日向 Coherent 投资同样的 20 亿美元（另列一条）；迈威尔科技于 2026 年 1…",
-   "source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026030777/lite-20260328.htm",
-    "publisher": "Lumentum (SEC 10-Q)",
-    "date": "2026-05-06"
-   },
-   "added": "2026-11-02",
-   "tags": [
-    "changed"
-   ]
-  },
-  {
-   "id": "nvidia-coherent-2026-03-equity",
-   "kind": "investment",
-   "subkind": "strategic equity investment",
-   "subkind_zh": "战略股权投资",
-   "from": "nvidia",
-   "to": "coherent",
-   "amount_usd": 2000000000,
-   "counted_usd": 2000000000,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "$2B investment; the separate multi-billion-dollar Nvidia purchase agreement for laser and optical networking products and future capacity rights are not counted here",
-   "announced": "2026-03-02",
-   "status": "completed",
-   "confidence": "confirmed",
-   "title_en": "NVIDIA invests $2B in Coherent",
-   "title_zh": "英伟达向 Coherent 投资 20 亿美元",
-   "summary_en": "Nvidia agreed to invest $2B in the optics maker Coherent to support R&D, capacity and US manufacturing, under a multiyear, non-exclusive deal that includes a multi-billion-dollar Nvidia purchase agreement for Coherent's lasers and optical networking products and future capacity…",
-   "summary_zh": "英伟达同意向光器件制造商 Coherent 投资 20 亿美元，支持其研发、扩产和美国制造；这项多年期非独家协议包括英伟达对 Coherent 激光器和光网络产品的数十亿美元采购协议及未来产能使用权。同日英伟达还宣布向 Lumentum 投资同样的 20 亿美元（另列一条）。",
-   "source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000013/iivi-20260331.htm",
-    "publisher": "Coherent (SEC 10-Q)",
-    "date": "2026-05-06"
-   },
-   "added": "2026-11-02",
-   "tags": [
-    "changed"
    ]
   },
   {
@@ -4729,6 +4729,34 @@
  ],
  "changes": [
   {
+   "id": "amd-taalas-2026-08-acquisition",
+   "date": "2026-12-07",
+   "title_en": "AMD to acquire AI inference chip start-up Taalas (~$2.9B)",
+   "title_zh": "AMD 收购 AI 推理芯片初创公司 Taalas（约 29 亿美元）",
+   "fields": {
+    "amount_usd": {
+     "from": 2900000000,
+     "to": 1500000000
+    },
+    "status": {
+     "from": "signed",
+     "to": "completed"
+    }
+   }
+  },
+  {
+   "id": "eagle-point-nexus-data-centers-2026-08-mezzanine-loan",
+   "date": "2026-12-07",
+   "title_en": "Eagle Point $1.3B private-credit loan for Nexus Data Centers' Anthropic-anchored Texas campus",
+   "title_zh": "Eagle Point 向 Nexus Data Centers 提供 13 亿美元私募信贷，用于以 Anthropic 为主租户的得州园区",
+   "fields": {
+    "status": {
+     "from": "reported",
+     "to": "signed"
+    }
+   }
+  },
+  {
    "id": "spacex-apollo-2026-10-gpu-finance-lease",
    "date": "2026-12-04",
    "title_en": "SpaceX (xAI) GPU master finance lease with an Apollo-managed lessor (up to $51.3B of equipment)",
@@ -4839,30 +4867,6 @@
      "to": 4188000000
     }
    }
-  },
-  {
-   "id": "nvidia-coherent-2026-03-equity",
-   "date": "2026-11-23",
-   "title_en": "NVIDIA invests $2B in Coherent",
-   "title_zh": "英伟达向 Coherent 投资 20 亿美元",
-   "fields": {
-    "status": {
-     "from": "signed",
-     "to": "completed"
-    }
-   }
-  },
-  {
-   "id": "nvidia-lumentum-2026-03-equity",
-   "date": "2026-11-23",
-   "title_en": "NVIDIA invests $2B in Lumentum",
-   "title_zh": "英伟达向 Lumentum 投资 20 亿美元",
-   "fields": {
-    "status": {
-     "from": "signed",
-     "to": "completed"
-    }
-   }
   }
  ],
  "by_kind": [
@@ -4875,7 +4879,7 @@
   {
    "kind": "investment",
    "count": 147,
-   "usd": 971067282382,
+   "usd": 969667282382,
    "undisclosed": 46
   },
   {
@@ -4911,7 +4915,7 @@
   },
   {
    "status": "signed",
-   "usd": 1816498571259,
+   "usd": 1814898571259,
    "count": 151
   },
   {
@@ -4921,8 +4925,8 @@
   },
   {
    "status": "completed",
-   "usd": 1572805282382,
-   "count": 185
+   "usd": 1574305282382,
+   "count": 186
   },
   {
    "status": "cancelled",
@@ -4931,8 +4935,8 @@
   },
   {
    "status": "reported",
-   "usd": 38800000000,
-   "count": 16
+   "usd": 37500000000,
+   "count": 15
   }
  ],
  "timeline": [
@@ -5186,10 +5190,10 @@
   {
    "month": "2026-08",
    "count": 24,
-   "usd": 125649000000,
+   "usd": 124249000000,
    "by_kind": {
     "order": 10000000000,
-    "investment": 38100000000,
+    "investment": 36700000000,
     "debt": 63749000000,
     "lease": 13800000000,
     "vendor_financing": 0,
