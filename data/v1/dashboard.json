@@ -1,32 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-08T02:56:44Z",
- "built_at": "2026-12-08T02:57:02Z",
+ "generated_at": "2026-12-08T10:44:11Z",
+ "built_at": "2026-12-08T10:44:27Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3776839853641,
+  "total_usd": 3779839853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2475010000000,
-  "broad_usd": 6463170853641,
-  "confirmed_usd": 2510622853641,
+  "broad_usd": 6466170853426,
+  "confirmed_usd": 2513622853426,
   "reported_usd": 1266217000000,
-  "binding_usd": 3730339853641,
-  "deals": 450,
-  "deals_with_amount": 297,
+  "binding_usd": 3733339853426,
+  "deals": 451,
+  "deals_with_amount": 298,
   "companies": 149,
   "new_7d": {
-   "count": 1,
-   "usd": 13000000000
+   "count": 2,
+   "usd": 15999999785
   },
   "new_30d": {
-   "count": 21,
-   "usd": 195291162382
+   "count": 22,
+   "usd": 198291162167
   },
   "announced_30d": {
-   "count": 20,
-   "usd": 195291162382
+   "count": 21,
+   "usd": 198291162167
   },
-  "latest_announced": "2026-12-01"
+  "latest_announced": "2026-12-07"
  },
  "entities": {
   "aip": {
@@ -505,6 +505,36 @@
   }
  },
  "deals": [
+  {
+   "id": "jane-street-coreweave-2026-12-equity",
+   "kind": "investment",
+   "subkind": "registered direct offering of shares and warrants",
+   "subkind_zh": "股票及认股权证定向发行",
+   "from": "jane-street",
+   "to": "coreweave",
+   "amount_usd": 2999999785,
+   "counted_usd": 2999999785,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "$3.0B: 7M Class A shares and 43M pre-funded warrants, each with one detachable warrant, at $60.00 per unit (~25% above the 4 Dec close of $47.94); ~$2.96B net; the 50M detachable warrants (strike $95, expiring Dec 2031) would bring ~$4.75B more if exercised (not counted); settlement expected 9 Dec 2026",
+   "announced": "2026-12-07",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Jane Street buys $3B of CoreWeave shares and warrants",
+   "title_zh": "Jane Street 认购 CoreWeave 30 亿美元股票及认股权证",
+   "summary_en": "CoreWeave sold $3.0 billion of shares and pre-funded warrants, each paired with a detachable warrant at a $95 strike, at $60 a unit, about 25% above its last close; reports name Jane Street, already a $6 billion cloud customer and an April investor, as the buyer. CoreWeave said…",
+   "summary_zh": "CoreWeave 以每单位 60 美元（较前收盘价溢价约 25%）出售 30 亿美元股票及预付认股权证，每单位附一份行权价 95 美元的可分离认股权证；据报道买方为 Jane Street，该公司已是 CoreWeave 约 60 亿美元的云服务客户，并于 4 月入股。Cor…",
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1769628/000162828026077548/coreweave-finalprosupp.htm",
+    "publisher": "CoreWeave (SEC Form 424B2)",
+    "date": "2026-12-07"
+   },
+   "added": "2026-12-08",
+   "tags": [
+    "new",
+    "recent"
+   ]
+  },
   {
    "id": "bond-investors-amazon-2026-12-convertible-notes",
    "kind": "debt",
@@ -4664,6 +4694,7 @@
   "bond-investors-amazon-2026-12-convertible-notes",
   "amazon-decart-2026-11-technology-acquisition",
   "morgan-stanley-coreweave-2026-11-meta-gpu-loan",
+  "jane-street-coreweave-2026-12-equity",
   "morgan-stanley-core-scientific-2026-11-bridge-loan",
   "clickhouse-amazon-2026-11-aws-collaboration"
  ],
@@ -4828,8 +4859,8 @@
   },
   {
    "kind": "investment",
-   "count": 147,
-   "usd": 969667282382,
+   "count": 148,
+   "usd": 972667282167,
    "undisclosed": 46
   },
   {
@@ -4865,8 +4896,8 @@
   },
   {
    "status": "signed",
-   "usd": 1814898571259,
-   "count": 151
+   "usd": 1817898571044,
+   "count": 152
   },
   {
    "status": "in_progress",
@@ -5191,11 +5222,11 @@
   },
   {
    "month": "2026-12",
-   "count": 1,
-   "usd": 13000000000,
+   "count": 2,
+   "usd": 15999999785,
    "by_kind": {
     "order": 0,
-    "investment": 0,
+    "investment": 2999999785,
     "debt": 13000000000,
     "lease": 0,
     "vendor_financing": 0,
@@ -5354,9 +5385,9 @@
   {
    "id": "coreweave",
    "out_usd": 13940000000,
-   "in_usd": 130209500000,
+   "in_usd": 133209499785,
    "borrowed_usd": 57309500000,
-   "deals": 32,
+   "deals": 33,
    "group": "neocloud",
    "cds": {
     "bp": 1534,
