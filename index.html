@@ -36,7 +36,6 @@
 <meta name="theme-color" content="#0f141b">
 <meta name="apple-mobile-web-app-title" content="AI Deal Map">
 <link rel="stylesheet" href="nav.css">
-<link rel="stylesheet" href="dashboard.css">
 <link rel="alternate" type="application/atom+xml" title="AI Orders &amp; Debt Map: changes" href="data/feed.xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "AI Orders & Debt Map", "alternateName": "AI 巨头订单与债务关系图", "description": "Orders, investments and debt among AI companies (model labs, hyperscalers, chip makers, neoclouds, data-centre developers and their financiers): one record per deal with parties, amount, status, confidence and source links. Updated about every 3 hours from company filings and news.", "url": "https://heyneww.github.io/GL-AI-live/", "inLanguage": ["en", "zh-Hans"], "isAccessibleForFree": true, "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Organization", "name": "heyneww", "url": "https://github.com/heyneww/GL-AI-live"}, "keywords": ["artificial intelligence", "AI infrastructure", "data centers", "corporate debt", "compute contracts", "circular deals"], "distribution": [{"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://heyneww.github.io/GL-AI-live/data/v1/edges.json"}, {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://heyneww.github.io/GL-AI-live/data/v1/edges.csv"}, {"@type": "DataDownload", "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", "contentUrl": "https://heyneww.github.io/GL-AI-live/data/v1/deals.xlsx"}], "dateModified": "2026-12-08"}</script>
 </head>
@@ -90,41 +89,12 @@
   <button type="button" class="linkbtn linkbtn--muted" id="new-dismiss" data-i18n="new_dismiss">Dismiss</button>
 </div>
 
-<nav class="starts" id="starts" data-i18n-aria="starts_label" aria-label="Start here">
-  <span class="starts__l" data-i18n="starts_label">Start here</span>
-  <a class="starts__q" href="#n-oracle" data-start-node="oracle" data-i18n="start_oracle">How dependent is Oracle on OpenAI?</a>
-  <a class="starts__q" href="#n-coreweave" data-start-node="coreweave" data-i18n="start_coreweave">Who funds CoreWeave?</a>
-  <a class="starts__q" href="?view=loops" data-start-view="loops" data-i18n="start_loops">What is a circular deal?</a>
-  <a class="starts__q" href="investors.html#whatif" data-i18n="start_whatif">If OpenAI pays half, who is hit?</a>
-  <a class="starts__q" href="investors.html" data-i18n="start_portfolio">How exposed is my portfolio?</a>
-  <button type="button" class="starts__q starts__follow" id="follow-open"><span data-i18n="follow_btn">Follow updates</span><span class="starts__n" id="follow-n" hidden></span></button>
-</nav>
-
-<section class="summary" id="summary" data-i18n-aria="aria_summary" aria-label="Totals">
-  <div class="tile tile--money tile--order" id="tile-order"><span class="tile__label" data-i18n="sum_orders">Orders</span><span class="tile__value" id="sum-order">–</span><span class="tile__note" id="sum-order-note"></span></div>
-  <div class="tile tile--money tile--investment" id="tile-investment"><span class="tile__label" data-i18n="sum_investments">Investments</span><span class="tile__value" id="sum-investment">–</span><span class="tile__note" id="sum-investment-note"></span></div>
-  <div class="tile tile--money tile--debt" id="tile-debt"><span class="tile__label" data-i18n="sum_debt">Debt</span><span class="tile__value" id="sum-debt">–</span><span class="tile__note" id="sum-debt-note"></span></div>
-  <div class="tile tile--money tile--lease" id="tile-lease"><span class="tile__label" data-i18n="sum_leases">Leases</span><span class="tile__value" id="sum-lease">–</span><span class="tile__note" id="sum-lease-note"></span></div>
-  <div class="tile tile--money tile--guarantee" id="tile-guarantee"><span class="tile__label" data-i18n="sum_guarantees">Guarantees (contingent)</span><span class="tile__value" id="sum-guarantee">–</span><span class="tile__note" id="sum-guarantee-note"></span></div>
-  <div class="tile tile--mix"><span class="tile__label" data-i18n="sum_mix">Mix by deal type</span><div class="seg seg--xs tview" role="group" data-i18n-aria="tv_label" aria-label="Totals"><button type="button" class="seg__btn" id="tv-committed" aria-pressed="true" data-i18n="tv_committed">Committed</button><button type="button" class="seg__btn" id="tv-broad" aria-pressed="false" data-i18n="tv_broad">Broad view</button></div><span class="tile__total" id="sum-total"></span><span class="tile__broad" id="sum-broad" hidden></span><div class="mix" id="sum-mix"></div><span class="tile__split" id="sum-split"></span><span class="tile__note" id="sum-scope"></span></div>
-</section>
-<p class="summary__foot" data-i18n="sum_foot"></p>
-<details class="howread">
-  <summary data-i18n="howread_h">How to read these totals</summary>
-  <ul>
-    <li data-i18n="howread_1"></li>
-    <li data-i18n="howread_2"></li>
-    <li data-i18n="howread_3"></li>
-    <li data-i18n="howread_4"></li>
-  </ul>
-</details>
-
-<section class="signals" id="signals" data-i18n-aria="sig_label" aria-label="Signals" hidden>
-  <button type="button" class="sig sig--loops" id="sig-loops" hidden></button>
-  <div class="sig sig--cds" id="sig-cds" hidden>
-    <span class="sig__l" id="sig-cds-l"></span>
-    <ul class="sig__chips" id="sig-cds-list"></ul>
-  </div>
+<!-- what the whole map says, computed from the data by findings.js: each card is one sentence and opens the view
+     that shows it; the totals by type and the credit quotes sit folded below -->
+<section class="findings" id="findings" aria-labelledby="findings-h" hidden>
+  <h2 class="findings__h" id="findings-h" data-i18n="find_h">The map in one minute</h2>
+  <p class="findings__lede" id="findings-lede"></p>
+  <ol class="findings__list" id="findings-list"></ol>
 </section>
 
 <section class="filters" id="filters" data-i18n-aria="aria_filters" aria-label="Filters">
@@ -177,16 +147,20 @@
   <section class="viz" data-i18n-aria="aria_viz" aria-label="Relationship graph">
     <div class="viz__bar">
       <div class="seg" role="tablist" data-i18n-aria="aria_view" aria-label="View">
-        <button type="button" role="tab" id="tab-graph" class="seg__btn" aria-selected="true" aria-controls="graph-view" data-i18n="view_graph">Graph</button>
+        <button type="button" role="tab" id="tab-flows" class="seg__btn" aria-selected="true" aria-controls="flows-view" data-i18n="view_flows">Largest flows</button>
+        <button type="button" role="tab" id="tab-graph" class="seg__btn" aria-selected="false" aria-controls="graph-view" data-i18n="view_graph">Graph</button>
         <button type="button" role="tab" id="tab-table" class="seg__btn" aria-selected="false" aria-controls="table-view" data-i18n="view_table">Table</button>
         <button type="button" role="tab" id="tab-loops" class="seg__btn" aria-selected="false" aria-controls="loops-view"><span data-i18n="view_loops">Loops</span><span class="chip__n" id="loops-n"></span></button>
         <button type="button" role="tab" id="tab-changes" class="seg__btn" aria-selected="false" aria-controls="changes-view" data-i18n="view_changes">Changes</button>
-        <button type="button" role="tab" id="tab-dashboard" class="seg__btn" aria-selected="false" aria-controls="dashboard-view" data-i18n="view_dashboard">Dashboard</button>
       </div>
       <div class="seg seg--sm" id="graph-scope" role="group" data-i18n-aria="aria_scope" aria-label="Companies shown">
         <button type="button" class="seg__btn" data-scope="20" aria-pressed="false">Top 20</button>
         <button type="button" class="seg__btn" data-scope="50" aria-pressed="true">Top 50</button>
         <button type="button" class="seg__btn" data-scope="all" aria-pressed="false">All</button>
+      </div>
+      <div class="seg seg--sm" id="graph-min" role="group" data-i18n-aria="aria_gmin" aria-label="Deal sizes drawn">
+        <button type="button" class="seg__btn" data-gmin="1e10" aria-pressed="true" data-i18n="gmin_big">$10B and over</button>
+        <button type="button" class="seg__btn" data-gmin="0" aria-pressed="false" data-i18n="gmin_all">All sizes</button>
       </div>
       <span class="viz__count" id="viz-count"></span>
       <div class="viz__tools" id="graph-tools">
@@ -202,7 +176,14 @@
     </div>
     <a class="skip" id="skip-past" href="#side" data-i18n="skip_past">Skip the graph</a>
 
-    <div class="graph" id="graph-view" role="tabpanel" aria-labelledby="tab-graph">
+    <div class="flows" id="flows-view" role="tabpanel" aria-labelledby="tab-flows">
+      <p class="flows__cap" id="flows-cap"></p>
+      <div class="flows__chart" id="flows-chart"></div>
+      <div class="empty" id="flows-empty" hidden></div>
+    </div>
+
+    <p class="graph__cap" id="graph-cap" hidden></p>
+    <div class="graph" id="graph-view" role="tabpanel" aria-labelledby="tab-graph" hidden>
       <svg id="graph-svg" role="group" aria-label="Relationship graph"></svg>
       <p class="graph__loading" id="graph-loading" data-i18n="graph_loading">Loading the map…</p>
       <div class="empty graph__empty" id="graph-empty" hidden></div>
@@ -230,10 +211,6 @@
       <ol class="changes__list" id="changes-list"></ol>
       <div class="empty" id="changes-empty" hidden></div>
     </div>
-
-    <!-- the important deals at a glance: site/dashboard.js draws data/v1/dashboard.json here (the same data and script
-         as dashboard.html); a click on a deal, a company or a loop opens the map's own panel -->
-    <div class="dashv" id="dashboard-view" role="tabpanel" aria-labelledby="tab-dashboard" hidden></div>
 
     <details class="legend" id="legend" open>
       <summary class="legend__sum" data-i18n="legend">Legend</summary>
@@ -275,6 +252,45 @@
   <svg id="tl-svg" role="img"></svg>
   <p class="timeline__note" id="tl-note"></p>
 </section>
+
+<details class="totals" id="totals">
+<summary class="totals__sum"><span data-i18n="totals_h">Totals by deal type, and credit quotes</span><span class="totals__v" id="totals-v"></span></summary>
+<section class="summary" id="summary" data-i18n-aria="aria_summary" aria-label="Totals">
+  <div class="tile tile--money tile--order" id="tile-order"><span class="tile__label" data-i18n="sum_orders">Orders</span><span class="tile__value" id="sum-order">–</span><span class="tile__note" id="sum-order-note"></span></div>
+  <div class="tile tile--money tile--investment" id="tile-investment"><span class="tile__label" data-i18n="sum_investments">Investments</span><span class="tile__value" id="sum-investment">–</span><span class="tile__note" id="sum-investment-note"></span></div>
+  <div class="tile tile--money tile--debt" id="tile-debt"><span class="tile__label" data-i18n="sum_debt">Debt</span><span class="tile__value" id="sum-debt">–</span><span class="tile__note" id="sum-debt-note"></span></div>
+  <div class="tile tile--money tile--lease" id="tile-lease"><span class="tile__label" data-i18n="sum_leases">Leases</span><span class="tile__value" id="sum-lease">–</span><span class="tile__note" id="sum-lease-note"></span></div>
+  <div class="tile tile--money tile--guarantee" id="tile-guarantee"><span class="tile__label" data-i18n="sum_guarantees">Guarantees (contingent)</span><span class="tile__value" id="sum-guarantee">–</span><span class="tile__note" id="sum-guarantee-note"></span></div>
+  <div class="tile tile--mix"><span class="tile__label" data-i18n="sum_mix">Mix by deal type</span><div class="seg seg--xs tview" role="group" data-i18n-aria="tv_label" aria-label="Totals"><button type="button" class="seg__btn" id="tv-committed" aria-pressed="true" data-i18n="tv_committed">Committed</button><button type="button" class="seg__btn" id="tv-broad" aria-pressed="false" data-i18n="tv_broad">Broad view</button></div><span class="tile__total" id="sum-total"></span><span class="tile__broad" id="sum-broad" hidden></span><div class="mix" id="sum-mix"></div><span class="tile__split" id="sum-split"></span><span class="tile__note" id="sum-scope"></span></div>
+</section>
+<p class="summary__foot" data-i18n="sum_foot"></p>
+<details class="howread">
+  <summary data-i18n="howread_h">How to read these totals</summary>
+  <ul>
+    <li data-i18n="howread_1"></li>
+    <li data-i18n="howread_2"></li>
+    <li data-i18n="howread_3"></li>
+    <li data-i18n="howread_4"></li>
+  </ul>
+</details>
+
+<section class="signals" id="signals" data-i18n-aria="sig_label" aria-label="Signals" hidden>
+  <button type="button" class="sig sig--loops" id="sig-loops" hidden></button>
+  <div class="sig sig--cds" id="sig-cds" hidden>
+    <span class="sig__l" id="sig-cds-l"></span>
+    <ul class="sig__chips" id="sig-cds-list"></ul>
+  </div>
+</section>
+
+</details>
+
+<nav class="starts" id="starts" data-i18n-aria="starts_label" aria-label="Go further">
+  <span class="starts__l" data-i18n="starts_label">Go further</span>
+  <a class="starts__q" href="investors.html" data-i18n="start_portfolio">How exposed is my portfolio?</a>
+  <a class="starts__q" href="investors.html#whatif" data-i18n="start_whatif">If OpenAI pays half, who is hit?</a>
+  <a class="starts__q" href="dashboard.html" data-i18n="start_keydeals">The key deals, ranked</a>
+  <button type="button" class="starts__q starts__follow" id="follow-open"><span data-i18n="follow_btn">Follow updates</span><span class="starts__n" id="follow-n" hidden></span></button>
+</nav>
 
 <section class="latest" aria-labelledby="latest-h">
   <h2 class="section-h" id="latest-h" data-i18n="latest">Latest from the monitor</h2>
@@ -373,7 +389,7 @@
 <script src="vendor/d3.v7.min.js"></script>
 <script src="vendor/d3-fallback.js"></script>
 <script src="i18n.js"></script>
-<script src="dashboard.js"></script>
+<script src="findings.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

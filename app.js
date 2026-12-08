@@ -25,14 +25,23 @@
   var MIN_OPTIONS = [0, 1e9, 1e10, 5e10, 1e11];
   var PERIODS = [["all", "f_period_all"], ["365", "f_period_365"], ["90", "f_period_90"], ["2026", "f_period_2026"], ["2025", "f_period_2025"], ["custom", "f_period_custom"]];
   var SORTS = [["date", "sort_date", -1], ["amount", "sort_amount", -1], ["company", "sort_company", 1]];
-  var VIEWS = ["graph", "table", "loops", "changes", "dashboard"];
-  /* ?view=table|loops|changes|dashboard opens that tab (a #n- / #e- selection still works next to it); the
-     Dashboard tab reads the live data/v1/dashboard.json, so a snapshot has no Dashboard tab */
-  var TABS = SNAPSHOT ? VIEWS.filter(function (v) { return v !== "dashboard"; }) : VIEWS;
+  var VIEWS = ["flows", "graph", "table", "loops", "changes"];
+  /* The page opens on "Largest flows" (the payer -> recipient relationships that carry most of the money);
+     ?view=graph|table|loops|changes opens that tab, and a link to one company, deal or loop (#n- / #e- / #b- / #l-)
+     with no ?view= opens the graph, where it is drawn. The Key Deals dashboard is its own page: the old
+     ?view=dashboard address goes there. */
+  var DEFAULT_VIEW = "flows";
+  var TABS = VIEWS;
   var VIEW_PARAM = (function () {
     var m = /[?&]view=([a-z]+)(?:&|$)/.exec(location.search);
-    return m && TABS.indexOf(m[1]) >= 0 ? m[1] : "graph";
+    if (m && m[1] === "dashboard" && !SNAPSHOT) {
+      try { location.replace((/\/zh\/(index\.html)?$/.test(location.pathname) ? "zh/" : "") + "dashboard.html"); } catch (e) { /* stay on the map */ }
+    }
+    if (m && TABS.indexOf(m[1]) >= 0) return m[1];
+    return /^#[nebl]-./.test(location.hash || "") ? "graph" : DEFAULT_VIEW;
   })();
+  var GRAPH_MIN = 1e10;   /* the graph draws relationships of $10B or more first; "All sizes" is one click away */
+  var FLOWS_N = 25;
   var LS_LANG = "aod.lang";
   var LS_SEEN = "aod.seenEdges";
   var LS_WATCH = "aod.watch";   // ids of the companies the reader watches, in this browser only
@@ -170,7 +179,8 @@
     newDismissed: false,
     lastNewCount: 0,
     filters: defaultFilters(),
-    view: "graph",
+    view: DEFAULT_VIEW,
+    graphMin: GRAPH_MIN,
     scope: 50,            /* the 50 largest companies first (20 on phones); "All" is one click away */
     rankBy: "total",
     sel: null,
@@ -381,7 +391,6 @@
     if (!first && stamp === state.stamp && !sample) { state.raw = json; return; }
     if (state.stamp && stamp !== state.stamp) {
       state.changesStale = true;
-      if (dash.state === "ok") { dash.state = "stale"; if (state.view === "dashboard") loadDash(); }
     }
     state.stamp = stamp;
     state.raw = json;
@@ -440,17 +449,18 @@
     }
     if (first) {
       readHash();
-      var gw = $("graph-view").clientWidth;
+      var gw = $("graph-view").clientWidth || $("flows-view").clientWidth;   /* the graph may be on a closed tab */
       if (gw && gw < 600) state.scope = 20;
       /* a link to one company or deal may point outside the top 50: show everything, so it is on the map */
       else if (state.sel) state.scope = "all";
+      if (state.sel) state.graphMin = 0;
       renderScopeButtons();
     }
     buildFilterControls();
     renderAll(first);
     /* a link to a company or deal (#n-openai, the dashboard's "see it on the map") opens on the map and its
        panel, not on the totals above them */
-    if (first && (state.sel || VIEW_PARAM !== "graph") && $("workspace").getBoundingClientRect().top > window.innerHeight * 0.4) {
+    if (first && (state.sel || VIEW_PARAM !== DEFAULT_VIEW) && $("workspace").getBoundingClientRect().top > window.innerHeight * 0.4) {
       try { $("workspace").scrollIntoView({ block: "start" }); } catch (e) { /* older browsers */ }
     }
   }
@@ -935,7 +945,6 @@
     });
     $("tl-clear").addEventListener("click", function () { setPeriod("all"); renderAll(false, false, true); });
 
-    $("tab-dashboard").hidden = TABS.indexOf("dashboard") < 0;
     var tabs = TABS.map(function (v) { return $("tab-" + v); });
     tabs.forEach(function (b, i) {
       b.addEventListener("click", function () { setView(TABS[i]); });
@@ -982,6 +991,13 @@
       b.addEventListener("click", function () {
         var v = b.getAttribute("data-scope");
         state.scope = v === "all" ? "all" : Number(v);
+        renderScopeButtons();
+        renderGraph(false, false, true);
+      });
+    });
+    document.querySelectorAll("#graph-min [data-gmin]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        state.graphMin = Number(b.getAttribute("data-gmin")) || 0;
         renderScopeButtons();
         renderGraph(false, false, true);
       });
@@ -1092,7 +1108,6 @@
     applyStatic();
     buildFilterControls();
     renderAll(false, true);
-    if (dash.mounted) window.AODDash.setLang(l);
   }
 
   /* bring the views into sight: the totals and filters above them fill a phone screen */
@@ -1101,7 +1116,7 @@
     if (w && w.scrollIntoView) w.scrollIntoView({ block: "start", behavior: mq("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   }
   function setView(v, init) {
-    if (TABS.indexOf(v) < 0) v = "graph";
+    if (TABS.indexOf(v) < 0) v = DEFAULT_VIEW;
     state.view = v;
     if (!init) writeViewParam(v);
     VIEWS.forEach(function (name) {
@@ -1111,57 +1126,42 @@
     });
     $("graph-tools").hidden = v !== "graph";
     $("graph-scope").hidden = v !== "graph";
+    $("graph-min").hidden = v !== "graph";
+    $("graph-cap").hidden = v !== "graph" || !$("graph-cap").textContent;
     $("legend").hidden = v !== "graph";
     $("csv").hidden = v !== "table";
     $("table-sort-wrap").hidden = v !== "table";
     if (v === "table") renderTable();
     if (v === "loops") renderLoops();
     if (v === "changes") renderChanges();
-    if (v === "dashboard") loadDash();
+    if (v === "flows") renderFlows();
+    if (v === "graph" && state.raw) {
+      /* a company, deal or loop picked on another tab must be on the graph when it opens */
+      if (state.sel && !selDrawn(state.sel) && (state.graphMin || state.scope !== "all")) { state.graphMin = 0; state.scope = "all"; renderScopeButtons(); G.shown = false; }
+      /* drawn while its tab was closed (no size to measure): lay it out for the real box the first time it shows */
+      var gv = $("graph-view");
+      if (gv.clientWidth && (Math.abs(gv.clientWidth - G.width) > 40 || Math.abs(gv.clientHeight - G.height) > 40 || !G.shown)) {
+        G.width = gv.clientWidth; G.height = gv.clientHeight; G.shown = true;
+        renderGraph(false, false, true);
+      }
+    }
     renderEmpty();
     // phones and tablets: a company sheet left open from the graph would cover the table or the lists
     if (v !== "graph" && state.sel && window.matchMedia && window.matchMedia("(max-width: 1080px)").matches) select(null);
     renderVizCount();
   }
 
-  /* the open tab as ?view= in the address (graph, the default, as none), keeping ?snapshot= and the #selection */
+  /* the open tab as ?view= in the address (the default tab as none), keeping ?snapshot= and the #selection */
   function writeViewParam(v) {
     var q = location.search.replace(/([?&])view=[^&]*(&|$)/, function (m, a, b) { return b ? a : ""; }).replace(/[?&]$/, "");
-    if (v !== "graph") q += (q ? "&" : "?") + "view=" + v;
+    if (v !== DEFAULT_VIEW) q += (q ? "&" : "?") + "view=" + v;
     try { history.replaceState(null, "", location.pathname + q + location.hash); } catch (e) { /* sandboxed */ }
-  }
-
-  /* ---------- dashboard tab ---------- */
-  /* site/dashboard.js draws data/v1/dashboard.json (built with graph.json at every publish by monitor/dashboard.py,
-     the same file dashboard.html reads), so the tab, the page and the API agree. The figures cover every deal: the
-     filters do not apply here. Fetched when the tab is first opened and again after the graph data changes. */
-  var dash = { mounted: false, state: "idle" };
-  function dashPaths() {
-    var p = (window.AODDash && window.AODDash.paths) || [];
-    return /\/site\/(index\.html)?$/.test(location.pathname) ? p.slice().reverse() : p.slice();
-  }
-  function loadDash(force) {
-    var D = window.AODDash;
-    if (!D || SNAPSHOT) return;
-    if (!dash.mounted) {
-      D.mount($("dashboard-view"), {
-        host: "map", lang: state.lang, reload: function () { loadDash(true); },
-        onDeal: function (id, kbd) { if (state.edgeById.has(id)) select({ type: "edge", id: id }, { kbd: kbd }); },
-        onCompany: function (id, kbd) { if (state.ents.has(id)) select({ type: "node", id: id }, { kbd: kbd }); },
-        onLoop: function (key, kbd) { if (loopByKey(key)) select({ type: "loop", id: key }, { kbd: kbd }); }
-      });
-      dash.mounted = true;
-    }
-    if (dash.state === "loading" || (dash.state === "ok" && !force)) return;
-    dash.state = "loading";
-    D.fetchData(dashPaths()).then(function (d) { dash.state = "ok"; D.setData(d); },
-      function () { dash.state = "failed"; D.setFailed(); });
   }
 
   /* the table always lists every visible deal; the graph may show only the Top N */
   function renderVizCount() {
     var sc = G.scopeCount;
-    if (!state.raw || state.view === "dashboard") { $("viz-count").textContent = ""; return; }
+    if (!state.raw) { $("viz-count").textContent = ""; return; }
     $("viz-count").textContent = state.scope === "all" || state.view !== "graph" || !sc
       ? t("viz_all", { d: state.visible.length, c: state.visibleNodes.length })
       : t("viz_scope", { n: sc.n, total: state.visibleNodes.length, d: sc.d });
@@ -1170,6 +1170,9 @@
   function renderScopeButtons() {
     document.querySelectorAll("#graph-scope [data-scope]").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.getAttribute("data-scope") === String(state.scope)));
+    });
+    document.querySelectorAll("#graph-min [data-gmin]").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(Number(b.getAttribute("data-gmin")) === state.graphMin));
     });
   }
 
@@ -1191,9 +1194,16 @@
       /* the full path, not a bare "#…": under the Chinese pages' <base href="../"> that would resolve to the site root */
       history.replaceState(null, "", location.pathname + location.search + (hash ? "#" + hash : ""));
     } catch (e) { /* sandboxed */ }
+    if (sel && state.view === "graph" && !selDrawn(sel) && (state.graphMin || state.scope !== "all")) {
+      /* the size floor or the Top N hides it: draw everything, so the selection is on the map */
+      state.graphMin = 0; state.scope = "all";
+      renderScopeButtons();
+      renderGraph(false, false, true);
+    }
     renderSelection();
     renderPanel();
     if (state.view === "table") renderTable();
+    if (state.view === "flows") markFlowSel();
     if (sel) {
       if (!prev || prev.type !== sel.type || prev.id !== sel.id) srStatus(t("sr_selected", { name: selName(sel) }));
       if (opts.kbd) {
@@ -1206,6 +1216,22 @@
       state.opener = null;
       if (o && o.isConnected && typeof o.focus === "function") o.focus({ preventScroll: true });
     }
+  }
+
+  function selDrawn(sel) {
+    if (!G.nodeList || !G.linkOfEdge) return true;
+    if (sel.type === "node") return G.nodeList.indexOf(G.nodes.get(sel.id)) >= 0;
+    if (sel.type === "edge") return G.linkOfEdge.has(sel.id);
+    if (sel.type === "bundle") return G.links.some(function (l) { return l.bk === sel.id; });
+    if (sel.type === "loop") { var lp = loopByKey(sel.id); return !lp || loopLinkIds(lp).size >= lp.legs.length; }
+    return true;
+  }
+  /* open a company on the graph: used by the finding cards, the flow chart's names and the credit chips */
+  function goNode(id) {
+    if (!state.ents.has(id)) return;
+    if (state.view !== "graph") setView("graph");
+    if (!state.exposure.has(id)) { state.filters = defaultFilters(); filtersChanged(); }
+    select({ type: "node", id: id }); zoomToNode(id); toWorkspace();
   }
 
   /* phones: the bottom sheet covers the lower half of the screen, so bring the selected
@@ -1283,7 +1309,9 @@
     computeVisible();
     renderFilterState();
     renderSummary();
+    if (!refit) renderFindings();
     renderGraph(first, langOnly, refit);
+    if (state.view === "flows") renderFlows();
     renderPanel();
     renderOverview();
     /* the feed and the change log never follow the filters: skip them on a filter change (refit) */
@@ -1338,6 +1366,186 @@
     var badge = $("follow-n");
     badge.hidden = !w.length;
     badge.textContent = w.length ? String(w.length) : "";
+  }
+
+  /* ---------- the map in one minute: finding cards (site/findings.js) ---------- */
+  /* Every card is one sentence computed from the whole published graph (the filters do not apply), with a button
+     that opens the view showing it. A card whose data is missing is left out. */
+  function renderFindings() {
+    var F = window.MapFindings, box = $("findings"), list = $("findings-list");
+    if (!F || !state.raw) { box.hidden = true; return; }
+    var f;
+    try { f = F.compute(state.raw); } catch (e) { box.hidden = true; return; }
+    state.findings = f;
+    list.textContent = "";
+    var zh = state.lang === "zh", sep = zh ? "、" : ", ";
+    function deal(id) { var e = state.edgeById.get(id); return e ? edgeTitle(e) : id; }
+    var big = f.largest && state.edgeById.has(f.largest.id) ? f.largest : null;
+    $("findings-lede").textContent = t("find_lede", { usd: usd(f.total_usd), n: f.n_deals, pct: pctText(f.confirmed_share || 0), d: day(f.asof) }) +
+      (big ? (zh ? "" : " ") + t(big.confidence === "confirmed" ? "find_big_confirmed" : "find_big_reported", { name: deal(big.id), usd: usd(big.usd) }) : "");
+    $("totals-v").textContent = t("totals_v", { usd: usd(f.total_usd), n: f.n_deals });
+    var cards = [];
+    if (f.payers && state.ents.has(f.payers.list[0].id)) {
+      var a = f.payers.list[0].id, b = f.payers.list[1].id;
+      cards.push({ k: "pay", text: t("find_pay", { a: entName(a), b: entName(b), usd: usd(f.payers.usd), pct: pctText(f.payers.share || 0), raised: usd(f.payers.raised_usd) }),
+        act: t("find_show", { name: shortName(a) }), fn: function () { goNode(a); } });
+    }
+    if (f.suppliers && state.ents.has(f.suppliers.list[0].id)) {
+      var top = f.suppliers.list[0].id;
+      cards.push({ k: "paid", text: t("find_paid", { n: f.suppliers.list.length, pct: pctText(f.suppliers.share || 0),
+          names: f.suppliers.list.map(function (x) { return entName(x.id) + (zh ? "" : " ") + usd(x.usd); }).join(sep) }),
+        act: t("find_show", { name: shortName(top) }), fn: function () { goNode(top); } });
+    }
+    if (f.lenders) {
+      var L = f.lenders, labs = L.top_group === "model_lab";
+      cards.push({ k: "debt", text: t(labs ? "find_debt_one" : "find_debt", { usd: usd(L.usd), group: I.group(state.lang, L.top_group), pct: pctText(L.top_group_share),
+          labs: pctText(L.labs_share), pool: pctText(L.pooled_share) }),
+        act: t("find_debt_act"), fn: function () {
+          select(null); setView("graph");
+          state.filters = defaultFilters(); state.filters.kinds = new Set(["debt"]);
+          buildFilterControls(); filtersChanged(); toWorkspace();
+        } });
+    }
+    if (f.loops && f.loops.deals) {
+      cards.push({ k: "loops", text: t("find_loops", { deals: f.loops.deals, usd: usd(f.loops.usd), pct: pctText(f.loops.share || 0), n: f.loops.n }),
+        act: t("find_loops_act"), fn: function () { select(null); setView("loops"); toWorkspace(); } });
+    }
+    if (f.credit && state.ents.has(f.credit.id)) {
+      var c = f.credit;
+      cards.push({ k: "cds", text: c.first_bp === null
+          ? t("find_cds", { name: entName(c.id), bp: t("cds_bp", { bp: Math.round(c.bp) }), d: day(c.as_of) })
+          : t("find_cds_was", { name: entName(c.id), bp: t("cds_bp", { bp: Math.round(c.bp) }), d: day(c.as_of), lo: t("cds_bp", { bp: Math.round(c.first_bp) }), d0: day(c.first_as_of) }),
+        act: t("find_show", { name: shortName(c.id) }), fn: function () { goNode(c.id); } });
+    }
+    if (f.month && f.month.n) {
+      var m = f.month, from = isoDay(new Date(Date.parse(f.asof) - m.days * 864e5));
+      cards.push({ k: "new", text: m.largest && state.edgeById.has(m.largest.id)
+          ? t("find_new", { n: m.n, usd: usd(m.usd), name: deal(m.largest.id), v: usd(m.largest.usd) })
+          : t("find_new_plain", { n: m.n, usd: usd(m.usd) }),
+        act: t("find_new_act"), fn: function () {
+          select(null); setView("table");
+          state.filters = defaultFilters(); state.filters.period = "custom"; state.filters.from = from;
+          $("f-from").value = from; $("f-to").value = "";
+          buildFilterControls(); filtersChanged(); toWorkspace();
+        } });
+    }
+    cards.forEach(function (cd) {
+      list.appendChild(h("li", { class: "finding finding--" + cd.k }, [
+        h("span", { class: "finding__k", text: t("find_k_" + cd.k) }),
+        h("p", { class: "finding__t", text: cd.text }),
+        h("button", { type: "button", class: "linkbtn finding__go", onclick: cd.fn }, [cd.act, h("span", { "aria-hidden": "true", text: " →" })])
+      ]));
+    });
+    box.hidden = !cards.length;
+  }
+
+  /* ---------- largest flows: who pays whom, ranked, widths in proportion to the money ---------- */
+  function flowSel(f) { return f.deals === 1 ? { type: "edge", id: f.top } : { type: "bundle", id: f.key }; }
+  function flowLabel(f) {
+    return entName(f.from) + " → " + entName(f.to) + ": " + usd(f.usd) + ", " + I.kind(state.lang, f.kind) + (f.deals > 1 ? ", " + t("deals_n", { n: f.deals }) : "");
+  }
+  function markFlowSel() {
+    var sel = state.sel;
+    document.querySelectorAll("#flows-chart [data-flow]").forEach(function (n) {
+      var on = !!sel && ((sel.type === "edge" && n.getAttribute("data-edge") === sel.id) || (sel.type === "bundle" && n.getAttribute("data-flow") === sel.id) ||
+        (sel.type === "node" && (n.getAttribute("data-from") === sel.id || n.getAttribute("data-to") === sel.id)));
+      n.classList.toggle("is-sel", on);
+    });
+  }
+  function renderFlows() {
+    var F = window.MapFindings, box = $("flows-chart"), cap = $("flows-cap"), empty = $("flows-empty");
+    box.textContent = "";
+    if (!F || !state.raw) return;
+    var fl = F.flows(state.visible, FLOWS_N), list = fl.list;
+    empty.hidden = !!list.length;
+    empty.textContent = list.length ? "" : t("flows_none");
+    cap.textContent = list.length ? t(list.length < fl.n_all ? "flows_cap" : "flows_cap_all", { n: list.length, total: fl.n_all, pct: pctText(fl.share || 0), usd: usd(fl.total_usd) }) : "";
+    if (!list.length) return;
+    var W = box.clientWidth || $("flows-view").clientWidth || 800;
+    var zh = state.lang === "zh";
+    function act(el, f) {
+      el.setAttribute("data-flow", f.key); el.setAttribute("data-from", f.from); el.setAttribute("data-to", f.to);
+      if (f.deals === 1) el.setAttribute("data-edge", f.top);
+      el.addEventListener("click", function () { select(flowSel(f)); });
+    }
+    if (W < 640) {
+      /* phones: the same ranking as a list of bars */
+      var max = list[0].usd, ol = h("ol", { class: "flowlist" });
+      list.forEach(function (f) {
+        var b = h("button", { type: "button", class: "flowrow", style: "--c:" + kindColor(f.kind), "aria-label": flowLabel(f) }, [
+          h("span", { class: "flowrow__n" }, [shortName(f.from), h("span", { class: "flowrow__arr", "aria-hidden": "true", text: " → " }), shortName(f.to)]),
+          h("span", { class: "flowrow__v", text: usd(f.usd) }),
+          h("span", { class: "flowrow__bar", "aria-hidden": "true" }, [h("i", { style: "width:" + Math.max(1.5, f.usd / max * 100).toFixed(2) + "%" })])
+        ]);
+        act(b, f);
+        ol.appendChild(h("li", {}, [b]));
+      });
+      box.appendChild(ol);
+      markFlowSel();
+      return;
+    }
+    var left = new Map(), right = new Map();
+    list.forEach(function (f) {
+      left.set(f.from, (left.get(f.from) || 0) + f.usd);
+      right.set(f.to, (right.get(f.to) || 0) + f.usd);
+    });
+    function col(m) { return Array.from(m.entries()).map(function (x) { return { id: x[0], usd: x[1] }; }).sort(function (a, b) { return b.usd - a.usd || (a.id < b.id ? -1 : 1); }); }
+    var Ls = col(left), Rs = col(right), PAD = 12, BAR = 10, LW = Math.min(250, Math.max(190, W * 0.27)), TOP = 22;
+    var maxCh = Math.floor((LW - 78) / (zh ? 12.5 : 6.6));
+    function clip(name) { return name.length > maxCh ? name.slice(0, Math.max(3, maxCh - 1)) + "…" : name; }
+    var inner = 400, unit = inner / fl.usd, H = TOP + inner + PAD * (Math.max(Ls.length, Rs.length) - 1) + 8;
+    function place(nodes) {
+      var y = TOP, idx = new Map();
+      /* the shorter column is centred against the longer one */
+      var span = inner + PAD * (nodes.length - 1);
+      y += (H - TOP - 8 - span) / 2;
+      nodes.forEach(function (n, i) { n.y = y; n.h = n.usd * unit; n.at = y; n.i = i; y += n.h + PAD; idx.set(n.id, n); });
+      return idx;
+    }
+    var li = place(Ls), ri = place(Rs), x0 = LW, x1 = W - LW - BAR;
+    var svg = svgEl("svg", { class: "flowsvg", viewBox: "0 0 " + W + " " + Math.ceil(H), width: W, height: Math.ceil(H), role: "group", "aria-label": t("view_flows") });
+    [[x0 + BAR / 2, "flows_from"], [x1 + BAR / 2, "flows_to"]].forEach(function (p, i) {
+      var tx = svgEl("text", { class: "flowsvg__h", x: i ? x1 + BAR + 8 : x0 - 8, y: 12, "text-anchor": i ? "start" : "end" });
+      tx.textContent = t(p[1]);
+      svg.appendChild(tx);
+    });
+    /* bands leave each payer in the order of their recipients and arrive in the order of their payers: fewer crossings */
+    var bands = list.slice().sort(function (a, b) { return li.get(a.from).i - li.get(b.from).i || ri.get(a.to).i - ri.get(b.to).i || b.usd - a.usd; });
+    bands.forEach(function (f) { var n = li.get(f.from); f.y0 = n.at; n.at += f.usd * unit; });
+    bands.slice().sort(function (a, b) { return ri.get(a.to).i - ri.get(b.to).i || li.get(a.from).i - li.get(b.from).i || b.usd - a.usd; })
+      .forEach(function (f) { var n = ri.get(f.to); f.y1 = n.at; n.at += f.usd * unit; });
+    var gB = svgEl("g", { class: "flowsvg__bands" });
+    bands.slice().sort(function (a, b) { return b.usd - a.usd; }).forEach(function (f) {
+      var hh = Math.max(1.5, f.usd * unit), xa = x0 + BAR, xb = x1, mx = (xa + xb) / 2;
+      var d = "M" + xa + "," + f.y0 + "C" + mx + "," + f.y0 + " " + mx + "," + f.y1 + " " + xb + "," + f.y1 +
+        "L" + xb + "," + (f.y1 + hh) + "C" + mx + "," + (f.y1 + hh) + " " + mx + "," + (f.y0 + hh) + " " + xa + "," + (f.y0 + hh) + "Z";
+      var path = svgEl("path", { class: "flowband", d: d, tabindex: "0", role: "button", "aria-label": flowLabel(f), style: "--c:" + kindColor(f.kind) });
+      var tt = svgEl("title", {}); tt.textContent = flowLabel(f);
+      path.appendChild(tt);
+      path.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(flowSel(f), { kbd: true }); } });
+      act(path, f);
+      gB.appendChild(path);
+    });
+    svg.appendChild(gB);
+    [[Ls, x0, true], [Rs, x1, false]].forEach(function (c) {
+      c[0].forEach(function (n) {
+        svg.appendChild(svgEl("rect", { class: "flownode" + (isPool(n.id) ? " flownode--pool" : ""), x: c[1], y: n.y, width: BAR, height: Math.max(1.5, n.h) }));
+        var tx = svgEl("text", { class: "flowname", x: c[2] ? c[1] - 8 : c[1] + BAR + 8, y: n.y + Math.max(1.5, n.h) / 2, "text-anchor": c[2] ? "end" : "start", "dominant-baseline": "central", tabindex: "0", role: "button" });
+        tx.appendChild(document.createTextNode(clip(shortName(n.id)) + " "));
+        var nt = svgEl("title", {}); nt.textContent = entName(n.id) + " " + usd(n.usd);
+        tx.appendChild(nt);
+        var am = svgEl("tspan", { class: "flowname__v" }); am.textContent = usd(n.usd);
+        tx.appendChild(am);
+        tx.addEventListener("click", function () { goNode(n.id); });
+        tx.addEventListener("keydown", function (ev) { if (ev.key === "Enter") { ev.preventDefault(); goNode(n.id); } });
+        svg.appendChild(tx);
+      });
+    });
+    box.appendChild(svg);
+    box.appendChild(h("p", { class: "flows__key" }, CLASSES.filter(function (c) { return list.some(function (f) { return classOf(f.kind) === c; }); }).map(function (c) {
+      return h("span", { class: "lk-kind", style: "--c:" + classColor(c) }, [h("i", { "aria-hidden": "true" }), classLabel(c)]);
+    })));
+    markFlowSel();
   }
 
   /* one tile per kind; the guarantee tile is contingent exposure and sits outside the headline total */
@@ -1643,10 +1851,19 @@
     return { x: G.width / 2 + Math.cos(ang) * rx, y: G.height / 2 + Math.sin(ang) * ry };
   }
 
+  /* line width: in proportion to the money from $10B up ($300B is about 30 times $10B on screen too); below
+     $10B a short log ramp, so a small deal is still a visible line */
   function widthScale(a) {
     if (!a) return 1;
-    var v = (Math.log10(a) - 8) / (Math.log10(3e11) - 8);
-    return 1 + Math.max(0, Math.min(1, v)) * 4.6;
+    if (a >= 1e10) return Math.min(20, 1.8 + (a - 1e10) / 2.9e11 * 14.2);
+    return 1 + Math.max(0, Math.min(1, (Math.log10(a) - 8) / 2)) * 0.8;
+  }
+  /* bond buyers, bank groups and the other pooled counterparties are parked down the left edge: they fund almost
+     everyone, and in the middle of the picture they read as its centre */
+  function anchorOf(d) {
+    var i = POOL.indexOf(d.id);
+    if (i < 0) return anchorFor(d.ent.group);
+    return { x: G.width * 0.06, y: G.height * (0.2 + 0.2 * i) };
   }
 
   function rankByExposure(a, b) { return (b.total - a.total) || (b.deals - a.deals); }
@@ -1673,6 +1890,19 @@
       gEdges.forEach(function (e) { seen.add(e.from); seen.add(e.to); });
       nodeIds = state.visibleNodes.filter(function (id) { return seen.has(id); });
     }
+    /* the size floor: relationships (one per from, to and kind) under it are not drawn, nor the companies left
+       with no line; the table, the flows and every total still count them */
+    if (state.graphMin > 0) {
+      var sums = new Map();
+      gEdges.forEach(function (e) { var bk0 = bundleKey(e); sums.set(bk0, (sums.get(bk0) || 0) + countedAmount(e) + contingentAmount(e)); });
+      var kept = gEdges.filter(function (e) { return sums.get(bundleKey(e)) >= state.graphMin; });
+      if (kept.length) {
+        gEdges = kept;
+        var seen2 = new Set();
+        gEdges.forEach(function (e) { seen2.add(e.from); seen2.add(e.to); });
+        nodeIds = nodeIds.filter(function (id) { return seen2.has(id); });
+      }
+    }
     G.scopeCount = { n: nodeIds.length, d: gEdges.length };
     renderVizCount();
 
@@ -1681,7 +1911,7 @@
       var n = G.nodes.get(id);
       var ent = state.ents.get(id);
       if (!n) {
-        var a = anchorFor(ent.group);
+        var a = anchorOf({ id: id, ent: ent });
         n = { id: id, x: a.x + (Math.random() - 0.5) * 60, y: a.y + (Math.random() - 0.5) * 60, fresh: true };
         G.nodes.set(id, n);
       } else if (!langOnly) {
@@ -1734,6 +1964,14 @@
     /* thick first, thin on top */
     links.sort(function (a, b) { return b.w - a.w; });
     G.links = links;
+    /* the caption says how concentrated the picture is, and the ten largest lines carry their amount */
+    var ranked = links.filter(function (l) { return l.counted > 0; }).sort(function (a, b) { return b.counted - a.counted; });
+    var drawn = ranked.reduce(function (sum, l) { return sum + l.counted; }, 0), top10 = ranked.slice(0, 10);
+    G.amtLinks = top10;
+    var capEl = $("graph-cap");
+    capEl.textContent = ranked.length > 10 ? t("graph_cap", { n: 10, total: ranked.length, pct: pctText(top10.reduce(function (sum, l) { return sum + l.counted; }, 0) / drawn),
+      usd: usd(drawn), a: entName(top10[0].from), b: entName(top10[0].to), v: usd(top10[0].counted) }) : "";
+    capEl.hidden = state.view !== "graph" || !capEl.textContent;
     G.nodeList = nodes;
 
     var forceLinks = [];
@@ -1749,8 +1987,8 @@
         .strength(function (l) { return 0.5 / Math.min(l.source.exp.deals, l.target.exp.deals); }))
       .force("charge", d3.forceManyBody().strength(function (d) { return (-200 - d.r * 9) * sc; }).distanceMax(420 * sc))
       .force("collide", d3.forceCollide().radius(function (d) { return d.r + 14 * sc; }).iterations(2))
-      .force("x", d3.forceX(function (d) { return anchorFor(d.ent.group).x; }).strength(function (d) { return (portrait ? 0.16 : 0.07) * (d.exp.deals <= 1 ? 1.8 : 1); }))
-      .force("y", d3.forceY(function (d) { return anchorFor(d.ent.group).y; }).strength(function (d) { return (portrait ? 0.06 : 0.08) * (d.exp.deals <= 1 ? 1.8 : 1); }));
+      .force("x", d3.forceX(function (d) { return anchorOf(d).x; }).strength(function (d) { return isPool(d.id) ? 0.6 : (portrait ? 0.16 : 0.07) * (d.exp.deals <= 1 ? 1.8 : 1); }))
+      .force("y", d3.forceY(function (d) { return anchorOf(d).y; }).strength(function (d) { return isPool(d.id) ? 0.35 : (portrait ? 0.06 : 0.08) * (d.exp.deals <= 1 ? 1.8 : 1); }));
 
     drawEdges();
     drawHits();
@@ -1934,6 +2172,10 @@
   }
 
   function drawLabels() {
+    var am = G.labelLayer.selectAll("text.edge__amt").data(G.amtLinks || [], function (l) { return l.id; });
+    am.exit().remove();
+    G.amtSel = am.enter().append("text").attr("class", "edge__amt").attr("text-anchor", "middle").attr("aria-hidden", "true").merge(am)
+      .text(function (l) { return usd(l.counted); });
     var sel = G.labelLayer.selectAll("text.node__label").data(G.nodeList, function (d) { return d.id; });
     sel.exit().remove();
     var enter = sel.enter().append("text").attr("class", "node__label").attr("text-anchor", "middle").attr("aria-hidden", "true")
@@ -2000,7 +2242,7 @@
     var bx = tipX - ux * head, by = tipY - uy * head;
     var hw = head * 0.55;
     var arrow = "M" + tipX + "," + tipY + "L" + (bx - uy * hw) + "," + (by + ux * hw) + "L" + (bx + uy * hw) + "," + (by - ux * hw) + "Z";
-    return { line: line, arrow: arrow };
+    return { line: line, arrow: arrow, mid: [(s.x + 2 * cx + tg.x) / 4, (s.y + 2 * cy + tg.y) / 4] };
   }
 
   function drawPositions() {
@@ -2011,6 +2253,7 @@
       var lifted = !!(G.liftSet && G.liftSet.has(l.id));
       var geo = edgeGeometry(l, isHot ? Math.max(l.w, 2.5) : l.w, lifted ? avoidOffset(l) : 0);
       l.path = geo.line;
+      l.mid = geo.mid;
       var g = d3.select(this);
       g.select(".edge").attr("d", geo.line);
       g.select(".edge-casing").attr("d", geo.line);
@@ -2021,6 +2264,7 @@
     var tf = function (d) { return "translate(" + d.x + "," + d.y + ")"; };
     G.nodeSel.attr("transform", tf);
     if (G.labelSel) G.labelSel.attr("transform", tf);
+    if (G.amtSel) G.amtSel.attr("transform", function (l) { return l.mid ? "translate(" + l.mid[0] + "," + l.mid[1] + ")" : null; });
   }
 
   function fitView(animate) {
@@ -2034,7 +2278,8 @@
     var k = Math.min(1.7, 0.96 * Math.min(w / (x1 - x0), hgt / (y1 - y0)));
     G.fitK = k;
     var tr = d3.zoomIdentity.translate(w / 2 - k * (x0 + x1) / 2, hgt / 2 - k * (y0 + y1) / 2).scale(k);
-    var d = animate ? DUR(400) : 0;
+    /* no animation on a closed tab: the zoom's interpolation needs the box it cannot measure there */
+    var d = animate && $("graph-view").clientWidth ? DUR(400) : 0;
     (d ? G.svg.transition().duration(d) : G.svg).call(G.zoom.transform, tr);
   }
 
@@ -2172,7 +2417,7 @@
       items.sort(function (a, b) { return (b.d.r - a.d.r) || ((b.d.exp.total || 0) - (a.d.exp.total || 0)); });
     }
     var narrow = G.width < 600;
-    var cap = nodesOn || k > (G.fitK || 1) * 1.4 ? Infinity : (narrow ? 14 : 28);
+    var cap = nodesOn || k > (G.fitK || 1) * 1.4 ? Infinity : (narrow ? 20 : 60);   /* every label that fits: the size floor leaves room for them */
     var always = narrow ? 5 : 8;
 
     var placed = [];
@@ -3089,21 +3334,24 @@
   }
 
   /* ---------- change log ---------- */
-  function fieldLabel(f) {
-    var map = { amount_usd: "t_amount", amount_text: "f_amount_text", status: "t_status", confidence: "t_confidence", announced: "p_announced", subkind: "p_subkind",
-      subkind_zh: "p_subkind", term: "p_term", term_zh: "p_term", sources: "p_sources", title_en: "t_deal", title_zh: "t_deal", summary_en: "f_summary", summary_zh: "f_summary",
-      from: "t_from", to: "t_to", kind: "t_kind" };
-    var lang = /_(en|zh)$/.exec(f);
-    return (map[f] ? t(map[f]) : f) + (lang ? " (" + t("tag_" + lang[1]) + ")" : "");
+  /* The log says what happened to a deal in words: a new deal, a removal, or the facts that changed (amount,
+     announced figure, status, confidence, date, parties). Edits to wording, sources and check dates are counted
+     and folded away: they are most of the log and none of the news. */
+  var CH_FACTS = ["amount_usd", "headline_usd", "status", "confidence", "announced", "from", "to", "kind", "superseded_by", "part_of"];
+  function changeFacts(c) {
+    var f = c.fields && typeof c.fields === "object" ? c.fields : {};
+    return CH_FACTS.filter(function (k) { return k in f; }).map(function (k) { return { k: k, from: f[k] ? f[k].from : null, to: f[k] ? f[k].to : null }; });
   }
-  function fieldValue(f, v) {
-    if (v == null || v === "") return "–";
-    if (f === "amount_usd" && typeof v === "number") return usd(v);
-    if (f === "status") return I.status(state.lang, v);
-    if (f === "confidence") return I.confidence(state.lang, v);
-    if (typeof v === "object") return Array.isArray(v) ? String(v.length) : JSON.stringify(v);
-    var s = String(v);
-    return s.length > 80 ? s.slice(0, 77) + "…" : s;
+  function factValue(k, v) {
+    if (v == null || v === "") return t("ch_none");
+    if ((k === "amount_usd" || k === "headline_usd") && typeof v === "number") return usd(v);
+    if (k === "status") return I.status(state.lang, v);
+    if (k === "confidence") return I.confidence(state.lang, v);
+    if (k === "kind") return I.kind(state.lang, v);
+    if (k === "announced") return day(v);
+    if (k === "from" || k === "to") return entName(v);
+    if (k === "superseded_by" || k === "part_of") { var e = state.edgeById.get(v); return e ? edgeTitle(e) : String(v); }
+    return String(v);
   }
   function renderChanges() {
     var list = $("changes-list"), empty = $("changes-empty"), hint = $("changes-hint");
@@ -3113,27 +3361,43 @@
     empty.hidden = !!rows.length;
     empty.textContent = rows.length ? "" : (state.changesState === "loading" ? t("loading") : t("changes_none"));
     if (!rows.length) { hint.textContent = ""; return; }
-    var n = { added: 0, removed: 0, changed: 0 };
-    rows.forEach(function (c) { if (c.kind in n) n[c.kind]++; });
-    hint.textContent = t("changes_hint", { n: rows.length, added: n.added, removed: n.removed, changed: n.changed });
+    var n = { added: 0, removed: 0, facts: 0, minor: 0 };
+    rows.forEach(function (c) {
+      c._facts = c.kind === "changed" || !c.kind ? changeFacts(c) : [];
+      if (c.kind === "added" || c.kind === "removed") n[c.kind]++;
+      else if (c._facts.length) n.facts++;
+      else n.minor++;
+    });
+    hint.textContent = t("changes_hint", { n: rows.length, added: n.added, removed: n.removed, changed: n.facts });
+    if (n.minor) {
+      var tog = h("button", { type: "button", class: "linkbtn changes__more", "aria-pressed": String(!!state.changesAll),
+        text: t(state.changesAll ? "changes_less" : "changes_more", { n: n.minor }), onclick: function () { state.changesAll = !state.changesAll; renderChanges(); } });
+      hint.appendChild(document.createTextNode(" "));
+      hint.appendChild(tog);
+    }
     var zh = state.lang === "zh";
     rows.forEach(function (c) {
+      var minor = c.kind !== "added" && c.kind !== "removed" && !c._facts.length;
+      if (minor && !state.changesAll) return;
       var title = (zh ? c.title_zh : c.title_en) || c.title_en || c.title_zh || c.edge || "";
       var e = c.edge ? state.edgeById.get(c.edge) : null;
-      var fields = c.fields && typeof c.fields === "object" ? Object.keys(c.fields) : [];
-      var kindKey = { added: "ch_added", removed: "ch_removed", changed: "ch_changed" }[c.kind] || "ch_changed";
-      list.appendChild(h("li", { class: "chg chg--" + (c.kind || "changed") }, [
+      var restated = c._facts.some(function (x) { return x.k === "amount_usd" || x.k === "headline_usd"; });
+      var kindKey = c.kind === "added" ? "ch_added" : c.kind === "removed" ? "ch_removed" : minor ? "ch_minor" : restated ? "ch_restated" : "ch_changed";
+      var nOther = c.fields && typeof c.fields === "object" ? Object.keys(c.fields).length - c._facts.length : 0;
+      var lines = c._facts.map(function (x) {
+        return h("li", {}, [h("span", { class: "chg__f", text: t("chf_" + x.k) }), " ", h("span", { class: "chg__from", text: factValue(x.k, x.from) }),
+          h("span", { class: "chg__arr", "aria-hidden": "true", text: " → " }), h("span", { class: "chg__to", text: factValue(x.k, x.to) })]);
+      });
+      if (c.kind === "added" && e) lines.push(h("li", {}, [amtEl(e, "chg__to"), " · ", I.status(state.lang, e.status)]));
+      if (minor || (nOther > 0 && c._facts.length)) lines.push(h("li", { class: "chg__minor", text: t(minor ? "ch_minor_note" : "ch_also_minor") }));
+      list.appendChild(h("li", { class: "chg chg--" + (c.kind || "changed") + (minor ? " chg--minor" : "") }, [
         h("span", { class: "chg__m" }, [
           h("span", { class: "chg__d", text: dayMeta(c.date) }),
-          h("span", { class: "chg__k", text: t(kindKey) }),
-          c.commit ? h("span", { class: "chg__c", text: t("ch_commit", { c: String(c.commit).slice(0, 7) }) }) : null
+          h("span", { class: "chg__k", text: t(kindKey) })
         ]),
         e ? h("button", { type: "button", class: "chg__t", lang: zh && !c.title_zh ? "en" : null, onclick: picker({ type: "edge", id: c.edge }), text: title })
           : h("span", { class: "chg__t chg__t--gone", lang: zh && !c.title_zh ? "en" : null, text: title }),
-        fields.length ? h("ul", { class: "chg__fields" }, fields.map(function (f) {
-          var d = c.fields[f] || {};
-          return h("li", {}, [h("span", { class: "chg__f", text: fieldLabel(f) }), " ", h("span", { class: "chg__from", text: fieldValue(f, d.from) }), h("span", { class: "chg__arr", "aria-hidden": "true", text: " → " }), h("span", { class: "chg__to", text: fieldValue(f, d.to) })]);
-        })) : null
+        lines.length ? h("ul", { class: "chg__fields" }, lines) : null
       ]));
     });
   }

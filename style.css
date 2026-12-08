@@ -1335,3 +1335,62 @@ button.starts__q { cursor: pointer; font: inherit; font-size: 13.5px; }
 .panel__watch .btn.is-on { border-color: var(--accent); color: var(--accent); }
 @media (max-width: 760px) { .starts__follow { margin-left: 0; order: -1; } }
 @media (max-width: 760px) { .starts__l { order: -2; } }
+
+/* ---------- the map in one minute: finding cards, the folded totals, the largest-flows view ---------- */
+.findings { margin-top: 14px; }
+.findings__h { margin: 0; font: 750 21px/1.2 var(--f-display); font-stretch: 88%; }
+.findings__lede { margin: 4px 0 0; max-width: 100ch; font-size: 14.5px; line-height: 1.5; color: var(--ink-2); text-wrap: pretty; }
+.findings__list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .findings__list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 980px) { .findings__list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.finding { display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); border-top: 3px solid var(--line-strong); }
+.finding--pay, .finding--paid { border-top-color: var(--k-order); }
+.finding--debt { border-top-color: var(--k-debt); }
+.finding--loops { border-top-color: var(--k-investment); }
+.finding__k { font-family: var(--f-mono); font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.finding__t { margin: 0; font-size: 14.5px; line-height: 1.5; color: var(--ink); text-wrap: pretty; flex: 1; }
+.finding__go { font-size: 13px; align-self: flex-start; min-height: 24px; }
+.totals { margin-top: 12px; border: 1px solid var(--line); border-radius: var(--r); background: var(--surface); padding: 0 14px; }
+.totals[open] { padding-bottom: 14px; background: none; border-color: transparent; padding-left: 0; padding-right: 0; }
+.totals__sum { cursor: pointer; min-height: 44px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-weight: 600; font-size: 14px; list-style: none; }
+.totals__sum::-webkit-details-marker { display: none; }
+.totals__sum::before { content: "▸"; color: var(--ink-2); width: 14px; }
+.totals[open] > .totals__sum::before { content: "▾"; }
+.totals__sum:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+.totals__v { font-weight: 400; color: var(--muted); font-variant-numeric: tabular-nums; }
+.flows { padding: 12px; }
+.flows__cap, .graph__cap { margin: 0 0 10px; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); max-width: 100ch; text-wrap: pretty; }
+.graph__cap { margin: 0; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+.flows__chart { min-width: 0; }
+.flowsvg { display: block; max-width: 100%; height: auto; }
+.flowsvg__h { font: 600 11px/1 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; fill: var(--muted); }
+.flowband { fill: var(--c); fill-opacity: .42; stroke: var(--c); stroke-opacity: .7; stroke-width: .5; cursor: pointer; outline: none; }
+.flowband:hover, .flowband:focus-visible, .flowband.is-sel { fill-opacity: .85; }
+.flowband:focus-visible { stroke: var(--focus); stroke-opacity: 1; stroke-width: 2; }
+.flownode { fill: var(--ink-2); }
+.flownode--pool { fill: var(--muted); fill-opacity: .6; }
+.flowname { font: 500 12.5px/1 var(--f-display); fill: var(--ink); cursor: pointer; outline: none; }
+.flowname:hover, .flowname:focus-visible { fill: var(--accent); text-decoration: underline; }
+.flowname__v { font: 400 11.5px/1 var(--f-mono); fill: var(--muted); }
+.flows__key { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--ink-2); }
+.flowlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.flowrow { all: unset; box-sizing: border-box; width: 100%; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 8px 2px; min-height: 44px; border-top: 1px solid var(--line); }
+.flowlist li:first-child .flowrow { border-top: 0; }
+.flowrow__n { font-size: 14px; font-weight: 500; overflow-wrap: anywhere; }
+.flowrow__arr { color: var(--muted); }
+.flowrow__v { font: 500 13px/1.4 var(--f-mono); font-variant-numeric: tabular-nums; }
+.flowrow__bar { grid-column: 1 / -1; height: 6px; background: var(--surface-2); border-radius: 3px; overflow: hidden; }
+.flowrow__bar i { display: block; height: 100%; background: var(--c); border-radius: 3px; }
+.flowrow:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; border-radius: 4px; }
+.flowrow.is-sel .flowrow__n { color: var(--accent); }
+.edge__amt { font: 600 calc(10.5px * var(--ls, 1))/1 var(--f-mono); fill: var(--ink); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; pointer-events: none; }
+.chg--minor { opacity: .8; }
+.chg__minor { color: var(--muted); font-style: italic; }
+.changes__more { font-size: 13px; }
+/* phones: the cards sit in one row that scrolls sideways, so the flows start on the second screen, not the fourth */
+@media (max-width: 639px) {
+  .findings__list { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 84%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; -webkit-overflow-scrolling: touch; }
+  .finding { scroll-snap-align: start; }
+  .findings__lede { font-size: 13.5px; }
+  .flows { padding: 10px 8px; }
+}
