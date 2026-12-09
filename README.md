@@ -2,7 +2,7 @@
 
 Live, bilingual relationship graph of orders, investments and debt among the AI giants: who buys compute and chips
 from whom, who holds whose equity, who lends to whom. It is rebuilt by the monitor in the private repository
-`heyneww/GL-AI-orders-debt` about every 3 hours (SEC EDGAR filings and news, rule-based), curated once a day by
+`heyneww/GL-AI-orders-debt` twice a day (SEC EDGAR filings and news, rule-based), curated once a day by
 Claude Code (every deal verified against its sources, in English and 中文), with new deals approved by the
 maintainer, and published here on GitHub Pages. This repository holds rendered files only; every push comes from
 the private repository's workflows (monitor, daily curation, approvals, manual publish).
@@ -27,17 +27,17 @@ the private repository's workflows (monitor, daily curation, approvals, manual p
   `dashboard.html`，也是关系图的“看板”标签页；两者都读取每次发布时与关系图一同重建的 `data/v1/dashboard.json`。
 - **A past day / 查看历史某日:** `https://heyneww.github.io/GL-AI-live/?snapshot=YYYY-MM-DD`
 - **Freshness / 时效:** the page re-reads `data/graph.json` every 5 minutes and shows **Live** while the graph is
-  less than 8 hours old, **Stale** (数据较旧) after that. GitHub Pages' CDN caches `data/graph.json` for up to
+  less than 26 hours old, **Stale** (数据较旧) after that. GitHub Pages' CDN caches `data/graph.json` for up to
   10 minutes, so the page can lag the newest publish here by that much. Scheduled runs on GitHub can start late
-  or be skipped; "about every 3 hours" is the aim, not a guarantee. A publish that would change only timestamps
+  or be skipped; "twice a day" is the aim, not a guarantee. A publish that would change only timestamps
   is skipped, so the newest commit here is the last time the data or the page changed.
 - **Corrections / 更正:** a wrong figure or a missing deal → an issue labelled `correction` on
   `heyneww/GL-AI-orders-debt`, with a source that states the right value.
 
 实时、双语的 AI 巨头订单、投资与债务关系图：谁向谁采购算力和芯片，谁持有谁的股权，谁借钱给谁。由私有仓库
-`heyneww/GL-AI-orders-debt` 的监控程序约每 3 小时重建一次（SEC EDGAR 公告和新闻，按规则处理），每天由 Claude Code 整理
+`heyneww/GL-AI-orders-debt` 的监控程序每天重建两次（SEC EDGAR 公告和新闻，按规则处理），每天由 Claude Code 整理
 一次（每笔交易对照来源核实，中英双语），新交易由维护者批准，然后通过 GitHub Pages 在此发布。本仓库只存放生成后的
-文件；所有推送都来自私有仓库的工作流。页面每 5 分钟重新读取数据，数据不足 8 小时显示"实时"，否则显示"数据较旧"；
+文件；所有推送都来自私有仓库的工作流。页面每 5 分钟重新读取数据，数据不足 26 小时显示"实时"，否则显示"数据较旧"；
 Pages 的 CDN 最多缓存 10 分钟，页面可能比最新发布晚这么久。表格视图列出全部交易并可下载 CSV。
 程序接口见 `data/v1/`（JSON、CSV、JSON Schema、更新记录 `changes.json` 和 Atom 订阅 `feed.xml`，说明见
 `data/v1/README.md`）。

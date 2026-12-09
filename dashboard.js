@@ -349,7 +349,7 @@
     $("h-sub").textContent = T("sub");
     var a = clear($("asof"));
     if (D && D.generated_at) {
-      var age = parseTs(D.generated_at), stale = age && (Date.now() - age.getTime()) > 8 * 3600e3;  /* the map's STALE_MS: the monitor runs every 3 hours */
+      var age = parseTs(D.generated_at), stale = age && (Date.now() - age.getTime()) > 26 * 3600e3;  /* the map's STALE_MS: stale after a day with no refresh */
       add(a, el("span", "adot" + (stale ? " stale" : "")), el("span", null, T("asof", { t: fmtTs(D.generated_at) }) + " · " + ago(D.generated_at)));
     }
     $("lang-group").setAttribute("aria-label", T("lang"));

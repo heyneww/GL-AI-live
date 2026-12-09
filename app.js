@@ -16,7 +16,7 @@
   /* ring order for the layout anchors: neighbours on the ring trade most with each other */
   var GROUP_RING = ["chip", "model_lab", "hyperscaler", "neocloud", "datacenter", "energy", "spv", "financier", "other"];
   var REFRESH_MS = 5 * 60 * 1000;
-  var STALE_MS = 8 * 60 * 60 * 1000;  // runs every 3 hours; stale after two missed runs
+  var STALE_MS = 26 * 60 * 60 * 1000;  // the monitor and the curation each run twice a day; stale after a day with no refresh
   var DATA_PATHS = ["data/graph.json", "../data/graph.json"];
   var SNAPSHOT = (function () {
     var m = /[?&]snapshot=(\d{4}-\d{2}-\d{2})(?:&|$)/.exec(location.search);

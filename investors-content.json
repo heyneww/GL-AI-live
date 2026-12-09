@@ -51,7 +51,7 @@
     "mapH": {"en": "How to use the live map", "zh": "怎样使用线上关系图"},
     "faqH": {"en": "Common questions", "zh": "常见问题"},
     "glossH": {"en": "Words explained", "zh": "术语解释"},
-    "foot_sources": {"en": "Deal data: the AI Orders & Debt Map (this site), rebuilt about every 3 hours from SEC filings and news. Company sizes and sales: closing prices and SEC quarterly figures, dated above. A few figures come from our analysis of 10 Nov 2026 and are marked with that date.", "zh": "交易数据：AI 巨头订单与债务关系图（本站），根据 SEC 文件和新闻约每 3 小时重建一次。公司规模与营收：收盘价和 SEC 季度数据，日期见上方。少数数字来自 2026 年 11 月 10 日的分析，并已标明日期。"},
+    "foot_sources": {"en": "Deal data: the AI Orders & Debt Map (this site), rebuilt twice a day from SEC filings and news. Company sizes and sales: closing prices and SEC quarterly figures, dated above. A few figures come from our analysis of 10 Nov 2026 and are marked with that date.", "zh": "交易数据：AI 巨头订单与债务关系图（本站），根据 SEC 文件和新闻每天重建两次。公司规模与营收：收盘价和 SEC 季度数据，日期见上方。少数数字来自 2026 年 11 月 10 日的分析，并已标明日期。"},
     "foot_cite": {"en": "Cite as: AI Orders & Debt Map, heyneww, {asof}, https://heyneww.github.io/GL-AI-live/", "zh": "引用方式：AI Orders & Debt Map, heyneww, {asof}, https://heyneww.github.io/GL-AI-live/"},
     "foot_licence": {"en": "Data CC BY 4.0 · code MIT", "zh": "数据 CC BY 4.0 · 代码 MIT"},
     "foot_api": {"en": "Download the data: data/v1 (JSON, CSV, Excel, schema)", "zh": "下载数据：data/v1（JSON、CSV、Excel、schema）"},
@@ -272,7 +272,7 @@
     },
     {
       "title": {"en": "A company's map data going stale", "zh": "某家公司在图上的数据变旧"},
-      "text": {"en": "Check the date of a company's latest deal and latest source in its panel. On 10 Nov 2026, the newest source of 48.2% of the counted deals was more than 180 days old, and only 18.8% recorded when their status was last checked. The map also shows 'Stale' instead of 'Live' when it has not refreshed for over 8 hours. Old data is not wrong, but it may miss what has changed since.", "zh": "在公司面板查看它的“最新交易”和“最新来源”日期。截至 2026 年 11 月 10 日，计入的交易中有 48.2% 的最新来源已超过 180 天，只有 18.8% 记录了最近一次核实状态的时间。如果整张图超过 8 小时没有更新，页面会显示“数据较旧”而不是“实时”。旧数据不一定错，但可能漏掉此后发生的变化。"}
+      "text": {"en": "Check the date of a company's latest deal and latest source in its panel. On 10 Nov 2026, the newest source of 48.2% of the counted deals was more than 180 days old, and only 18.8% recorded when their status was last checked. The map also shows 'Stale' instead of 'Live' when it has not refreshed for over 26 hours. Old data is not wrong, but it may miss what has changed since.", "zh": "在公司面板查看它的“最新交易”和“最新来源”日期。截至 2026 年 11 月 10 日，计入的交易中有 48.2% 的最新来源已超过 180 天，只有 18.8% 记录了最近一次核实状态的时间。如果整张图超过 26 小时没有更新，页面会显示“数据较旧”而不是“实时”。旧数据不一定错，但可能漏掉此后发生的变化。"}
     }
   ],
   "avoid": [
@@ -312,7 +312,7 @@
     {"en": "When was the newest source on this company's deals published, and has anything changed since?", "zh": "这家公司交易的最新来源是什么时候发布的？此后有没有变化？"}
   ],
   "how_to_use_map": [
-    {"en": "Open the map (the link at the top of this page, or https://heyneww.github.io/GL-AI-live/). Use the English / 中文 button at the top right to switch language; the page remembers your choice. Next to it, 'Live' means the data is fresh and 'Stale' means it has not refreshed for over 8 hours.", "zh": "打开关系图（本页顶部的链接，或 https://heyneww.github.io/GL-AI-live/）。点右上角的 English / 中文 按钮切换语言，页面会记住你的选择。旁边显示“实时”表示数据是新的，显示“数据较旧”表示已超过 8 小时没有更新。"},
+    {"en": "Open the map (the link at the top of this page, or https://heyneww.github.io/GL-AI-live/). Use the English / 中文 button at the top right to switch language; the page remembers your choice. Next to it, 'Live' means the data is fresh and 'Stale' means it has not refreshed for over 26 hours.", "zh": "打开关系图（本页顶部的链接，或 https://heyneww.github.io/GL-AI-live/）。点右上角的 English / 中文 按钮切换语言，页面会记住你的选择。旁边显示“实时”表示数据是新的，显示“数据较旧”表示已超过 26 小时没有更新。"},
     {"en": "Type a ticker or name into the search box ('Find a company or deal', e.g. NVDA or 英伟达), pick it from the list, then click the company's circle on the graph.", "zh": "在搜索框（“查找公司或交易”）输入股票代码或名称，例如 NVDA 或 英伟达，从列表中选中，再点击关系图上这家公司的圆圈。"},
     {"en": "Read the company panel on the right: Money in and Money out, Top counterparties and the top-3 share, Orders received, Owes (borrowed from), Guarantees given, the CDS chart if there is one, and the latest deal and source dates. Each deal shows a 'Filing / official' or 'Press report' badge and links to its sources.", "zh": "阅读右侧的公司面板：资金流入和资金流出、主要对手方和前三大占比、收到的订单、借款（欠谁）、提供的担保，有 CDS 图时也看一下，以及最新交易和最新来源的日期。每笔交易都标有“公告确认”或“媒体报道”，并附来源链接。"},
     {"en": "Click the Table tab to see every deal as a list. Sort by Largest or Newest, turn on 'Confirmed only' or 'Binding only' to narrow it, and use Download CSV to keep a copy (the footer also has an Excel workbook).", "zh": "点击“表格”标签页，以列表形式查看所有交易。可按“金额最大”或“最新”排序，打开“仅已确认”或“仅有约束力”缩小范围，并用“下载 CSV”保存一份（页脚还有 Excel 数据表）。"},
@@ -343,7 +343,7 @@
     },
     {
       "q": {"en": "How often is the map updated?", "zh": "关系图多久更新一次？"},
-      "a": {"en": "A monitor collects SEC filings and news about every 3 hours, deals are checked and added twice a day, the weekly summary page shows the last seven days of changes, and a weekly report goes out each Monday. In its first two weeks of live operation (to 10 Nov 2026), new deals reached the map in a median of 2 days; some older deals were only added months after they were announced.", "zh": "监控程序大约每 3 小时收集一次 SEC 文件和新闻，每天两次核实并添加交易；每周摘要页面显示最近七天的变化，每周一还会发出一份周报。上线运行的头两周里（截至 2026 年 11 月 10 日），新交易进入关系图的时间中位数为 2 天；也有一些较早的交易在公布几个月后才补录。"}
+      "a": {"en": "A monitor collects SEC filings and news twice a day, deals are checked and added twice a day, the weekly summary page shows the last seven days of changes, and a weekly report goes out each Monday. In its first two weeks of live operation (to 10 Nov 2026), new deals reached the map in a median of 2 days; some older deals were only added months after they were announced.", "zh": "监控程序每天两次收集 SEC 文件和新闻，每天两次核实并添加交易；每周摘要页面显示最近七天的变化，每周一还会发出一份周报。上线运行的头两周里（截至 2026 年 11 月 10 日），新交易进入关系图的时间中位数为 2 天；也有一些较早的交易在公布几个月后才补录。"}
     },
     {
       "q": {"en": "One of my stocks depends heavily on one customer. What should I do?", "zh": "我的一只股票很依赖一个客户，我该怎么办？"},
