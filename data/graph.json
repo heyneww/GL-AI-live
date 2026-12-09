@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:44:46Z",
+ "generated_at": "2026-12-09T22:45:29Z",
  "monitor": {
   "last_run": "2026-12-08T23:44:47Z",
   "sec_items": 269,
@@ -7801,7 +7801,7 @@
     },
     "outflow_usd": {
      "order": 36800000000,
-     "investment": 78000000000,
+     "investment": 80000000000,
      "debt": 3500000000,
      "lease": 21100000000,
      "vendor_financing": 0,
@@ -7817,7 +7817,7 @@
     },
     "outflow_count": {
      "order": 10,
-     "investment": 18,
+     "investment": 19,
      "debt": 1,
      "lease": 3,
      "vendor_financing": 0,
@@ -7825,51 +7825,51 @@
     },
     "guaranteed_out_usd": 105000000000,
     "guaranteed_in_usd": 0,
-    "degree": 43,
-    "degree_curated": 43,
+    "degree": 44,
+    "degree_curated": 44,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 8000000000,
      "signed": 54200000000,
      "in_progress": 40000000000,
-     "completed": 102200000000,
+     "completed": 104200000000,
      "reported": 0
     },
-    "confirmed_usd": 60900000000,
-    "binding_usd": 196400000000,
+    "confirmed_usd": 62900000000,
+    "binding_usd": 198400000000,
     "last_edge": "2026-11-10",
     "last_source": "2026-11-25",
-    "counterparties": 30,
+    "counterparties": 31,
     "inflow_total_usd": 65000000000,
-    "outflow_total_usd": 139400000000,
+    "outflow_total_usd": 141400000000,
     "top_counterparties": [
      {
       "id": "oracle",
       "usd": 40000000000,
-      "share": 0.19569471624266144
+      "share": 0.1937984496124031
      },
      {
       "id": "openai",
       "usd": 30000000000,
-      "share": 0.14677103718199608
+      "share": 0.14534883720930233
      },
      {
       "id": "bond-investors",
       "usd": 25000000000,
-      "share": 0.1223091976516634
+      "share": 0.12112403100775193
      },
      {
       "id": "tsmc",
       "usd": 23200000000,
-      "share": 0.11350293542074363
+      "share": 0.1124031007751938
      },
      {
       "id": "hut-8",
       "usd": 19600000000,
-      "share": 0.0958904109589041
+      "share": 0.09496124031007752
      }
     ],
-    "concentration_top3": 0.46477495107632094
+    "concentration_top3": 0.4602713178294574
    }
   },
   {
@@ -9739,7 +9739,7 @@
    "stats": {
     "inflow_usd": {
      "order": 1000000000,
-     "investment": 0,
+     "investment": 2000000000,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -9755,7 +9755,7 @@
     },
     "inflow_count": {
      "order": 1,
-     "investment": 0,
+     "investment": 1,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -9771,28 +9771,33 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 1,
-    "degree_curated": 1,
+    "degree": 2,
+    "degree_curated": 2,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
      "signed": 1000000000,
      "in_progress": 0,
-     "completed": 0,
+     "completed": 2000000000,
      "reported": 0
     },
-    "confirmed_usd": 0,
-    "binding_usd": 1000000000,
+    "confirmed_usd": 2000000000,
+    "binding_usd": 3000000000,
     "last_edge": "2026-09-30",
     "last_source": "2026-10-02",
-    "counterparties": 1,
-    "inflow_total_usd": 1000000000,
+    "counterparties": 2,
+    "inflow_total_usd": 3000000000,
     "outflow_total_usd": 0,
     "top_counterparties": [
      {
+      "id": "nvidia",
+      "usd": 2000000000,
+      "share": 0.6666666666666666
+     },
+     {
       "id": "amazon",
       "usd": 1000000000,
-      "share": 1.0
+      "share": 0.3333333333333333
      }
     ],
     "concentration_top3": 1.0
@@ -22313,6 +22318,42 @@
    "origin": "curated"
   },
   {
+   "id": "nvidia-synopsys-2025-12-equity",
+   "kind": "investment",
+   "subkind": "equity investment (common stock)",
+   "from": "nvidia",
+   "to": "synopsys",
+   "amount_usd": 2000000000,
+   "amount_text": "$2B of Synopsys common stock at $414.79 a share (about 2.6% of the shares, per Bloomberg)",
+   "amount_text_zh": "以每股 414.79 美元买入 20 亿美元新思科技普通股（据彭博约占 2.6%）",
+   "announced": "2025-12-01",
+   "term": null,
+   "status": "completed",
+   "confidence": "confirmed",
+   "title_en": "Nvidia invests $2B in Synopsys",
+   "title_zh": "英伟达向新思科技投资 20 亿美元",
+   "summary_en": "On 1 December 2025 Nvidia said it had invested $2 billion in Synopsys common stock at $414.79 a share, alongside a multi-year, non-exclusive partnership to run Synopsys's chip-design and engineering software on Nvidia GPUs and AI tools.",
+   "summary_zh": "2025 年 12 月 1 日，英伟达宣布以每股 414.79 美元买入 20 亿美元新思科技普通股，同时双方达成多年期非独家合作，在英伟达 GPU 和 AI 工具上运行新思科技的芯片设计与工程软件。",
+   "sources": [
+    {
+     "url": "https://nvidianews.nvidia.com/news/nvidia-and-synopsys-announce-strategic-partnership-to-revolutionize-engineering-and-design",
+     "publisher": "Nvidia",
+     "date": "2025-12-01",
+     "title": "NVIDIA and Synopsys Announce Strategic Partnership to Revolutionize Engineering and Design",
+     "type": "official"
+    },
+    {
+     "url": "https://www.bloomberg.com/news/articles/2025-12-01/nvidia-buys-2-billion-of-chip-software-maker-synopsys-stock",
+     "publisher": "Bloomberg",
+     "date": "2025-12-01",
+     "title": "Nvidia Buys $2 Billion of Chip Software Maker Synopsys Stock",
+     "type": "news"
+    }
+   ],
+   "last_checked": "2026-12-09",
+   "origin": "curated"
+  },
+  {
    "id": "amazon-nisource-2025-11-indiana-power",
    "last_checked": "2026-11-09",
    "kind": "order",
@@ -29728,8 +29769,8 @@
  ],
  "stats": {
   "entities": 149,
-  "edges": 453,
-  "curated_edges": 453,
+  "edges": 454,
+  "curated_edges": 454,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
@@ -29740,8 +29781,8 @@
     "superseded": 0
    },
    "investment": {
-    "count": 148,
-    "usd": 972667282167,
+    "count": 149,
+    "usd": 974667282167,
     "undisclosed": 46,
     "cancelled": 3,
     "superseded": 1
@@ -29801,20 +29842,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3781329853426,
+  "total_usd": 3783329853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2475010000000,
-  "broad_usd": 6467660853426,
+  "broad_usd": 6469660853426,
   "by_status_usd": {
    "announced": 9000000000,
    "signed": 1819388571044,
    "in_progress": 341136000000,
-   "completed": 1574305282382,
+   "completed": 1576305282382,
    "reported": 37500000000
   },
-  "confirmed_usd": 2515112853426,
+  "confirmed_usd": 2517112853426,
   "reported_usd": 1266217000000,
-  "binding_usd": 3734829853426,
+  "binding_usd": 3736829853426,
   "announced_usd": 46500000000,
   "circular": [
    {
@@ -31743,12 +31784,12 @@
    },
    {
     "month": "2025-12",
-    "count": 9,
-    "usd": 19437500000,
-    "cumulative_usd": 1347335500000,
+    "count": 10,
+    "usd": 21437500000,
+    "cumulative_usd": 1349335500000,
     "by_kind": {
      "order": 0,
-     "investment": 6250000000,
+     "investment": 8250000000,
      "debt": 6187500000,
      "lease": 7000000000,
      "vendor_financing": 0,
@@ -31759,7 +31800,7 @@
     "month": "2026-01",
     "count": 26,
     "usd": 55617571259,
-    "cumulative_usd": 1402953071259,
+    "cumulative_usd": 1404953071259,
     "by_kind": {
      "order": 21800000000,
      "investment": 24177000000,
@@ -31773,7 +31814,7 @@
     "month": "2026-02",
     "count": 21,
     "usd": 310700000000,
-    "cumulative_usd": 1713653071259,
+    "cumulative_usd": 1715653071259,
     "by_kind": {
      "order": 101400000000,
      "investment": 139450000000,
@@ -31787,7 +31828,7 @@
     "month": "2026-03",
     "count": 23,
     "usd": 187917500000,
-    "cumulative_usd": 1901570571259,
+    "cumulative_usd": 1903570571259,
     "by_kind": {
      "order": 55800000000,
      "investment": 20000000000,
@@ -31801,7 +31842,7 @@
     "month": "2026-04",
     "count": 23,
     "usd": 346180690000,
-    "cumulative_usd": 2247751261259,
+    "cumulative_usd": 2249751261259,
     "by_kind": {
      "order": 258300000000,
      "investment": 46740690000,
@@ -31815,7 +31856,7 @@
     "month": "2026-05",
     "count": 24,
     "usd": 124150000000,
-    "cumulative_usd": 2371901261259,
+    "cumulative_usd": 2373901261259,
     "by_kind": {
      "order": 7600000000,
      "investment": 64850000000,
@@ -31829,7 +31870,7 @@
     "month": "2026-06",
     "count": 20,
     "usd": 263732000000,
-    "cumulative_usd": 2635633261259,
+    "cumulative_usd": 2637633261259,
     "by_kind": {
      "order": 0,
      "investment": 136200000000,
@@ -31843,7 +31884,7 @@
     "month": "2026-07",
     "count": 29,
     "usd": 133209430000,
-    "cumulative_usd": 2768842691259,
+    "cumulative_usd": 2770842691259,
     "by_kind": {
      "order": 2500000000,
      "investment": 45502430000,
@@ -31857,7 +31898,7 @@
     "month": "2026-08",
     "count": 24,
     "usd": 124249000000,
-    "cumulative_usd": 2893091691259,
+    "cumulative_usd": 2895091691259,
     "by_kind": {
      "order": 10000000000,
      "investment": 36700000000,
@@ -31871,7 +31912,7 @@
     "month": "2026-09",
     "count": 29,
     "usd": 164769000000,
-    "cumulative_usd": 3057860691259,
+    "cumulative_usd": 3059860691259,
     "by_kind": {
      "order": 34400000000,
      "investment": 45209000000,
@@ -31885,7 +31926,7 @@
     "month": "2026-10",
     "count": 29,
     "usd": 460938000000,
-    "cumulative_usd": 3518798691259,
+    "cumulative_usd": 3520798691259,
     "by_kind": {
      "order": 6400000000,
      "investment": 59200000000,
@@ -31899,7 +31940,7 @@
     "month": "2026-11",
     "count": 27,
     "usd": 245041162382,
-    "cumulative_usd": 3763839853641,
+    "cumulative_usd": 3765839853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
@@ -31913,7 +31954,7 @@
     "month": "2026-12",
     "count": 4,
     "usd": 17489999785,
-    "cumulative_usd": 3781329853426,
+    "cumulative_usd": 3783329853426,
     "by_kind": {
      "order": 0,
      "investment": 2999999785,

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:44:46Z",
+ "generated_at": "2026-12-09T22:45:29Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-09, https://heyneww.github.io/GL-AI-live/",
@@ -7760,7 +7760,7 @@
     },
     "outflow_usd": {
      "order": 36800000000,
-     "investment": 78000000000,
+     "investment": 80000000000,
      "debt": 3500000000,
      "lease": 21100000000,
      "vendor_financing": 0,
@@ -7776,7 +7776,7 @@
     },
     "outflow_count": {
      "order": 10,
-     "investment": 18,
+     "investment": 19,
      "debt": 1,
      "lease": 3,
      "vendor_financing": 0,
@@ -7784,51 +7784,51 @@
     },
     "guaranteed_out_usd": 105000000000,
     "guaranteed_in_usd": 0,
-    "degree": 43,
-    "degree_curated": 43,
+    "degree": 44,
+    "degree_curated": 44,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 8000000000,
      "signed": 54200000000,
      "in_progress": 40000000000,
-     "completed": 102200000000,
+     "completed": 104200000000,
      "reported": 0
     },
-    "confirmed_usd": 60900000000,
-    "binding_usd": 196400000000,
+    "confirmed_usd": 62900000000,
+    "binding_usd": 198400000000,
     "last_edge": "2026-11-10",
     "last_source": "2026-11-25",
-    "counterparties": 30,
+    "counterparties": 31,
     "inflow_total_usd": 65000000000,
-    "outflow_total_usd": 139400000000,
+    "outflow_total_usd": 141400000000,
     "top_counterparties": [
      {
       "id": "oracle",
       "usd": 40000000000,
-      "share": 0.19569471624266144
+      "share": 0.1937984496124031
      },
      {
       "id": "openai",
       "usd": 30000000000,
-      "share": 0.14677103718199608
+      "share": 0.14534883720930233
      },
      {
       "id": "bond-investors",
       "usd": 25000000000,
-      "share": 0.1223091976516634
+      "share": 0.12112403100775193
      },
      {
       "id": "tsmc",
       "usd": 23200000000,
-      "share": 0.11350293542074363
+      "share": 0.1124031007751938
      },
      {
       "id": "hut-8",
       "usd": 19600000000,
-      "share": 0.0958904109589041
+      "share": 0.09496124031007752
      }
     ],
-    "concentration_top3": 0.46477495107632094
+    "concentration_top3": 0.4602713178294574
    }
   },
   {
@@ -9698,7 +9698,7 @@
    "stats": {
     "inflow_usd": {
      "order": 1000000000,
-     "investment": 0,
+     "investment": 2000000000,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -9714,7 +9714,7 @@
     },
     "inflow_count": {
      "order": 1,
-     "investment": 0,
+     "investment": 1,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -9730,28 +9730,33 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 1,
-    "degree_curated": 1,
+    "degree": 2,
+    "degree_curated": 2,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
      "signed": 1000000000,
      "in_progress": 0,
-     "completed": 0,
+     "completed": 2000000000,
      "reported": 0
     },
-    "confirmed_usd": 0,
-    "binding_usd": 1000000000,
+    "confirmed_usd": 2000000000,
+    "binding_usd": 3000000000,
     "last_edge": "2026-09-30",
     "last_source": "2026-10-02",
-    "counterparties": 1,
-    "inflow_total_usd": 1000000000,
+    "counterparties": 2,
+    "inflow_total_usd": 3000000000,
     "outflow_total_usd": 0,
     "top_counterparties": [
      {
+      "id": "nvidia",
+      "usd": 2000000000,
+      "share": 0.6666666666666666
+     },
+     {
       "id": "amazon",
       "usd": 1000000000,
-      "share": 1.0
+      "share": 0.3333333333333333
      }
     ],
     "concentration_top3": 1.0
