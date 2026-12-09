@@ -1,9 +1,48 @@
 {
- "generated_at": "2026-12-09T00:24:03Z",
+ "generated_at": "2026-12-09T10:44:46Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-09, https://heyneww.github.io/GL-AI-live/",
  "edges": [
+  {
+   "id": "bond-investors-applied-digital-2026-12-delta-forge-1-notes",
+   "kind": "debt",
+   "subkind": "senior secured notes",
+   "subkind_zh": "优先担保票据",
+   "from": "bond-investors",
+   "to": "applied-digital",
+   "amount_usd": 1490000000,
+   "amount_text": "$1.49B of 8.500% senior secured notes due 2031 issued by subsidiary APLD ComputeCo 4 LLC, priced 8 Dec 2026 at 95.607% (144A / Reg S); closing expected around 11 Dec 2026; proceeds build a 150 MW (critical IT) building at Delta Forge 1, leased to a Meta subsidiary, and repay the 20 Nov 2026 bridge loan",
+   "amount_text_zh": "子公司 APLD ComputeCo 4 LLC 发行 14.9 亿美元 8.500% 优先担保票据，2031 年到期，于 2026 年 12 月 8 日以 95.607% 定价（144A / S 条例）；预计 2026 年 12 月 11 日左右交割；所得用于建设 Delta Forge 1 园区一栋 150 兆瓦（关键 IT 负载）的楼宇（已租给 Meta 子公司），并偿还 2026 年 11 月 20 日的过桥贷款",
+   "announced": "2026-12-08",
+   "term": "due 2031",
+   "term_zh": "2031 年到期",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Applied Digital $1.49B notes for Meta-leased Delta Forge 1 (Louisiana)",
+   "title_zh": "Applied Digital 为租给 Meta 的 Delta Forge 1 园区（路易斯安那州）发行 14.9 亿美元票据",
+   "summary_en": "Applied Digital's subsidiary APLD ComputeCo 4 priced $1.49 billion of 8.5% senior secured notes due 2031 on 8 December 2026 to build a 150 MW data-centre building at its Delta Forge 1 campus in Boyce, Louisiana, which its 8-K says is leased to a subsidiary of Meta Platforms, and to repay a bridge loan taken on 20 November.",
+   "summary_zh": "Applied Digital 子公司 APLD ComputeCo 4 于 2026 年 12 月 8 日为 14.9 亿美元 8.5% 优先担保票据（2031 年到期）定价，所得用于在路易斯安那州博伊斯的 Delta Forge 1 园区建设一栋 150 兆瓦数据中心楼宇（其 8-K 称该园区已租给 Meta Platforms 的子公司），并偿还 11 月 20 日的过桥贷款。",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055870/ex99-1.htm",
+     "publisher": "Applied Digital (SEC Form 8-K, Exhibit 99.1)",
+     "date": "2026-12-08",
+     "title": "Applied Digital Announces Pricing of $1.49 Billion of Senior Secured Notes to Fund a data center at Delta Forge 1",
+     "type": "filing"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055548/form8-k.htm",
+     "publisher": "Applied Digital (SEC Form 8-K)",
+     "date": "2026-12-07",
+     "title": "Form 8-K Item 8.01: proposed offering of $1.49 billion of senior secured notes (Delta Forge 1, leased to a subsidiary of Meta Platforms)",
+     "type": "filing"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 1490000000,
+   "contingent_usd": 0
+  },
   {
    "id": "jane-street-coreweave-2026-12-equity",
    "kind": "investment",
@@ -40,6 +79,38 @@
    ],
    "origin": "curated",
    "counted_usd": 2999999785,
+   "contingent_usd": 0
+  },
+  {
+   "id": "meta-applied-digital-2026-12-delta-forge-1-lease",
+   "kind": "lease",
+   "subkind": "AI data-centre lease",
+   "subkind_zh": "AI 数据中心租约",
+   "from": "meta",
+   "to": "applied-digital",
+   "amount_usd": null,
+   "amount_text": "Undisclosed; Applied Digital's 8-K of 7 Dec 2026 says its Delta Forge 1 campus in Boyce, Louisiana is 'currently leased to a subsidiary of Meta Platforms', with a 150 MW (critical IT) building being financed; lease value and term not stated in the filing",
+   "amount_text_zh": "未披露；Applied Digital 2026 年 12 月 7 日的 8-K 称其位于路易斯安那州博伊斯的 Delta Forge 1 园区“目前已租给 Meta Platforms 的一家子公司”，正为其中一栋 150 兆瓦（关键 IT 负载）楼宇融资；文件未说明租约金额和期限",
+   "announced": "2026-12-07",
+   "term": "Not disclosed",
+   "term_zh": "未披露",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Meta leases Applied Digital's Delta Forge 1 AI campus (Louisiana)",
+   "title_zh": "Meta 租用 Applied Digital 的 Delta Forge 1 AI 园区（路易斯安那州）",
+   "summary_en": "Applied Digital disclosed in an 8-K on 7 December 2026 that its Delta Forge 1 AI campus in Boyce, Louisiana is leased to a subsidiary of Meta Platforms, and is funding a 150 MW building there with $1.49 billion of notes. On 23 November Applied Digital had announced an 18-year, about $5.4 billion lease of 150 MW with an unnamed investment-grade hyperscaler; it has not said whether that is this lease, so no amount is counted here.",
+   "summary_zh": "Applied Digital 在 2026 年 12 月 7 日的 8-K 中披露，其位于路易斯安那州博伊斯的 Delta Forge 1 AI 园区已租给 Meta Platforms 的一家子公司，并以 14.9 亿美元票据为其中一栋 150 兆瓦楼宇融资。Applied Digital 曾于 11 月 23 日宣布与一家未具名的投资级超大规模云服务商签订 18 年、约 54 亿美元、150 兆瓦的租约，但未说明是否即为此租约，因此此处不计入金额。",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226055548/form8-k.htm",
+     "publisher": "Applied Digital (SEC Form 8-K)",
+     "date": "2026-12-07",
+     "title": "Form 8-K Item 8.01: proposed offering of $1.49 billion of senior secured notes (Delta Forge 1, leased to a subsidiary of Meta Platforms)",
+     "type": "filing"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 0,
    "contingent_usd": 0
   },
   {
