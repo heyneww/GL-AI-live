@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-10T10:47:33Z",
+ "generated_at": "2026-12-10T22:46:13Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-10, https://heyneww.github.io/GL-AI-live/",
  "stats": {
-  "entities": 151,
-  "edges": 457,
-  "curated_edges": 457,
+  "entities": 153,
+  "edges": 460,
+  "curated_edges": 460,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
-    "count": 120,
+    "count": 121,
     "usd": 1275189000000,
-    "undisclosed": 77,
+    "undisclosed": 78,
     "cancelled": 1,
     "superseded": 0
    },
    "investment": {
-    "count": 150,
+    "count": 151,
     "usd": 989167282167,
-    "undisclosed": 45,
+    "undisclosed": 46,
     "cancelled": 4,
     "superseded": 1
    },
@@ -31,8 +31,8 @@
     "superseded": 4
    },
    "lease": {
-    "count": 31,
-    "usd": 343316000000,
+    "count": 32,
+    "usd": 344416000000,
     "undisclosed": 10,
     "cancelled": 0,
     "superseded": 0
@@ -78,20 +78,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3800729853426,
+  "total_usd": 3801829853426,
   "contingent_usd": 211321000000,
-  "headline_usd": 2473360000000,
-  "broad_usd": 6485410853426,
+  "headline_usd": 2476560000000,
+  "broad_usd": 6489710853426,
   "by_status_usd": {
    "announced": 9000000000,
-   "signed": 1833788571259,
+   "signed": 1834888571259,
    "in_progress": 341136000000,
    "completed": 1579305282167,
    "reported": 37500000000
   },
-  "confirmed_usd": 2535912853426,
+  "confirmed_usd": 2537012853426,
   "reported_usd": 1264817000000,
-  "binding_usd": 3754229853426,
+  "binding_usd": 3755329853426,
   "announced_usd": 46500000000,
   "circular": [
    {
@@ -1295,6 +1295,58 @@
     "undisclosed_legs": 2
    },
    {
+    "id": "loop-alibaba-minimax",
+    "entities": [
+     "alibaba",
+     "minimax"
+    ],
+    "legs": [
+     {
+      "from": "alibaba",
+      "to": "minimax",
+      "edge_ids": [
+       "alibaba-minimax-2026-01-ipo-cornerstone",
+       "alibaba-minimax-2024-03-equity"
+      ],
+      "kinds": [
+       "investment",
+       "investment"
+      ],
+      "usd": null,
+      "undisclosed": 2
+     },
+     {
+      "from": "minimax",
+      "to": "alibaba",
+      "edge_ids": [
+       "minimax-alibaba-2026-08-cloud-services-caps"
+      ],
+      "kinds": [
+       "order"
+      ],
+      "usd": null,
+      "undisclosed": 1
+     }
+    ],
+    "edges": [
+     "alibaba-minimax-2026-01-ipo-cornerstone",
+     "alibaba-minimax-2024-03-equity",
+     "minimax-alibaba-2026-08-cloud-services-caps"
+    ],
+    "kinds": [
+     "investment",
+     "investment",
+     "order"
+    ],
+    "usd": [
+     null,
+     null
+    ],
+    "min_usd": null,
+    "max_usd": null,
+    "undisclosed_legs": 2
+   },
+   {
     "id": "loop-amd-samsung-anthropic",
     "entities": [
      "amd",
@@ -2090,14 +2142,14 @@
    },
    {
     "month": "2026-05",
-    "count": 24,
-    "usd": 124150000000,
-    "cumulative_usd": 2373901261259,
+    "count": 25,
+    "usd": 125250000000,
+    "cumulative_usd": 2375001261259,
     "by_kind": {
      "order": 7600000000,
      "investment": 64850000000,
      "debt": 41900000000,
-     "lease": 9800000000,
+     "lease": 10900000000,
      "vendor_financing": 0,
      "guarantee": 0
     }
@@ -2106,7 +2158,7 @@
     "month": "2026-06",
     "count": 20,
     "usd": 263732000000,
-    "cumulative_usd": 2637633261259,
+    "cumulative_usd": 2638733261259,
     "by_kind": {
      "order": 0,
      "investment": 136200000000,
@@ -2120,7 +2172,7 @@
     "month": "2026-07",
     "count": 28,
     "usd": 133209430000,
-    "cumulative_usd": 2770842691259,
+    "cumulative_usd": 2771942691259,
     "by_kind": {
      "order": 2500000000,
      "investment": 45502430000,
@@ -2132,9 +2184,9 @@
    },
    {
     "month": "2026-08",
-    "count": 24,
+    "count": 26,
     "usd": 124249000000,
-    "cumulative_usd": 2895091691259,
+    "cumulative_usd": 2896191691259,
     "by_kind": {
      "order": 10000000000,
      "investment": 36700000000,
@@ -2148,7 +2200,7 @@
     "month": "2026-09",
     "count": 29,
     "usd": 164769000000,
-    "cumulative_usd": 3059860691259,
+    "cumulative_usd": 3060960691259,
     "by_kind": {
      "order": 34400000000,
      "investment": 45209000000,
@@ -2162,7 +2214,7 @@
     "month": "2026-10",
     "count": 29,
     "usd": 460938000000,
-    "cumulative_usd": 3520798691259,
+    "cumulative_usd": 3521898691259,
     "by_kind": {
      "order": 6400000000,
      "investment": 59200000000,
@@ -2176,7 +2228,7 @@
     "month": "2026-11",
     "count": 27,
     "usd": 245041162382,
-    "cumulative_usd": 3765839853641,
+    "cumulative_usd": 3766939853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
@@ -2190,7 +2242,7 @@
     "month": "2026-12",
     "count": 6,
     "usd": 34889999785,
-    "cumulative_usd": 3800729853426,
+    "cumulative_usd": 3801829853426,
     "by_kind": {
      "order": 0,
      "investment": 17499999785,

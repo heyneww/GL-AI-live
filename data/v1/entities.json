@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:47:33Z",
+ "generated_at": "2026-12-10T22:46:13Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-10, https://heyneww.github.io/GL-AI-live/",
@@ -309,7 +309,7 @@
      "guarantee": 0
     },
     "inflow_count": {
-     "order": 0,
+     "order": 1,
      "investment": 1,
      "debt": 4,
      "lease": 0,
@@ -326,8 +326,8 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 8,
-    "degree_curated": 8,
+    "degree": 9,
+    "degree_curated": 9,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
@@ -338,7 +338,7 @@
     },
     "confirmed_usd": 24930000000,
     "binding_usd": 24930000000,
-    "last_edge": "2026-08-24",
+    "last_edge": "2026-08-26",
     "last_source": "2026-08-26",
     "counterparties": 4,
     "inflow_total_usd": 24930000000,
@@ -2871,7 +2871,7 @@
      "order": 0,
      "investment": 0,
      "debt": 0,
-     "lease": 0,
+     "lease": 1100000000,
      "vendor_financing": 0,
      "guarantee": 0
     },
@@ -2887,39 +2887,44 @@
      "order": 0,
      "investment": 0,
      "debt": 0,
-     "lease": 0,
+     "lease": 1,
      "vendor_financing": 0,
      "guarantee": 0
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 5,
-    "degree_curated": 5,
+    "degree": 6,
+    "degree_curated": 6,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 1004571259,
+     "signed": 2104571259,
      "in_progress": 20000000000,
      "completed": 5550000000,
      "reported": 0
     },
-    "confirmed_usd": 6554571259,
-    "binding_usd": 26554571259,
+    "confirmed_usd": 7654571259,
+    "binding_usd": 27654571259,
     "last_edge": "2026-05-14",
     "last_source": "2026-08-12",
-    "counterparties": 3,
+    "counterparties": 4,
     "inflow_total_usd": 26554571259,
-    "outflow_total_usd": 0,
+    "outflow_total_usd": 1100000000,
     "top_counterparties": [
      {
       "id": "openai",
       "usd": 21004571259,
-      "share": 0.7909964372661837
+      "share": 0.7595334262202383
      },
      {
       "id": "public-equity-investors",
       "usd": 5550000000,
-      "share": 0.20900356273381623
+      "share": 0.20069014804175597
+     },
+     {
+      "id": "digi-power-x",
+      "usd": 1100000000,
+      "share": 0.03977642573800569
      }
     ],
     "concentration_top3": 1.0
@@ -4162,6 +4167,76 @@
       "id": "ecodatacenter",
       "usd": 703000000,
       "share": 0.33428435568235854
+     }
+    ],
+    "concentration_top3": 1.0
+   }
+  },
+  {
+   "id": "digi-power-x",
+   "name": "Digi Power X",
+   "name_zh": "Digi Power X",
+   "group": "datacenter",
+   "ticker": "DGXX",
+   "country": "US",
+   "origin": "research",
+   "stats": {
+    "inflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 1100000000,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "inflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 1,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "guaranteed_out_usd": 0,
+    "guaranteed_in_usd": 0,
+    "degree": 1,
+    "degree_curated": 1,
+    "candidate_edges": 0,
+    "by_status_usd": {
+     "announced": 0,
+     "signed": 1100000000,
+     "in_progress": 0,
+     "completed": 0,
+     "reported": 0
+    },
+    "confirmed_usd": 1100000000,
+    "binding_usd": 1100000000,
+    "last_edge": "2026-05-05",
+    "last_source": "2026-05-05",
+    "counterparties": 1,
+    "inflow_total_usd": 1100000000,
+    "outflow_total_usd": 0,
+    "top_counterparties": [
+     {
+      "id": "cerebras",
+      "usd": 1100000000,
+      "share": 1.0
      }
     ],
     "concentration_top3": 1.0
@@ -6171,6 +6246,70 @@
    }
   },
   {
+   "id": "lancium",
+   "name": "Lancium (Blackstone-backed)",
+   "name_zh": "Lancium（黑石支持）",
+   "group": "datacenter",
+   "ticker": null,
+   "country": "US",
+   "origin": "research",
+   "stats": {
+    "inflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "inflow_count": {
+     "order": 0,
+     "investment": 1,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "guaranteed_out_usd": 0,
+    "guaranteed_in_usd": 0,
+    "degree": 1,
+    "degree_curated": 1,
+    "candidate_edges": 0,
+    "by_status_usd": {
+     "announced": 0,
+     "signed": 0,
+     "in_progress": 0,
+     "completed": 0,
+     "reported": 0
+    },
+    "confirmed_usd": 0,
+    "binding_usd": 0,
+    "last_edge": "2026-08-25",
+    "last_source": "2026-08-25",
+    "counterparties": 1,
+    "inflow_total_usd": 0,
+    "outflow_total_usd": 0,
+    "top_counterparties": [],
+    "concentration_top3": 0
+   }
+  },
+  {
    "id": "low-carbon-infrastructure",
    "name": "Low Carbon Infrastructure (I Squared Capital)",
    "name_zh": "Low Carbon Infrastructure（I Squared Capital 旗下）",
@@ -7006,7 +7145,7 @@
      "guarantee": 0
     },
     "outflow_count": {
-     "order": 0,
+     "order": 1,
      "investment": 0,
      "debt": 0,
      "lease": 0,
@@ -7015,8 +7154,8 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 4,
-    "degree_curated": 4,
+    "degree": 5,
+    "degree_curated": 5,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
@@ -7027,8 +7166,8 @@
     },
     "confirmed_usd": 1839000000,
     "binding_usd": 1839000000,
-    "last_edge": "2026-07-10",
-    "last_source": "2026-07-30",
+    "last_edge": "2026-08-26",
+    "last_source": "2026-08-26",
     "counterparties": 2,
     "inflow_total_usd": 1839000000,
     "outflow_total_usd": 0,
@@ -7916,7 +8055,7 @@
     },
     "outflow_count": {
      "order": 10,
-     "investment": 19,
+     "investment": 20,
      "debt": 1,
      "lease": 3,
      "vendor_financing": 0,
@@ -7924,8 +8063,8 @@
     },
     "guaranteed_out_usd": 105000000000,
     "guaranteed_in_usd": 0,
-    "degree": 44,
-    "degree_curated": 44,
+    "degree": 45,
+    "degree_curated": 45,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 8000000000,
@@ -7938,7 +8077,7 @@
     "binding_usd": 198400000000,
     "last_edge": "2026-11-10",
     "last_source": "2026-12-09",
-    "counterparties": 31,
+    "counterparties": 32,
     "inflow_total_usd": 65000000000,
     "outflow_total_usd": 141400000000,
     "top_counterparties": [

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T10:47:33Z",
+ "generated_at": "2026-12-10T22:46:13Z",
  "monitor": {
   "last_run": "2026-12-10T07:55:25Z",
   "sec_items": 272,
@@ -350,7 +350,7 @@
      "guarantee": 0
     },
     "inflow_count": {
-     "order": 0,
+     "order": 1,
      "investment": 1,
      "debt": 4,
      "lease": 0,
@@ -367,8 +367,8 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 8,
-    "degree_curated": 8,
+    "degree": 9,
+    "degree_curated": 9,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
@@ -379,7 +379,7 @@
     },
     "confirmed_usd": 24930000000,
     "binding_usd": 24930000000,
-    "last_edge": "2026-08-24",
+    "last_edge": "2026-08-26",
     "last_source": "2026-08-26",
     "counterparties": 4,
     "inflow_total_usd": 24930000000,
@@ -2912,7 +2912,7 @@
      "order": 0,
      "investment": 0,
      "debt": 0,
-     "lease": 0,
+     "lease": 1100000000,
      "vendor_financing": 0,
      "guarantee": 0
     },
@@ -2928,39 +2928,44 @@
      "order": 0,
      "investment": 0,
      "debt": 0,
-     "lease": 0,
+     "lease": 1,
      "vendor_financing": 0,
      "guarantee": 0
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 5,
-    "degree_curated": 5,
+    "degree": 6,
+    "degree_curated": 6,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 1004571259,
+     "signed": 2104571259,
      "in_progress": 20000000000,
      "completed": 5550000000,
      "reported": 0
     },
-    "confirmed_usd": 6554571259,
-    "binding_usd": 26554571259,
+    "confirmed_usd": 7654571259,
+    "binding_usd": 27654571259,
     "last_edge": "2026-05-14",
     "last_source": "2026-08-12",
-    "counterparties": 3,
+    "counterparties": 4,
     "inflow_total_usd": 26554571259,
-    "outflow_total_usd": 0,
+    "outflow_total_usd": 1100000000,
     "top_counterparties": [
      {
       "id": "openai",
       "usd": 21004571259,
-      "share": 0.7909964372661837
+      "share": 0.7595334262202383
      },
      {
       "id": "public-equity-investors",
       "usd": 5550000000,
-      "share": 0.20900356273381623
+      "share": 0.20069014804175597
+     },
+     {
+      "id": "digi-power-x",
+      "usd": 1100000000,
+      "share": 0.03977642573800569
      }
     ],
     "concentration_top3": 1.0
@@ -4203,6 +4208,76 @@
       "id": "ecodatacenter",
       "usd": 703000000,
       "share": 0.33428435568235854
+     }
+    ],
+    "concentration_top3": 1.0
+   }
+  },
+  {
+   "id": "digi-power-x",
+   "name": "Digi Power X",
+   "name_zh": "Digi Power X",
+   "group": "datacenter",
+   "ticker": "DGXX",
+   "country": "US",
+   "origin": "research",
+   "stats": {
+    "inflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 1100000000,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "inflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 1,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "guaranteed_out_usd": 0,
+    "guaranteed_in_usd": 0,
+    "degree": 1,
+    "degree_curated": 1,
+    "candidate_edges": 0,
+    "by_status_usd": {
+     "announced": 0,
+     "signed": 1100000000,
+     "in_progress": 0,
+     "completed": 0,
+     "reported": 0
+    },
+    "confirmed_usd": 1100000000,
+    "binding_usd": 1100000000,
+    "last_edge": "2026-05-05",
+    "last_source": "2026-05-05",
+    "counterparties": 1,
+    "inflow_total_usd": 1100000000,
+    "outflow_total_usd": 0,
+    "top_counterparties": [
+     {
+      "id": "cerebras",
+      "usd": 1100000000,
+      "share": 1.0
      }
     ],
     "concentration_top3": 1.0
@@ -6212,6 +6287,70 @@
    }
   },
   {
+   "id": "lancium",
+   "name": "Lancium (Blackstone-backed)",
+   "name_zh": "Lancium（黑石支持）",
+   "group": "datacenter",
+   "ticker": null,
+   "country": "US",
+   "origin": "research",
+   "stats": {
+    "inflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "inflow_count": {
+     "order": 0,
+     "investment": 1,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "guaranteed_out_usd": 0,
+    "guaranteed_in_usd": 0,
+    "degree": 1,
+    "degree_curated": 1,
+    "candidate_edges": 0,
+    "by_status_usd": {
+     "announced": 0,
+     "signed": 0,
+     "in_progress": 0,
+     "completed": 0,
+     "reported": 0
+    },
+    "confirmed_usd": 0,
+    "binding_usd": 0,
+    "last_edge": "2026-08-25",
+    "last_source": "2026-08-25",
+    "counterparties": 1,
+    "inflow_total_usd": 0,
+    "outflow_total_usd": 0,
+    "top_counterparties": [],
+    "concentration_top3": 0
+   }
+  },
+  {
    "id": "low-carbon-infrastructure",
    "name": "Low Carbon Infrastructure (I Squared Capital)",
    "name_zh": "Low Carbon Infrastructure（I Squared Capital 旗下）",
@@ -7047,7 +7186,7 @@
      "guarantee": 0
     },
     "outflow_count": {
-     "order": 0,
+     "order": 1,
      "investment": 0,
      "debt": 0,
      "lease": 0,
@@ -7056,8 +7195,8 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 4,
-    "degree_curated": 4,
+    "degree": 5,
+    "degree_curated": 5,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
@@ -7068,8 +7207,8 @@
     },
     "confirmed_usd": 1839000000,
     "binding_usd": 1839000000,
-    "last_edge": "2026-07-10",
-    "last_source": "2026-07-30",
+    "last_edge": "2026-08-26",
+    "last_source": "2026-08-26",
     "counterparties": 2,
     "inflow_total_usd": 1839000000,
     "outflow_total_usd": 0,
@@ -7957,7 +8096,7 @@
     },
     "outflow_count": {
      "order": 10,
-     "investment": 19,
+     "investment": 20,
      "debt": 1,
      "lease": 3,
      "vendor_financing": 0,
@@ -7965,8 +8104,8 @@
     },
     "guaranteed_out_usd": 105000000000,
     "guaranteed_in_usd": 0,
-    "degree": 44,
-    "degree_curated": 44,
+    "degree": 45,
+    "degree_curated": 45,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 8000000000,
@@ -7979,7 +8118,7 @@
     "binding_usd": 198400000000,
     "last_edge": "2026-11-10",
     "last_source": "2026-12-09",
-    "counterparties": 31,
+    "counterparties": 32,
     "inflow_total_usd": 65000000000,
     "outflow_total_usd": 141400000000,
     "top_counterparties": [
@@ -15247,6 +15386,76 @@
    "origin": "curated"
   },
   {
+   "id": "minimax-alibaba-2026-08-cloud-services-caps",
+   "kind": "order",
+   "subkind": "cloud services contract",
+   "subkind_zh": "云服务合同",
+   "from": "minimax",
+   "to": "alibaba",
+   "amount_usd": null,
+   "amount_text": "No committed amount: annual caps (maximum purchases) on Alibaba Cloud products and services raised on 26 Aug 2026 from US$115M / US$125M / US$135M to US$300M / US$400M / US$500M for 2026 / 2027 / 2028 (US$1.2B in all); actual spend was ~US$75.6M in H1 2026",
+   "amount_text_zh": "无承诺金额：2026 年 8 月 26 日，阿里云产品和服务的年度上限（最高采购额）由 2026/2027/2028 年的 1.15 亿/1.25 亿/1.35 亿美元上调至 3 亿/4 亿/5 亿美元（合计 12 亿美元）；2026 年上半年实际支出约 7560 万美元",
+   "headline_usd": 1200000000,
+   "announced": "2026-08-26",
+   "term": "Listing date (Jan 2026) to 31 Dec 2028",
+   "term_zh": "上市日（2026 年 1 月）至 2028 年 12 月 31 日",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "MiniMax raises its Alibaba Cloud spending caps to $1.2B through 2028",
+   "title_zh": "MiniMax 将阿里云采购上限上调至 2028 年前合计 12 亿美元",
+   "summary_en": "MiniMax buys cloud computing from Alibaba Cloud, part of its shareholder Alibaba, under an agreement running to the end of 2028. On 26 August 2026 it signed a supplemental agreement raising the annual caps to $300 million for 2026, $400 million for 2027 and $500 million for 2028 because training and inference demand had outgrown the original caps; independent shareholders approved the new caps. The caps are maximums, not commitments.",
+   "summary_zh": "MiniMax 根据一份至 2028 年底的协议，向其股东阿里巴巴旗下的阿里云采购云计算服务。2026 年 8 月 26 日，因训练和推理需求超出原上限，MiniMax 签订补充协议，将年度上限上调至 2026 年 3 亿美元、2027 年 4 亿美元、2028 年 5 亿美元；独立股东已批准新上限。上述上限为最高额度，并非承诺采购额。",
+   "sources": [
+    {
+     "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0826/2026082601949.pdf",
+     "publisher": "MiniMax Group (HKEX announcement)",
+     "date": "2026-08-26",
+     "title": "Revision of annual caps for continuing connected transactions under the Master API Service Agreement and the Alibaba Cloud Services Agreement",
+     "type": "filing"
+    }
+   ],
+   "last_checked": "2026-12-10",
+   "origin": "curated"
+  },
+  {
+   "id": "nvidia-lancium-2026-08-equity",
+   "kind": "investment",
+   "subkind": "equity investment",
+   "subkind_zh": "股权投资",
+   "from": "nvidia",
+   "to": "lancium",
+   "amount_usd": null,
+   "amount_text": "Not disclosed by the companies; The Information reported (relayed by Reuters, 7 Aug 2026) an initial $2B for a ~20% stake, with up to $1B more if Lancium meets thresholds such as grid hookups (up to $3B), valuing Lancium at ~$10B enterprise value; single-outlet figure, not counted",
+   "amount_text_zh": "双方未披露金额；据 The Information 报道（路透社 2026 年 8 月 7 日转述），英伟达首期投资 20 亿美元获得约 20% 股权，若 Lancium 达成并网等指标可再投资最多 10 亿美元（合计最多 30 亿美元），对应 Lancium 企业价值约 100 亿美元；单一媒体数字，不计入",
+   "headline_usd": 2000000000,
+   "announced": "2026-08-25",
+   "term": null,
+   "status": "announced",
+   "confidence": "reported",
+   "title_en": "Nvidia invests in data-centre power developer Lancium",
+   "title_zh": "英伟达投资数据中心电力用地开发商 Lancium",
+   "summary_en": "In August 2026 Nvidia made a strategic investment in Lancium, the Blackstone-backed developer of powered land behind the Stargate Abilene site, whose campuses (4 GW leased, over 15 GW in development) are to host Nvidia AI factories built to its DSX designs. The companies did not disclose the amount; The Information reported an initial $2 billion for about 20%, with up to $1 billion more.",
+   "summary_zh": "2026 年 8 月，英伟达对黑石支持的电力用地开发商 Lancium（星际之门 Abilene 园区的开发方）进行战略投资；Lancium 的园区（已出租 4 吉瓦，在建逾 15 吉瓦）将按英伟达 DSX 设计部署英伟达 AI 工厂。双方未披露金额；据 The Information 报道，首期投资 20 亿美元获得约 20% 股权，并可能追加最多 10 亿美元。",
+   "sources": [
+    {
+     "url": "https://www.datacenterknowledge.com/data-center-construction/lancium-nvidia-partner-on-gigawatt-scale-ai-data-centers",
+     "publisher": "Data Center Knowledge",
+     "date": "2026-08-25",
+     "title": "Lancium, Nvidia Partner on Gigawatt-Scale AI Data Centers",
+     "type": "news"
+    },
+    {
+     "url": "https://thestar.com.my/tech/tech-news/2026/08/08/nvidia-to-invest-up-to-3-billion-in-lancium-the-information-reports",
+     "publisher": "Reuters (via The Star)",
+     "date": "2026-08-08",
+     "title": "Nvidia to invest up to $3 billion in Stargate data center developer Lancium, the Information reports",
+     "type": "news"
+    }
+   ],
+   "last_checked": "2026-12-10",
+   "origin": "curated"
+  },
+  {
    "id": "public-equity-investors-alibaba-2026-08-placement",
    "kind": "investment",
    "subkind": "share placement (new H shares)",
@@ -18823,6 +19032,44 @@
    "distinct_from": [
     "bond-investors-alphabet-2026-05-euro-notes"
    ],
+   "origin": "curated"
+  },
+  {
+   "id": "cerebras-digi-power-x-2026-05-columbiana-colocation",
+   "kind": "lease",
+   "subkind": "AI colocation agreement",
+   "subkind_zh": "AI 托管协议",
+   "from": "cerebras",
+   "to": "digi-power-x",
+   "amount_usd": 1100000000,
+   "amount_text": "~$1.1B over the initial 10-year term for 40 MW (15 MW phase 1, 25 MW phase 2); up to $2.5B including renewal terms, plus a customer expansion option worth ~$1.4B more (neither counted)",
+   "amount_text_zh": "40 兆瓦（一期 15 兆瓦、二期 25 兆瓦）首个 10 年期约 11 亿美元；含续约期最多 25 亿美元，另有价值约 14 亿美元的客户扩容选择权（均不计入）",
+   "announced": "2026-05-05",
+   "term": "10 years (initial term); phase 1 ready for service targeted 15 Dec 2026, full deployment by end of Q1 2027",
+   "term_zh": "首个期限 10 年；一期目标于 2026 年 12 月 15 日交付，2027 年第一季度末前全部部署",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Cerebras's $1.1B 40 MW colocation deal with Digi Power X in Alabama",
+   "title_zh": "Cerebras 与 Digi Power X 签订阿拉巴马州 40 兆瓦、11 亿美元托管协议",
+   "summary_en": "On 5 May 2026 Digi Power X signed a master services agreement with Cerebras Systems to host Cerebras's AI systems in a purpose-built 40 MW campus in Columbiana, Alabama, worth about $1.1 billion over an initial 10-year term and up to $2.5 billion with renewals; Digi self-funds the first phase.",
+   "summary_zh": "2026 年 5 月 5 日，Digi Power X 与 Cerebras Systems 签订主服务协议，在阿拉巴马州哥伦比亚纳专门建设的 40 兆瓦园区托管 Cerebras 的 AI 系统，首个 10 年期价值约 11 亿美元，含续约最多 25 亿美元；一期由 Digi 自筹资金。",
+   "sources": [
+    {
+     "url": "https://finviz.com/news/350588/digi-power-x-signs-ai-colocation-agreement-with-leading-ai-compute-company-for-40-mw-data-center-in-columbiana-alabama",
+     "publisher": "Digi Power X (press release via ACCESS Newswire)",
+     "date": "2026-05-05",
+     "title": "Digi Power X Signs AI Colocation Agreement with Leading AI Compute Company for 40 MW Data Center in Columbiana, Alabama",
+     "type": "official"
+    },
+    {
+     "url": "https://finance.yahoo.com/sectors/technology/articles/digi-power-x-secures-1-132900027.html",
+     "publisher": "Proactive (via Yahoo Finance)",
+     "date": "2026-05-05",
+     "title": "Digi Power X secures $1.1B data center contract with AI chip maker Cerebras Systems",
+     "type": "news"
+    }
+   ],
+   "last_checked": "2026-12-10",
    "origin": "curated"
   },
   {
@@ -27858,22 +28105,22 @@
   }
  ],
  "stats": {
-  "entities": 151,
-  "edges": 457,
-  "curated_edges": 457,
+  "entities": 153,
+  "edges": 460,
+  "curated_edges": 460,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
-    "count": 120,
+    "count": 121,
     "usd": 1275189000000,
-    "undisclosed": 77,
+    "undisclosed": 78,
     "cancelled": 1,
     "superseded": 0
    },
    "investment": {
-    "count": 150,
+    "count": 151,
     "usd": 989167282167,
-    "undisclosed": 45,
+    "undisclosed": 46,
     "cancelled": 4,
     "superseded": 1
    },
@@ -27885,8 +28132,8 @@
     "superseded": 4
    },
    "lease": {
-    "count": 31,
-    "usd": 343316000000,
+    "count": 32,
+    "usd": 344416000000,
     "undisclosed": 10,
     "cancelled": 0,
     "superseded": 0
@@ -27932,20 +28179,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3800729853426,
+  "total_usd": 3801829853426,
   "contingent_usd": 211321000000,
-  "headline_usd": 2473360000000,
-  "broad_usd": 6485410853426,
+  "headline_usd": 2476560000000,
+  "broad_usd": 6489710853426,
   "by_status_usd": {
    "announced": 9000000000,
-   "signed": 1833788571259,
+   "signed": 1834888571259,
    "in_progress": 341136000000,
    "completed": 1579305282167,
    "reported": 37500000000
   },
-  "confirmed_usd": 2535912853426,
+  "confirmed_usd": 2537012853426,
   "reported_usd": 1264817000000,
-  "binding_usd": 3754229853426,
+  "binding_usd": 3755329853426,
   "announced_usd": 46500000000,
   "circular": [
    {
@@ -29149,6 +29396,58 @@
     "undisclosed_legs": 2
    },
    {
+    "id": "loop-alibaba-minimax",
+    "entities": [
+     "alibaba",
+     "minimax"
+    ],
+    "legs": [
+     {
+      "from": "alibaba",
+      "to": "minimax",
+      "edge_ids": [
+       "alibaba-minimax-2026-01-ipo-cornerstone",
+       "alibaba-minimax-2024-03-equity"
+      ],
+      "kinds": [
+       "investment",
+       "investment"
+      ],
+      "usd": null,
+      "undisclosed": 2
+     },
+     {
+      "from": "minimax",
+      "to": "alibaba",
+      "edge_ids": [
+       "minimax-alibaba-2026-08-cloud-services-caps"
+      ],
+      "kinds": [
+       "order"
+      ],
+      "usd": null,
+      "undisclosed": 1
+     }
+    ],
+    "edges": [
+     "alibaba-minimax-2026-01-ipo-cornerstone",
+     "alibaba-minimax-2024-03-equity",
+     "minimax-alibaba-2026-08-cloud-services-caps"
+    ],
+    "kinds": [
+     "investment",
+     "investment",
+     "order"
+    ],
+    "usd": [
+     null,
+     null
+    ],
+    "min_usd": null,
+    "max_usd": null,
+    "undisclosed_legs": 2
+   },
+   {
     "id": "loop-amd-samsung-anthropic",
     "entities": [
      "amd",
@@ -29944,14 +30243,14 @@
    },
    {
     "month": "2026-05",
-    "count": 24,
-    "usd": 124150000000,
-    "cumulative_usd": 2373901261259,
+    "count": 25,
+    "usd": 125250000000,
+    "cumulative_usd": 2375001261259,
     "by_kind": {
      "order": 7600000000,
      "investment": 64850000000,
      "debt": 41900000000,
-     "lease": 9800000000,
+     "lease": 10900000000,
      "vendor_financing": 0,
      "guarantee": 0
     }
@@ -29960,7 +30259,7 @@
     "month": "2026-06",
     "count": 20,
     "usd": 263732000000,
-    "cumulative_usd": 2637633261259,
+    "cumulative_usd": 2638733261259,
     "by_kind": {
      "order": 0,
      "investment": 136200000000,
@@ -29974,7 +30273,7 @@
     "month": "2026-07",
     "count": 28,
     "usd": 133209430000,
-    "cumulative_usd": 2770842691259,
+    "cumulative_usd": 2771942691259,
     "by_kind": {
      "order": 2500000000,
      "investment": 45502430000,
@@ -29986,9 +30285,9 @@
    },
    {
     "month": "2026-08",
-    "count": 24,
+    "count": 26,
     "usd": 124249000000,
-    "cumulative_usd": 2895091691259,
+    "cumulative_usd": 2896191691259,
     "by_kind": {
      "order": 10000000000,
      "investment": 36700000000,
@@ -30002,7 +30301,7 @@
     "month": "2026-09",
     "count": 29,
     "usd": 164769000000,
-    "cumulative_usd": 3059860691259,
+    "cumulative_usd": 3060960691259,
     "by_kind": {
      "order": 34400000000,
      "investment": 45209000000,
@@ -30016,7 +30315,7 @@
     "month": "2026-10",
     "count": 29,
     "usd": 460938000000,
-    "cumulative_usd": 3520798691259,
+    "cumulative_usd": 3521898691259,
     "by_kind": {
      "order": 6400000000,
      "investment": 59200000000,
@@ -30030,7 +30329,7 @@
     "month": "2026-11",
     "count": 27,
     "usd": 245041162382,
-    "cumulative_usd": 3765839853641,
+    "cumulative_usd": 3766939853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
@@ -30044,7 +30343,7 @@
     "month": "2026-12",
     "count": 6,
     "usd": 34889999785,
-    "cumulative_usd": 3800729853426,
+    "cumulative_usd": 3801829853426,
     "by_kind": {
      "order": 0,
      "investment": 17499999785,
