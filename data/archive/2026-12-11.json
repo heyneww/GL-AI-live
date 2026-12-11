@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:27:27Z",
+ "generated_at": "2026-12-11T10:47:11Z",
  "monitor": {
   "last_run": "2026-12-11T09:26:55Z",
   "sec_items": 272,
@@ -6298,7 +6298,7 @@
     "inflow_usd": {
      "order": 0,
      "investment": 0,
-     "debt": 0,
+     "debt": 600000000,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0
@@ -6314,7 +6314,7 @@
     "inflow_count": {
      "order": 0,
      "investment": 1,
-     "debt": 0,
+     "debt": 1,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0
@@ -6329,25 +6329,31 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 1,
-    "degree_curated": 1,
+    "degree": 2,
+    "degree_curated": 2,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
      "signed": 0,
      "in_progress": 0,
-     "completed": 0,
+     "completed": 600000000,
      "reported": 0
     },
-    "confirmed_usd": 0,
-    "binding_usd": 0,
+    "confirmed_usd": 600000000,
+    "binding_usd": 600000000,
     "last_edge": "2026-08-25",
     "last_source": "2026-08-25",
-    "counterparties": 1,
-    "inflow_total_usd": 0,
+    "counterparties": 2,
+    "inflow_total_usd": 600000000,
     "outflow_total_usd": 0,
-    "top_counterparties": [],
-    "concentration_top3": 0
+    "top_counterparties": [
+     {
+      "id": "santander",
+      "usd": 600000000,
+      "share": 1.0
+     }
+    ],
+    "concentration_top3": 1.0
    }
   },
   {
@@ -9270,6 +9276,76 @@
       "id": "helix-digital-infrastructure",
       "usd": 1000000000,
       "share": 0.03125
+     }
+    ],
+    "concentration_top3": 1.0
+   }
+  },
+  {
+   "id": "santander",
+   "name": "Banco Santander",
+   "name_zh": "桑坦德集团（Banco Santander）",
+   "group": "financier",
+   "ticker": "SAN",
+   "country": "ES",
+   "origin": "research",
+   "stats": {
+    "inflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 600000000,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "inflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 1,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "guaranteed_out_usd": 0,
+    "guaranteed_in_usd": 0,
+    "degree": 1,
+    "degree_curated": 1,
+    "candidate_edges": 0,
+    "by_status_usd": {
+     "announced": 0,
+     "signed": 0,
+     "in_progress": 0,
+     "completed": 600000000,
+     "reported": 0
+    },
+    "confirmed_usd": 600000000,
+    "binding_usd": 600000000,
+    "last_edge": "2025-10-16",
+    "last_source": "2025-10-16",
+    "counterparties": 1,
+    "inflow_total_usd": 0,
+    "outflow_total_usd": 600000000,
+    "top_counterparties": [
+     {
+      "id": "lancium",
+      "usd": 600000000,
+      "share": 1.0
      }
     ],
     "concentration_top3": 1.0
@@ -24142,6 +24218,43 @@
    "origin": "curated"
   },
   {
+   "id": "santander-lancium-2025-10-clean-campus-financing",
+   "kind": "debt",
+   "subkind": "project finance term loan",
+   "subkind_zh": "项目融资定期贷款",
+   "from": "santander",
+   "to": "lancium",
+   "amount_usd": 600000000,
+   "amount_text": "$600M debt financing, closed; Santander was sole structuring bank, sole underwriter, left lead and administrative agent (Wilmington Trust collateral agent); pricing and maturity not disclosed",
+   "amount_text_zh": "6 亿美元债务融资，已完成；桑坦德集团担任唯一结构安排行、唯一承销商、主牵头行及行政代理行（Wilmington Trust 为抵押品代理）；利率及期限未披露",
+   "announced": "2025-10-16",
+   "term": null,
+   "status": "completed",
+   "confidence": "confirmed",
+   "title_en": "Lancium's $600M debt financing for the Abilene Stargate campus, led by Santander",
+   "title_zh": "Lancium 获桑坦德集团牵头的 6 亿美元债务融资，用于 Abilene 星际之门园区",
+   "summary_en": "On 16 October 2025 Lancium said it had secured $600 million of debt financing, structured, underwritten and administered by Santander, to advance its 1.2 GW Clean Campus in Abilene, Texas, the first Stargate site, with flexibility to fund other projects in its portfolio.",
+   "summary_zh": "2025 年 10 月 16 日，Lancium 宣布获得由桑坦德集团结构安排、承销并担任行政代理的 6 亿美元债务融资，用于推进其位于得克萨斯州 Abilene 的 1.2 吉瓦清洁园区（星际之门首个站点），并可用于其组合中的其他项目。",
+   "sources": [
+    {
+     "url": "https://www.prnewswire.com/news-releases/lancium-secures-600-million-debt-financing-to-advance-clean-campus-development-starting-with-1-2-gw-abilene-site-302585635.html",
+     "publisher": "Lancium (PR Newswire)",
+     "date": "2025-10-16",
+     "title": "Lancium Secures $600 Million Debt Financing to Advance Clean Campus Development, Starting with 1.2 GW Abilene Site",
+     "type": "official"
+    },
+    {
+     "url": "https://www.abfjournal.com/lancium-secures-600mm-million-debt-financing-to-advance-clean-campus-development",
+     "publisher": "ABF Journal",
+     "date": "2025-10-16",
+     "title": "Lancium Secures $600MM Debt Financing to Advance Clean Campus Development",
+     "type": "news"
+    }
+   ],
+   "last_checked": "2026-12-11",
+   "origin": "curated"
+  },
+  {
    "id": "aip-aligned-2025-10-acquisition",
    "kind": "investment",
    "subkind": "acquisition",
@@ -28105,9 +28218,9 @@
   }
  ],
  "stats": {
-  "entities": 153,
-  "edges": 460,
-  "curated_edges": 460,
+  "entities": 154,
+  "edges": 461,
+  "curated_edges": 461,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
@@ -28125,8 +28238,8 @@
     "superseded": 1
    },
    "debt": {
-    "count": 144,
-    "usd": 1193057571259,
+    "count": 145,
+    "usd": 1193657571259,
     "undisclosed": 8,
     "cancelled": 0,
     "superseded": 4
@@ -28179,20 +28292,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3801829853426,
+  "total_usd": 3802429853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2476560000000,
-  "broad_usd": 6489710853426,
+  "broad_usd": 6490310853426,
   "by_status_usd": {
    "announced": 9000000000,
    "signed": 1834888571259,
    "in_progress": 341136000000,
-   "completed": 1579305282167,
+   "completed": 1579905282167,
    "reported": 37500000000
   },
-  "confirmed_usd": 2537012853426,
+  "confirmed_usd": 2537612853426,
   "reported_usd": 1264817000000,
-  "binding_usd": 3755329853426,
+  "binding_usd": 3755929853426,
   "announced_usd": 46500000000,
   "circular": [
    {
@@ -30145,13 +30258,13 @@
    },
    {
     "month": "2025-10",
-    "count": 25,
-    "usd": 413625000000,
-    "cumulative_usd": 1157370000000,
+    "count": 26,
+    "usd": 414225000000,
+    "cumulative_usd": 1157970000000,
     "by_kind": {
      "order": 250000000000,
      "investment": 49600000000,
-     "debt": 99525000000,
+     "debt": 100125000000,
      "lease": 14500000000,
      "vendor_financing": 0,
      "guarantee": 0
@@ -30161,7 +30274,7 @@
     "month": "2025-11",
     "count": 19,
     "usd": 170528000000,
-    "cumulative_usd": 1327898000000,
+    "cumulative_usd": 1328498000000,
     "by_kind": {
      "order": 97900000000,
      "investment": 2565000000,
@@ -30175,7 +30288,7 @@
     "month": "2025-12",
     "count": 10,
     "usd": 21437500000,
-    "cumulative_usd": 1349335500000,
+    "cumulative_usd": 1349935500000,
     "by_kind": {
      "order": 0,
      "investment": 8250000000,
@@ -30189,7 +30302,7 @@
     "month": "2026-01",
     "count": 26,
     "usd": 55617571259,
-    "cumulative_usd": 1404953071259,
+    "cumulative_usd": 1405553071259,
     "by_kind": {
      "order": 21800000000,
      "investment": 24177000000,
@@ -30203,7 +30316,7 @@
     "month": "2026-02",
     "count": 21,
     "usd": 310700000000,
-    "cumulative_usd": 1715653071259,
+    "cumulative_usd": 1716253071259,
     "by_kind": {
      "order": 101400000000,
      "investment": 139450000000,
@@ -30217,7 +30330,7 @@
     "month": "2026-03",
     "count": 23,
     "usd": 187917500000,
-    "cumulative_usd": 1903570571259,
+    "cumulative_usd": 1904170571259,
     "by_kind": {
      "order": 55800000000,
      "investment": 20000000000,
@@ -30231,7 +30344,7 @@
     "month": "2026-04",
     "count": 23,
     "usd": 346180690000,
-    "cumulative_usd": 2249751261259,
+    "cumulative_usd": 2250351261259,
     "by_kind": {
      "order": 258300000000,
      "investment": 46740690000,
@@ -30245,7 +30358,7 @@
     "month": "2026-05",
     "count": 25,
     "usd": 125250000000,
-    "cumulative_usd": 2375001261259,
+    "cumulative_usd": 2375601261259,
     "by_kind": {
      "order": 7600000000,
      "investment": 64850000000,
@@ -30259,7 +30372,7 @@
     "month": "2026-06",
     "count": 20,
     "usd": 263732000000,
-    "cumulative_usd": 2638733261259,
+    "cumulative_usd": 2639333261259,
     "by_kind": {
      "order": 0,
      "investment": 136200000000,
@@ -30273,7 +30386,7 @@
     "month": "2026-07",
     "count": 28,
     "usd": 133209430000,
-    "cumulative_usd": 2771942691259,
+    "cumulative_usd": 2772542691259,
     "by_kind": {
      "order": 2500000000,
      "investment": 45502430000,
@@ -30287,7 +30400,7 @@
     "month": "2026-08",
     "count": 26,
     "usd": 124249000000,
-    "cumulative_usd": 2896191691259,
+    "cumulative_usd": 2896791691259,
     "by_kind": {
      "order": 10000000000,
      "investment": 36700000000,
@@ -30301,7 +30414,7 @@
     "month": "2026-09",
     "count": 29,
     "usd": 164769000000,
-    "cumulative_usd": 3060960691259,
+    "cumulative_usd": 3061560691259,
     "by_kind": {
      "order": 34400000000,
      "investment": 45209000000,
@@ -30315,7 +30428,7 @@
     "month": "2026-10",
     "count": 29,
     "usd": 460938000000,
-    "cumulative_usd": 3521898691259,
+    "cumulative_usd": 3522498691259,
     "by_kind": {
      "order": 6400000000,
      "investment": 59200000000,
@@ -30329,7 +30442,7 @@
     "month": "2026-11",
     "count": 27,
     "usd": 245041162382,
-    "cumulative_usd": 3766939853641,
+    "cumulative_usd": 3767539853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
@@ -30343,7 +30456,7 @@
     "month": "2026-12",
     "count": 6,
     "usd": 34889999785,
-    "cumulative_usd": 3801829853426,
+    "cumulative_usd": 3802429853426,
     "by_kind": {
      "order": 0,
      "investment": 17499999785,

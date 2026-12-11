@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T09:27:27Z",
+ "generated_at": "2026-12-11T10:47:11Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-11, https://heyneww.github.io/GL-AI-live/",
@@ -6257,7 +6257,7 @@
     "inflow_usd": {
      "order": 0,
      "investment": 0,
-     "debt": 0,
+     "debt": 600000000,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0
@@ -6273,7 +6273,7 @@
     "inflow_count": {
      "order": 0,
      "investment": 1,
-     "debt": 0,
+     "debt": 1,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0
@@ -6288,25 +6288,31 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 1,
-    "degree_curated": 1,
+    "degree": 2,
+    "degree_curated": 2,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
      "signed": 0,
      "in_progress": 0,
-     "completed": 0,
+     "completed": 600000000,
      "reported": 0
     },
-    "confirmed_usd": 0,
-    "binding_usd": 0,
+    "confirmed_usd": 600000000,
+    "binding_usd": 600000000,
     "last_edge": "2026-08-25",
     "last_source": "2026-08-25",
-    "counterparties": 1,
-    "inflow_total_usd": 0,
+    "counterparties": 2,
+    "inflow_total_usd": 600000000,
     "outflow_total_usd": 0,
-    "top_counterparties": [],
-    "concentration_top3": 0
+    "top_counterparties": [
+     {
+      "id": "santander",
+      "usd": 600000000,
+      "share": 1.0
+     }
+    ],
+    "concentration_top3": 1.0
    }
   },
   {
@@ -9229,6 +9235,76 @@
       "id": "helix-digital-infrastructure",
       "usd": 1000000000,
       "share": 0.03125
+     }
+    ],
+    "concentration_top3": 1.0
+   }
+  },
+  {
+   "id": "santander",
+   "name": "Banco Santander",
+   "name_zh": "桑坦德集团（Banco Santander）",
+   "group": "financier",
+   "ticker": "SAN",
+   "country": "ES",
+   "origin": "research",
+   "stats": {
+    "inflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 600000000,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "inflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 1,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "guaranteed_out_usd": 0,
+    "guaranteed_in_usd": 0,
+    "degree": 1,
+    "degree_curated": 1,
+    "candidate_edges": 0,
+    "by_status_usd": {
+     "announced": 0,
+     "signed": 0,
+     "in_progress": 0,
+     "completed": 600000000,
+     "reported": 0
+    },
+    "confirmed_usd": 600000000,
+    "binding_usd": 600000000,
+    "last_edge": "2025-10-16",
+    "last_source": "2025-10-16",
+    "counterparties": 1,
+    "inflow_total_usd": 0,
+    "outflow_total_usd": 600000000,
+    "top_counterparties": [
+     {
+      "id": "lancium",
+      "usd": 600000000,
+      "share": 1.0
      }
     ],
     "concentration_top3": 1.0
