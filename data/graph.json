@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:56:00Z",
+ "generated_at": "2026-12-12T10:47:34Z",
  "monitor": {
   "last_run": "2026-12-12T09:55:33Z",
   "sec_items": 273,
@@ -8983,6 +8983,70 @@
    }
   },
   {
+   "id": "reflection-ai",
+   "name": "Reflection AI",
+   "name_zh": "Reflection AI",
+   "group": "model_lab",
+   "ticker": null,
+   "country": "US",
+   "origin": "research",
+   "stats": {
+    "inflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "inflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_count": {
+     "order": 1,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "guaranteed_out_usd": 0,
+    "guaranteed_in_usd": 0,
+    "degree": 1,
+    "degree_curated": 1,
+    "candidate_edges": 0,
+    "by_status_usd": {
+     "announced": 0,
+     "signed": 0,
+     "in_progress": 0,
+     "completed": 0,
+     "reported": 0
+    },
+    "confirmed_usd": 0,
+    "binding_usd": 0,
+    "last_edge": "2026-06-22",
+    "last_source": "2026-06-23",
+    "counterparties": 1,
+    "inflow_total_usd": 0,
+    "outflow_total_usd": 0,
+    "top_counterparties": [],
+    "concentration_top3": 0
+   }
+  },
+  {
    "id": "related-digital",
    "name": "Related Digital",
    "name_zh": "Related Digital",
@@ -9831,7 +9895,7 @@
      "guarantee": 0
     },
     "inflow_count": {
-     "order": 2,
+     "order": 3,
      "investment": 1,
      "debt": 2,
      "lease": 0,
@@ -9848,8 +9912,8 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 8,
-    "degree_curated": 8,
+    "degree": 9,
+    "degree_curated": 9,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
@@ -9862,7 +9926,7 @@
     "binding_usd": 154850000000,
     "last_edge": "2026-10-26",
     "last_source": "2026-12-04",
-    "counterparties": 8,
+    "counterparties": 9,
     "inflow_total_usd": 111250000000,
     "outflow_total_usd": 43600000000,
     "top_counterparties": [
@@ -17564,6 +17628,45 @@
      "publisher": "E&E News",
      "date": "2026-06-23",
      "title": "Chevron inks deal to power Microsoft data center in Texas"
+    }
+   ],
+   "origin": "curated"
+  },
+  {
+   "id": "reflection-ai-spacex-2026-06-colossus-2-compute",
+   "kind": "order",
+   "subkind": "data-centre compute rental",
+   "from": "reflection-ai",
+   "to": "spacex",
+   "amount_usd": null,
+   "amount_text": "$150M a month from 1 Jul 2026 through 2029 (CNBC: about $6.3B if run to term); either side can end it on 90 days' notice after the first three months, so no committed total is counted (same rule as the other SpaceX rentals)",
+   "amount_text_zh": "自 2026 年 7 月 1 日起至 2029 年每月 1.5 亿美元（据 CNBC，若履行至期满约 63 亿美元）；前三个月后任一方可提前 90 天通知终止，因此不计入承诺金额（与 SpaceX 其他算力租用相同）",
+   "headline_usd": 6300000000,
+   "announced": "2026-06-22",
+   "term": "Jul 2026 to 2029",
+   "term_zh": "2026 年 7 月至 2029 年",
+   "status": "signed",
+   "confidence": "reported",
+   "title_en": "Reflection AI rents SpaceX Colossus 2 compute ($150M a month)",
+   "title_zh": "Reflection AI 租用 SpaceX Colossus 2 算力（每月 1.5 亿美元）",
+   "summary_en": "Open-source model lab Reflection AI signed to pay SpaceX $150M a month from July 2026 through 2029 for Nvidia GB300 capacity at the Colossus 2 data centre, about $6.3B over the full term, according to materials seen by CNBC and a Bloomberg report. Either side can end it on 90 days' notice after the first three months.",
+   "summary_zh": "据 CNBC 所见资料及彭博社报道，开源模型公司 Reflection AI 签约自 2026 年 7 月起至 2029 年每月向 SpaceX 支付 1.5 亿美元，租用 Colossus 2 数据中心的英伟达 GB300 算力，全期约 63 亿美元。前三个月后任一方可提前 90 天通知终止。",
+   "note_en": "Not counted in the committed total: the contract can be ended on 90 days' notice and no source states a non-cancellable amount. The broad view includes the $6.3B.",
+   "note_zh": "不计入承诺合计：合同可提前 90 天通知终止，且无来源说明不可撤销金额。宽口径视图计入 63 亿美元。",
+   "sources": [
+    {
+     "url": "https://www.cnbc.com/2026/06/22/spacex-ai-colossus-data-center-reflection.html",
+     "publisher": "CNBC",
+     "date": "2026-06-22",
+     "title": "SpaceX signs computing power deal with open-source AI startup Reflection worth up to $6.3 billion",
+     "type": "news"
+    },
+    {
+     "url": "https://www.eweek.com/news/spacex-reflection-ai-data-center-capacity-deal/",
+     "publisher": "eWeek",
+     "date": "2026-06-23",
+     "title": "Elon Musk's SpaceX Turns to Reflection AI in $6.3B Compute Deal",
+     "type": "news"
     }
    ],
    "origin": "curated"
@@ -30424,15 +30527,15 @@
   }
  ],
  "stats": {
-  "entities": 154,
-  "edges": 461,
-  "curated_edges": 461,
+  "entities": 155,
+  "edges": 462,
+  "curated_edges": 462,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
-    "count": 121,
+    "count": 122,
     "usd": 1275189000000,
-    "undisclosed": 78,
+    "undisclosed": 79,
     "cancelled": 1,
     "superseded": 0
    },
@@ -30500,8 +30603,8 @@
   },
   "total_usd": 3802429853426,
   "contingent_usd": 211321000000,
-  "headline_usd": 2476560000000,
-  "broad_usd": 6490310853426,
+  "headline_usd": 2482860000000,
+  "broad_usd": 6496610853426,
   "by_status_usd": {
    "announced": 9000000000,
    "signed": 1834888571259,
@@ -32576,7 +32679,7 @@
    },
    {
     "month": "2026-06",
-    "count": 20,
+    "count": 21,
     "usd": 263732000000,
     "cumulative_usd": 2639333261259,
     "by_kind": {
