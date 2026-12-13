@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T10:45:36Z",
+ "generated_at": "2026-12-13T22:46:15Z",
  "monitor": {
   "last_run": "2026-12-13T07:44:40Z",
   "sec_items": 271,
@@ -8360,7 +8360,7 @@
    "stats": {
     "inflow_usd": {
      "order": 0,
-     "investment": 193600000000,
+     "investment": 197600000000,
      "debt": 4000000000,
      "lease": 0,
      "vendor_financing": 0,
@@ -8376,7 +8376,7 @@
     },
     "inflow_count": {
      "order": 1,
-     "investment": 12,
+     "investment": 13,
      "debt": 1,
      "lease": 0,
      "vendor_financing": 0,
@@ -8392,51 +8392,51 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 33,
-    "degree_curated": 33,
+    "degree": 34,
+    "degree_curated": 34,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 1000000000,
      "signed": 655004571259,
      "in_progress": 80400000000,
-     "completed": 188600000000,
+     "completed": 192600000000,
      "reported": 11000000000
     },
     "confirmed_usd": 525904571259,
-    "binding_usd": 924004571259,
+    "binding_usd": 928004571259,
     "last_edge": "2026-11-16",
     "last_source": "2026-11-16",
     "counterparties": 21,
-    "inflow_total_usd": 197600000000,
+    "inflow_total_usd": 201600000000,
     "outflow_total_usd": 738404571259,
     "top_counterparties": [
      {
       "id": "oracle",
       "usd": 300000000000,
-      "share": 0.3205112551923505
+      "share": 0.31914738414324245
      },
      {
       "id": "microsoft",
       "usd": 263000000000,
-      "share": 0.28098153371862733
+      "share": 0.27978587343224254
      },
      {
       "id": "amazon",
       "usd": 188000000000,
-      "share": 0.20085371992053966
+      "share": 0.19999902739643194
      },
      {
       "id": "softbank",
       "usd": 60000000000,
-      "share": 0.0641022510384701
+      "share": 0.0638294768286485
      },
      {
       "id": "private-investors",
-      "usd": 39600000000,
-      "share": 0.04230748568539027
+      "usd": 43600000000,
+      "share": 0.046382753162151236
      }
     ],
-    "concentration_top3": 0.8023465088315175
+    "concentration_top3": 0.7989322849719169
    }
   },
   {
@@ -8687,7 +8687,7 @@
     },
     "outflow_usd": {
      "order": 0,
-     "investment": 208515330000,
+     "investment": 212515330000,
      "debt": 2360000000,
      "lease": 0,
      "vendor_financing": 0,
@@ -8703,7 +8703,7 @@
     },
     "outflow_count": {
      "order": 0,
-     "investment": 30,
+     "investment": 31,
      "debt": 1,
      "lease": 0,
      "vendor_financing": 0,
@@ -8711,51 +8711,51 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 31,
-    "degree_curated": 31,
+    "degree": 32,
+    "degree_curated": 32,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
      "signed": 0,
      "in_progress": 3900000000,
-     "completed": 192475330000,
+     "completed": 196475330000,
      "reported": 14500000000
     },
     "confirmed_usd": 117465330000,
-    "binding_usd": 196375330000,
+    "binding_usd": 200375330000,
     "last_edge": "2026-11-06",
     "last_source": "2026-11-24",
     "counterparties": 17,
     "inflow_total_usd": 0,
-    "outflow_total_usd": 210875330000,
+    "outflow_total_usd": 214875330000,
     "top_counterparties": [
      {
       "id": "anthropic",
       "usd": 90220000000,
-      "share": 0.42783572644557333
+      "share": 0.41987137378683725
      },
      {
       "id": "openai",
-      "usd": 39600000000,
-      "share": 0.18778868063893486
+      "usd": 43600000000,
+      "share": 0.20290835620822548
      },
      {
       "id": "xai",
       "usd": 32000000000,
-      "share": 0.15174842879913927
+      "share": 0.1489235641895233
      },
      {
       "id": "deepseek",
       "usd": 15800000000,
-      "share": 0.07492578671957502
+      "share": 0.07353100981857713
      },
      {
       "id": "moonshot-ai",
       "usd": 6000000000,
-      "share": 0.028452830399838615
+      "share": 0.027923168285535618
      }
     ],
-    "concentration_top3": 0.7673728358836475
+    "concentration_top3": 0.771703294184586
    }
   },
   {
@@ -18879,6 +18879,48 @@
      "publisher": "SEC EDGAR (IREN Ltd 8-K)",
      "date": "2026-05-14",
      "title": "IREN 8-K: $3.0B 1.00% Convertible Senior Notes due 2033 issued"
+    }
+   ],
+   "origin": "curated"
+  },
+  {
+   "id": "private-investors-openai-2026-05-deployco-equity",
+   "kind": "investment",
+   "subkind": "equity funding round",
+   "from": "private-investors",
+   "to": "openai",
+   "amount_usd": 4000000000,
+   "amount_text": "More than $4B from 19 investors led by TPG (with Brookfield, Advent, Bain Capital, Goanna) at a $10B pre-money valuation of The Deployment Company; OpenAI adds $500M and may add $1B more later (option, not counted)",
+   "amount_text_zh": "由德太投资（TPG）牵头的 19 家投资者（含布鲁克菲尔德、Advent、贝恩资本、Goanna）出资逾 40 亿美元，The Deployment Company 投前估值 100 亿美元；OpenAI 出资 5 亿美元，并可在日后追加 10 亿美元（选择权，不计入）",
+   "announced": "2026-05-11",
+   "term": null,
+   "status": "completed",
+   "confidence": "reported",
+   "title_en": "Private-equity group invests $4B in OpenAI's Deployment Company",
+   "title_zh": "私募股权投资者向 OpenAI 旗下 The Deployment Company 投资 40 亿美元",
+   "summary_en": "OpenAI launched The Deployment Company (DeployCo), a majority-owned joint venture that embeds OpenAI engineers and products in companies owned by buyout firms, with more than $4B from a TPG-led group of 19 investors. The Financial Times and Bloomberg reported that OpenAI guarantees the investors a minimum 17.5% annual return over five years, with profits capped; Reuters could not confirm those terms.",
+   "summary_zh": "OpenAI 成立控股合资公司 The Deployment Company（DeployCo），将 OpenAI 的工程师和产品引入并购基金旗下企业，由德太投资（TPG）牵头的 19 家投资者出资逾 40 亿美元。据英国《金融时报》和彭博社报道，OpenAI 向投资者保证五年内每年最低 17.5% 的回报，并设收益上限；路透社未能证实上述条款。",
+   "sources": [
+    {
+     "url": "https://siliconangle.com/2026/05/11/openai-launches-professional-services-business-4b-investment/",
+     "publisher": "SiliconANGLE",
+     "date": "2026-05-11",
+     "title": "OpenAI launches professional services business with $4B investment",
+     "type": "news"
+    },
+    {
+     "url": "https://axios.com/2026/05/11/openai-deployco-private-equity",
+     "publisher": "Axios",
+     "date": "2026-05-11",
+     "title": "OpenAI launches AI consulting arm valued at $14 billion",
+     "type": "news"
+    },
+    {
+     "url": "https://www.pehub.com/openai-raises-more-than-4bn-from-tpg-led-pe-investor-group-to-launch-openai-deployment-company/",
+     "publisher": "PE Hub",
+     "date": "2026-05-11",
+     "title": "OpenAI raises more than $4bn from TPG-led PE investor group to launch OpenAI Deployment Company",
+     "type": "news"
     }
    ],
    "origin": "curated"
@@ -30612,8 +30654,8 @@
  ],
  "stats": {
   "entities": 155,
-  "edges": 464,
-  "curated_edges": 464,
+  "edges": 465,
+  "curated_edges": 465,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
@@ -30624,8 +30666,8 @@
     "superseded": 0
    },
    "investment": {
-    "count": 152,
-    "usd": 991167282167,
+    "count": 153,
+    "usd": 995167282167,
     "undisclosed": 46,
     "cancelled": 4,
     "superseded": 1
@@ -30685,20 +30727,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3805429853426,
+  "total_usd": 3809429853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2482860000000,
-  "broad_usd": 6499610853426,
+  "broad_usd": 6503610853426,
   "by_status_usd": {
    "announced": 9000000000,
    "signed": 1835888571259,
    "in_progress": 341136000000,
-   "completed": 1581905282167,
+   "completed": 1585905282167,
    "reported": 37500000000
   },
   "confirmed_usd": 2537612853426,
-  "reported_usd": 1267817000000,
-  "binding_usd": 3758929853426,
+  "reported_usd": 1271817000000,
+  "binding_usd": 3762929853426,
   "announced_usd": 46500000000,
   "circular": [
    {
@@ -32749,12 +32791,12 @@
    },
    {
     "month": "2026-05",
-    "count": 25,
-    "usd": 125250000000,
-    "cumulative_usd": 2377601261259,
+    "count": 26,
+    "usd": 129250000000,
+    "cumulative_usd": 2381601261259,
     "by_kind": {
      "order": 7600000000,
-     "investment": 64850000000,
+     "investment": 68850000000,
      "debt": 41900000000,
      "lease": 10900000000,
      "vendor_financing": 0,
@@ -32765,7 +32807,7 @@
     "month": "2026-06",
     "count": 21,
     "usd": 263732000000,
-    "cumulative_usd": 2641333261259,
+    "cumulative_usd": 2645333261259,
     "by_kind": {
      "order": 0,
      "investment": 136200000000,
@@ -32779,7 +32821,7 @@
     "month": "2026-07",
     "count": 29,
     "usd": 134209430000,
-    "cumulative_usd": 2775542691259,
+    "cumulative_usd": 2779542691259,
     "by_kind": {
      "order": 3500000000,
      "investment": 45502430000,
@@ -32793,7 +32835,7 @@
     "month": "2026-08",
     "count": 26,
     "usd": 124249000000,
-    "cumulative_usd": 2899791691259,
+    "cumulative_usd": 2903791691259,
     "by_kind": {
      "order": 10000000000,
      "investment": 36700000000,
@@ -32807,7 +32849,7 @@
     "month": "2026-09",
     "count": 29,
     "usd": 164769000000,
-    "cumulative_usd": 3064560691259,
+    "cumulative_usd": 3068560691259,
     "by_kind": {
      "order": 34400000000,
      "investment": 45209000000,
@@ -32821,7 +32863,7 @@
     "month": "2026-10",
     "count": 29,
     "usd": 460938000000,
-    "cumulative_usd": 3525498691259,
+    "cumulative_usd": 3529498691259,
     "by_kind": {
      "order": 6400000000,
      "investment": 59200000000,
@@ -32835,7 +32877,7 @@
     "month": "2026-11",
     "count": 27,
     "usd": 245041162382,
-    "cumulative_usd": 3770539853641,
+    "cumulative_usd": 3774539853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
@@ -32849,7 +32891,7 @@
     "month": "2026-12",
     "count": 6,
     "usd": 34889999785,
-    "cumulative_usd": 3805429853426,
+    "cumulative_usd": 3809429853426,
     "by_kind": {
      "order": 0,
      "investment": 17499999785,
