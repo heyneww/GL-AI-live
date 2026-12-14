@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:17:51Z",
+ "generated_at": "2026-12-14T10:46:40Z",
  "monitor": {
   "last_run": "2026-12-14T08:17:25Z",
   "sec_items": 268,
@@ -6711,7 +6711,7 @@
    "stats": {
     "inflow_usd": {
      "order": 0,
-     "investment": 0,
+     "investment": 2000000000,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -6727,7 +6727,7 @@
     },
     "inflow_count": {
      "order": 1,
-     "investment": 1,
+     "investment": 2,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -6743,25 +6743,31 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 3,
-    "degree_curated": 3,
+    "degree": 4,
+    "degree_curated": 4,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
      "signed": 0,
      "in_progress": 0,
-     "completed": 0,
+     "completed": 2000000000,
      "reported": 0
     },
-    "confirmed_usd": 0,
-    "binding_usd": 0,
+    "confirmed_usd": 2000000000,
+    "binding_usd": 2000000000,
     "last_edge": "2026-11-02",
     "last_source": "2026-11-02",
-    "counterparties": 2,
-    "inflow_total_usd": 0,
+    "counterparties": 3,
+    "inflow_total_usd": 2000000000,
     "outflow_total_usd": 0,
-    "top_counterparties": [],
-    "concentration_top3": 0
+    "top_counterparties": [
+     {
+      "id": "nvidia",
+      "usd": 2000000000,
+      "share": 1.0
+     }
+    ],
+    "concentration_top3": 1.0
    }
   },
   {
@@ -8086,7 +8092,7 @@
     },
     "outflow_usd": {
      "order": 36800000000,
-     "investment": 80000000000,
+     "investment": 82000000000,
      "debt": 3500000000,
      "lease": 21100000000,
      "vendor_financing": 0,
@@ -8102,7 +8108,7 @@
     },
     "outflow_count": {
      "order": 10,
-     "investment": 20,
+     "investment": 21,
      "debt": 1,
      "lease": 3,
      "vendor_financing": 0,
@@ -8110,51 +8116,51 @@
     },
     "guaranteed_out_usd": 105000000000,
     "guaranteed_in_usd": 0,
-    "degree": 45,
-    "degree_curated": 45,
+    "degree": 46,
+    "degree_curated": 46,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 8000000000,
      "signed": 54200000000,
      "in_progress": 40000000000,
-     "completed": 104200000000,
+     "completed": 106200000000,
      "reported": 0
     },
-    "confirmed_usd": 62900000000,
-    "binding_usd": 198400000000,
+    "confirmed_usd": 64900000000,
+    "binding_usd": 200400000000,
     "last_edge": "2026-11-10",
     "last_source": "2026-12-09",
-    "counterparties": 32,
+    "counterparties": 33,
     "inflow_total_usd": 65000000000,
-    "outflow_total_usd": 141400000000,
+    "outflow_total_usd": 143400000000,
     "top_counterparties": [
      {
       "id": "oracle",
       "usd": 40000000000,
-      "share": 0.1937984496124031
+      "share": 0.19193857965451055
      },
      {
       "id": "openai",
       "usd": 30000000000,
-      "share": 0.14534883720930233
+      "share": 0.14395393474088292
      },
      {
       "id": "bond-investors",
       "usd": 25000000000,
-      "share": 0.12112403100775193
+      "share": 0.1199616122840691
      },
      {
       "id": "tsmc",
       "usd": 23200000000,
-      "share": 0.1124031007751938
+      "share": 0.11132437619961612
      },
      {
       "id": "hut-8",
       "usd": 19600000000,
-      "share": 0.09496124031007752
+      "share": 0.09404990403071017
      }
     ],
-    "concentration_top3": 0.4602713178294574
+    "concentration_top3": 0.45585412667946257
    }
   },
   {
@@ -12761,6 +12767,7 @@
      "type": "filing"
     }
    ],
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -13252,6 +13259,7 @@
      "title": "Nvidia, AMD to invest $4 billion in Meta as tech giants deepen AI partnership"
     }
    ],
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -15070,6 +15078,7 @@
      "type": "news"
     }
    ],
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -15110,6 +15119,7 @@
      "type": "news"
     }
    ],
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -15247,6 +15257,7 @@
      "type": "news"
     }
    ],
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -15315,8 +15326,8 @@
    "confidence": "confirmed",
    "title_en": "Nvidia to invest $1.0B more in Nscale",
    "title_zh": "英伟达将再向 Nscale 投资 10 亿美元",
-   "summary_en": "Under the $3.36B subscription agreement Nscale signed in September 2026, Nvidia is to receive a further $1.0B of convertible loan notes or non-voting shares, closing around 16 November 2026, on top of its share of the $2.36B convertible notes (their own edge). Nscale supplies Nvidia GPU capacity to Microsoft and Anthropic, so the investment is circular with its chip purchases.",
-   "summary_zh": "根据 Nscale 2026 年 9 月签署的 33.6 亿美元认购协议，英伟达将另获 10 亿美元可转换贷款票据或无投票权股份，约于 2026 年 11 月 16 日交割，此外英伟达还认购了 23.6 亿美元可转换票据中的一部分（另列为一条边）。Nscale 向微软和 Anthropic 提供英伟达 GPU 算力，因此该投资与其芯片采购形成循环。",
+   "summary_en": "Under the $3.36B subscription agreement Nscale signed in September 2026, Nvidia is to receive a further $1.0B of convertible loan notes or non-voting shares, closing around 16 November 2026, on top of its share of the $2.36B convertible notes (their own edge). Nscale supplies Nvidia GPU capacity to Microsoft and Anthropic, so the investment is circular with its chip purchases. No source seen by 14 Dec 2026 confirms that the November funding arrived; Nscale paused its Monarch campus on 9 Dec pending financing and moved its IPO to 2027.",
+   "summary_zh": "根据 Nscale 2026 年 9 月签署的 33.6 亿美元认购协议，英伟达将另获 10 亿美元可转换贷款票据或无投票权股份，约于 2026 年 11 月 16 日交割，此外英伟达还认购了 23.6 亿美元可转换票据中的一部分（另列为一条边）。Nscale 向微软和 Anthropic 提供英伟达 GPU 算力，因此该投资与其芯片采购形成循环。截至 2026 年 12 月 14 日，未见来源证实 11 月的资金已到位；Nscale 于 12 月 9 日因融资未落实暂停 Monarch 园区建设，并将首次公开募股推迟至 2027 年。",
    "distinct_from": [
     "private-investors-nscale-2026-09-convertible-loan-notes"
    ],
@@ -15329,6 +15340,7 @@
      "type": "filing"
     }
    ],
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -15412,6 +15424,7 @@
      "type": "news"
     }
    ],
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -15471,6 +15484,7 @@
      "title": "Lambda secures $1bn private debt to purchase Nvidia GPUs - report"
     }
    ],
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -15565,7 +15579,7 @@
      "type": "filing"
     }
    ],
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -15603,7 +15617,7 @@
      "type": "news"
     }
    ],
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -17277,6 +17291,7 @@
      "type": "news"
     }
    ],
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -17723,6 +17738,7 @@
      "type": "news"
     }
    ],
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -19344,7 +19360,7 @@
      "type": "news"
     }
    ],
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -20213,6 +20229,41 @@
      "date": "2026-11-12",
      "title": "Nscale plc Form S-1/A: DFS Framework Agreements (April 2026, day not given)",
      "type": "filing"
+    }
+   ],
+   "origin": "curated"
+  },
+  {
+   "id": "nvidia-marvell-2026-03-equity",
+   "kind": "investment",
+   "subkind": "equity investment",
+   "from": "nvidia",
+   "to": "marvell",
+   "amount_usd": 2000000000,
+   "amount_text": "$2B (NVIDIA: \"has invested $2 billion in Marvell\"; security type not stated)",
+   "amount_text_zh": "20 亿美元（英伟达称已向迈威尔投资 20 亿美元；证券类型未披露）",
+   "announced": "2026-03-31",
+   "term": null,
+   "status": "completed",
+   "confidence": "confirmed",
+   "title_en": "NVIDIA invests $2B in Marvell (NVLink Fusion partnership)",
+   "title_zh": "英伟达向迈威尔投资 20 亿美元（NVLink Fusion 合作）",
+   "summary_en": "NVIDIA invested $2B in Marvell as Marvell joined its NVLink Fusion platform: Marvell supplies custom XPUs and NVLink Fusion-compatible scale-up networking that connect to NVIDIA's Vera CPUs, ConnectX NICs and NVLink, and the two will also work on silicon photonics.",
+   "summary_zh": "迈威尔加入英伟达 NVLink Fusion 平台，英伟达向其投资 20 亿美元：迈威尔提供定制 XPU 及兼容 NVLink Fusion 的纵向扩展网络，与英伟达 Vera CPU、ConnectX 网卡和 NVLink 连接，双方还将合作开发硅光子技术。",
+   "sources": [
+    {
+     "url": "https://nvidianews.nvidia.com/news/nvidia-ai-ecosystem-expands-as-marvell-joins-forces-through-nvlink-fusion",
+     "publisher": "NVIDIA",
+     "date": "2026-03-31",
+     "title": "NVIDIA AI Ecosystem Expands as Marvell Joins Forces Through NVLink Fusion",
+     "type": "official"
+    },
+    {
+     "url": "https://www.tomshardware.com/tech-industry/nvidia-invests-2-billion-in-marvell-to-deepen-nvlink-fusion-partnership",
+     "publisher": "Tom's Hardware",
+     "date": "2026-03-31",
+     "title": "Nvidia invests $2 billion in Marvell to deepen NVLink Fusion partnership",
+     "type": "news"
     }
    ],
    "origin": "curated"
@@ -24142,7 +24193,7 @@
      "type": "official"
     }
    ],
-   "last_checked": "2026-12-10",
+   "last_checked": "2026-12-14",
    "origin": "curated"
   },
   {
@@ -30647,8 +30698,8 @@
  ],
  "stats": {
   "entities": 155,
-  "edges": 465,
-  "curated_edges": 465,
+  "edges": 466,
+  "curated_edges": 466,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
@@ -30659,8 +30710,8 @@
     "superseded": 0
    },
    "investment": {
-    "count": 153,
-    "usd": 995167282167,
+    "count": 154,
+    "usd": 997167282167,
     "undisclosed": 46,
     "cancelled": 4,
     "superseded": 1
@@ -30720,20 +30771,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3809429853426,
+  "total_usd": 3811429853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2482860000000,
-  "broad_usd": 6503610853426,
+  "broad_usd": 6505610853426,
   "by_status_usd": {
    "announced": 9000000000,
    "signed": 1835888571259,
    "in_progress": 341136000000,
-   "completed": 1585905282167,
+   "completed": 1587905282167,
    "reported": 37500000000
   },
-  "confirmed_usd": 2537612853426,
+  "confirmed_usd": 2539612853426,
   "reported_usd": 1271817000000,
-  "binding_usd": 3762929853426,
+  "binding_usd": 3764929853426,
   "announced_usd": 46500000000,
   "circular": [
    {
@@ -32756,12 +32807,12 @@
    },
    {
     "month": "2026-03",
-    "count": 23,
-    "usd": 187917500000,
-    "cumulative_usd": 1906170571259,
+    "count": 24,
+    "usd": 189917500000,
+    "cumulative_usd": 1908170571259,
     "by_kind": {
      "order": 55800000000,
-     "investment": 20000000000,
+     "investment": 22000000000,
      "debt": 110117500000,
      "lease": 2000000000,
      "vendor_financing": 0,
@@ -32772,7 +32823,7 @@
     "month": "2026-04",
     "count": 23,
     "usd": 346180690000,
-    "cumulative_usd": 2252351261259,
+    "cumulative_usd": 2254351261259,
     "by_kind": {
      "order": 258300000000,
      "investment": 46740690000,
@@ -32786,7 +32837,7 @@
     "month": "2026-05",
     "count": 26,
     "usd": 129250000000,
-    "cumulative_usd": 2381601261259,
+    "cumulative_usd": 2383601261259,
     "by_kind": {
      "order": 7600000000,
      "investment": 68850000000,
@@ -32800,7 +32851,7 @@
     "month": "2026-06",
     "count": 21,
     "usd": 263732000000,
-    "cumulative_usd": 2645333261259,
+    "cumulative_usd": 2647333261259,
     "by_kind": {
      "order": 0,
      "investment": 136200000000,
@@ -32814,7 +32865,7 @@
     "month": "2026-07",
     "count": 29,
     "usd": 134209430000,
-    "cumulative_usd": 2779542691259,
+    "cumulative_usd": 2781542691259,
     "by_kind": {
      "order": 3500000000,
      "investment": 45502430000,
@@ -32828,7 +32879,7 @@
     "month": "2026-08",
     "count": 26,
     "usd": 124249000000,
-    "cumulative_usd": 2903791691259,
+    "cumulative_usd": 2905791691259,
     "by_kind": {
      "order": 10000000000,
      "investment": 36700000000,
@@ -32842,7 +32893,7 @@
     "month": "2026-09",
     "count": 29,
     "usd": 164769000000,
-    "cumulative_usd": 3068560691259,
+    "cumulative_usd": 3070560691259,
     "by_kind": {
      "order": 34400000000,
      "investment": 45209000000,
@@ -32856,7 +32907,7 @@
     "month": "2026-10",
     "count": 29,
     "usd": 460938000000,
-    "cumulative_usd": 3529498691259,
+    "cumulative_usd": 3531498691259,
     "by_kind": {
      "order": 6400000000,
      "investment": 59200000000,
@@ -32870,7 +32921,7 @@
     "month": "2026-11",
     "count": 27,
     "usd": 245041162382,
-    "cumulative_usd": 3774539853641,
+    "cumulative_usd": 3776539853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
@@ -32884,7 +32935,7 @@
     "month": "2026-12",
     "count": 6,
     "usd": 34889999785,
-    "cumulative_usd": 3809429853426,
+    "cumulative_usd": 3811429853426,
     "by_kind": {
      "order": 0,
      "investment": 17499999785,
