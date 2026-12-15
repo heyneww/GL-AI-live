@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-15T05:00:36Z",
+ "generated_at": "2026-12-15T10:48:38Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-15, https://heyneww.github.io/GL-AI-live/",
  "stats": {
-  "entities": 155,
-  "edges": 466,
-  "curated_edges": 466,
+  "entities": 156,
+  "edges": 469,
+  "curated_edges": 469,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
-    "count": 123,
+    "count": 124,
     "usd": 1276189000000,
-    "undisclosed": 79,
+    "undisclosed": 80,
     "cancelled": 1,
     "superseded": 0
    },
@@ -24,16 +24,16 @@
     "superseded": 1
    },
    "debt": {
-    "count": 145,
-    "usd": 1193657571259,
-    "undisclosed": 8,
+    "count": 146,
+    "usd": 1193704571259,
+    "undisclosed": 9,
     "cancelled": 0,
     "superseded": 4
    },
    "lease": {
-    "count": 32,
+    "count": 33,
     "usd": 344416000000,
-    "undisclosed": 10,
+    "undisclosed": 11,
     "cancelled": 0,
     "superseded": 0
    },
@@ -78,20 +78,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3811429853426,
+  "total_usd": 3811476853426,
   "contingent_usd": 211321000000,
-  "headline_usd": 2482860000000,
-  "broad_usd": 6505610853426,
+  "headline_usd": 2488110000000,
+  "broad_usd": 6510907853426,
   "by_status_usd": {
    "announced": 9000000000,
-   "signed": 1835888571259,
+   "signed": 1834445571259,
    "in_progress": 341136000000,
-   "completed": 1587905282167,
+   "completed": 1589395282167,
    "reported": 37500000000
   },
-  "confirmed_usd": 2539612853426,
+  "confirmed_usd": 2539659853426,
   "reported_usd": 1271817000000,
-  "binding_usd": 3764929853426,
+  "binding_usd": 3764976853426,
   "announced_usd": 46500000000,
   "circular": [
    {
@@ -1347,6 +1347,54 @@
     "undisclosed_legs": 2
    },
    {
+    "id": "loop-alphabet-oracle",
+    "entities": [
+     "alphabet",
+     "oracle"
+    ],
+    "legs": [
+     {
+      "from": "alphabet",
+      "to": "oracle",
+      "edge_ids": [
+       "alphabet-oracle-2026-12-oci-contracts"
+      ],
+      "kinds": [
+       "order"
+      ],
+      "usd": null,
+      "undisclosed": 1
+     },
+     {
+      "from": "oracle",
+      "to": "alphabet",
+      "edge_ids": [
+       "oracle-alphabet-2026-10-tpu-oci"
+      ],
+      "kinds": [
+       "order"
+      ],
+      "usd": null,
+      "undisclosed": 1
+     }
+    ],
+    "edges": [
+     "alphabet-oracle-2026-12-oci-contracts",
+     "oracle-alphabet-2026-10-tpu-oci"
+    ],
+    "kinds": [
+     "order",
+     "order"
+    ],
+    "usd": [
+     null,
+     null
+    ],
+    "min_usd": null,
+    "max_usd": null,
+    "undisclosed_legs": 2
+   },
+   {
     "id": "loop-amd-samsung-anthropic",
     "entities": [
      "amd",
@@ -2227,12 +2275,12 @@
    {
     "month": "2026-11",
     "count": 27,
-    "usd": 245041162382,
-    "cumulative_usd": 3776539853641,
+    "usd": 245088162382,
+    "cumulative_usd": 3776586853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
-     "debt": 98963000000,
+     "debt": 99010000000,
      "lease": 0,
      "vendor_financing": 0,
      "guarantee": 0
@@ -2240,9 +2288,9 @@
    },
    {
     "month": "2026-12",
-    "count": 6,
+    "count": 9,
     "usd": 34889999785,
-    "cumulative_usd": 3811429853426,
+    "cumulative_usd": 3811476853426,
     "by_kind": {
      "order": 0,
      "investment": 17499999785,
@@ -2257,7 +2305,7 @@
    "en": "timeline groups counted deals by announcement month (the announced date, not when money moved or when the deal was added here), every month from the first deal to the build month, cumulative_usd running on the same counting rule as total_usd. Cancelled deals and guarantees are left out.",
    "zh": "timeline 按公告月份（announced 日期，而非付款或收录时间）汇总已计入的交易，从最早一笔到构建当月逐月列出，cumulative_usd 为累计值，口径与 total_usd 一致。已取消的交易与担保不计入。"
   },
-  "latest_announced": "2026-12-09",
+  "latest_announced": "2026-12-14",
   "notes": {
    "en": "total_usd sums curated deals with a disclosed amount that are not cancelled or superseded: orders, investments, debt, leases (payment commitments) and vendor financing, each deal once, supply chains not netted. Guarantees are contingent and are shown separately as contingent_usd, never inside total_usd or the per-entity inflow/outflow. Unverified candidates are counted separately. circular lists loops where money flows both ways (A invests in B, B buys from A) or around three parties (A→B→C→A), each leg counted on the same rule, undisclosed legs shown as null. confirmed_usd is the part of total_usd backed by a company filing or official release; reported_usd rests on press reports only. binding_usd covers signed, in-progress and completed deals; announced_usd the rest. Descriptive only, not investment advice.",
    "zh": "total_usd 为人工核实、已披露金额且未取消、未被取代交易的合计：订单、投资、债务、租赁（付款承诺）与供应商融资，每笔只计一次，上下游链条不抵消。担保属于或有负债，单独列为 contingent_usd，不计入 total_usd，也不计入各公司的资金流入/流出。机器提取的未核实候选关系单独统计。circular 列出资金双向流动（A 投资 B、B 向 A 采购）或三方环流（A→B→C→A）的闭环，每一段按同一规则计算，未披露金额的一段记为 null。confirmed_usd 为 total_usd 中有公司公告或监管文件佐证的部分，reported_usd 仅有媒体报道佐证；binding_usd 为已签署、进行中与已完成交易的合计，announced_usd 为其余部分。仅作描述，不构成投资建议。"

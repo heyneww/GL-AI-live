@@ -1,32 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T05:00:36Z",
- "built_at": "2026-12-15T05:00:57Z",
+ "generated_at": "2026-12-15T10:48:38Z",
+ "built_at": "2026-12-15T10:48:56Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3811429853426,
+  "total_usd": 3811476853426,
   "contingent_usd": 211321000000,
-  "headline_usd": 2482860000000,
-  "broad_usd": 6505610853426,
-  "confirmed_usd": 2539612853426,
+  "headline_usd": 2488110000000,
+  "broad_usd": 6510907853426,
+  "confirmed_usd": 2539659853426,
   "reported_usd": 1271817000000,
-  "binding_usd": 3764929853426,
-  "deals": 466,
+  "binding_usd": 3764976853426,
+  "deals": 469,
   "deals_with_amount": 308,
-  "companies": 155,
+  "companies": 156,
   "new_7d": {
-   "count": 5,
+   "count": 8,
    "usd": 21889999785
   },
   "new_30d": {
-   "count": 16,
-   "usd": 187381162167
+   "count": 19,
+   "usd": 187428162167
   },
   "announced_30d": {
-   "count": 14,
-   "usd": 187381162167
+   "count": 17,
+   "usd": 187428162167
   },
-  "latest_announced": "2026-12-09"
+  "latest_announced": "2026-12-14"
  },
  "entities": {
   "aip": {
@@ -299,6 +299,12 @@
    "group": "energy",
    "ticker": null
   },
+  "macquarie-technology": {
+   "name": "Macquarie Technology Group",
+   "name_zh": "Macquarie Technology（澳大利亚数据中心）",
+   "group": "datacenter",
+   "ticker": "MAQ"
+  },
   "meta": {
    "name": "Meta",
    "name_zh": "Meta",
@@ -494,6 +500,93 @@
  },
  "deals": [
   {
+   "id": "bond-investors-terawulf-2026-12-hawesville-notes",
+   "kind": "debt",
+   "subkind": "senior secured notes",
+   "subkind_zh": "优先担保票据",
+   "from": "bond-investors",
+   "to": "terawulf",
+   "amount_usd": null,
+   "counted_usd": 0,
+   "contingent_usd": 0,
+   "headline_usd": 5250000000,
+   "amount_text": "$5.25B of senior secured notes due 2031 proposed on 14 Dec 2026 by subsidiary Raylan Finance LLC (144A / Reg S); not yet priced, so no committed amount is counted",
+   "announced": "2026-12-14",
+   "status": "announced",
+   "confidence": "confirmed",
+   "title_en": "TeraWulf proposes $5.25B notes for Anthropic's Hawesville campus",
+   "title_zh": "TeraWulf 拟为 Anthropic 的霍斯维尔园区发行 52.5 亿美元票据",
+   "summary_en": "TeraWulf's subsidiary Raylan Finance proposed $5.25 billion of senior secured notes due 2031 to finance part of the construction of the Justified Data Campus in Hawesville, Kentucky, three buildings leased to Anthropic for 20 years. The notes are secured on the project's assets…",
+   "summary_zh": "TeraWulf 子公司 Raylan Finance 拟发行 52.5 亿美元 2031 年到期的优先担保票据，为肯塔基州霍斯维尔 Justified Data 园区的部分建设成本融资，该园区三栋楼宇已以 20 年租约租给 Anthropic。票据以项目资产为抵押，并由项目子…",
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/tectonic-exx993pressrelease.htm",
+    "publisher": "TeraWulf (SEC Form 8-K, Exhibit 99.3)",
+    "date": "2026-12-14"
+   },
+   "added": "2026-12-15",
+   "tags": [
+    "new"
+   ]
+  },
+  {
+   "id": "anthropic-macquarie-technology-2026-12-ic3-superwest-lease",
+   "kind": "lease",
+   "subkind": "15-year data-centre lease",
+   "subkind_zh": null,
+   "from": "anthropic",
+   "to": "macquarie-technology",
+   "amount_usd": null,
+   "counted_usd": 0,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "Not disclosed as a total; cash base rent of about A$190M a year once all three phases are billing (from June 2027), for 15 years with renewal options; IC3 SuperWest costs about A$1.1B (~US$709.5M) to build",
+   "announced": "2026-12-14",
+   "status": "signed",
+   "confidence": "reported",
+   "title_en": "Anthropic leases Macquarie Technology's IC3 SuperWest data centre in Sydney",
+   "title_zh": "Anthropic 租用 Macquarie Technology 位于悉尼的 IC3 SuperWest 数据中心",
+   "summary_en": "Macquarie Technology Group said an Anthropic subsidiary signed a 15-year lease for all of its IC3 SuperWest data centre at Macquarie Park, Sydney (about 55 MW per Reuters), a roughly A$1.1B build. Rent starts in June 2027 and reaches about A$190M a year when all three phases…",
+   "summary_zh": "Macquarie Technology 集团表示，Anthropic 的一家子公司签署了为期 15 年的租约，租用其位于悉尼麦格理公园的 IC3 SuperWest 数据中心全部容量（路透社称约 55 兆瓦），该数据中心建设成本约 11 亿澳元。租金自 2027 年 6 月开…",
+   "source": {
+    "url": "https://kelo.com/2026/12/14/australias-macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre/",
+    "publisher": "Reuters (via KELO)",
+    "date": "2026-12-14"
+   },
+   "added": "2026-12-15",
+   "tags": [
+    "new"
+   ]
+  },
+  {
+   "id": "alphabet-oracle-2026-12-oci-contracts",
+   "kind": "order",
+   "subkind": "cloud compute contract",
+   "subkind_zh": null,
+   "from": "alphabet",
+   "to": "oracle",
+   "amount_usd": null,
+   "counted_usd": 0,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "Not disclosed; Oracle said new cloud infrastructure contracts totalling $42B were signed in its fiscal Q2 2027 (Sep–Nov 2026) with Google, Meta and other customers, with no split by customer",
+   "announced": "2026-12-14",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Google signs new cloud infrastructure contracts with Oracle",
+   "title_zh": "谷歌与甲骨文签署新的云基础设施合同",
+   "summary_en": "Oracle's Q2 FY27 results release names Google among the customers that signed new Oracle Cloud Infrastructure contracts during the quarter, part of $42B of new contracts that also include Meta; Google's share was not disclosed. It runs alongside the October 2026 partnership…",
+   "summary_zh": "甲骨文 2027 财年第二季度业绩公告称，谷歌是当季签署甲骨文云基础设施新合同的客户之一；当季新合同合计 420 亿美元，客户还包括 Meta，谷歌所占金额未披露。此前双方于 2026 年 10 月达成合作，由甲骨文在其云上提供谷歌 TPU。",
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+    "publisher": "Oracle (SEC 8-K, Ex. 99.1)",
+    "date": "2026-12-14"
+   },
+   "added": "2026-12-15",
+   "tags": [
+    "new"
+   ]
+  },
+  {
    "id": "bank-lenders-low-carbon-infrastructure-2026-12-broadwing-loan",
    "kind": "debt",
    "subkind": "construction loan (project finance)",
@@ -565,9 +658,9 @@
    "counted_usd": 1490000000,
    "contingent_usd": 0,
    "headline_usd": null,
-   "amount_text": "$1.49B of 8.500% senior secured notes due 2031 issued by subsidiary APLD ComputeCo 4 LLC, priced 8 Dec 2026 at 95.607% (144A / Reg S); closing expected around 11 Dec 2026; proceeds build a 150 MW (critical IT) building at Delta Forge 1, leased to a Meta subsidiary, and repay the 20 Nov 2026 bridge loan",
+   "amount_text": "$1.49B of 8.500% senior secured notes due 2031 issued by subsidiary APLD ComputeCo 4 LLC, priced 8 Dec 2026 at 95.607% (144A / Reg S); closed 11 Dec 2026; proceeds build a 150 MW (critical IT) building at Delta Forge 1, leased to a Meta subsidiary, and repay the 20 Nov 2026 bridge loan",
    "announced": "2026-12-08",
-   "status": "signed",
+   "status": "completed",
    "confidence": "confirmed",
    "title_en": "Applied Digital $1.49B notes for Meta-leased Delta Forge 1 (Louisiana)",
    "title_zh": "Applied Digital 为租给 Meta 的 Delta Forge 1 园区（路易斯安那州）发行 14.9 亿美元票据",
@@ -581,6 +674,7 @@
    "added": "2026-12-09",
    "tags": [
     "new",
+    "changed",
     "recent"
    ]
   },
@@ -682,11 +776,11 @@
    "subkind_zh": "以 GPU 为抵押的定期贷款",
    "from": "morgan-stanley",
    "to": "coreweave",
-   "amount_usd": 4300000000,
-   "counted_usd": 4300000000,
+   "amount_usd": 4347000000,
+   "counted_usd": 4347000000,
    "contingent_usd": 0,
    "headline_usd": null,
-   "amount_text": "$4.3B six-year secured term loan, priced 3 Dec 2026 at 300 bp over the benchmark rate (tightened from 325 bp) and an issue price of 98.75 cents, after orders of more than $10B (Bloomberg, as reported by Longbridge); CoreWeave confirmed on 7 Dec 2026 that it priced the $4.3B delayed-draw term loan facility (DDTL 4.5) at SOFR + 300 bp; definitive documents still to be completed",
+   "amount_text": "$4.347B delayed-draw term loan facility (DDTL 4.5) signed 11 Dec 2026 (CoreWeave 8-K): draws until 30 Sep 2027, matures 11 Dec 2032, SOFR + 300 bp; Morgan Stanley Senior Funding is administrative agent, MUFG and Morgan Stanley coordinating lead arrangers; priced 3 Dec 2026 as a $4.3B loan at an issue price of 98.75 cents after orders of more than $10B (Bloomberg)",
    "announced": "2026-11-25",
    "status": "signed",
    "confidence": "confirmed",
@@ -4625,7 +4719,10 @@
   "jane-street-coreweave-2026-12-equity",
   "bank-lenders-low-carbon-infrastructure-2026-12-broadwing-loan",
   "bond-investors-applied-digital-2026-12-delta-forge-1-notes",
-  "meta-applied-digital-2026-12-delta-forge-1-lease"
+  "meta-applied-digital-2026-12-delta-forge-1-lease",
+  "alphabet-oracle-2026-12-oci-contracts",
+  "anthropic-macquarie-technology-2026-12-ic3-superwest-lease",
+  "bond-investors-terawulf-2026-12-hawesville-notes"
  ],
  "top_ids": [
   "openai-oracle-2025-09-cloud",
@@ -4650,6 +4747,30 @@
   "jpmorgan-vantage-2025-10-oracle-loans"
  ],
  "changes": [
+  {
+   "id": "bond-investors-applied-digital-2026-12-delta-forge-1-notes",
+   "date": "2026-12-15",
+   "title_en": "Applied Digital $1.49B notes for Meta-leased Delta Forge 1 (Louisiana)",
+   "title_zh": "Applied Digital 为租给 Meta 的 Delta Forge 1 园区（路易斯安那州）发行 14.9 亿美元票据",
+   "fields": {
+    "status": {
+     "from": "signed",
+     "to": "completed"
+    }
+   }
+  },
+  {
+   "id": "morgan-stanley-coreweave-2026-11-meta-gpu-loan",
+   "date": "2026-12-15",
+   "title_en": "CoreWeave's $4.3B Meta-backed GPU loan, arranged by Morgan Stanley and MUFG",
+   "title_zh": "CoreWeave 43 亿美元以 Meta 合同为支持的 GPU 贷款，由摩根士丹利和三菱日联金融集团安排",
+   "fields": {
+    "amount_usd": {
+     "from": 4300000000,
+     "to": 4347000000
+    }
+   }
+  },
   {
    "id": "jane-street-coreweave-2026-12-equity",
    "date": "2026-12-10",
@@ -4750,9 +4871,9 @@
  "by_kind": [
   {
    "kind": "order",
-   "count": 123,
+   "count": 124,
    "usd": 1276189000000,
-   "undisclosed": 79
+   "undisclosed": 80
   },
   {
    "kind": "investment",
@@ -4762,15 +4883,15 @@
   },
   {
    "kind": "debt",
-   "count": 145,
-   "usd": 1193657571259,
-   "undisclosed": 8
+   "count": 146,
+   "usd": 1193704571259,
+   "undisclosed": 9
   },
   {
    "kind": "lease",
-   "count": 32,
+   "count": 33,
    "usd": 344416000000,
-   "undisclosed": 10
+   "undisclosed": 11
   },
   {
    "kind": "vendor_financing",
@@ -4789,12 +4910,12 @@
   {
    "status": "announced",
    "usd": 9000000000,
-   "count": 17
+   "count": 18
   },
   {
    "status": "signed",
-   "usd": 1835888571259,
-   "count": 159
+   "usd": 1834445571259,
+   "count": 160
   },
   {
    "status": "in_progress",
@@ -4803,8 +4924,8 @@
   },
   {
    "status": "completed",
-   "usd": 1587905282167,
-   "count": 192
+   "usd": 1589395282167,
+   "count": 193
   },
   {
    "status": "cancelled",
@@ -5107,11 +5228,11 @@
   {
    "month": "2026-11",
    "count": 27,
-   "usd": 245041162382,
+   "usd": 245088162382,
    "by_kind": {
     "order": 0,
     "investment": 146078162382,
-    "debt": 98963000000,
+    "debt": 99010000000,
     "lease": 0,
     "vendor_financing": 0,
     "guarantee": 0
@@ -5119,7 +5240,7 @@
   },
   {
    "month": "2026-12",
-   "count": 6,
+   "count": 9,
    "usd": 34889999785,
    "by_kind": {
     "order": 0,
@@ -5146,7 +5267,7 @@
    "out_usd": 523800000000,
    "in_usd": 263798162382,
    "borrowed_usd": 15000000000,
-   "deals": 45,
+   "deals": 46,
    "group": "model_lab",
    "cds": null
   },
@@ -5170,7 +5291,7 @@
    "out_usd": 45000000000,
    "in_usd": 397909000000,
    "borrowed_usd": 63000000000,
-   "deals": 18,
+   "deals": 19,
    "group": "hyperscaler",
    "cds": {
     "bp": 399.7,
@@ -5194,7 +5315,7 @@
    "out_usd": 38750000000,
    "in_usd": 301568000000,
    "borrowed_usd": 120318000000,
-   "deals": 42,
+   "deals": 43,
    "group": "hyperscaler",
    "cds": {
     "bp": 84,
@@ -5282,8 +5403,8 @@
   {
    "id": "coreweave",
    "out_usd": 13940000000,
-   "in_usd": 133209499785,
-   "borrowed_usd": 57309500000,
+   "in_usd": 133256499785,
+   "borrowed_usd": 57356500000,
    "deals": 33,
    "group": "neocloud",
    "cds": {
@@ -5365,7 +5486,7 @@
   },
   {
    "id": "morgan-stanley",
-   "out_usd": 43524000000,
+   "out_usd": 43571000000,
    "in_usd": 0,
    "borrowed_usd": 0,
    "deals": 11,
@@ -5395,7 +5516,7 @@
    "out_usd": 0,
    "in_usd": 42790690000,
    "borrowed_usd": 6025000000,
-   "deals": 12,
+   "deals": 13,
    "group": "datacenter",
    "cds": null
   },
@@ -5420,8 +5541,8 @@
  ],
  "debt": {
   "recent_90d": {
-   "count": 30,
-   "usd": 363891000000
+   "count": 31,
+   "usd": 363938000000
   },
   "top_borrowers": [
    {
@@ -5451,7 +5572,7 @@
    },
    {
     "id": "coreweave",
-    "usd": 57309500000,
+    "usd": 57356500000,
     "count": 16
    },
    {
