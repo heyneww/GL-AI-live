@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:51:08Z",
+ "generated_at": "2026-12-16T10:46:36Z",
  "monitor": {
   "last_run": "2026-12-16T08:50:36Z",
   "sec_items": 269,
@@ -8159,7 +8159,7 @@
      "investment": 82000000000,
      "debt": 3500000000,
      "lease": 21100000000,
-     "vendor_financing": 0,
+     "vendor_financing": 15700000000,
      "guarantee": 0
     },
     "inflow_count": {
@@ -8175,56 +8175,56 @@
      "investment": 21,
      "debt": 1,
      "lease": 3,
-     "vendor_financing": 0,
+     "vendor_financing": 1,
      "guarantee": 1
     },
     "guaranteed_out_usd": 105000000000,
     "guaranteed_in_usd": 0,
-    "degree": 46,
-    "degree_curated": 46,
+    "degree": 47,
+    "degree_curated": 47,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 8000000000,
-     "signed": 54200000000,
+     "signed": 69900000000,
      "in_progress": 40000000000,
      "completed": 106200000000,
      "reported": 0
     },
     "confirmed_usd": 64900000000,
-    "binding_usd": 200400000000,
-    "last_edge": "2026-11-10",
-    "last_source": "2026-12-09",
+    "binding_usd": 216100000000,
+    "last_edge": "2026-12-15",
+    "last_source": "2026-12-15",
     "counterparties": 33,
     "inflow_total_usd": 65000000000,
-    "outflow_total_usd": 143400000000,
+    "outflow_total_usd": 159100000000,
     "top_counterparties": [
      {
       "id": "oracle",
-      "usd": 40000000000,
-      "share": 0.19193857965451055
+      "usd": 55700000000,
+      "share": 0.24854975457385095
      },
      {
       "id": "openai",
       "usd": 30000000000,
-      "share": 0.14395393474088292
+      "share": 0.13386880856760375
      },
      {
       "id": "bond-investors",
       "usd": 25000000000,
-      "share": 0.1199616122840691
+      "share": 0.11155734047300313
      },
      {
       "id": "tsmc",
       "usd": 23200000000,
-      "share": 0.11132437619961612
+      "share": 0.1035252119589469
      },
      {
       "id": "hut-8",
       "usd": 19600000000,
-      "share": 0.09404990403071017
+      "share": 0.08746095493083444
      }
     ],
-    "concentration_top3": 0.45585412667946257
+    "concentration_top3": 0.4939759036144578
    }
   },
   {
@@ -8523,7 +8523,7 @@
      "investment": 34909000000,
      "debt": 63000000000,
      "lease": 0,
-     "vendor_financing": 0,
+     "vendor_financing": 15700000000,
      "guarantee": 0
     },
     "outflow_usd": {
@@ -8539,7 +8539,7 @@
      "investment": 3,
      "debt": 4,
      "lease": 0,
-     "vendor_financing": 0,
+     "vendor_financing": 1,
      "guarantee": 0
     },
     "outflow_count": {
@@ -8552,51 +8552,51 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 19,
-    "degree_curated": 19,
+    "degree": 20,
+    "degree_curated": 20,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 310000000000,
+     "signed": 325700000000,
      "in_progress": 45000000000,
      "completed": 87909000000,
      "reported": 0
     },
     "confirmed_usd": 59909000000,
-    "binding_usd": 442909000000,
-    "last_edge": "2026-12-14",
-    "last_source": "2026-12-14",
+    "binding_usd": 458609000000,
+    "last_edge": "2026-12-15",
+    "last_source": "2026-12-15",
     "counterparties": 13,
-    "inflow_total_usd": 397909000000,
+    "inflow_total_usd": 413609000000,
     "outflow_total_usd": 45000000000,
     "top_counterparties": [
      {
       "id": "openai",
       "usd": 300000000000,
-      "share": 0.6773400405049345
+      "share": 0.6541520118445124
+     },
+     {
+      "id": "nvidia",
+      "usd": 55700000000,
+      "share": 0.12145422353246448
      },
      {
       "id": "bond-investors",
       "usd": 53000000000,
-      "share": 0.11966340715587175
-     },
-     {
-      "id": "nvidia",
-      "usd": 40000000000,
-      "share": 0.09031200540065792
+      "share": 0.11556685542586387
      },
      {
       "id": "public-equity-investors",
       "usd": 34909000000,
-      "share": 0.07881754491328918
+      "share": 0.07611930860493361
      },
      {
       "id": "bank-lenders",
       "usd": 10000000000,
-      "share": 0.02257800135016448
+      "share": 0.021805067061483746
      }
     ],
-    "concentration_top3": 0.8873154530614641
+    "concentration_top3": 0.8911730908028408
    }
   },
   {
@@ -11601,6 +11601,52 @@
   }
  ],
  "edges": [
+  {
+   "id": "nvidia-oracle-2026-11-supplier-credit-agreement",
+   "kind": "vendor_financing",
+   "subkind": "delayed-draw term loan",
+   "subkind_zh": "延迟提款定期贷款",
+   "from": "nvidia",
+   "to": "oracle",
+   "amount_usd": 15700000000,
+   "amount_text": "Up to $15.7B of commitments (Oracle 10-Q), drawable in tranches until 29 Mar 2029; fixed 5.50%; each tranche repaid over five years; no borrowings outstanding at 30 Nov 2026. Oracle names only \"a supplier\"; Semafor (relayed by Reuters) reports the supplier is NVIDIA",
+   "amount_text_zh": "承诺额度最高 157 亿美元（甲骨文 10-Q），可在 2029 年 3 月 29 日前分批提款；固定年利率 5.50%；每批五年内分期偿还；截至 2026 年 11 月 30 日尚未提款。甲骨文仅称贷款方为“一家供应商”；Semafor（路透社转述）报道该供应商为英伟达",
+   "announced": "2026-12-15",
+   "term": "Draws until 29 Mar 2029; each tranche five years",
+   "term_zh": "可提款至 2029 年 3 月 29 日；每批期限五年",
+   "status": "signed",
+   "confidence": "reported",
+   "title_en": "NVIDIA's $15.7B equipment loan facility for Oracle (reported)",
+   "title_zh": "英伟达向甲骨文提供 157 亿美元设备贷款额度（据报道）",
+   "summary_en": "In its quarterly report Oracle disclosed a secured delayed-draw term loan of up to $15.7B from a supplier, signed in the quarter to 30 Nov 2026, at a fixed 5.50%, usable only for specified equipment for approved data-centre deployments and secured on that equipment. Semafor, relayed by Reuters, reported that the supplier is NVIDIA; NVIDIA did not comment and Oracle declined to comment.",
+   "summary_zh": "甲骨文在季度报告中披露，截至 2026 年 11 月 30 日的季度内与一家供应商签署了最高 157 亿美元的有担保延迟提款定期贷款，固定年利率 5.50%，只能用于为获批数据中心部署购买指定设备，并以该设备作抵押。Semafor 报道（路透社转述）该供应商为英伟达；英伟达未予置评，甲骨文拒绝置评。",
+   "note_en": "The facility and its amount are in Oracle's filing; the lender's identity is reported, not confirmed by either company.",
+   "note_zh": "贷款额度及金额见甲骨文申报文件；贷款方身份为媒体报道，双方均未确认。",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+     "publisher": "Oracle (SEC 10-Q)",
+     "date": "2026-12-15",
+     "title": "Oracle Corporation Form 10-Q for the quarter ended November 30, 2026 (Supplier Credit Agreement)",
+     "type": "filing"
+    },
+    {
+     "url": "https://finance.yahoo.com/news/nvidia-provided-oracles-15-7-213604721.html",
+     "publisher": "Reuters (via Yahoo Finance)",
+     "date": "2026-12-15",
+     "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+     "type": "news"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-sweetens-payment-financing-234810939.html",
+     "publisher": "Stocktwits (via Yahoo Finance)",
+     "date": "2026-12-15",
+     "title": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
+     "type": "news"
+    }
+   ],
+   "origin": "curated"
+  },
   {
    "id": "alphabet-oracle-2026-12-oci-contracts",
    "kind": "order",
@@ -30917,8 +30963,8 @@
  ],
  "stats": {
   "entities": 156,
-  "edges": 469,
-  "curated_edges": 469,
+  "edges": 470,
+  "curated_edges": 470,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
@@ -30950,8 +30996,8 @@
     "superseded": 0
    },
    "vendor_financing": {
-    "count": 1,
-    "usd": 0,
+    "count": 2,
+    "usd": 15700000000,
     "undisclosed": 1,
     "cancelled": 0,
     "superseded": 0
@@ -30990,20 +31036,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3811476853426,
+  "total_usd": 3827176853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2488110000000,
-  "broad_usd": 6510907853426,
+  "broad_usd": 6526607853426,
   "by_status_usd": {
    "announced": 9000000000,
-   "signed": 1834445571259,
+   "signed": 1850145571259,
    "in_progress": 341136000000,
    "completed": 1589395282167,
    "reported": 37500000000
   },
   "confirmed_usd": 2539659853426,
-  "reported_usd": 1271817000000,
-  "binding_usd": 3764976853426,
+  "reported_usd": 1287517000000,
+  "binding_usd": 3780676853426,
   "announced_usd": 46500000000,
   "circular": [
    {
@@ -31536,6 +31582,58 @@
     ],
     "min_usd": 1000000000,
     "max_usd": 47200000000,
+    "undisclosed_legs": 0
+   },
+   {
+    "id": "loop-nvidia-oracle",
+    "entities": [
+     "nvidia",
+     "oracle"
+    ],
+    "legs": [
+     {
+      "from": "nvidia",
+      "to": "oracle",
+      "edge_ids": [
+       "nvidia-oracle-2026-11-supplier-credit-agreement"
+      ],
+      "kinds": [
+       "vendor_financing"
+      ],
+      "usd": 15700000000,
+      "undisclosed": 0
+     },
+     {
+      "from": "oracle",
+      "to": "nvidia",
+      "edge_ids": [
+       "oracle-nvidia-2026-10-vera-rubin-multi-gw",
+       "oracle-nvidia-2025-05-abilene"
+      ],
+      "kinds": [
+       "order",
+       "order"
+      ],
+      "usd": 40000000000,
+      "undisclosed": 1
+     }
+    ],
+    "edges": [
+     "nvidia-oracle-2026-11-supplier-credit-agreement",
+     "oracle-nvidia-2026-10-vera-rubin-multi-gw",
+     "oracle-nvidia-2025-05-abilene"
+    ],
+    "kinds": [
+     "vendor_financing",
+     "order",
+     "order"
+    ],
+    "usd": [
+     15700000000,
+     40000000000
+    ],
+    "min_usd": 15700000000,
+    "max_usd": 40000000000,
     "undisclosed_legs": 0
    },
    {
@@ -33200,15 +33298,15 @@
    },
    {
     "month": "2026-12",
-    "count": 9,
-    "usd": 34889999785,
-    "cumulative_usd": 3811476853426,
+    "count": 10,
+    "usd": 50589999785,
+    "cumulative_usd": 3827176853426,
     "by_kind": {
      "order": 0,
      "investment": 17499999785,
      "debt": 17390000000,
      "lease": 0,
-     "vendor_financing": 0,
+     "vendor_financing": 15700000000,
      "guarantee": 0
     }
    }
@@ -33217,7 +33315,7 @@
    "en": "timeline groups counted deals by announcement month (the announced date, not when money moved or when the deal was added here), every month from the first deal to the build month, cumulative_usd running on the same counting rule as total_usd. Cancelled deals and guarantees are left out.",
    "zh": "timeline 按公告月份（announced 日期，而非付款或收录时间）汇总已计入的交易，从最早一笔到构建当月逐月列出，cumulative_usd 为累计值，口径与 total_usd 一致。已取消的交易与担保不计入。"
   },
-  "latest_announced": "2026-12-14",
+  "latest_announced": "2026-12-15",
   "notes": {
    "en": "total_usd sums curated deals with a disclosed amount that are not cancelled or superseded: orders, investments, debt, leases (payment commitments) and vendor financing, each deal once, supply chains not netted. Guarantees are contingent and are shown separately as contingent_usd, never inside total_usd or the per-entity inflow/outflow. Unverified candidates are counted separately. circular lists loops where money flows both ways (A invests in B, B buys from A) or around three parties (A→B→C→A), each leg counted on the same rule, undisclosed legs shown as null. confirmed_usd is the part of total_usd backed by a company filing or official release; reported_usd rests on press reports only. binding_usd covers signed, in-progress and completed deals; announced_usd the rest. Descriptive only, not investment advice.",
    "zh": "total_usd 为人工核实、已披露金额且未取消、未被取代交易的合计：订单、投资、债务、租赁（付款承诺）与供应商融资，每笔只计一次，上下游链条不抵消。担保属于或有负债，单独列为 contingent_usd，不计入 total_usd，也不计入各公司的资金流入/流出。机器提取的未核实候选关系单独统计。circular 列出资金双向流动（A 投资 B、B 向 A 采购）或三方环流（A→B→C→A）的闭环，每一段按同一规则计算，未披露金额的一段记为 null。confirmed_usd 为 total_usd 中有公司公告或监管文件佐证的部分，reported_usd 仅有媒体报道佐证；binding_usd 为已签署、进行中与已完成交易的合计，announced_usd 为其余部分。仅作描述，不构成投资建议。"

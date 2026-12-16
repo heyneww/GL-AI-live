@@ -1,9 +1,57 @@
 {
- "generated_at": "2026-12-16T08:51:08Z",
+ "generated_at": "2026-12-16T10:46:36Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-16, https://heyneww.github.io/GL-AI-live/",
  "edges": [
+  {
+   "id": "nvidia-oracle-2026-11-supplier-credit-agreement",
+   "kind": "vendor_financing",
+   "subkind": "delayed-draw term loan",
+   "subkind_zh": "延迟提款定期贷款",
+   "from": "nvidia",
+   "to": "oracle",
+   "amount_usd": 15700000000,
+   "amount_text": "Up to $15.7B of commitments (Oracle 10-Q), drawable in tranches until 29 Mar 2029; fixed 5.50%; each tranche repaid over five years; no borrowings outstanding at 30 Nov 2026. Oracle names only \"a supplier\"; Semafor (relayed by Reuters) reports the supplier is NVIDIA",
+   "amount_text_zh": "承诺额度最高 157 亿美元（甲骨文 10-Q），可在 2029 年 3 月 29 日前分批提款；固定年利率 5.50%；每批五年内分期偿还；截至 2026 年 11 月 30 日尚未提款。甲骨文仅称贷款方为“一家供应商”；Semafor（路透社转述）报道该供应商为英伟达",
+   "announced": "2026-12-15",
+   "term": "Draws until 29 Mar 2029; each tranche five years",
+   "term_zh": "可提款至 2029 年 3 月 29 日；每批期限五年",
+   "status": "signed",
+   "confidence": "reported",
+   "title_en": "NVIDIA's $15.7B equipment loan facility for Oracle (reported)",
+   "title_zh": "英伟达向甲骨文提供 157 亿美元设备贷款额度（据报道）",
+   "summary_en": "In its quarterly report Oracle disclosed a secured delayed-draw term loan of up to $15.7B from a supplier, signed in the quarter to 30 Nov 2026, at a fixed 5.50%, usable only for specified equipment for approved data-centre deployments and secured on that equipment. Semafor, relayed by Reuters, reported that the supplier is NVIDIA; NVIDIA did not comment and Oracle declined to comment.",
+   "summary_zh": "甲骨文在季度报告中披露，截至 2026 年 11 月 30 日的季度内与一家供应商签署了最高 157 亿美元的有担保延迟提款定期贷款，固定年利率 5.50%，只能用于为获批数据中心部署购买指定设备，并以该设备作抵押。Semafor 报道（路透社转述）该供应商为英伟达；英伟达未予置评，甲骨文拒绝置评。",
+   "note_en": "The facility and its amount are in Oracle's filing; the lender's identity is reported, not confirmed by either company.",
+   "note_zh": "贷款额度及金额见甲骨文申报文件；贷款方身份为媒体报道，双方均未确认。",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+     "publisher": "Oracle (SEC 10-Q)",
+     "date": "2026-12-15",
+     "title": "Oracle Corporation Form 10-Q for the quarter ended November 30, 2026 (Supplier Credit Agreement)",
+     "type": "filing"
+    },
+    {
+     "url": "https://finance.yahoo.com/news/nvidia-provided-oracles-15-7-213604721.html",
+     "publisher": "Reuters (via Yahoo Finance)",
+     "date": "2026-12-15",
+     "title": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+     "type": "news"
+    },
+    {
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-sweetens-payment-financing-234810939.html",
+     "publisher": "Stocktwits (via Yahoo Finance)",
+     "date": "2026-12-15",
+     "title": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
+     "type": "news"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 15700000000,
+   "contingent_usd": 0
+  },
   {
    "id": "alphabet-oracle-2026-12-oci-contracts",
    "kind": "order",
