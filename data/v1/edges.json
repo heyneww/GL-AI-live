@@ -1,9 +1,43 @@
 {
- "generated_at": "2026-12-17T00:37:39Z",
+ "generated_at": "2026-12-17T10:46:50Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-17, https://heyneww.github.io/GL-AI-live/",
  "edges": [
+  {
+   "id": "amazon-stmicroelectronics-2026-12-laser-supply",
+   "kind": "order",
+   "subkind": "multi-year laser chip supply agreement with warrants",
+   "subkind_zh": "附认股权证的多年期激光芯片供应协议",
+   "from": "amazon",
+   "to": "stmicroelectronics",
+   "amount_usd": null,
+   "amount_text": "Not disclosed; described as a \"multi-year, multi-billion USD\" agreement. ST issued AWS warrants for up to 13.6 million ST shares at $40.7966 (about $555M at the exercise price), vesting as AWS pays for the laser products; exercisable for seven years",
+   "amount_text_zh": "金额未披露；称为“多年期、数十亿美元”的协议。意法半导体向 AWS 发行认股权证，可按每股 40.7966 美元认购最多 1360 万股（按行权价约 5.55 亿美元），随 AWS 支付激光产品货款而归属；行权期七年",
+   "announced": "2026-12-16",
+   "term": "Multi-year; warrants exercisable for seven years",
+   "term_zh": "多年期；认股权证行权期七年",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "AWS laser chip supply agreement with STMicroelectronics, with warrants",
+   "title_zh": "AWS 与意法半导体签署激光芯片供应协议，附认股权证",
+   "summary_en": "STMicroelectronics signed a second multi-year, multi-billion-dollar agreement with Amazon Web Services to supply indium phosphide (InP) CW lasers for optical interconnects in AWS's AI data centres. ST issued AWS warrants for up to 13.6 million shares that vest as AWS pays for the lasers, a circular arrangement like those Amazon holds with other chip suppliers. The first ST–AWS agreement, in February 2026, carried warrants for up to 24.8 million shares.",
+   "summary_zh": "意法半导体与亚马逊（AWS）签署第二份多年期、数十亿美元的协议，为 AWS AI 数据中心的光互连供应磷化铟（InP）连续波激光器。意法半导体向 AWS 发行最多 1360 万股的认股权证，随 AWS 支付激光器货款而归属，与亚马逊和其他芯片供应商的安排类似，属于循环交易。双方 2026 年 2 月签署的第一份协议附有最多 2480 万股的认股权证。",
+   "note_en": "Amount null: no contract value was disclosed beyond \"multi-billion USD\".",
+   "note_zh": "金额留空：除“数十亿美元”外未披露合同金额。",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001103/ss7174417_6k-1.htm",
+     "publisher": "STMicroelectronics (SEC 6-K)",
+     "date": "2026-12-16",
+     "title": "STMicroelectronics further expands strategic engagement with Amazon Web Services to supply lasers at scale for cloud optical interconnect deployment in AI data centers",
+     "type": "filing"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 0,
+   "contingent_usd": 0
+  },
   {
    "id": "nvidia-oracle-2026-11-supplier-credit-agreement",
    "kind": "vendor_financing",
@@ -23,8 +57,8 @@
    "title_zh": "英伟达向甲骨文提供 157 亿美元设备贷款额度（据报道）",
    "summary_en": "In its quarterly report Oracle disclosed a secured delayed-draw term loan of up to $15.7B from a supplier, signed in the quarter to 30 Nov 2026, at a fixed 5.50%, usable only for specified equipment for approved data-centre deployments and secured on that equipment. Semafor, relayed by Reuters, reported that the supplier is NVIDIA; NVIDIA did not comment and Oracle declined to comment.",
    "summary_zh": "甲骨文在季度报告中披露，截至 2026 年 11 月 30 日的季度内与一家供应商签署了最高 157 亿美元的有担保延迟提款定期贷款，固定年利率 5.50%，只能用于为获批数据中心部署购买指定设备，并以该设备作抵押。Semafor 报道（路透社转述）该供应商为英伟达；英伟达未予置评，甲骨文拒绝置评。",
-   "note_en": "The facility and its amount are in Oracle's filing; the lender's identity is reported, not confirmed by either company.",
-   "note_zh": "贷款额度及金额见甲骨文申报文件；贷款方身份为媒体报道，双方均未确认。",
+   "note_en": "The facility and its amount are in Oracle's filing; the lender's identity is reported, not confirmed by either company. Broadcom's 10-K (16 Dec 2026) separately discloses an October 2026 secured delayed-draw loan commitment of up to $15.7B to an unnamed customer for AI rack purchases, drawable from 30 Oct 2026 to 29 Mar 2029 in five-year tranches, the same terms as Oracle's facility; neither filing names the other party, so the lender may be Broadcom rather than NVIDIA. Counted once.",
+   "note_zh": "贷款额度及金额见甲骨文申报文件；贷款方身份为媒体报道，双方均未确认。博通 2026 年 12 月 16 日提交的 10-K 另行披露，其于 2026 年 10 月与一名未具名客户签署最高 157 亿美元的有担保延迟提款贷款承诺，用于购买 AI 机架，可在 2026 年 10 月 30 日至 2029 年 3 月 29 日分批提款、每批期限五年，条款与甲骨文的贷款相同；两份文件均未披露对方名称，因此贷款方可能是博通而非英伟达。只计算一次。",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
@@ -46,8 +80,16 @@
      "date": "2026-12-15",
      "title": "Nvidia Reportedly Sweetens Payment, Financing Terms For Major US Cloud Buyers Amid Chip Export Shifts",
      "type": "news"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+     "publisher": "Broadcom (SEC 10-K)",
+     "date": "2026-12-16",
+     "title": "Broadcom Inc. Form 10-K for fiscal year 2026 (Loan Commitment)",
+     "type": "filing"
     }
    ],
+   "last_checked": "2026-12-17",
    "origin": "curated",
    "counted_usd": 15700000000,
    "contingent_usd": 0
@@ -138,20 +180,26 @@
    "subkind_zh": "优先担保票据",
    "from": "bond-investors",
    "to": "terawulf",
-   "amount_usd": null,
-   "headline_usd": 5250000000,
-   "amount_text": "$5.25B of senior secured notes due 2031 proposed on 14 Dec 2026 by subsidiary Raylan Finance LLC (144A / Reg S); not yet priced, so no committed amount is counted",
-   "amount_text_zh": "子公司 Raylan Finance LLC 于 2026 年 12 月 14 日拟发行 52.5 亿美元优先担保票据，2031 年到期（144A / S 条例）；尚未定价，因此不计入承诺金额",
+   "amount_usd": 5250000000,
+   "amount_text": "$5.25B of 10.250% senior secured notes due 2031, priced 16 Dec 2026 at 97.5% by subsidiary Raylan Finance LLC (144A / Reg S); closing expected 28 Dec 2026. Anthropic bears 1.6875 points of the 10.25% interest cost and TeraWulf 8.5625 points",
+   "amount_text_zh": "子公司 Raylan Finance LLC 于 2026 年 12 月 16 日以 97.5% 的发行价为 52.5 亿美元、票息 10.250%、2031 年到期的优先担保票据定价（144A / S 条例）；预计 2026 年 12 月 28 日交割。10.25% 的利息成本中，Anthropic 承担 1.6875 个百分点，TeraWulf 承担 8.5625 个百分点",
    "announced": "2026-12-14",
    "term": "due 2031",
    "term_zh": "2031 年到期",
-   "status": "announced",
+   "status": "signed",
    "confidence": "confirmed",
-   "title_en": "TeraWulf proposes $5.25B notes for Anthropic's Hawesville campus",
-   "title_zh": "TeraWulf 拟为 Anthropic 的霍斯维尔园区发行 52.5 亿美元票据",
-   "summary_en": "TeraWulf's subsidiary Raylan Finance proposed $5.25 billion of senior secured notes due 2031 to finance part of the construction of the Justified Data Campus in Hawesville, Kentucky, three buildings leased to Anthropic for 20 years. The notes are secured on the project's assets and guaranteed by its subsidiaries; TeraWulf provides completion guarantees and funds the equity part from existing capital. The offering documents say the issuer's parent agreed to make credit-support payments of up to $656.25M to Google for its backstop, payable in cash or Google warrants, with corresponding base-rent increases under amendments to the Anthropic leases; the notes had not priced as of 15 Dec 2026.",
-   "summary_zh": "TeraWulf 子公司 Raylan Finance 拟发行 52.5 亿美元 2031 年到期的优先担保票据，为肯塔基州霍斯维尔 Justified Data 园区的部分建设成本融资，该园区三栋楼宇已以 20 年租约租给 Anthropic。票据以项目资产为抵押，并由项目子公司担保；TeraWulf 提供完工担保，股权部分以现有资金投入。发行文件显示，发行人母公司同意就谷歌提供的支持向谷歌支付最多 6.5625 亿美元的信用支持款项，可用现金或谷歌认股权证支付，Anthropic 租约修订相应提高基本租金；截至 2026 年 12 月 15 日，这批票据尚未定价。",
+   "title_en": "TeraWulf's $5.25B notes for Anthropic's Hawesville campus",
+   "title_zh": "TeraWulf 为 Anthropic 的霍斯维尔园区发行 52.5 亿美元票据",
+   "summary_en": "TeraWulf's subsidiary Raylan Finance priced $5.25 billion of 10.250% senior secured notes due 2031 on 16 December 2026 to finance part of the construction of the Justified Data Campus in Hawesville, Kentucky, three buildings leased to Anthropic for 20 years; closing is expected on 28 December. Under a letter agreement, Anthropic bears 1.6875 percentage points of the interest cost and TeraWulf 8.5625 points. The notes are secured on the project's assets and guaranteed by its subsidiaries; TeraWulf provides completion guarantees. The offering documents say the issuer's parent agreed to make credit-support payments of up to $656.25M to Google for its backstop, payable in cash or Google warrants, with corresponding base-rent increases under amendments to the Anthropic leases.",
+   "summary_zh": "TeraWulf 子公司 Raylan Finance 于 2026 年 12 月 16 日为 52.5 亿美元、票息 10.250%、2031 年到期的优先担保票据定价，为肯塔基州霍斯维尔 Justified Data 园区的部分建设成本融资，该园区三栋楼宇已以 20 年租约租给 Anthropic；预计 12 月 28 日交割。根据一份书面协议，Anthropic 承担利息成本中的 1.6875 个百分点，TeraWulf 承担 8.5625 个百分点。票据以项目资产为抵押，并由项目子公司担保；TeraWulf 提供完工担保。发行文件显示，发行人母公司同意就谷歌提供的支持向谷歌支付最多 6.5625 亿美元的信用支持款项，可用现金或谷歌认股权证支付，Anthropic 租约修订相应提高基本租金。",
    "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/tectonic-exx991pressreleas.htm",
+     "publisher": "TeraWulf (SEC 8-K, Ex. 99.1)",
+     "date": "2026-12-16",
+     "title": "TeraWulf Inc. Announces Pricing of $5.25 Billion of Senior Secured Notes to Finance Justified Data Campus",
+     "type": "filing"
+    },
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/tectonic-exx993pressrelease.htm",
      "publisher": "TeraWulf (SEC Form 8-K, Exhibit 99.3)",
@@ -167,9 +215,9 @@
      "type": "filing"
     }
    ],
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-17",
    "origin": "curated",
-   "counted_usd": 0,
+   "counted_usd": 5250000000,
    "contingent_usd": 0
   },
   {

@@ -1,32 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-17T00:37:39Z",
- "built_at": "2026-12-17T00:37:57Z",
+ "generated_at": "2026-12-17T10:46:50Z",
+ "built_at": "2026-12-17T10:47:10Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3827176853426,
+  "total_usd": 3832426853426,
   "contingent_usd": 211321000000,
-  "headline_usd": 2488110000000,
+  "headline_usd": 2482860000000,
   "broad_usd": 6526607853426,
-  "confirmed_usd": 2539659853426,
+  "confirmed_usd": 2544909853426,
   "reported_usd": 1287517000000,
-  "binding_usd": 3780676853426,
-  "deals": 470,
-  "deals_with_amount": 309,
-  "companies": 156,
+  "binding_usd": 3785926853426,
+  "deals": 471,
+  "deals_with_amount": 310,
+  "companies": 157,
   "new_7d": {
-   "count": 6,
-   "usd": 33100000000
+   "count": 7,
+   "usd": 38350000000
   },
   "new_30d": {
-   "count": 17,
-   "usd": 203128162167
+   "count": 18,
+   "usd": 208378162167
   },
   "announced_30d": {
-   "count": 17,
-   "usd": 203128162167
+   "count": 18,
+   "usd": 208378162167
   },
-  "latest_announced": "2026-12-15"
+  "latest_announced": "2026-12-16"
  },
  "entities": {
   "aip": {
@@ -431,6 +431,12 @@
    "group": "datacenter",
    "ticker": null
   },
+  "stmicroelectronics": {
+   "name": "STMicroelectronics",
+   "name_zh": "意法半导体",
+   "group": "chip",
+   "ticker": "STM"
+  },
   "synopsys": {
    "name": "Synopsys",
    "name_zh": "新思科技（Synopsys）",
@@ -494,6 +500,35 @@
  },
  "deals": [
   {
+   "id": "amazon-stmicroelectronics-2026-12-laser-supply",
+   "kind": "order",
+   "subkind": "multi-year laser chip supply agreement with warrants",
+   "subkind_zh": "附认股权证的多年期激光芯片供应协议",
+   "from": "amazon",
+   "to": "stmicroelectronics",
+   "amount_usd": null,
+   "counted_usd": 0,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "Not disclosed; described as a \"multi-year, multi-billion USD\" agreement. ST issued AWS warrants for up to 13.6 million ST shares at $40.7966 (about $555M at the exercise price), vesting as AWS pays for the laser products; exercisable for seven years",
+   "announced": "2026-12-16",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "AWS laser chip supply agreement with STMicroelectronics, with warrants",
+   "title_zh": "AWS 与意法半导体签署激光芯片供应协议，附认股权证",
+   "summary_en": "STMicroelectronics signed a second multi-year, multi-billion-dollar agreement with Amazon Web Services to supply indium phosphide (InP) CW lasers for optical interconnects in AWS's AI data centres. ST issued AWS warrants for up to 13.6 million shares that vest as AWS pays for…",
+   "summary_zh": "意法半导体与亚马逊（AWS）签署第二份多年期、数十亿美元的协议，为 AWS AI 数据中心的光互连供应磷化铟（InP）连续波激光器。意法半导体向 AWS 发行最多 1360 万股的认股权证，随 AWS 支付激光器货款而归属，与亚马逊和其他芯片供应商的安排类似，属于循环交易。双方…",
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001103/ss7174417_6k-1.htm",
+    "publisher": "STMicroelectronics (SEC 6-K)",
+    "date": "2026-12-16"
+   },
+   "added": "2026-12-17",
+   "tags": [
+    "new"
+   ]
+  },
+  {
    "id": "nvidia-oracle-2026-11-supplier-credit-agreement",
    "kind": "vendor_financing",
    "subkind": "delayed-draw term loan",
@@ -531,26 +566,28 @@
    "subkind_zh": "优先担保票据",
    "from": "bond-investors",
    "to": "terawulf",
-   "amount_usd": null,
-   "counted_usd": 0,
+   "amount_usd": 5250000000,
+   "counted_usd": 5250000000,
    "contingent_usd": 0,
-   "headline_usd": 5250000000,
-   "amount_text": "$5.25B of senior secured notes due 2031 proposed on 14 Dec 2026 by subsidiary Raylan Finance LLC (144A / Reg S); not yet priced, so no committed amount is counted",
+   "headline_usd": null,
+   "amount_text": "$5.25B of 10.250% senior secured notes due 2031, priced 16 Dec 2026 at 97.5% by subsidiary Raylan Finance LLC (144A / Reg S); closing expected 28 Dec 2026. Anthropic bears 1.6875 points of the 10.25% interest cost and TeraWulf 8.5625 points",
    "announced": "2026-12-14",
-   "status": "announced",
+   "status": "signed",
    "confidence": "confirmed",
-   "title_en": "TeraWulf proposes $5.25B notes for Anthropic's Hawesville campus",
-   "title_zh": "TeraWulf 拟为 Anthropic 的霍斯维尔园区发行 52.5 亿美元票据",
-   "summary_en": "TeraWulf's subsidiary Raylan Finance proposed $5.25 billion of senior secured notes due 2031 to finance part of the construction of the Justified Data Campus in Hawesville, Kentucky, three buildings leased to Anthropic for 20 years. The notes are secured on the project's assets…",
-   "summary_zh": "TeraWulf 子公司 Raylan Finance 拟发行 52.5 亿美元 2031 年到期的优先担保票据，为肯塔基州霍斯维尔 Justified Data 园区的部分建设成本融资，该园区三栋楼宇已以 20 年租约租给 Anthropic。票据以项目资产为抵押，并由项目子…",
+   "title_en": "TeraWulf's $5.25B notes for Anthropic's Hawesville campus",
+   "title_zh": "TeraWulf 为 Anthropic 的霍斯维尔园区发行 52.5 亿美元票据",
+   "summary_en": "TeraWulf's subsidiary Raylan Finance priced $5.25 billion of 10.250% senior secured notes due 2031 on 16 December 2026 to finance part of the construction of the Justified Data Campus in Hawesville, Kentucky, three buildings leased to Anthropic for 20 years; closing is expected…",
+   "summary_zh": "TeraWulf 子公司 Raylan Finance 于 2026 年 12 月 16 日为 52.5 亿美元、票息 10.250%、2031 年到期的优先担保票据定价，为肯塔基州霍斯维尔 Justified Data 园区的部分建设成本融资，该园区三栋楼宇已以 20 年租约…",
    "source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/tectonic-exx993pressrelease.htm",
-    "publisher": "TeraWulf (SEC Form 8-K, Exhibit 99.3)",
-    "date": "2026-12-14"
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026079803/tectonic-exx991pressreleas.htm",
+    "publisher": "TeraWulf (SEC 8-K, Ex. 99.1)",
+    "date": "2026-12-16"
    },
    "added": "2026-12-15",
    "tags": [
-    "new"
+    "new",
+    "changed",
+    "recent"
    ]
   },
   {
@@ -4684,13 +4721,14 @@
   "nvidia-oracle-2026-11-supplier-credit-agreement",
   "samsung-modexus-2026-12-acquisition",
   "bond-investors-amazon-2026-12-convertible-notes",
+  "bond-investors-terawulf-2026-12-hawesville-notes",
   "jane-street-coreweave-2026-12-equity",
   "bank-lenders-low-carbon-infrastructure-2026-12-broadwing-loan",
   "bond-investors-applied-digital-2026-12-delta-forge-1-notes",
   "meta-applied-digital-2026-12-delta-forge-1-lease",
   "alphabet-oracle-2026-12-oci-contracts",
   "anthropic-macquarie-technology-2026-12-ic3-superwest-lease",
-  "bond-investors-terawulf-2026-12-hawesville-notes"
+  "amazon-stmicroelectronics-2026-12-laser-supply"
  ],
  "top_ids": [
   "openai-oracle-2025-09-cloud",
@@ -4715,6 +4753,22 @@
   "jpmorgan-vantage-2025-10-oracle-loans"
  ],
  "changes": [
+  {
+   "id": "bond-investors-terawulf-2026-12-hawesville-notes",
+   "date": "2026-12-17",
+   "title_en": "TeraWulf's $5.25B notes for Anthropic's Hawesville campus",
+   "title_zh": "TeraWulf 为 Anthropic 的霍斯维尔园区发行 52.5 亿美元票据",
+   "fields": {
+    "amount_usd": {
+     "from": null,
+     "to": 5250000000
+    },
+    "status": {
+     "from": "announced",
+     "to": "signed"
+    }
+   }
+  },
   {
    "id": "bond-investors-applied-digital-2026-12-delta-forge-1-notes",
    "date": "2026-12-15",
@@ -4839,9 +4893,9 @@
  "by_kind": [
   {
    "kind": "order",
-   "count": 124,
+   "count": 125,
    "usd": 1276189000000,
-   "undisclosed": 80
+   "undisclosed": 81
   },
   {
    "kind": "investment",
@@ -4852,8 +4906,8 @@
   {
    "kind": "debt",
    "count": 146,
-   "usd": 1193704571259,
-   "undisclosed": 9
+   "usd": 1198954571259,
+   "undisclosed": 8
   },
   {
    "kind": "lease",
@@ -4878,12 +4932,12 @@
   {
    "status": "announced",
    "usd": 9000000000,
-   "count": 18
+   "count": 17
   },
   {
    "status": "signed",
-   "usd": 1850145571259,
-   "count": 161
+   "usd": 1855395571259,
+   "count": 163
   },
   {
    "status": "in_progress",
@@ -5208,12 +5262,12 @@
   },
   {
    "month": "2026-12",
-   "count": 10,
-   "usd": 50589999785,
+   "count": 11,
+   "usd": 55839999785,
    "by_kind": {
     "order": 0,
     "investment": 17499999785,
-    "debt": 17390000000,
+    "debt": 22640000000,
     "lease": 0,
     "vendor_financing": 15700000000,
     "guarantee": 0
@@ -5244,7 +5298,7 @@
    "out_usd": 88400000000,
    "in_usd": 471860000000,
    "borrowed_usd": 223860000000,
-   "deals": 30,
+   "deals": 31,
    "group": "hyperscaler",
    "cds": {
     "bp": 80,
@@ -5453,6 +5507,15 @@
    "cds": null
   },
   {
+   "id": "terawulf",
+   "out_usd": 0,
+   "in_usd": 48040690000,
+   "borrowed_usd": 11275000000,
+   "deals": 13,
+   "group": "datacenter",
+   "cds": null
+  },
+  {
    "id": "morgan-stanley",
    "out_usd": 43571000000,
    "in_usd": 0,
@@ -5480,15 +5543,6 @@
    "cds": null
   },
   {
-   "id": "terawulf",
-   "out_usd": 0,
-   "in_usd": 42790690000,
-   "borrowed_usd": 6025000000,
-   "deals": 13,
-   "group": "datacenter",
-   "cds": null
-  },
-  {
    "id": "bytedance",
    "out_usd": 0,
    "in_usd": 40400000000,
@@ -5510,7 +5564,7 @@
  "debt": {
   "recent_90d": {
    "count": 31,
-   "usd": 379638000000
+   "usd": 384888000000
   },
   "top_borrowers": [
    {
