@@ -1,32 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-18T22:27:16Z",
- "built_at": "2026-12-18T22:27:42Z",
+ "generated_at": "2026-12-18T22:48:16Z",
+ "built_at": "2026-12-18T22:48:39Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
   "total_usd": 3832426853426,
   "contingent_usd": 211321000000,
-  "headline_usd": 2482860000000,
-  "broad_usd": 6526607853426,
+  "headline_usd": 2484017000000,
+  "broad_usd": 6527764853426,
   "confirmed_usd": 2544909853426,
   "reported_usd": 1287517000000,
   "binding_usd": 3785926853426,
-  "deals": 472,
+  "deals": 473,
   "deals_with_amount": 310,
-  "companies": 157,
+  "companies": 158,
   "new_7d": {
-   "count": 5,
+   "count": 6,
    "usd": 20950000000
   },
   "new_30d": {
-   "count": 18,
+   "count": 19,
    "usd": 208378162167
   },
   "announced_30d": {
-   "count": 18,
+   "count": 19,
    "usd": 208378162167
   },
-  "latest_announced": "2026-12-16"
+  "latest_announced": "2026-12-17"
  },
  "entities": {
   "aip": {
@@ -275,6 +275,12 @@
    "group": "financier",
    "ticker": "JPM"
   },
+  "khazna": {
+   "name": "Khazna Data Centers",
+   "name_zh": "Khazna 数据中心",
+   "group": "datacenter",
+   "ticker": null
+  },
   "kyec": {
    "name": "King Yuan Electronics (KYEC)",
    "name_zh": "京元电子",
@@ -499,6 +505,35 @@
   }
  },
  "deals": [
+  {
+   "id": "bank-lenders-khazna-2026-12-ajman-ai-facility",
+   "kind": "debt",
+   "subkind": "project finance facility",
+   "subkind_zh": "项目融资贷款",
+   "from": "bank-lenders",
+   "to": "khazna",
+   "amount_usd": null,
+   "counted_usd": 0,
+   "contingent_usd": 0,
+   "headline_usd": 1157000000,
+   "amount_text": "Up to AED 4.25B (~US$1.16B at 0.2723) for the 100 MW Ajman AI data centre; part of two project-level facilities of up to AED 4.9B (~US$1.33B) that closed in December 2026. Lenders, tenor and pricing not disclosed",
+   "announced": "2026-12-17",
+   "status": "signed",
+   "confidence": "reported",
+   "title_en": "Khazna closes up to AED 4.25B project financing for its Ajman AI data centre",
+   "title_zh": "Khazna 为阿治曼 AI 数据中心完成最多 42.5 亿迪拉姆的项目融资",
+   "summary_en": "Khazna Data Centers, the UAE operator owned by G42, reached financial close on a project-level facility of up to AED 4.25B for its 100 MW Ajman site, described as the region's first AI-optimised data centre. A second facility of up to AED 650M funds a 30 MW Abu Dhabi site (not…",
+   "summary_zh": "G42 旗下的阿联酋数据中心运营商 Khazna 数据中心为其阿治曼 100 兆瓦园区完成最多 42.5 亿迪拉姆的项目级融资，该园区被称为地区首个为 AI 优化的数据中心。另一笔最多 6.5 亿迪拉姆的贷款用于阿布扎比一个 30 兆瓦的数据中心（未另列：未被描述为 AI 项目…",
+   "source": {
+    "url": "https://thetechcapital.com/khazna-uae-ai-infrastructure-financing/",
+    "publisher": "The Tech Capital",
+    "date": "2026-12-17"
+   },
+   "added": "2026-12-18",
+   "tags": [
+    "new"
+   ]
+  },
   {
    "id": "amazon-stmicroelectronics-2026-12-laser-supply",
    "kind": "order",
@@ -1603,7 +1638,6 @@
    "added": "2026-10-27",
    "tags": [
     "top",
-    "changed",
     "big",
     "recent"
    ]
@@ -4696,7 +4730,8 @@
   "meta-applied-digital-2026-12-delta-forge-1-lease",
   "alphabet-oracle-2026-12-oci-contracts",
   "anthropic-macquarie-technology-2026-12-ic3-superwest-lease",
-  "amazon-stmicroelectronics-2026-12-laser-supply"
+  "amazon-stmicroelectronics-2026-12-laser-supply",
+  "bank-lenders-khazna-2026-12-ajman-ai-facility"
  ],
  "top_ids": [
   "openai-oracle-2025-09-cloud",
@@ -4824,22 +4859,6 @@
      "to": "signed"
     }
    }
-  },
-  {
-   "id": "spacex-apollo-2026-10-gpu-finance-lease",
-   "date": "2026-12-04",
-   "title_en": "SpaceX (xAI) GPU master finance lease with an Apollo-managed lessor (up to $51.3B of equipment)",
-   "title_zh": "SpaceX（xAI）与阿波罗管理的出租方签订 GPU 主融资租赁（设备最高约 513 亿美元）",
-   "fields": {
-    "amount_usd": {
-     "from": 40000000000,
-     "to": 43600000000
-    },
-    "confidence": {
-     "from": "reported",
-     "to": "confirmed"
-    }
-   }
   }
  ],
  "by_kind": [
@@ -4857,9 +4876,9 @@
   },
   {
    "kind": "debt",
-   "count": 146,
+   "count": 147,
    "usd": 1198954571259,
-   "undisclosed": 8
+   "undisclosed": 9
   },
   {
    "kind": "lease",
@@ -4889,7 +4908,7 @@
   {
    "status": "signed",
    "usd": 1855395571259,
-   "count": 164
+   "count": 165
   },
   {
    "status": "in_progress",
@@ -5214,7 +5233,7 @@
   },
   {
    "month": "2026-12",
-   "count": 11,
+   "count": 12,
    "usd": 55839999785,
    "by_kind": {
     "order": 0,
@@ -5515,7 +5534,7 @@
  ],
  "debt": {
   "recent_90d": {
-   "count": 29,
+   "count": 30,
    "usd": 355688000000
   },
   "top_borrowers": [

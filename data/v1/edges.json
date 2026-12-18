@@ -1,9 +1,51 @@
 {
- "generated_at": "2026-12-18T22:27:16Z",
+ "generated_at": "2026-12-18T22:48:16Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-18, https://heyneww.github.io/GL-AI-live/",
  "edges": [
+  {
+   "id": "bank-lenders-khazna-2026-12-ajman-ai-facility",
+   "kind": "debt",
+   "subkind": "project finance facility",
+   "subkind_zh": "项目融资贷款",
+   "from": "bank-lenders",
+   "to": "khazna",
+   "amount_usd": null,
+   "amount_text": "Up to AED 4.25B (~US$1.16B at 0.2723) for the 100 MW Ajman AI data centre; part of two project-level facilities of up to AED 4.9B (~US$1.33B) that closed in December 2026. Lenders, tenor and pricing not disclosed",
+   "headline_usd": 1157000000,
+   "amount_text_zh": "阿治曼 100 兆瓦 AI 数据中心最多 42.5 亿迪拉姆（按 0.2723 折合约 11.6 亿美元）；属于 2026 年 12 月完成的两笔项目级融资（合计最多 49 亿迪拉姆，约 13.3 亿美元）之一。贷款方、期限和定价均未披露",
+   "announced": "2026-12-17",
+   "term": null,
+   "status": "signed",
+   "confidence": "reported",
+   "last_checked": "2026-12-18",
+   "title_en": "Khazna closes up to AED 4.25B project financing for its Ajman AI data centre",
+   "title_zh": "Khazna 为阿治曼 AI 数据中心完成最多 42.5 亿迪拉姆的项目融资",
+   "summary_en": "Khazna Data Centers, the UAE operator owned by G42, reached financial close on a project-level facility of up to AED 4.25B for its 100 MW Ajman site, described as the region's first AI-optimised data centre. A second facility of up to AED 650M funds a 30 MW Abu Dhabi site (not drawn here: not described as AI and below the size threshold).",
+   "summary_zh": "G42 旗下的阿联酋数据中心运营商 Khazna 数据中心为其阿治曼 100 兆瓦园区完成最多 42.5 亿迪拉姆的项目级融资，该园区被称为地区首个为 AI 优化的数据中心。另一笔最多 6.5 亿迪拉姆的贷款用于阿布扎比一个 30 兆瓦的数据中心（未另列：未被描述为 AI 项目，且低于收录门槛）。",
+   "note_en": "Not counted in the committed total: an 'up to' construction facility with undisclosed lenders and draw terms; shown in the broad view. Lenders are not named, so the lender is the unnamed bank syndicate.",
+   "note_zh": "不计入承诺总额：属“最多”额度的建设贷款，贷款方和提款条件均未披露；在宽口径中显示。贷款方未具名，故记为未具名银团。",
+   "sources": [
+    {
+     "url": "https://thetechcapital.com/khazna-uae-ai-infrastructure-financing/",
+     "publisher": "The Tech Capital",
+     "date": "2026-12-17",
+     "title": "Khazna closes up to $1.3 billion financing to advance UAE AI infrastructure",
+     "type": "news"
+    },
+    {
+     "url": "https://www.zawya.com/en/business/ai-shaping-digital-future/khazna-data-centers-secures-1.3bln-in-funding-for-uae-expansion-3034432",
+     "publisher": "Zawya (TradeArabia)",
+     "date": "2026-12-17",
+     "title": "Khazna Data Centers secures $1.3bln in funding for UAE expansion",
+     "type": "news"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 0,
+   "contingent_usd": 0
+  },
   {
    "id": "amazon-stmicroelectronics-2026-12-laser-supply",
    "kind": "order",
@@ -14402,7 +14444,7 @@
   },
   {
    "id": "amazon-vistra-2025-09-comanche-peak-ppa",
-   "last_checked": "2026-11-09",
+   "last_checked": "2026-12-18",
    "kind": "order",
    "subkind": "power purchase agreements (nuclear)",
    "subkind_zh": "购电协议（核电）",
@@ -14418,8 +14460,8 @@
    "confidence": "confirmed",
    "title_en": "Amazon 20-year nuclear power agreement with Vistra (Comanche Peak, 1,200 MW)",
    "title_zh": "亚马逊与 Vistra 的 20 年核电购电协议（Comanche Peak，1,200 兆瓦）",
-   "summary_en": "Vistra agreed a 20-year deal to supply 1,200 MW from its Comanche Peak nuclear plant in Texas to a buyer it first called a large investment-grade company, later named in its 2025 annual report as Amazon Web Services. Deliveries start in Q4 2027 and reach full capacity by 2032; the price was not disclosed.",
-   "summary_zh": "Vistra 与一家起初称为“大型投资级公司”的买家签订 20 年协议，由其得州 Comanche Peak 核电站供应 1,200 兆瓦电力，后在 2025 年年报中披露买家为亚马逊云服务（AWS）。2027 年第四季度开始供电，2032 年前达到满负荷；价格未披露。",
+   "summary_en": "Vistra agreed a 20-year deal to supply 1,200 MW from its Comanche Peak nuclear plant in Texas to a buyer it first called a large investment-grade company, later named in its 2025 annual report as Amazon Web Services. Deliveries start in Q4 2027 and reach full capacity by 2032; the price was not disclosed. On 11 December 2026 the Public Utility Commission of Texas approved the net-metering arrangement for a data centre of about 1,200 MW beside the plant, ramping from about 100 MW in late 2027 to full load in 2031, with ERCOT's curtailment conditions; the order does not disclose price or term.",
+   "summary_zh": "Vistra 与一家起初称为“大型投资级公司”的买家签订 20 年协议，由其得州 Comanche Peak 核电站供应 1,200 兆瓦电力，后在 2025 年年报中披露买家为亚马逊云服务（AWS）。2027 年第四季度开始供电，2032 年前达到满负荷；价格未披露。2026 年 12 月 11 日，得州公用事业委员会批准了该电站旁约 1,200 兆瓦数据中心的净计量安排，负荷从 2027 年底约 100 兆瓦逐步增至 2031 年满负荷，并附带 ERCOT 的限电条件；批准令未披露价格和期限。",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm",
@@ -14433,6 +14475,13 @@
      "publisher": "World Nuclear News",
      "date": "2026-01-12",
      "title": "Amazon and Meta agreements boost Vistra nuclear plants",
+     "type": "news"
+    },
+    {
+     "url": "https://energynewsbeat.co/ai/texas-puc-approves-amazons-1200-mw-data-center-deal-at-the-comanche-peak-nuclear-plant/",
+     "publisher": "Energy News Beat",
+     "date": "2026-12-12",
+     "title": "Texas PUC Approves Amazon's 1,200 MW Data Center Deal at the Comanche Peak Nuclear Plant",
      "type": "news"
     }
    ],
