@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:24:45Z",
+ "generated_at": "2026-12-19T10:46:47Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-19, https://heyneww.github.io/GL-AI-live/",
@@ -3753,6 +3753,113 @@
    "last_checked": "2026-12-14",
    "origin": "curated",
    "counted_usd": 0,
+   "contingent_usd": 0
+  },
+  {
+   "id": "bond-investors-zhipu-2026-09-convertible-bonds",
+   "kind": "debt",
+   "subkind": "zero-coupon convertible bonds",
+   "subkind_zh": "零息可转换债券",
+   "from": "bond-investors",
+   "to": "zhipu",
+   "amount_usd": 3000000000,
+   "amount_text": "RMB 20.14B principal (~US$3.0B, rate implied by the reported figures, ~0.149); zero coupon, issued at 100.5%, due September 2027, convertible at HK$892.50 a share",
+   "amount_text_zh": "本金人民币 201.4 亿元（据报道金额折合约 30 亿美元，隐含汇率约 0.149）；零息，按本金的 100.5% 发行，2027 年 9 月到期，初始转股价每股 892.50 港元",
+   "currency": "CNY",
+   "amount_native": 20140000000,
+   "fx_rate": 0.149,
+   "fx_date": "2026-09-13",
+   "announced": "2026-09-13",
+   "term": "1 year, due September 2027",
+   "term_zh": "1 年，2027 年 9 月到期",
+   "status": "completed",
+   "confidence": "reported",
+   "last_checked": "2026-12-19",
+   "title_en": "Zhipu AI sells ~$3B of zero-coupon convertible bonds",
+   "title_zh": "智谱发行约 30 亿美元零息可转换债券",
+   "summary_en": "Zhipu AI issued zero-coupon convertible bonds of RMB 20.14B (about US$3B) due September 2027, convertible into new H shares at HK$892.50, 25% above the price of its simultaneous share placement (its own edge); proceeds go to compute infrastructure and model development.",
+   "summary_zh": "智谱发行本金人民币 201.4 亿元（约 30 亿美元）、2027 年 9 月到期的零息可转换债券，可按每股 892.50 港元转换为新 H 股，较同时进行的配股价（另列为边）溢价 25%；所得款项用于算力基础设施和模型研发。",
+   "distinct_from": [
+    "public-equity-investors-zhipu-2026-09-placement"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.sina.com.cn/roll/2026-09-13/doc-inirsuvt0228275.shtml",
+     "publisher": "Sina Finance (Wallstreetcn)",
+     "date": "2026-09-13",
+     "title": "智谱以零息+溢价转股形式融资50亿美元，主要用于算力基础设施与模型研发",
+     "type": "news"
+    },
+    {
+     "url": "https://m.jiemian.com/article/15091150.html",
+     "publisher": "Jiemian",
+     "date": "2026-09-14",
+     "title": "智谱完成50亿美元融资次日，股价盘中跌超10%",
+     "type": "news"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20260913A08JRA00",
+     "publisher": "Tencent News (IPO早知道)",
+     "date": "2026-09-13",
+     "title": "智谱以「小股大债」融资50亿美元：全球资本对稀缺中国AI资产再现强烈配置意愿",
+     "type": "news"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 3000000000,
+   "contingent_usd": 0
+  },
+  {
+   "id": "public-equity-investors-zhipu-2026-09-placement",
+   "kind": "investment",
+   "subkind": "share placement (Hong Kong H shares)",
+   "subkind_zh": "H 股配售",
+   "from": "public-equity-investors",
+   "to": "zhipu",
+   "amount_usd": 2012000000,
+   "amount_text": "~HK$15.68B (~US$2.01B at 0.1283): 21.965M new H shares at HK$714, about 9.96% below the 11 September close; announced with a ~US$3B convertible bond for ~US$5B in all",
+   "amount_text_zh": "约 156.8 亿港元（按 0.1283 的汇率约合 20.1 亿美元）：以每股 714 港元配售 2,196.5 万股新 H 股，较 9 月 11 日收盘价折让约 9.96%；与约 30 亿美元可转债同时公布，合计约 50 亿美元",
+   "currency": "HKD",
+   "amount_native": 15683010000,
+   "fx_rate": 0.1283,
+   "fx_date": "2026-09-11",
+   "announced": "2026-09-13",
+   "term": null,
+   "status": "completed",
+   "confidence": "reported",
+   "last_checked": "2026-12-19",
+   "title_en": "Zhipu AI raises ~$2B in a second Hong Kong share placement",
+   "title_zh": "智谱再次通过香港配股募资约 20 亿美元",
+   "summary_en": "Zhipu AI sold about 22 million new H shares at HK$714 to at least six institutional investors, alongside a zero-coupon convertible bond (its own edge), to fund compute infrastructure and next-generation GLM models; the two deals were independent of each other and reported as completed.",
+   "summary_zh": "智谱以每股 714 港元向不少于六名机构投资者配售约 2,200 万股新 H 股，同时发行零息可转债（另列为边），所得款项用于算力基础设施和下一代 GLM 模型研发；两笔交易相互独立，据报道均已完成。",
+   "distinct_from": [
+    "bond-investors-zhipu-2026-09-convertible-bonds"
+   ],
+   "sources": [
+    {
+     "url": "https://finance.sina.com.cn/roll/2026-09-13/doc-inirsuvt0228275.shtml",
+     "publisher": "Sina Finance (Wallstreetcn)",
+     "date": "2026-09-13",
+     "title": "智谱以零息+溢价转股形式融资50亿美元，主要用于算力基础设施与模型研发",
+     "type": "news"
+    },
+    {
+     "url": "https://m.jiemian.com/article/15091150.html",
+     "publisher": "Jiemian",
+     "date": "2026-09-14",
+     "title": "智谱完成50亿美元融资次日，股价盘中跌超10%",
+     "type": "news"
+    },
+    {
+     "url": "https://news.qq.com/rain/a/20260913A08JRA00",
+     "publisher": "Tencent News (IPO早知道)",
+     "date": "2026-09-13",
+     "title": "智谱以「小股大债」融资50亿美元：全球资本对稀缺中国AI资产再现强烈配置意愿",
+     "type": "news"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 2012000000,
    "contingent_usd": 0
   },
   {
