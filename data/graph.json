@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-19T12:46:54Z",
+ "generated_at": "2026-12-19T21:41:52Z",
  "monitor": {
-  "last_run": "2026-12-19T12:46:18Z",
+  "last_run": "2026-12-19T21:41:23Z",
   "sec_items": 273,
-  "news_items": 3202,
+  "news_items": 3388,
   "candidates": 0,
   "claude_enabled": false,
   "model": null,
   "sources": {
    "sec": {
-    "last_run": "2026-12-19T12:46:18Z",
+    "last_run": "2026-12-19T21:41:23Z",
     "ok": true,
     "tickers": 32,
     "fetched": 32,
@@ -21,21 +21,21 @@
     "errors": []
    },
    "news": {
-    "last_run": "2026-12-19T12:46:18Z",
+    "last_run": "2026-12-19T21:41:23Z",
     "ok": true,
     "feeds": 23,
     "fetched": 23,
-    "items": 727,
-    "added": 202,
-    "evicted": 462,
-    "unread": 202,
-    "retagged": 2,
+    "items": 684,
+    "added": 186,
+    "evicted": 0,
+    "unread": 388,
+    "retagged": 0,
     "matcher_version": "3.2",
-    "total": 3202,
+    "total": 3388,
     "errors": []
    },
    "claude": {
-    "last_run": "2026-12-19T12:46:18Z",
+    "last_run": "2026-12-19T21:41:23Z",
     "enabled": false,
     "ok": true,
     "model": "claude-opus-5-5",
@@ -29135,6 +29135,784 @@
  ],
  "news": [
   {
+   "id": "nb53b70cc0ee1efbf",
+   "title": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. The company, which is now teetering atop a mountain of debt, is at the center of the conversation about how and whether the A.I. bubble will burst.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQTB3VWtiS3dMcHFrNFRXclNSNkF5UWRLWlhjSWZCOXNNRVFuRDBCeTRDZ0x0VENZaTc5YTBkUDFFQ190TFVkYVJPQkhvc1dCb0Y5NjBPTzFLRWpGdlNGSzZEMnNScm5XY0dnT0dxTE81XzNPYmRPNnBDbEFyTHdFS19PT0NodzNxUENLRm5oOXlZZVdybDlLQmhqeTU3ZFBIUzcxai1XcDkxSld4dTB4WS1UazFvWnN2cGoyVWFKMTVZbUpFR2tYdjVpNkRWRXg3MEM4UQ?oc=5",
+   "publisher_url": null,
+   "publisher": "Facebook",
+   "published": "2026-12-19T20:55:03Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "AI data center financing debt when:2d",
+   "entities": [
+    "coreweave",
+    "microsoft",
+    "nvidia",
+    "openai"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n55d7259daebee027",
+   "title": "Nvidia Lays Groundwork for Physical AI: $3.5 Billion Investment in MediaTek for Indirect Control of Edge Market",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84ODZvdmh2T01nOHBxNEZRUkJ3Sl84ejRibl80aXhJS05YUWIzcnowcGpIZG0xNzlIRzIzbWxOTWlUdG1jdW9QUEZmb3c5UzFFdHBNbHpOeDBUcEU5dVUwM3VWbHltZmhnQ3hyZ3hpT05LWG9RaHc?oc=5",
+   "publisher_url": null,
+   "publisher": "BigGo Finance",
+   "published": "2026-12-19T20:25:00Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
+   "entities": [
+    "mediatek",
+    "nvidia"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n3ae931eeb493876d",
+   "title": "Arista Networks Stock and 2 AI Infrastructure Picks for US Data Center Demand",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdGhKREUtX204NERDZlhrM25HMXUxSzZjWGNXVlZkZWVhMzdHWHVwU0R6OWdWOVZYRzlFbGQtLWRjU095ak5YUDI2eFl2ek5vdkVUS3pkX1g4SUJDVkVrS1BSY3l2S0lEV0M4WFVMWG42OFJuWWIxQURLV3E1dFJNQW1LSF9ucTRVVnRCN01lN2k2X2hW?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-19T20:07:40Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "private credit AI data center loan when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nb0ac80a53346dccd",
+   "title": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPY2VrY050V1lveFJIblE3dTExdktvelIyN3ozaGE0bGQxZ2k3RlFrenA0NEFqSVhhTTJHWE5OdDM5WjVaaFRES0F1bGUwNmNPY3hIM0JoSldNRU1wc2htR0JydktuQWdMcENrcXFyWU8xdGNXWTBqRmQwenJ2Y0hPM3hyNWJfYS12Tzh5Z2QxeXNWYkVxNVdPRlpRQ1pQRkw1WXpGdFlONmp6UQ?oc=5",
+   "publisher_url": null,
+   "publisher": "TheStreet",
+   "published": "2026-12-19T20:07:00Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
+   "entities": [
+    "openai",
+    "oracle"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n52d6a8029af6c80e",
+   "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmFDYU52ZThZQ1NjdGdsYWFuZHRyMVE2ak9aVjJSVnI1dmlFRUV2bXNrNEVIZ2lBUVpGeEN1LUd6SGZyeklOREZ3eTBmc2RzWVV2RXdUTC1xU1FxREpUTmMyZlpQWnlvNjBTbnVmQlZ2UllmZ2FXTEFPTEJ5WjFkMk1RUlB1LXd0SkVScnZYekZtY3VhbDFNS0Z5SjcwbXpVZDZCZGVnSjZNb0Zza0JhOUdB?oc=5",
+   "publisher_url": null,
+   "publisher": "Bloomberg.com",
+   "published": "2026-12-19T20:00:00Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "AI data center financing debt when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n46b13be27c26b7e6",
+   "title": "华为今年营收料破万亿，徐直军称昇腾发货超百万",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9iaDg1S3M4dmszZWxGNmZmbjFhTnpBaGZodG9YaEtwd0hnQ01YSnNucktiM2djU00wX2VVcEZYcTBkRlF6QUtlcElxTC1qN19BeWlqU1BILVJydWdzODhvWA?oc=5",
+   "publisher_url": null,
+   "publisher": "www.sdenews.cn",
+   "published": "2026-12-19T19:59:52Z",
+   "date": "2026-12-19",
+   "lang": "zh-CN",
+   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n953446d69d0323a5",
+   "title": "Blackstone launches $244M foreclosure on Terminal Warehouse in Chelsea",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM21EVlhhYXRhM2xlOVp4ZGo3RzRRUjFNNDZtUkRjbUwwektWSnItN01XM29GTkV1ekhnSUpqRHBxRGFRSDlPUnVBMWE1cTRtdjlURTBQcGdhbmRsNTU4SjFpOUhXYUZPVlJ3NXhkb0x3QU1lWXlhV2toYUE5U3FNVzZwNGdUdk95YW44QXJLXzlvdmhtblhLdVVLNFlybGlCV0dTTEIybndndDg?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-19T19:41:15Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(Blue Owl OR Apollo OR Blackstone OR KKR OR Brookfield) data center financing when:2d",
+   "entities": [
+    "blackstone"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nb30eb1c035dddbc6",
+   "title": "Alibaba Billionaire Joseph Tsai’s Family Office Has 63% of Its $33.23 Million Stock Portfolio in a Single Biotech Stock",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkFGS1JldXhFNDdjUVhwZXk3ZzdnSHB4cFhzZDdZZ1JSRll5LU4yRFJTclBFVTVROHNrR1F2eENQUERhMXJhWk1tQVdNRGNyN0FsWEI3eWhOSDJOQVlYeWpHNVN5NVFlZHhRTzBONF80eFkwWF91QTRGSnc2SnVxalEtQzRZQm40MTloR1hnV3dTUExzSE1EMTJpV01RcF9Q?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-19T19:33:39Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(Alibaba OR Tencent OR ByteDance OR Baidu) (bond OR notes OR placement OR \"share sale\" OR loan) billion when:2d",
+   "entities": [
+    "alibaba"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n796f98c6261fa0df",
+   "title": "Micron’s China Sales Are Down to the “Single-Digit Range,” Says Its CEO. China’s Order Cuts Target SK Hynix Instead",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNkZXb2QzbHF2NTFRU1RENUJmeV9KQ1VWTGZsX25EdlgwdGc0eGVCY3ZTSkttbHpXMTRxemt0M1pDWVExSUNQOUQ1TlNIVWJkb0dRVS1aaFR3QmIyUTRHWXBiT1ctTlp6ajhZXzhXU1hkNU9DT2JGNHlfYnpUNU1wTGk3a2dSNk0xUmJXSXhOY1VxdFhnaDVUWnpLT1hOMWJrQ1RhWUJDRFZla1hmcFUzQUhqRnhZMUdOUjJfTUJZdzY1ZmIzTlhYOVlIWGJod2RMMWJwRWJR?oc=5",
+   "publisher_url": null,
+   "publisher": "TIKR.com",
+   "published": "2026-12-19T19:29:05Z",
+   "date": "2026-12-19",
+   "lang": "zh-CN",
+   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
+   "entities": [
+    "micron",
+    "sk-hynix"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n6af721a07c0ff3c8",
+   "title": "中国科技巨头寻求调整与三星SK海力士存储长约",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0wckpkLU9ub2s1RDcyN3ItN1BqTW5rQ2Vhb0NwMDdyOWFod0FydEVseE01WTFBOEVjOE5jQlRrRzVFOV83elp3ZE5iQzM?oc=5",
+   "publisher_url": null,
+   "publisher": "www.itsdw.cn",
+   "published": "2026-12-19T19:26:03Z",
+   "date": "2026-12-19",
+   "lang": "zh-CN",
+   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
+   "entities": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nd2a78dfe2a67c706",
+   "title": "Anthropic's seven co-founders now hold about $37 billion each on paper",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORV8taHE4Q3dHLTRCU2d2S1BlcW5QRWhRMWhDczV2YWRaTF9kUmJaU2o4c2tEdGxGX3Y5MWpRUTQyQjBZWW9ZRkhkdl9lbWJWR2Zmb1huZXdEREpHQVp0ZVRmWmpUTmNkNXFvUzVmd0gyYzExQi1GUThTYVpZeFl3Q3NxMWlfMlJVWUk0SXFTOHZFWUE?oc=5",
+   "publisher_url": null,
+   "publisher": "MLQ.ai",
+   "published": "2026-12-19T19:23:46Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nbe6b3ef8707ccb6e",
+   "title": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZlRFa05lM29wNUdHdzZOVkFQNlk4VGVEOE5KaXBXYTgxX3UxQzdpR3FpM1duY29Kdzl5WE1lN0FiZFR1b3h2RWFBNjBEdG5LNkRvQkdnVFBsZkY2LWRTV0FNNWFMQi0tRWliSGxaNmNFemcxOUFYYi0xX0lHTE5qWG5XVGpaY1NaY0M3bUR2aGdWSzVzOGpsdXBnSnE?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-19T19:21:06Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "microsoft",
+    "openai"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n8a9bce7d538cc510",
+   "title": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeWhZX09DbGUycWxKT0FyM0ctMUkzOFZnaDdPMGFHMVZYbFRTRjN0RDFkOUtMQ2M2aXVBWXhoc1FkZnAyT0FjZjd6WmVhMUVjX2lxNklIaXF3WlBnMzQxWE1SZWNpV3pJOFduR0RXc05zWV9FbFJ3cFVtdXpFZm85ajZwNDBPSHp6bGRLVTBKamFsTzExdXB6UA?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-19T19:06:36Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "AI data center financing debt when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n5e2ca0e5e25b89f2",
+   "title": "Anthropic's rally makes its seven founders worth nearly $260 billion on paper",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13Z0tHR2hHdHBwZFE5R3NTeWw0N2tQQzFRN0FsNHp5Si00eUo2Nk9UckRzaTI4V1NJVGhvTkFiaGFicWU5UE1aRnY4RkxTMVZZNzFkOFRUSUFhWHZ3OWtDdEFrZlF1UnlX?oc=5",
+   "publisher_url": null,
+   "publisher": "CTech",
+   "published": "2026-12-19T18:48:00Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nfb6ee9450aca1b09",
+   "title": "Anthropic valuation: $2.1 trillion reported at the December 18 close",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQl8wOWF5NWZqdVFJU1pqdmlGNUtEaXFfS3RibGlEdW1LUFFad0VWWUN6OElXTkNGWkpNY2JadG11LTlOMjdDMjljbnVmUGhwMTJUaXNrLWU4bVRoUzVVVHJzTlBQMTQ5UWxSdXRiWHh6aXd6SnV3UXQtRlZFb21Rb2VXTXB0VEJORW9MWWdLek5ES0FBTUE?oc=5",
+   "publisher_url": null,
+   "publisher": "NeoTeo",
+   "published": "2026-12-19T18:40:27Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "na285c33e6edcf876",
+   "title": "Why BlackRock (BLK) Is Getting Attention Today",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFhmUDNvX0RoT0VYN2o4NHl1cFFQb1lHTVBUZGRXdFZqTzY5SVkwd0FtSlIzMTg5Ty1JMzd3aHF1OEhlWHgyQWdCQmQyeEFOcWlYQ0hYb3RubTVXWXUwNC1LN1dYXzY4VFhxOVpiX2tkSnZVbkVzR1NfaC1SR0ZROEM1U3FNTkRwSE9QOTNSWHJUSDdkelFETjFPSURReVdqX1E?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-19T18:09:15Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "private credit AI data center loan when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "na4dd3f6c5234262f",
+   "title": "Broadcom Stock at $391 Goes Ex-Dividend Monday: The $0.72 Payout After Musk's SpaceX Chip Denial",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPeF9acmlsVXZwSXFZSzM1QW82VDVYU0U3MV9ob25URHgyZXg1MUh0X1duU0dOZXBmREF5djRyeWpHSUx3NG9MUzBnSS1ia0dVRU9BOTVVUmoyNjR3a1F2ai1YNkYzcnRDTzktZy13R3BqN0x2TnYzQnltd2JuV3FoMkNya0VBREF3YTUwNXF0bHZPZVgxY0xiY2JENHN4b0kza2NCSWt0ei1WSnYwYUtxYlZhTUhUT1Z3TUE?oc=5",
+   "publisher_url": null,
+   "publisher": "FinanceFeeds",
+   "published": "2026-12-19T18:05:44Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "broadcom",
+    "spacex"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n80d28f83a5c073f9",
+   "title": "Arena: GPT-6.3 Astra Costs 39x DeepSeek Flash per Web Task",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXRQVWN6VjBLSV9Kc0VuRU5tZ0tjNU1WX3lwUXYtcjV6N3JfNWFnRlMyaGMwZTNQd2Njdm1LSElPNV8wamdFV0R6U2xNMDctT2VwM3FsdEJ1Sm5rZVZDcjlpWF9YSzE1SnlCQ19yZUpBOUNwUnkxMXlReU52V3NjeVg2QjdKWUM4Vi1CaTNn?oc=5",
+   "publisher_url": null,
+   "publisher": "FourWeekMBA",
+   "published": "2026-12-19T18:05:15Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
+   "entities": [
+    "deepseek"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nf74ccd0a2f80f1e0",
+   "title": "Anthropic Stock Hits $2 Trillion: What Would It Take to Reach $3 Trillion?",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXROQ3ZQbTJuVVV1R1dpamRCeWt2SW5IVWpURGFtZDdUQmk5M1h2T3U1OWRudkhoRXVxOHV6QlhKXzZ3ZTIybkxYVzhZNnJHTmVtU0dYdFI0VHVDLXR1TlNWaXF6ZVF1SHJQNDE0V0JodXNFNzNVNG9hYWRabjZvSHZBNHI4RnlRNjFrUTcxdjhiYmFMQ1JCYjgtSnhScEU?oc=5",
+   "publisher_url": null,
+   "publisher": "Coinpaper",
+   "published": "2026-12-19T18:05:02Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n6d824f5a49f2e384",
+   "title": "X-Energy SMRs Touted for Amazon-Vistra Nuclear Project in Pennsylvania",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSkRaSzRRd2QtUThxbndSdVdnOUx4QUZoQ1pVTTFCVXdJaF9aZFMtaDE2SEpIZ2xMdTVDeHdVWmlwT2lTS0RZQ29DcTNpV1BPUE1OVTVvc29TVi13bjJOc3ViMmxSSTVYcm8td0x2ak5YN2hfWGdEbVVTMFVFd3NNVjY0R1BkNVRLd0lRMno2S1FSMG5JSktUQ2F3UW4?oc=5",
+   "publisher_url": null,
+   "publisher": "POWER Magazine",
+   "published": "2026-12-19T17:51:30Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(Constellation OR Vistra OR Talen OR NextEra OR \"GE Vernova\" OR Oklo) power agreement data center (Microsoft OR Amazon OR Google OR Meta) when:2d",
+   "entities": [
+    "amazon",
+    "vistra"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n4d8507b8efc1a942",
+   "title": "CNA938 Rewind - Market Brief (19/11: Anthropic’s US$1.5 trillion IPO valuation raises questions about the true cost of the AI boom",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPVXhEZW9uYW1RMUdDcHAyMndtSkV3VGFWN2Nwd05Ucm1WMHlzQ2hINWFvOGkzMHpwSUtWbEk3cEtJZVo4RTRiZmRpMk05TjN0NGxSbG0xdVc1NVE3bG5wNXNzcE1GeW1vMTBoUXlyb2l3ZVJHVGgxWU9wLWp1MVU4bGZQVEI1UUNMR0poX3BzUHlUYU5CSnlmQV9LczdKLU5Obk52aXRMeHpYa0czR1RjWFo2YU5pQms2eE9DLTY2SF9qdTRjb241TDBDek9hR1NLZFFMQWpQZFczT05POENrTjVaclNwZXVjck1Qa3BkRXlueGdmRWRfb2x3?oc=5",
+   "publisher_url": null,
+   "publisher": "CNA",
+   "published": "2026-12-19T17:45:17Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n2783946e58699ce5",
+   "title": "H2O America Equity Units (HTOEU) Historical Quotes",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40MTZEX2FVRGFDREFIUllNUmNyV0VrRlRFblZTWFp5ZjBXOWFXdWxzNUNpNW91THhvejNNMDc0dG9iQWQzY0hEdTU5RjhzczlxdHZZTXNHRnNmM1JXOUdfZFEzeTg3cFRCa0t6eDlmMkxQclk?oc=5",
+   "publisher_url": null,
+   "publisher": "Nasdaq",
+   "published": "2026-12-19T17:32:57Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n48b045fff32a8218",
+   "title": "Epoch: Kimi K3 and GLM-5.3 Write Most Like Claude Fable 5",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMF9zQ1ZkcUZrSmY2RUlFOWJEZ29tTW9UQTVsSElBbV85Ym9TbWJHNGFqNzV4dl9Kc0NpdktUR3dkMUlHU0hXM0lBRnN0MzE4RjZaTHQzV3A5cGJFbVU1ZzVZOGVteXB3cHlXUTZoazJ6WE0yaTB2eVFZQ2FGbXFod3Z4V2pKb19BY1phNw?oc=5",
+   "publisher_url": null,
+   "publisher": "FourWeekMBA",
+   "published": "2026-12-19T17:31:01Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
+   "entities": [
+    "moonshot-ai"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nc3fe9ddd4d43b1e8",
+   "title": "Opinion: There’s “at Least a 40% Chance” OpenAI Never Goes Public, per Gary Marcus. Microsoft Could Get It Cheap",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUmtWeW82c3lSWktZQ19ZZllRcWhsY1BsYVdjeURkU3RhOFA4TkRkNzRwbHY0eG1KYVY3aTdPWllvRDlNbGdYRV9mVzJ1a0RvcW5lNktEVjk3T0QyYy0wbUo5ZndRbGdlUDQ4RklZXy1WZVlLMFBsZ3JHVWZveWtDeHhjRGMtejRLc3lTUi1wb0R4N0I4SjN0MTI4d2d2TDlOM0NrSnNBVjREei1VQUNLa2Y1WklFRzM1cVpZR3BJSFZCQWNncmVSbzRPaw?oc=5",
+   "publisher_url": null,
+   "publisher": "TIKR.com",
+   "published": "2026-12-19T17:26:15Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "microsoft",
+    "openai"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nb9e8a2e699705558",
+   "title": "Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6%",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlNjam9QVDBqVkw5dkpzcTQ5YXdYbGF2NDAwb1lnNENRQ3haWkNNV3JZdjdiUGx1S0VRT19YOTBrTXlwVEFKOTJnVlhoYXpaY0VQNml6eHYtWWJISHFJZXJGMjJfVlROZnFVSmRUanFJejhqcG9hRmZvWVF5RElhZGtMdHU1dWhwaEI3bHEwU2dhXzVINkZHdUNyTU5aV2E1TS1r?oc=5",
+   "publisher_url": null,
+   "publisher": "shattered.io",
+   "published": "2026-12-19T17:18:13Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
+   "entities": [
+    "apple",
+    "microsoft"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n1ab1a2c97bd5aa68",
+   "title": "Amazon Stock and Nvidia's 364-Day Payment Terms: What the FT Report Says About AI Chip Buying",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzltc2NyMFN1cE96YU45c3FuQzBHZVBHclVQRkdkOV8wUWszM1VXS1JwVEhlcjNvMVNTWUNkbGxYY3FtQTZJMWw3VmJDNk9QWUtldGdpY0RkT292SWZKZ2JFam1ZcVBZci1UZXllcEhUVlg1LS1ZZXdJaXFEaktuX055ZE9uLW1oVVFfdVdxY2h6T3NPQW5NeDhhQVpBVHg2UnVNVXZ3SUhpMUNrU3JNYXRCb0MtZ1Ni?oc=5",
+   "publisher_url": null,
+   "publisher": "FinanceFeeds",
+   "published": "2026-12-19T17:08:42Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
+   "entities": [
+    "amazon",
+    "nvidia"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n02f87e2ec71b4a2e",
+   "title": "Goldman Sees $225 Billion of “Shell Financing” Next Year. Chips Are Easy to Borrow Against; Neocloud Buildings Aren’t",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbHk0eGVUcGVuQW1teVZoZzN4TGVLbUpoM1pyLXY3MElsZzB3aDVnRVlZd3hFaEpaeUZ0cUh0RHlEZlpwRzlTSV9Oc0d6QmQ0eUMycHFxSHA3NnNPLWZSWEZGZ2l0a1NJNFJvWE53UU9ZYTRGbWhsMDRjUmtVUlJhbHVJVFpiaTZqYzUyS1B0T0RKOUd1bzItdWVtbTR3Z3FHTFN0TUNHaDJxekMtN0Q1NWsybndCdUtuNnVQUkRiUkI2MzdOSzRKaDdqc2s2ZzVYaXVz?oc=5",
+   "publisher_url": null,
+   "publisher": "TIKR.com",
+   "published": "2026-12-19T17:04:29Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "AI data center financing debt when:2d",
+   "entities": [
+    "goldman-sachs"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n379cc49f6acdfefb",
+   "title": "TSMC makes another massive US investment with $22.6 billion move",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcy00N0x4Y1ZDMkN0dDR4MmN3dFdHQl84aUt6OHg1RnBFYXdWSkh3UUd1VTd0b1JyS3FNVlBfY0g5RV9rd0dhNWdTdnAwRWRqWmxYcU1OZk80YlZUcy01NG1WNllNeW5QRm8xTlpEeldPSUxYNUgtdHhlLWZhVmlBYXlxOWxSaFVaQUE?oc=5",
+   "publisher_url": null,
+   "publisher": "TheStreet",
+   "published": "2026-12-19T16:47:00Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "tsmc"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n07a214e99eafd19c",
+   "title": "Anthropic Just Surpassed $2 Trillion in Market Value and Is $19 Billion Away From Dethroning Elon Musk's SpaceX. Here's Which Stock Has the Edge",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNaFB3OUdCRlpzeXAxMUVCbWUwLV9DVktsYTFBNFBrY0dONVBScE85eldDbWl2LVBRSTdkNVlWUFl5THZpSXZaYUxubTNIVEtSbUpYRG1hZlFxUTRKN1RUeFB0Q2tvb3lvaVlnMTZEd3poX2xXaHRiZHU3NHhUREpLNGdKOV9BdjgwbU9aejl2WVhyYWdWbUhnbjRSWTExb1dta0s1UDFrd1FUWXp0emxJenlvMlNrZHN0a09LcTBnNFdxRlItUDNNeWNIYmVZejV0c1VvS1RFUm5FWTFQRm1oMlZlR1pULWhnekhmanlrT3pVVzE0clV3T3JDc1RWZHN3RUg1VElKTlVlVmp2NkI0cQ?oc=5",
+   "publisher_url": null,
+   "publisher": "24/7 Wall St.",
+   "published": "2026-12-19T16:47:00Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "anthropic",
+    "spacex"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n97ead1b630e1bbe4",
+   "title": "Broadcom's Five Biggest Customers Now Account for Half of Revenue as AI Orders Swell",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUnZCSFNYZUZIc2VVRjFhS0RBUDNBdHNFNVpsbUNhMGFXdU1zQURFNU42VkhCdVA0blFLY3NxOTJoWTd0dzFIdEd6dm43SHNzTm11OXlRT25kOXYwaXFJZWVocXNlZlkxYklWTUVqMXM5OTIxUzcyRzNVTmlIaDVuQzh2eUhQaGI3N2FDZkNvTEFwMTJyTmh4bWJqMWRBR1ppQ3JxQkZ5ZE5US1dJcHEzN3M2OFBBczJKelRXV2pmc0Jwa255N2t0M0d4SVpTZUVzOExmRUxNaGp6dnJQaWkzd2J5MUVjTFpHMlFwZw?oc=5",
+   "publisher_url": null,
+   "publisher": "AD HOC NEWS",
+   "published": "2026-12-19T16:43:55Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
+   "entities": [
+    "broadcom"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "neb8487920a2ca6d1",
+   "title": "CNA938 Rewind - Market Brief (27/10): Anthropic IPO – Can the AI funding race deliver returns to investors?",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLWhPeEJQNy15dGR3TEZIMW5lclZHNS1TNFEzX0NtT0N2Yi1zVnVZbDRKX0J3cEEweVE0N2NSVFlFLUhOb09ySjVMMFhuY00xMWtZLVNnTXYtUlhnWU94RW5wQ0pTSVpIV2VzaGx2VE11RjZOTkNuWFlTNmFuQ19FQ3U1cmo2TEtldGJwNWV1TFdieUFQWXFkNVM1QVhsRmdid1Y0eXBFWlI5VlUtaXJCdGItSGgtaDhNTFVyYWFXdDhUVXZVUW1kV3ktYVV0ZnFJZVFfbEFqV2Jnc2JkZmo4RUVVMEFrbjVTNklxaUtDYjJIUy1NdVdYdnVEbGVTc1pZ?oc=5",
+   "publisher_url": null,
+   "publisher": "CNA",
+   "published": "2026-12-19T16:31:31Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n4dd9bf9162ff7677",
+   "title": "Oracle Is Down by 50% This Year, but Now Might Be the Best Time to Buy",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQjBwMzZKNUNJSndvTmQ0eTJmdG9rS2Zrdm16Zi03WHQwNFkzS203aFdmcTRCWDBxZE5oS3gxTTktMHRzMGdhTElKWGVPOHc4a1Q5VzRtN3oyMnVCR0k1bUUxTVVTN1FVeEY3RkptXzJEU3g0SzJrREpyR1c2YUNKelV5aW5NdWN4V0hlOFJVcEVNLWNOYUpiOEpxcHVaOEFwWGt3NUJXWk11LWxWdGF2TUpleTFEMzZSWmdydDZHR1h2ZUozT2dtTHdfbmJwMmFRU3YzY0xyYnJoUExqQkV2YmNJN0U1ZTdK?oc=5",
+   "publisher_url": null,
+   "publisher": "The Globe and Mail",
+   "published": "2026-12-19T16:25:24Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "oracle"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n8cd3643b7e9514a5",
+   "title": "Earnings Growth Outlook Could Be A Key Test For Equinix Stock (EQIX)",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzM5X04td0Q5a2FtVF9aX3NKTUVlR1QwTlh3QVRNUWRJYlFuajZxYW1QZ2Y3ckNzSVFjMlNnYjEyZ2ZoRUtkSDRHcm45WWx5bHhseHdtWHlkdnJ4bS1HTTdJZGtLRnAzT2ZfSEdZR2szWjlNclVxUnBESzdjczVNcFEyZVgtV2FERkoycF9PcFpMNFJQR3hrRnN0Wjk5Xzg?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-19T16:08:40Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "private credit AI data center loan when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n219dba33d4cc1df8",
+   "title": "Anthropic Shares Jump 12%, Market Cap Crosses $2 Trillion",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMUJHdmdsaEFybXBvWE5hZjc4UWZjZWJjZVgyRE81QzJ1NGNrRV9kbFUxc3BSR19KVWpoc2lFTkhPMEZqU3Ryb1o2aFJlVzZ4RzJ4LTl0UEt3cGNfN0RsRV9FNDRDME5lbkM3QjdnV1lwelBnWldBdy1KZmNVcGxnSEwydmdxQ2JwRzZkUmRIYlh6WFlibzF4aHR4Zno2MUhVR3hVWng2VTloR3NyZW9kSGtKNFc5U2lRMlRqNGxtUWtxci0yTV9FY0hsM0E4bXBBYjdieXJqRmM?oc=5",
+   "publisher_url": null,
+   "publisher": "TechStory",
+   "published": "2026-12-19T16:04:32Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "ne79767e238889ed7",
+   "title": "Oracle’s $664 billion backlog includes a $300 b...",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOb2VPZ3I3WWw3ZGlWcnR3VUR6Zl9JbkVWaGo3SkJMNEdONTlZVjBEcC1XbG42N212OFhwYVpTLUZNS0wyN25fal9oWWYzeTM0aU1QcjJHQU54bVZ2SERITFl5dUFiMnNiaEtHY3V3eHBhREd0Y29DS1JWZ3JmVG5Kc1QxNDdydXEzbDNVd21IMWN3aUJDeGc?oc=5",
+   "publisher_url": null,
+   "publisher": "Pluang",
+   "published": "2026-12-19T16:00:07Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "oracle"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n6b3dc72e4fb58c94",
+   "title": "IPO News - International IPO Weekly Winners & Losers",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tTEJobmdlRjZVLU0zbkVoWkFKak5jU3FXdXI1dTJidnRIQ0UzTU1sRVpVTk1GZGg0YVNRZGxNTk1XUm1CMndtd1BjS3hRRkxaaE9sWkNDdXhtNzdNazhMeFR3bWhxcEhKamZwY2YtRV9CdUU?oc=5",
+   "publisher_url": null,
+   "publisher": "www.renaissancecapital.com",
+   "published": "2026-12-19T15:50:31Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n8a879f82dcc3a680",
+   "title": "黄仁勋要分算力租金 英伟达先拿每小时5美元",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44aU5xTVdDemZhenlBbnp3MktfWjhJMExXenZUdUVDRlJBRHh4WmkwcnAyMnBsQnY5cHJhS2czZk9hRHlYM0o5OVk2UGxYVXZhX0MxYUF1XzFkWjdvWmxvY1ZUOS1JTk44?oc=5",
+   "publisher_url": null,
+   "publisher": "文学城",
+   "published": "2026-12-19T15:25:30Z",
+   "date": "2026-12-19",
+   "lang": "zh-CN",
+   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
+   "entities": [
+    "nvidia"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nf229ab40bef6a8d0",
+   "title": "Oportun Financial Returns to Revenue Growth as Loan Losses Decline",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWDdUbi1nOXlHODNBRmhZWXFNbzZRVWdXb3ZrTWY2MlY3SXdtWFNCSUViY3VKcFNYd2lqVGJjbzhuY0ZPWVptdHhPX0dUMjhrSjNBRjhnRkJPZlMtbjA0bV9OMzNOOU11NDI3MmtHWkdyTExtd2t2bXl2UlllN3BnSHVoZE1DdUwweFhXcGFlREc3eFZWa0dB?oc=5",
+   "publisher_url": null,
+   "publisher": "Nasdaq",
+   "published": "2026-12-19T15:12:00Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "private credit AI data center loan when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "na0c2c35e05ee2f79",
+   "title": "Nvidia Selloff Puts Palo Alto Networks Stock And AI Software Growth Back On Watch",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVUtbVliclRZQ0FqclBHOVdnVVE0NkVPczVLb0dGU2RLSWNvVzVUaFBLQkU5Q2VocTM3MENLSXl4ZkxnVzRhVnk5Q0JILWxjOThMQkRralRoRWg0WjJfX29pcFRTQTM2a1J1VnJPQW9hUFpvUXVlU2xneWlGcXZNM1V1eUVsMDVDUXV5cHhIVXhRQ1haT0VUVg?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-19T15:09:32Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "GPU-backed loan OR convertible notes AI cloud when:2d",
+   "entities": [
+    "nvidia"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "na10368b0d25db391",
+   "title": "Anthropic’s IPO Turned Its Safety Story Into a Villain Narrative, The Verge’s Hayden Field Says",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5idnNibnlrYXZaNnpyaHhoZThVWUNhWGNrSmlTMUxfcUVRenlTUXhrQzVMbnFyM1RsZkZtUHV6V0FVQ0tBRVFhdFRZb2dqdmoyYzBaOVBuekdRX0E?oc=5",
+   "publisher_url": null,
+   "publisher": "BigGo Finance",
+   "published": "2026-12-19T15:08:00Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nfbed24425125fdc9",
+   "title": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenVyR212Y28xVmYwUmJUX3BES3ZyM0lXem1fU2ZFaGlQVy1GMk5pVTl3cVA3d19ZSmRiZ25qbFV1dkQ5TnRZcGxaVUEtamNaemJDZXRLSXhBWGlMV1NEcHZvaENaeDlLMUx2cGpGVEx1d2xpQ0hlSW82MUNSZFdQdnhjNHJOczJ3S2VtSTdvTVRiX0V4QUJJQVF6ZWtsc1pubEE?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-19T15:06:28Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
+   "entities": [
+    "amazon",
+    "microsoft",
+    "oracle"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nd148e6b83a29ec45",
+   "title": "Uganda secures US$1 million to plan Soroti-Moroto railway",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN3FvZThoRm5zRjdGd1FlMXhiQUFxRzVySC1lMERmNDRMQjh4bWx3ZV95OXgzLU5HVXdUMWdSakp1emZfNDN5bGdLNF9jc3Z5T2kzR0N6anFTQzFZeTRZTUo0Nmh3WnFpZ0YycDV4V1gyQm4wTFFJOWdBVzhSSndhWFZKVGV4cWhLdGNjcnFqeDNvc2hPUzAyaVFIMC1FOEtPcmZV?oc=5",
+   "publisher_url": null,
+   "publisher": "Mjengo Hub",
+   "published": "2026-12-19T14:51:45Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(Crusoe OR Lambda OR Fluidstack OR Nscale OR Firmus OR Vantage OR Aligned) (raises OR closes OR secures) (loan OR financing OR funding OR notes) when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nbdb60e9ca545f1a5",
+   "title": "Nvidia vs. AMD: Which AI Chip Stock Is the Better Buy in 2027?",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3FLV3ZfUTBXOHV4RkxMMkdTd1hsZmVfNFhUb1hyeTdXa3daN2NXZWI0Qk11aXYwMTBrU3F1M21TMHlNNnRwdld3aDZGTlZsVTR6aTRhWnY0TmphN3ZQVEVnQWllUmF3MWQycWhSaDg4a2U3Ynp5UFdXODdaU1N6My1fb3VOVkhiUVBBaWRUenAtVmZzd1AwMEFkNjZpbU1fSXZESjBjWWZqVGlCZGdfaQ?oc=5",
+   "publisher_url": null,
+   "publisher": "TradingKey",
+   "published": "2026-12-19T14:42:36Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
+   "entities": [
+    "amd",
+    "nvidia"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n1e1074c10d564828",
+   "title": "Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners’ GPUs. That’s a Squeeze on CoreWeave and Nebius",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWVZnRTZ4UFNSaENxNnE0eEFhNFVLWFNYMHloS0NxTmtGVk1CcHg2Tk5HTHhhaVF4a2xSRDRYNElTdXFsRU00TUpZQmI3QV9GRlRYUU1NdXVpX05idVZ0OUZCeHN6Y25RLW9mNlluQmJSYVZ4QVEtb2FjOXV6M1lHTGp5YVFXT3YwcFR5RUFRYkc5LWhjcmV2ZWllaFVOQUZyWmFNUWt3ZEVwZzNZeFZLcU9CSjQxeDdkZk9ldEdXVWROLXNTUnNNbDltWjBQVW8?oc=5",
+   "publisher_url": null,
+   "publisher": "TIKR.com",
+   "published": "2026-12-19T14:26:15Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "GPU-backed loan OR convertible notes AI cloud when:2d",
+   "entities": [
+    "coreweave",
+    "nebius",
+    "nvidia"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n401557bc155e956f",
+   "title": "Broadcom Outpaces Nvidia on Growth as Custom AI Silicon Takes Center Stage",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaG0tYzFHczdTNEVib3ItdTB3NWF2cDZscm4tY2dmcDNMR3pBbzJQX3dMX08yLUxhVjdXcGlOVnU4eEVhcl80VVlxTUkwNEdRNUZjb0hNSEV3Wl80Z0lWOGo1Y1h0ZzQtMHBlWkJEM0hZLWNtTk5MUXlFQTl1V2x5N0kwSVhDUllNbGx6YUhCaktHcFFmRXVwV2JubEJCaEtCWS1Wcm5LLUF1MUYyVE9kSDZITTM3OVBaMjNHZzNWdkRETTlQdThfcWZGVjFSVkppZWJUZnpoTWpTbjgzNUhB?oc=5",
+   "publisher_url": null,
+   "publisher": "AD HOC NEWS",
+   "published": "2026-12-19T14:23:18Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "broadcom",
+    "nvidia"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n6f6e8c9242a2b44e",
+   "title": "Is Constellation Energy (CEG) Undervalued Following Project Atlas And New Nuclear Power Deals?",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcWZUZEtGUVdldnRBeDZlUHowV0hMSGRYVzl1ZzVENDRtaGJLeHZLQVYwN1dvUnU0VmhSSGNJZEVaMm5GNWdLTkxXOG5XMGVJcTVOaTdSeHpISWRpY1BwOXc0cnA3SmRkQUlmQThDaFNjdjJEbWg4ekkyVVZrNVN5NnlWYy1MRm00cjBSU0FKenl4RzBWUDRuMlI3VF9CQjhJM1FSVGNkNWZRbWRsZFRpT0xtcDBZVUxpZU0tNEhFMHJiR05QNWFqR0QxOE1UTFh6RHd2c01n0gHbAUFVX3lxTE5QbjQ2MWt3WnZscVBFdGlYcmxybzB3R2otUzBGdjRVYzlPWURjdmdmenlZSmV5OVFoMlJkQUxaRUtCbnRKbVN2R2J2OTUtZXdvWktldWphS0pGOUV5LXJaNHZhN0JKdEJrM2ZlSExtYzlOU21sZEdobWZ2RVowQnZ0RGJJVUlBYWpsNVlsUU1hblQzWXFLWkZVV01WRGJaSGJvUzRRSUppdHBEV3JmWlcySzdxLUR5bTBVUWtnYkxHOWRocnluX1JwaFg2WkUydURMajkzQ1JjV3piVQ?oc=5",
+   "publisher_url": null,
+   "publisher": "Simply Wall St",
+   "published": "2026-12-19T14:09:58Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(Constellation OR Vistra OR Talen OR NextEra OR \"GE Vernova\" OR Oklo) power agreement data center (Microsoft OR Amazon OR Google OR Meta) when:2d",
+   "entities": [
+    "constellation-energy"
+   ],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nc0e408b0e3b52d6f",
+   "title": "Eight Bitcoin Mining and Hosting Firms Have Leased Out 6.4 Gigawatts for AI Data Centers and Delivered 1.2 Gigawatts",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUTlKNF9mSGVsaWhfZ2QtaWhIdG5wZHhPMmo0bWx0d2VZTjEwRXptbXloTU5iNHFiZ1p3YVU5VERLcXJ4dVpTa2Y3WGlaTVFBTGFMRXNRMW5Ya0tOaTc0S3hkd1VBTlNja0doSzVlVHhrTV8zRHVPRExaNFgtc2pVc3N1V1NLZTZEUDBFVC02RmJHd2M?oc=5",
+   "publisher_url": null,
+   "publisher": "StockTitan",
+   "published": "2026-12-19T14:08:46Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nbb4814c2d7db9443",
+   "title": "TradFi News | Week in Review: Stocks Post Biggest 3-Day Rally Since April 2025 as ECB and BOJ Hike and AI Turns to Financing Deals",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNQlN4clRCdWdFQU5sSmJ4clpNdC1pSkExaWRkbzZDc2J5V2w2TzB1MXV0UUNhZ3NUM2poLV9xS3JmNFhQdnBybWIzQlM4cDB5YTRGbFhhQjA3UldyR0FHbEtfWjJzdEl2ZTBsNHN5RXZkQ2RNNnZTWUVNYTJ4cTU1WmxqNndjek5PcVZyY2F4Ukk3eWJNMUNFUi0tY0xyczJna2NvMjZ3SFNVRlI3cjZrUFJTNThoaDUtRWExMnNSZWhxQXpuTjRJZmFaUUxsT3BxRnZ6RjFPZEp0dTROeC01dlkzcVJpOWZtQ0pOaF8zeHlRM0xUa0IwNGZ6YVN6N3h5THdjYllmcnE1N3VvOElJNV83NXEtZjNFZmNHVVotbEJ1UQ?oc=5",
+   "publisher_url": null,
+   "publisher": "Binance",
+   "published": "2026-12-19T13:38:28Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n679a7433cff8ad64",
+   "title": "University of Phoenix alumna publishes peer-reviewed study on teacher burnout and the role of school leadership",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNWUhaamMxWW41eFNyOVNWVWhWLUdmNVE3eW5DUFhFbW5SRExaVnEtVzd1S2hSNF85TWtpRDVPMmE2VTF4QnNLbVR4cTNTa0lyY0did1hHYlpWSm9VVklWaDhzbmVCYWpBUURNaHFEdlFOWkFpOS1RYmNIczJsWlBRRTVtNGcwRGotQXltR2pOT0xILUZvZkVfNXJBN3lHOVBDSkl5ZDl1OVdNejVqclgzaHI3OWlldjZpRXMxVFdGak9FQzduSDVEdlMtbW95ZDN3M0w1dW5za1JWVW42aWt6NDZMbVlIcno0a21lNWVQWlZoaHFmQ0RsbGYwcw?oc=5",
+   "publisher_url": null,
+   "publisher": "PR Newswire",
+   "published": "2026-12-19T13:00:00Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "\"announces\" agreement AI compute site:prnewswire.com OR site:businesswire.com when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n233c5c7323565489",
    "title": "NVIDIA Gains Nearly $700 Billion in Market Value as Raymond James Issues Strong Buy Rating",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NV29ZLXItMEQ4ZXQ2ZVE2c3RvZXFfd1JmeUdLYkkxQ3FPRkViNVhkdkVyVmJhbVZtMF9Pa2xqZWo2RG82bFNRVWJ3d0M2YnNRTWFWYlFpdVFfWjNwTGU2R0FraXNqdy1FX3BteG5UcHloOTRLWGl1UlV3cDc?oc=5",
@@ -29181,6 +29959,48 @@
     "deepseek"
    ],
    "fetched_at": "2026-12-19T12:46:30Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n044f44f3cd1017d6",
+   "title": "There are now over 3,000 billionaires for the first time, UBS says, and most plan bigger 'moonshot' bets. Diversify too",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMktFV1ViUlNrLW9yRm03SGQwLUlqNE1jcVVHeWUyUjhreWQ0T0tuOEpZVzhSRzhvUkw2VmZ5UWE0dFRIUkVzbGNlTHctNnFYRWxrTnJWY3FNeGlPbUFHeFZ0ZTdtOTFzUFRpS1NKVVlFUGhSNWFUWWdqTmlPdDZsXzdEdEZoVVAxUzBBaG5Bem5yWWJ2dEU4?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-19T12:15:00Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n6b9e970e13a10ded",
+   "title": "Weekly Commentary: Functioning Democracy Immediate Gratification - TalkMarkets",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE16SFBCX1VvaHNkNFB0N1VuR3FERnFFcm1Qd3Q1eFdaSkgzQ2hyYnJ3cF9GaElsSFpNdUtr?oc=5",
+   "publisher_url": null,
+   "publisher": "Howl.link",
+   "published": "2026-12-19T12:10:00Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "private credit AI data center loan when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nd4f031d49cff5f70",
+   "title": "Energy boom to space race: The stellar career of Dallas lawyer Hillary Holmes",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTUR1VFNVbTlwTGhISWFueEktWGdNbVhjX3Z1NjFQejhYMFVLZHlkdG5PWEc0OTBJeTNJcUIwNVhCZ2JDdG55aFN2V0RlaV9SQlJZcWpVRS15VC16eWhwX1hQYXBIa3hPOWFVVmFKZ3RneWFmU2haQmV1dlJubzN2bWI3bFFMLWNVVGZhMmVyRWpqWVlnRnQxNjFhbG9BWWpaSl91dA?oc=5",
+   "publisher_url": null,
+   "publisher": "Dallas News",
+   "published": "2026-12-19T12:02:33Z",
+   "date": "2026-12-19",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-19T21:41:35Z",
    "matcher_version": "3.2"
   },
   {
@@ -29257,806 +30077,6 @@
    "lang": "zh-CN",
    "query": "(DeepSeek OR 深度求索 OR 月之暗面 OR Kimi OR 智谱 OR MiniMax OR 阶跃星辰) (融资 OR 上市 OR IPO) when:2d",
    "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n15cdd42f95d0a538",
-   "title": "Hut 8 CEO speaks to financing plans, deal economics for new $7.2B AI lease",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONnRtUWsyMGtRUmNYU0RoaWF2b0NDWGVnR3RwOEtyd1R5UndOTFRqQW1vUjF2OVNUbko2VnZNNThNTjlXZ1JOM0ZVVzJvSHBRZWNRRWFCeE80d1kxUlpJU0hxb3llZE1sVlVCTVJUVENGd29kQ0Mza0QtNEFsSHpNam16dWhCTDRMaGFNc3pmVUZLeDJGQ0tPWFhpbWFORlZvaTk3dFJ0Yw?oc=5",
-   "publisher_url": null,
-   "publisher": "Blockspace Media",
-   "published": "2026-12-19T11:00:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
-   "entities": [
-    "hut-8"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nabe32fd02a47355a",
-   "title": "Anthropic announces price of $83 per share for IPO",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
-   "publisher_url": null,
-   "publisher": "ABC News - Breaking News, Latest News and Videos",
-   "published": "2026-12-19T10:46:56Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "anthropic"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nb37cf877359e1a8c",
-   "title": "Oracle founder Larry Ellison told lawmakers that the company inherited flawed project for modernizing the",
-   "link": "https://news.google.com/rss/articles/CBMipARBVV95cUxQS3hqR0xNYzFUWWtSck9iWnFQS0N0R1Q2T3pZTkZVaUVpWEdzbGk2QkpoNmI1aE1uNFdQbTM1WE1aZVU4VFpROXRhNmZlN2h3VGZZdnJiYWdZZ28ybWM2SjVaOWlkM3I1ZDRuMkVvWWxwTlF0N2Uwcl9ZYndJWnZOcGQ1YzJlMDFBd0lSV0hXbmVIeFBxZG8wcEd0NGxERHpmUTVya2poUTNIOGloM0RlLVZZRmw1WEVPNmo1SXYyLU5EekZDMEZlMkdpajRzX3JfNkplZjVheVhaM0FKNVBDcmxNUlJHNzZ4d0NvV1dNTnE4al9laDgxTktTLWNyemtwMkp5X201TUxYRW9yckR3Z3ZiRWF0TElmY1pHQktWLWZTZ252RTdFcmxPUy12d0l0NVd3V0Zudl84SmpNOWFHZWtDeWttWnRrZ3VFam1NbWZtSlNnbC04eFBFUnNSUGNTYXhTSEcxdWJZclY4SjNKYUVxa1drVi1ya2h1TWZlaVhXZ1duT2FMbG1BbUxHazFvWDJERkZ2UzBNMFBQQWlrMWgzVDhYWGdpdE5iRmJlcXo3cUhfb01pSWpjMl9MY0xPc0V6cXBCNFhKUWhwUG5JZzlBM1NqQ3owT3NMQ1A2V0NrbzY2QlgtQjNPdU9Ya2k0dXNqb2s5QS0wZzF4dUJXbVJYYVZPLXZWTGtIRGJ5bVM2OHl4Y1F2WEk3YlFkNjlEeGlHMdIBqgRBVV95cUxOLXZDQVFQT1lZa0FqT1ZkODBDM1dHNy1ORW13Q2laZ25MVkdTMHFDa0dJS2FnT3dyUm9peUJoZG5wNDdfdHp2UTVoUm9pdk82elJ3RjRvSTVZa0VhbW1Yc3M1LVF6NndpMDFENHdSVExWQ3o4Q1VycEdLQ2h4bk9nTzhLWEp4eGpaaThxTmgxdDZIeDB1MmtDcFV4SW9MWFRGeE9SMm43dUZDd2R6bWVCS0h3T3ZicWdRWHllUWg1bjF3b1JsTV81UVgySGVweXNkZDZ0VjF2MEFYc0J0R04tZUE4TWdEUll6T2xEdmhiYXktd1FuV2diQWUtcFJPd1BIRkIxSGRHcHZiaXlBSWFUMlItTEpYME4xb0RZbE01THRhWk5MZ2RWYXRUdGZuc0RRRzZBOV9HS0x5ZWpJRGpaSXFDekxqRllxUExGSElmNFRKLUV3cE5FOHFnYmVyUWFPNUZRWWR5V0wzaDJac3c4NVRYWGVqbUZpZE1zTzAyTHYwa0IyLURQUDlJaG0xOUtuZGN0RXdDRGhiRUJmZmxRNFk3VVJGd3l3dEg2Mkl6eFBuYmVqN3JsZmwzaDJDdXVEXzVpSlBkdTd6RThPenRfLXBiT1RwZTBScnBmUzZ1U2gtVHR0UjlXVF8wbE5NS28yajQ2YXpSM29nV09MVTd1c1ptc29aN3lEWGV2Yzhnc3BIQkFLRnBrSWc2TnBEak5HUHN4U2U2czczUQ?oc=5",
-   "publisher_url": null,
-   "publisher": "The Times of India",
-   "published": "2026-12-19T10:45:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
-   "entities": [
-    "oracle"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nb8b22eeed0b4cbf0",
-   "title": "从厦门出发：溥泉资本不单靠“宁王”，百亿资本布局硬科技",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOXFKYTg4MFhzVURyTlpwRWE1MWxpRFdfbHlZaGluTm1PaGdkcnlDV3dGRnd6SDdCM1dRQmZrazRKYjBISXhsV2t1ZUNxZDZEYjJGa256Z05HM2l3OFdVbkF5cDNEQ0FJSTdubTVWdi1QQWR3cXAwMDZBb3JrLWx1eFdPNTZTQ2x5MzN4dS12ODlnZw?oc=5",
-   "publisher_url": null,
-   "publisher": "新浪网",
-   "published": "2026-12-19T10:40:00Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n50ed5e0db61e090c",
-   "title": "Quanqiugou Daily Briefing - 2026-12-19",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYXpNWUpqV0JVdnk1M3VkQm9MbE9aV2pOY3JJUjk4VUtzYkREdGdKdXNUTWktQ0hBUUFsaGtRc245Tzh6RTNRWkJhdWc5U2Y0bWxKT2RNa19MLTRQSG85T3hKNGFCSzBDLWduSGszOExpT1VDZFQ3VkNnQ2JYckh5QVpFMmpsUQ?oc=5",
-   "publisher_url": null,
-   "publisher": "Buttondown",
-   "published": "2026-12-19T10:35:39Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n83916e113b0a4460",
-   "title": "OpenAI’s IPO Plans Are Good News for AMD. Here’s the Number That Matters",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVUFoenBBUDFEU0dzVTQtRjhhZ0ZGYklMX1I4NWJPSXlZVDJSbEs5NkczVUNubmVrZHlZLTV4RHAzRVliYnRlU25VbnBYWVZMMXU1X1RmVUZNNjNGbWZtc3Iya2IzWTdhTjZzdTZ1ckFIYksydldUazVCT0pDdXY2TUk5d3h2VkFyLWFWTmdrbEc5YjY5bzVOaGtuWVVMVGFvanFxS0hfYndmUXd3UHZpRmFEUzRTRFVreWZCVWpLbHh3ajM3b1JaNjY5N1dWS0VtY0E?oc=5",
-   "publisher_url": null,
-   "publisher": "TIKR.com",
-   "published": "2026-12-19T10:12:44Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
-   "entities": [
-    "amd",
-    "openai"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n96c5509ff73f6d05",
-   "title": "How to Sell Ordinary Memory More Profitably Than HBM: Proven Success Strategies",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1pUEx1Z3hRMFdFWkRYbEs4eS1QMXZRbHBtVHpVTWZTaWdGWFN5Q2RqR3JHaVc1X1VLMndrSlVXUmluZEtueU5OQm5lQllzTkRrbkI0?oc=5",
-   "publisher_url": null,
-   "publisher": "36Kr",
-   "published": "2026-12-19T09:41:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(SK hynix OR Samsung OR Micron) HBM supply agreement when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n4d5c8a174faa82ad",
-   "title": "Oracle Has the Most Riding on OpenAI’s IPO. OpenAI Is “About Half of the Backlog”",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGZzbmVyRjZRcFFLV0s5UlREb2x3eUd6ZTVrTUVLQTYtOWF6THRCRHIzb2hCZHZwZm9iWGRjQlF3cUptSjJ0RTFVNVVXdVJBZmhmS3YyMV9vZkw1b0JjTDhGdFV2NVd2Z0lLUkxrXzJhS0ltSXZ3M2FmS2dMNmpLQXQwQmx2M0NtRHVRaUdhSDRmS1FWOXNiTjd4WFVjNzhxY1J3NTdVZw?oc=5",
-   "publisher_url": null,
-   "publisher": "TIKR.com",
-   "published": "2026-12-19T09:34:35Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "openai",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n90d7f1748a63a663",
-   "title": "暴涨87%！AI新贵跻身2万亿俱乐部",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZODJNZFpyRlU5b0NvX1pKdUhaWUJOR3lDZkk3Smsyc1RBbl9IWWNLXzJSRndsbmkyMEtUWVE4bHdyczZPUnJDb25OTHNjNkgyYVoyYzVGY19ES2p0el8yNWJSYw?oc=5",
-   "publisher_url": null,
-   "publisher": "东方财富",
-   "published": "2026-12-19T09:19:08Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n78febace1f3e9b20",
-   "title": "IREN Has $20 Billion in AI Backlog. Then I Found the Bill.",
-   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQUUpnaUZ0U1lteC1YTEM4cWtONjRFQnJ4bHI5N1RGYkZYbHYxYl9UM3E2UlQ5TF9RbnJRUVdjbG45VGw3LUlhZnNOdWQxX3NVRnpDRHFXSFRwd19XUjdXakFRNm41QjBJWFRpMmVpYl9nV2RqWlhaeWxjX01ZMVlkUXY5OFkyOGFmeTdQY0Vtc3RTODhMWEltZmhaaTc4R2E1aGxnU3VGUHFrSUtTYVVZdHNDOFJ3WUNhNGhIZXRYNGpIbjhSZmZrQ0hTY3FOcGNOakh6cjFMbjlsX1hid0NYVTBxQnZwTXR1ZGtnR0ZyYVdQWGd5MDFaSzBKaVZvMEh5OW9wZ0pPZHdVREs1VDAtbVMwQ2RHRVdXMWlHSkJIZmJsRGxmRGxFeGFLaXBYS1NWemV3d1JLbFRtc3pfMUY5OGpOdjFTZ0VOVk9n?oc=5",
-   "publisher_url": null,
-   "publisher": "Simply Wall St",
-   "published": "2026-12-19T08:52:09Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
-   "entities": [
-    "iren"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nd5b59a7380cab8be",
-   "title": "Theranos pitched an IPO in 2006. It would’ve faced tougher transparency rules than Anthropic does today.",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRmpYQnRqNk9NbFBWd2pqQkVZekpNNExBQlpkTFpCNnFsUjg4aHRZeUR3R2RuT2ZCbGs4czFjQTZXNFBuby1pYXhRSlZvNHBNamtDbEEyQzNGYXYtcmhfVXVTOW1RQ0hkdERKeVRBUVNBYWR2ajAwVEhZXzU5cFA5OG55UzNoZ0R2dU5NQkdJUUx4dm02bFY0NFdzam9jMWp2b1hhUmdUYjVQY0xyUEFpVk5OeFBzWmVpbUFPcDVXd05iemRHREdOZGVZUm5vSnBSRDRZRDRxMA?oc=5",
-   "publisher_url": null,
-   "publisher": "Americans for Financial Reform",
-   "published": "2026-12-19T08:48:21Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "anthropic"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "naccf353d42f8aeef",
-   "title": "Khazna Closes Up To AED 4.9 Billion Financing To Advance UAE AI Infrastructure",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR3ROQ0c5dWpCcVNYc1hfU1NZUi1MM2FPcUlEWk1Ld19HVXBySE1mZ1BibThSMWxvb2V5LVFncHZzVmE1ZDhFMW1EOTRlMjZBcjJHUlQ0UnB6S3p1bGcyR2xOOFM0ejVLb0NYcE9JUjRjQmVJZzdrc2NiOXdkUFBQejBpMXMxR1hPUnZLX1lyX2RrLTEwZFVzSjA2enZXb0ZNT2lMdmNHNFdaMEE?oc=5",
-   "publisher_url": null,
-   "publisher": "Mena FN",
-   "published": "2026-12-19T08:45:26Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Crusoe OR Lambda OR Fluidstack OR Nscale OR Firmus OR Vantage OR Aligned) (raises OR closes OR secures) (loan OR financing OR funding OR notes) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nfd458a1caaf27cef",
-   "title": "Blue Owl’s Marc Lipschultz on data centers: “Most of it isn’t AI”",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB0b0ZZT1ZfeEhlUnhxRTF4cFZJY2hGV3p0QUJ3d2ZLOVZwUHRQOEdfUk9NNlZEQmpIZDQ4QXJEUEVvZw?oc=5",
-   "publisher_url": null,
-   "publisher": "Digg",
-   "published": "2026-12-19T08:45:18Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "private credit AI data center loan when:2d",
-   "entities": [
-    "blue-owl"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n60da9500cccd3f26",
-   "title": "10转15，002789重整方案揭晓！入主方有腾讯背景",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQay1rV09nX1k5RTNJTjI3NEt4eW9EV1FuQkxZMGhzNzQ0cFVFeVFHcHRPM1lCd0tMRlN5WnFsMHNNQ2VaZkxzWGFHQS11WHhuaWxsSTBLZUkwSHQzSURDRzB1elFlZENXNFhqU2EzVjd6Tl9LMzVwNW1TTm9qUURwQ1prRnhlQmFGNnR4LQ?oc=5",
-   "publisher_url": null,
-   "publisher": "21财经",
-   "published": "2026-12-19T08:40:17Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
-   "entities": [
-    "tencent"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n588ca4caf968af07",
-   "title": "DeepSeek’s OpenRouter Token Share Rose to 47% From 37%",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd1VYLWFMUWc4QUJTdWg5LUpiSjVtS2pfQ1g0RTV0eWtyWU02aHFPMmF4NVhBZlpsVmZqcG90a1NxZmZ5emMwc2pTcE5iREoyOHNST29RNmhTalNha0ZZQ1JRNDhzblV1dkEyU3ZvajNQd29DaHJSblJ0Q1o1d2E2ZFhQYV9uZw?oc=5",
-   "publisher_url": null,
-   "publisher": "FourWeekMBA",
-   "published": "2026-12-19T08:30:37Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
-   "entities": [
-    "deepseek"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n7661d289bf9c79f4",
-   "title": "Anthropic Tops $2 Trillion Ahead Of Nasdaq-100 Inclusion",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNVN1ejA1ZExCUzVxVzd4dUFBbkl4UDBybl9FYjUwSGU3MTFRM3pPd3VRVWt1TUlmalM1MzB5WmsxTzdqZEtPYzZPZUZlX0RBZFBvNmVlbWRXYmZzSDgwOWpxVDRFVW00SWNqVUlFSWtxYm5rU09ZNzhWbl80YUJPMlFuZjdDS21RakRqTlVmd1Z3MkN0cDg5MmVRdDRTRHNwZGNRLWMxc0F0RFBR?oc=5",
-   "publisher_url": null,
-   "publisher": "Forbes Middle East",
-   "published": "2026-12-19T08:22:40Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "anthropic"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nd22981719a1aa126",
-   "title": "Bitcoin miners face 15-year grid fees in Texas despite American Bitcoin’s pushback",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZVljd01SZlY4LXFDM1BFdmF5TVlyQzJCeHdCZGxkallrZS1KUFg5N2pRVEMyZnZCSFhPYVREMTItOUNTRERhTDlGWGRmd3ZoYzZmNzNUb0E3R3RJNVZCZlk2TnRESnZKWDMw?oc=5",
-   "publisher_url": null,
-   "publisher": "Crypto News",
-   "published": "2026-12-19T08:21:58Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n56d5279a7891bf07",
-   "title": "Key facts: Broadcom sales jump 97%, AI chips 245%; targets diverge; custom chips gain share",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYlVPTlNUemhwcUlqalRoaXVTU2JrWi1uLUR3T01ybGtXdnlmcmhZb0cwdzFnX3FPcHIzdTgwdVpDVlZHc3l0UW1WRmk2VkVYN2VEZ1picGFQZUxkR3plNUpGVnlieV9kSHNQTnIwcU5sT1pja2p5YndTTElqcGxQa3E5NGdNTE1ablkxU0NkVWhkSVYtVmtJT3h3YUZNYk5VZFVxNDZyWHh6Z1dJUmx3bEQta0pETnhONjFocjRUQWRBcUtHdlNkMmRoemNSWEZoandYQ2Z4Y19iVzdSRHhKaA?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-19T08:00:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "broadcom"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n985070c8e383515f",
-   "title": "SpaceX's $32 Billion in New Debt Comes With a Costly Surp...",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXlNWmt4eU11WWJDWGZLXzFTQ3JqWkl6Z1lNLUM4aklsWmFpMVk5dnNTX1FCT3NscWl0VTNfWk40UzhCS3d2SHA5QjJzSVdjMTVRZGZUVnZQa2tqRGpUcVAtanRnaF95VGtpd0NBRk9yem10dUo4Y1VSUWVFXzhnV2thSlpjT2ZlVk44Yktn?oc=5",
-   "publisher_url": null,
-   "publisher": "London School of Business and Research (LSBR)",
-   "published": "2026-12-19T07:50:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
-   "entities": [
-    "spacex"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n59b110621debf1b0",
-   "title": "SpaceX's $32 Billion in New Debt Comes With a Costly Surprise",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaGhubzB5bkxQWmQ2emJYeWdjRDFCNGxHellFRnJDTjU0NGFkMjdBM19KUHZKN2lSbjBVb1VwNGJOcGVCelo2RU5ORVl3QWM3SGZRV19pM191M1RrTFprNExHQnFwQU1KOGxhMUx2aW5hT2dxc0poWDlHQlI0Tk1wZE9FY0lfMkNQSHlLa0RHb1FkRXZURk1oVFJn?oc=5",
-   "publisher_url": null,
-   "publisher": "Yahoo Finance",
-   "published": "2026-12-19T07:50:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
-   "entities": [
-    "spacex"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nfabd1341d8ed1cc8",
-   "title": "Most of SpaceX’s $32 billion chip-backed debt p...",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRlMxNVJMbF81cjZGV05BZlRTdGxKSS1NMEVBS0RSZ1dWVTlQQ25aRXNLVTNSRWFqeUlTREswZXNkNHV3bUVoQk9zREdFVmNQeVk1aDZoVTdxaS05bzdOX3d1SjdBX2lld1lvbzVOTkZ3QTVzYk04MHNXUzdlS3V5VktJeUg5YThnc1ZDdmZMRXdZZkN6dWlMS0NLdG8?oc=5",
-   "publisher_url": null,
-   "publisher": "Pluang",
-   "published": "2026-12-19T07:44:53Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
-   "entities": [
-    "spacex"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "ndb312159634b790f",
-   "title": "Bullish block trade of BEONE MEDICINES(06160) 20.1K shares at $272.8, $5.483M turnover",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1QmZyN3NZUTRObW0xLVp0NTBNWHRZYl9GeUh4TkR2a0VXenlWU3Mtc2I5cUs5cU9TdHlrUmZPNG5GcnJRc3FZbFphQ05CVHVWZHZHZjdGVWdYXzVPSWxSLThPUTUwMldYSE1EMVhPNC1OUHc?oc=5",
-   "publisher_url": null,
-   "publisher": "AAstocks",
-   "published": "2026-12-19T07:22:35Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n6c23ed8bee4b9e7f",
-   "title": "哎呀在海南的金鹅红毯上被甘望星用手指指了",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1BHdHZFTGh1V2hSYkhzWUNqMjRQOFdOMGUwd2tKZkZyZGxnbXZRYmdsaldKc01hSzlKa1BWUkVWSkxpcGdheVRKTDJxU2hCVTBfVGU4TGVnLWpTaGx6aXZCQUVSMDRYZ3hDUlZrM2hRUGZNUmQ0OXVXeldfdk8zWi0xZzZEa3FaeEFHY1BKSzctX1FNZ2Q2d3Nua3lva1BkWmJ4UkhyWk8zNENSaGNzQTd3bTB3VXpzcFo2Mw?oc=5",
-   "publisher_url": null,
-   "publisher": "手机新浪网",
-   "published": "2026-12-19T06:55:18Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n8ad80f5422689925",
-   "title": "Hut 8 Stock Gains Attention on AI Data Center Push: 1,000 MW",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbndLOU5HalRSbGxDcUdOWlBuWFpDU0pGVUJpbWpYNlR4ODlLQ28wZ1VxeXBSSTFZSW1iQzFtOEtYTWxvV3Vtcl9JdFNzVl9NdF9NRnhWOWNnZkNGY1Z5dHRYNV9WaXNXVFowX2sxS1lVNm8wa0prX2tmalRtYzlKUlNMcjlfNzQxZHI5WTlWdnpWVUVTOWFQMmRFNzUyUjBx?oc=5",
-   "publisher_url": null,
-   "publisher": "JournalArta",
-   "published": "2026-12-19T06:45:32Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
-   "entities": [
-    "hut-8"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n48da4f60fae7f1d0",
-   "title": "A Major Data Center Project Was Paused Over Financing. Here's the Industrial Stock With the Most Backlog at Risk -- and the 1 With the Least.",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1A3dVRzTXVHRUstazR5SXI4ZENIUl9LSVBoajZ6a0xjMEhtV3RZTGk1UlJBdGlnQTRWTmtOUG0zTjhTcmRwMjFIbENjRmxTRTdMcWhpenQtd282cWpHclRBa2xONGxkRjBGd04teUVhSXBYZmlnQ3FhVWkyQjNYVXNMVWxXeVBIeEw0RGFNWjNjUW5POU5ZemFmZlpuQQ?oc=5",
-   "publisher_url": null,
-   "publisher": "Yahoo Finance",
-   "published": "2026-12-19T06:20:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "private credit AI data center loan when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "na616070dce7442ba",
-   "title": "估值超600亿，智元逆势融资数十亿元",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeVh1bmd0ZGRlLUhpN1lKWWk0UGNaUFBEbWdnaW1wYmVINndGakpxdjhCOXFDODd2bTg3ZERNLWNYZjNSRURaYzNQX2NfX1o0dzIxdXVvSzA2MnJGZU1JYkxZVXlfOGZ0bnZiSE5BWTM2NDBzTF93ME52M1o4MlhzZmhxMDlWeTczaWZfZUtEbGNpdE9jYWRBT0FSV1dkRFEzamxOcFdpMEstUXczd1RCV3F6V2lxeXJKV1JKT0x5b3RPWGVKb1g4?oc=5",
-   "publisher_url": null,
-   "publisher": "风闻",
-   "published": "2026-12-19T06:07:14Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n0f7e7d2fd975b1db",
-   "title": "AI: Nvidia in DC, OpenAI’s To-Dos, Token Meters & More. AI-RTZ #1305",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WM3Jaa0haem51d0JqR1FNVjNmYlRkUDY0cDZ5dkFQZzg1Z3J6NjFMU3JBZWVFTVV6QlFCd05yam04RW11cU03NjVhOVpQN0NfNmEwQl9LV1BVMUVjS3lUOGFYM1RHWVdjVDdONXh4aGNFUkdNZVgzLVU0VVk3Zw?oc=5",
-   "publisher_url": null,
-   "publisher": "AI: Reset to Zero",
-   "published": "2026-12-19T06:02:30Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "nvidia",
-    "openai"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n597eb5143115005f",
-   "title": "Singapore's top banks lose $44B as AI data centre loan fears mount",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZXUxYlp4NU5WTWUxUXNYeUNiR1NzWFktNFBsWVRldXcxQnJ1VXNXdE5ERzRvWERUcklXN0k5aHdIWURBRW9veE5ZeEYxbXJnVjF4ZVVUY1JmajRvOWlqeHJ4ZERZRmtjaU1vblpSSUtlZGtrc2RUbU1LYUtXUzZNNG1hTXBWMU8tZWk5MDE5Mk5NeDZkMGZpSFJwV3NnOGFG?oc=5",
-   "publisher_url": null,
-   "publisher": "Dealroom",
-   "published": "2026-12-19T05:36:02Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Alibaba OR Tencent OR ByteDance OR Baidu) (bond OR notes OR placement OR \"share sale\" OR loan) billion when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n70fd53a1739e0add",
-   "title": "Yan Junjie Net Worth: $2 billion (December 2026)",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5md1lVVG1TVzNoZEZ6aVRWbVVTbTMyZlRIS2FCSW1xZ2xrbGluOGVDVmdIbWRTUjgtT2VfRUs1ak5uNExjUU5vNUNOMzFOaERkVU5tV1NGQ1ZiWjZ6?oc=5",
-   "publisher_url": null,
-   "publisher": "CEOWORLD magazine",
-   "published": "2026-12-19T05:03:44Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n7276e38c6c3c6295",
-   "title": "Brazil Data Centers Risk $15B as Redata Stalls",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa08wQThiTTR3UUxISWtxTDhzd1k1LUJCbDZKTTdjMDVrdEVCeWI2Vk1HVEd6QjFEenJwR1JGczVrbE1DdnpoYTFOUjFOTWtKQWF4NFBod0lfaHdzVUZLN184cU85blpoWlIyUzVfUkVGT2ZKUk5XdDRpMFBwcW5obXN5Z0Y4TFJWd2pyejBRclhnRVk?oc=5",
-   "publisher_url": null,
-   "publisher": "shattered.io",
-   "published": "2026-12-19T04:53:13Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "na777ef7b5c0e4b2e",
-   "title": "借力中国开源模型，法国AI独苗叫板DeepSeek",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaR1EyTjU1bll1b3lzWHZtTHZLVFpMZ21YbmtKb0pzakF0MEoweXRKbE9VWnZ3bXlfcGhGWnlkQkpMR1VtOG1BWXVwS19hbU4zMzVWUnNEM1Fmb2ZmYzZiNGhpVnJyV0dwS21fYQ?oc=5",
-   "publisher_url": null,
-   "publisher": "观察者网",
-   "published": "2026-12-19T04:42:00Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(DeepSeek OR 深度求索 OR 月之暗面 OR Kimi OR 智谱 OR MiniMax OR 阶跃星辰) (融资 OR 上市 OR IPO) when:2d",
-   "entities": [
-    "deepseek"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n5c68ceaa1c3a3e5b",
-   "title": "中国大模型“算力大迁徙”，国产芯片能否顺利“接棒”？",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83SEttQzNqbDFuM3ZtbFpTLUhlckV0OEM4WEtFeDIyOUVPb0J4TTZuY3FYZDNNX2Nhdl9TNnhVOXV4VHEwNUJRMElvYXVPNkt2d1JLUWpTb1c?oc=5",
-   "publisher_url": null,
-   "publisher": "经济观察网",
-   "published": "2026-12-19T04:29:00Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nda61a3e98927f595",
-   "title": "Tech companies building AI data centers face a financing crunch",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORlctNVNoNFVpMHFCMGxZNHlxQVJBTnh5TWE0anVQOFFqR2dWVXFGWXdMektMSTd6QUI3czU2a3V6b2NwNVlRWDlNYU9JX1RIalAyck9GSXc0YXlndFNsTVlEN0dCSHJOMWsyMThsdFRSdnE4SDlMdDRqOWdSUUpzdHJuSFk0LW9SV3NaOTNaQkQ2RG1aUlJaenBGZ1Z0STFIR2dVR3ROZUtWTlBiZXJUYw?oc=5",
-   "publisher_url": null,
-   "publisher": "NewsBytes",
-   "published": "2026-12-19T04:08:42Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "AI data center financing debt when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "ne614a98ef8a21a13",
-   "title": "AI spending is soaring, but who will fund the data centre boom? Why lenders are tightening the purse strings | Explained",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaWNQb29RSk84MDVBRHd2NXg3OGp0ek5EU05rVjU4c0pfUXo1WmFyMGRMLW9mT3hGS0ttNUJ5QmY3dGJlNUQ0RlFOTFplMmlMeEVfaXJnYjdvR2ZrMEFuQzNsblNILU9pLVY2d2FXNjYwNDNYNldqSTBlMDBlalBIMElBZktHT1F5U1hhQ3B1emc4SmFKaVM5bXRlSXRvQnVIaGI2OHI2cTl2NVVMdERrMy12VDJrV3ZSV3IwZjloSTh6Q3ZOTERTSDctSzFhMzFoRUlZS0d6d1hFcTlYYTE2SXhXZjktVHVRelRLVFE5VFlmcXlnYWdIVU5wNWxrU2NXMm12QUtSNUZZZEE1SThtdUE1ZWZJeVHSAZwCQVVfeXFMTjJHUWtpbmJCZC1ackNEOU9mWFJzd1ROZVFVbXpsWW9Kb1NaMF94SWxVVWluUHBDbjljTFdwV0ZNSlVjMC1NdTVscUxsWUdUeE1RM2ZsVno5VGZaYzhSdXdXeEM5RnRJTENNTkJzVnJNeE9RNjJRU3hudXhXYmNTblpqeFNsS0EtQXhYejlRMnl3Zmo0TTFqTVE5ekExUVFoY2Zoa2hVTHllQVdwSkF6Y09FNV82bjlFR2MzaG1JLVluUjBpT21EQllZczkxVUVoZHhPSDlHZ3BwQ1BnYUNhalZSWW1ualk3UGdxS0FEWlZnNXlaYTF2WTNPMHVNUkpoUDl0UHpiWW14eG1RX25CQy1nMFBtc1U1TlZTNFY?oc=5",
-   "publisher_url": null,
-   "publisher": "Livemint",
-   "published": "2026-12-19T03:55:52Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "AI data center financing debt when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n69a84906830da11b",
-   "title": "Broadcom's $50 Billion Backstop: Custom AI Chip Orders Are Locked In, but the Risk Is Shifting Onto",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMkhfaVNFWWpxMHRzM2ZBVHFPWExKa1dyNTNjYUlSNGxlQVJHS1pGaVBTeWstOUdKTlFfaW9fVDJ0NmltQXpmM2lhVHFXZ3ZGME1zZ2NxR0JSS2xCd3I4WWRpNlhjV041MWhrVFZCbGZwOHRfNXZDbWxJaDhDOWg5aEp0R0xwd09kMll3a3ZPUy1scW1VRkprUlowSlh4d2RqdTdMMXpEVWVvY0tCRXFUVWJwWTcwV2ZsSnJoYkw2UG45RTJaLXlPNTdPZ3FUQ0t5amdSbnZ1U0tMZGVnY2dVUHUzZ3RZQVE2aFFhdDd3Z2dtcUhBTHhZNWpvQUI?oc=5",
-   "publisher_url": null,
-   "publisher": "AD HOC NEWS",
-   "published": "2026-12-19T03:52:22Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "broadcom"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "ndb51ee1fe886fecb",
-   "title": "智谱授出84.1万股H股激励奖励，每股0.1元卖给员工",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xdGxPbW5Fal9fLUN0N19jcUVqMzNzdVVQeG5EYTRIUDZPZEwxTzlCb211eE5sb1NLQlUtR0FxdVFWcG5JT0dzU1BHU1hzYjROQmxrd0tqZFJrd0dk?oc=5",
-   "publisher_url": null,
-   "publisher": "Moomoo",
-   "published": "2026-12-19T03:46:49Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(DeepSeek OR 深度求索 OR 月之暗面 OR Kimi OR 智谱 OR MiniMax OR 阶跃星辰) (融资 OR 上市 OR IPO) when:2d",
-   "entities": [
-    "zhipu"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n91999e5c0447cdf8",
-   "title": "Brookfield lends Sharon AI US$400m as Sydney GPUs deploy",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeFY1bEhMaVRLT3liNVZFb29xd00wLWNJaWdvTVpULTlVQTlXeWpra0RjZ1ZXM2V3QXNFVGYzZWdoQk1YU0ZxLXBKSTl2WGQ4R2QwaUhCVExlUEtkTy1IcUV5cjhBemkzbjVjN3RYMERDU083OUhQNElueEdYOElGbDlpWXJMZmJ1LUxUM2E3VQ?oc=5",
-   "publisher_url": null,
-   "publisher": "Certified Strategic",
-   "published": "2026-12-19T03:29:41Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "AI data center financing debt when:2d",
-   "entities": [
-    "brookfield"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n347090f382d886a0",
-   "title": "TeraWulf (WULF) Stock Sees Modest Fair Value Cut As Financing Risks Shape Analyst Views",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeDk3YmY2dTdpUlB5MGozYWZ6NDV3aE9lNERDZUo2aFp2bmQzaXVmNk9UbVY3M2hRczJuM0Y4d2Jtb2RWNldTTVA4S3U1RGVzTjRvbHZCWDBvS0NmTDZWaEhwcFJXbWdIZEZyOFYxTklfX1YzaHBRa2FRaDg1TmJLZDA4aG5wWFR1R0xLakNMaS1ldFpTZHo4ZHJmekE?oc=5",
-   "publisher_url": null,
-   "publisher": "Yahoo Finance",
-   "published": "2026-12-19T03:19:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "private credit AI data center loan when:2d",
-   "entities": [
-    "terawulf"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n5bc76c634daf9343",
-   "title": "AI Expansion Drives Up Electricity Demand; Amazon (AMZN.US) Plans Investment in Vistra's (VST.US) Nuclear Project in Pennsylvania",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQY2RraHJocVB6X0U5TUw0UXZTUlZvd3RGVlFxWkZfd2NPVmVael9sMkJIV1NtYlkwZURwVWpzX2NXY2JoNzNuUlJVb3AzUF85SHJKSnZSY3JYb3Q4d3EyMmVxQVVyZUdDZ283dTJtSENmUjBoNzRWaHVQeGhzVkhHdGVaUEIzdER4TWtzLVZCMl80eEw3Q0VRMURHR0d4dzNtZWg3N193OVg3OHhINTZxaV9qcEIxaDg?oc=5",
-   "publisher_url": null,
-   "publisher": "Moomoo",
-   "published": "2026-12-19T03:10:28Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Constellation OR Vistra OR Talen OR NextEra OR \"GE Vernova\" OR Oklo) power agreement data center (Microsoft OR Amazon OR Google OR Meta) when:2d",
-   "entities": [
-    "amazon",
-    "vistra"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n9a0bc376b710d8ba",
-   "title": "阿里/字节/腾讯施压，存储大厂长协遭砍？",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVXZxRGVkVF9IOUpjN0txWS1zVHhGaTNaaDBDZTJLY182am05VW44SU5iS1pJRGN2eFQyUDZReDEzd1JnRWNOTV9tR00tSmlZMHo3NkxCZE5CY043SFVJdkpxYXpVTDZKWUk2ZjRWemlIXzRnRXpLWVRnaHFhaTdwbm1fRV9jRFg2?oc=5",
-   "publisher_url": null,
-   "publisher": "Sohu",
-   "published": "2026-12-19T03:09:24Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
-   "entities": [
-    "alibaba",
-    "bytedance",
-    "tencent"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nc8e3c69bbd744f26",
-   "title": "直逼SpaceX！Anthropic股价17天翻倍，市值首破2万亿",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpbEdudmhsUU1qLXV3MVk3Sk9fRUVtYnBJSG5nQzBlM2ZoZHM1cVpyR0J2VS1jdlE3YTdVa0Nfd1FKbGhUQkxubUZ0ekFMZnE4d2NNVFVlRFZjdFZYMDBZa0ZCZWYxWWJsb2c?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-19T03:08:40Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
-   "entities": [
-    "anthropic",
-    "spacex"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n9d14e80b5e919072",
-   "title": "Singapore Banks Lose US$44 Billion as AI Lending Concerns Shake Investors",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcXFvbEdZYXBiMTJqaHFLeGJibHBwb00wblgtbm5WLXBMSWpCSzgyS25ZVWVna0tTeXFwZEhfWWxocmU0YmNKTXJQRHdkQkhOcmlRdnluajhQZ2l4MnpyUnhYT0JpcU5hd3R4UklYaFVSU2dwU3BPMkZodEtvZXZPUjJfS0M0LUN3R3F5WEZTUzZnNGpfQm9Md3FtN1dlaHM5M1JZUTlISjlGc25vLUU0OElqaDZuTVZDY1VKMjBqRGt6d2I4bGNnSg?oc=5",
-   "publisher_url": null,
-   "publisher": "Asia Business Outlook",
-   "published": "2026-12-19T03:05:40Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Alibaba OR Tencent OR ByteDance OR Baidu) (bond OR notes OR placement OR \"share sale\" OR loan) billion when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "na4ac59843365c540",
-   "title": "How much is Dario Amodei worth now? About $36.8 billion after Anthropic's record close",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZzQzdWt5cXlkcy05MU1Pa1U5T2F5N0VFRmwzUWN6bTk2WFRvek91X01tSmdSZ3pnNDZiYUxDRzZzY1ZQQ1EyZXRkcG1JSGRKWC16d0pMbDZ3U3ltUWkwbHBBZUJKRkJod3NwN0JCYy0ta3pWb3J5NHg2QzRtU3h4R21hYmxGZFJmUC1vMENqWnRfblVFT3NSWUhLVzhjT29Oc01HQmJkSEJLUms5bmZiOVljMXA?oc=5",
-   "publisher_url": null,
-   "publisher": "Nacionale",
-   "published": "2026-12-19T02:52:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "anthropic"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n4b92488abb8dcc86",
-   "title": "Burnham Holdings, Inc. Announces Annual Meeting Date",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQkFDdkJhcjNjZF9OQ0dhTHJOUHpxeGRiS3BzS0gwNXZ3SHRwMktOMXV4c3NQSU1DQm5RV2RTdExuQmttZG1XQUlnQTNqcHdwTVBVWW5JbzQzTVJSOEh5dERQVW1udmRQU0RZYmhINWIyWmY4YW9ONUVxaDJra21fNVlGZWY5bFZRRl9wTnI3X1g2NTFNSHJpbWRlYXZPR3lOZzZSd3d2TjZOQQ?oc=5",
-   "publisher_url": null,
-   "publisher": "PR Newswire",
-   "published": "2026-12-19T02:35:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "\"announces\" agreement AI compute site:prnewswire.com OR site:businesswire.com when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nb84ec6f6aae3b571",
-   "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxON1M1SXYwQkx3RmlhY3gwYXMzY2g0ZXR2TjRhbWxxVkpnSlZpUW5LTlhBSjc3UmRwSEZCc1VtQVRZeFQxSGh0VC11Z05rNmNtRjM5b05fTzFRZHBCM0ZCY3o1RG1iTkZjS2JDdUtsSG96cl9FNnZUal9VT1dZcXZxck1zd0JGcGhBc3E3UW5GZ0o1emRoNGR6QmI5bWtnQWR4LXFUaDkwa2hnM2Y4UXpB?oc=5",
-   "publisher_url": null,
-   "publisher": "Bloomberg",
-   "published": "2026-12-19T02:29:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Constellation OR Vistra OR Talen OR NextEra OR \"GE Vernova\" OR Oklo) power agreement data center (Microsoft OR Amazon OR Google OR Meta) when:2d",
-   "entities": [
-    "amazon",
-    "vistra"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n40c33150d9ad2278",
-   "title": "Intel (INTC) Picks Builder For $20 Billion Arizona Chip Fab",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORnNoU052aVN2b3g3YlFpcjI5TkRqdFpIS1pXV29KT0diSDNIbDFKUGpSYkxFWDk1NTR2bjdUSGZkWThJelRjSWRIYmNaaGtqeEFMUDJrMV91aXJqb0hNMy1rbjh3WWlhOUNLUVZkaHpmSHozSnZDd3dQZmxUTVkwU3RqWC15QThkWkIybGZWdVYwa21BbVZpbGhfYzVqbm1XZEs0bGZZX0VZVEoxZEFzYmE0M3JrcVVlN3dsLTE1YUFaOFNr0gHKAUFVX3lxTE4tY1llNEVkQmN5ZXZwTGNqV2hwM0JJSE1KNjBvcHRQT29aRWYzWU9UaTRLcm9CRVAyY0pNV3NjRVMzZHlHYWxrQk52VjYtUm1qWDR1LThWdWpVVVV1aUlsZlpJU2ZSWUwzdDVsUWdJY3FXLXB2alExYlR0dXFCQkNLX0N5TWtPdi1GV0hmTHVMaXJHaWNydDZseEhDZUlMSDhKWTdEQkJtZllaSmhKY0pDMkhURnBPdEg2SkgybUZvbGFyZVZoZ0pON3c?oc=5",
-   "publisher_url": null,
-   "publisher": "Simply Wall St",
-   "published": "2026-12-19T02:11:05Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "intel"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nfe50190dca51c9c1",
-   "title": "Soaring Anthropic Closes in on SpaceX Just a Month After IPO",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96YUFVejJORVdIU0lldmNGbXZja3JWSi1HX0NNRFJjUmduRGpDNVkydFphT0JsR1ZialE2dnBuRGlLSUt0TVRHZ2xwVlo0MGVaajd3dGdrOHl4WEd5eFBLTXc4UWZyRFVCVFhkc193?oc=5",
-   "publisher_url": null,
-   "publisher": "news.sbs.co.kr",
-   "published": "2026-12-19T02:05:45Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "anthropic",
-    "spacex"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nf4e1aa280273a20c",
-   "title": "主力资金单周净买入超63亿元！“易中天”强势回归",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPam5zZ2xucVNYVzFFYXZlNllDTWNnclprMVB3ektfNnZOWjF5aGYwdnNFRVNxLXNEaGhYVEJ6NGJiRzlrYUIzN3lkVTRYZ0NfTE9lTWFYZmx1ZUwzTTZUU0xQeW82ZVViUTlvcEpwdVNOV1N3S3lSa2Jqa0NILURlRFV6SDFhQ0Y0WndSQw?oc=5",
-   "publisher_url": null,
-   "publisher": "21财经",
-   "published": "2026-12-19T02:00:00Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n093ee21d695068d9",
-   "title": "数据看盘深股通席位1.16亿元净买入华为算力人气股，多路资金联手抢筹康强电子",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbVBrdXR4U3k1SVpuOHF6QUMzbTEzdFMzZmdKV2lCZUI2NW9Vdk9FN3d4eXdSUTlKcHFqV3liOVZsRnpfQ3ZVZlNkbFRldDAzdDBrb0JFeGJfWElLNjlzX3dXamFybTJ2OS0wM3ZCSzByUFQ5YTNsc1Rqb3pTeGxaSVFR?oc=5",
-   "publisher_url": null,
-   "publisher": "新浪网",
-   "published": "2026-12-19T01:57:00Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n35c6cf9b0a0eb44f",
-   "title": "又见“循环融资”？做空机构爆料：英伟达为亚马逊800亿美元GPU采购提供融资",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeHBuRjFWckd3bDVlVWF2SGhYVy1pdURSbkRpREZRZFRsWkxReFZlVzJRYkM4UHJZaG5hdVY0Q0NnLTgxVnFqX2U1OGhKcE1EVEl0eXhtVkhWZ3loUkVLNk1Na2xsZU01MGJ1TFZ5ZkVOTnVjZDdPSHNXdkxnT3pKdllxOE9jcGJyZEc5X0J1azFhMWxybHQxTGFUdjRXZWNRZmRNc01FaWU5S2dRankw?oc=5",
-   "publisher_url": null,
-   "publisher": "富途牛牛",
-   "published": "2026-12-19T01:36:16Z",
-   "date": "2026-12-19",
-   "lang": "zh-CN",
-   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
-   "entities": [
-    "amazon",
-    "nvidia"
-   ],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n9e053648422bc3ac",
-   "title": "Crestline closes NAV financing fund with more than $1.25 billion",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS2RJUTMzV1MxSFF5Z0pjU1k2QmdocUliQVowQWRxTzQxai14M2JPazdocU4zVnFITTFhdkxzSFFaZHh2M1JBZkc0QjF5NG01cDI4NDVLQjRESm0tOV84VUYtaDBhUEgxYmpqazFxYnd3NnVFelhXaFQxdUhOd2tYTXZaeEZpRHJwRXRkb1pkNFdqcGtoMV9YU0Vuc2c4MW5BMDIzZg?oc=5",
-   "publisher_url": null,
-   "publisher": "JournalArta",
-   "published": "2026-12-19T01:28:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Crusoe OR Lambda OR Fluidstack OR Nscale OR Firmus OR Vantage OR Aligned) (raises OR closes OR secures) (loan OR financing OR funding OR notes) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-19T12:46:30Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n77f1a6ef6d86fc44",
-   "title": "Hut 8 Stock Gains Attention On AI Data Center Push",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWk90Y2RfRXVIcG13TlA0OFloVElMWlltaTVMV2JBQTVETmxFRmZMMlBadEE0Z1ZtWlZZSlpIQVc3enlPQURsazllUk5TWjA0dGJrdVhic1k4c2t6bkYyc04tTEJIanhhS3ZQTXpJVjc3bktPRzE1cmFtM0tMN2JwREM3Q3hURUdnMWttM1pHV2prR1R3c2N3?oc=5",
-   "publisher_url": null,
-   "publisher": "Yahoo Finance",
-   "published": "2026-12-19T01:13:00Z",
-   "date": "2026-12-19",
-   "lang": "en-US",
-   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
-   "entities": [
-    "hut-8"
-   ],
    "fetched_at": "2026-12-19T12:46:30Z",
    "matcher_version": "3.2"
   }
