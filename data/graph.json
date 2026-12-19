@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:48:16Z",
+ "generated_at": "2026-12-19T00:24:45Z",
  "monitor": {
   "last_run": "2026-12-18T22:26:47Z",
   "sec_items": 273,
@@ -33589,7 +33589,7 @@
   },
   "cds": {
    "companies": 10,
-   "quotes": 55,
+   "quotes": 56,
    "latest": {
     "alphabet": {
      "as_of": "2026-10-29",
@@ -33618,7 +33618,7 @@
     "coreweave": {
      "as_of": "2026-12-15",
      "tenor": "5y",
-     "bp": 1300,
+     "bp": 1294,
      "quotes": 7,
      "first_as_of": "2026-10-15",
      "first_bp": 1038
@@ -33648,10 +33648,10 @@
      "first_bp": 68
     },
     "oracle": {
-     "as_of": "2026-12-07",
+     "as_of": "2026-12-15",
      "tenor": "5y",
-     "bp": 399.7,
-     "quotes": 13,
+     "bp": 376,
+     "quotes": 14,
      "first_as_of": "2025-11-19",
      "first_bp": 111
     },
@@ -33781,14 +33781,14 @@
     "note": "intraday: written as '15.34% intraday on ICE data via Bloomberg, a 209 basis point jump in a single day' (15.34% = 1,534 bp), in the article's Wednesday 25 Nov section"
    },
    {
-    "id": "coreweave-5y-2026-12-15-shattered",
+    "id": "coreweave-5y-2026-12-15-kotak-neo",
     "as_of": "2026-12-15",
     "tenor": "5y",
-    "bp": 1300,
-    "url": "https://shattered.io/coreweave-cds-1300-basis-points-big-tech-debt-insurance-dips-oracle-dec-16/",
-    "publisher": "Shattered",
-    "title": "CoreWeave Debt Insurance Hits 1,300 bp as Big Tech Eases",
-    "note": "Relays an Oninvest report (\"edged up to 1,300 basis points on Tuesday\"); the Oninvest original could not be found; no data provider named"
+    "bp": 1294,
+    "url": "https://www.kotakneo.com/news/global-markets/coreweave-debt-concerns-deepen-as-cds-spreads-jump-149-basis-points-despite-a-43-billion-loan-facility",
+    "publisher": "Kotak Neo",
+    "title": "CoreWeave Debt Concerns Deepen as CDS Spreads Jump 149 Basis Points Despite a $4.3 Billion Loan Facility",
+    "note": "Per Bloomberg data; replaces Shattered's 1,300 bp for the same day, which named no data provider"
    }
   ],
   "intel": [
@@ -34104,6 +34104,16 @@
     "publisher": "Tilt",
     "title": "Oracle's 5-Year CDS Hits Record 399.7 Bps as AI Credit Risk Spreads to Nvidia and SpaceX",
     "note": "record 'on Dec 7' (Monday); no data vendor named; Global Markets Investor gives the same 399.7 bp and reports citing the FT say Oracle's CDS breached 400 bp that day; the same article gives SpaceX 279, Broadcom 181.6 and Nvidia 136.5 bp without a tenor, so those are not recorded"
+   },
+   {
+    "id": "oracle-5y-2026-12-15-kotak-neo",
+    "as_of": "2026-12-15",
+    "tenor": "5y",
+    "bp": 376,
+    "url": "https://www.kotakneo.com/news/global-markets/coreweave-debt-concerns-deepen-as-cds-spreads-jump-149-basis-points-despite-a-43-billion-loan-facility",
+    "publisher": "Kotak Neo",
+    "title": "CoreWeave Debt Concerns Deepen as CDS Spreads Jump 149 Basis Points Despite a $4.3 Billion Loan Facility",
+    "note": "Per Bloomberg data; the article gives the level next to CoreWeave's five-year spread and says Oracle's fell nearly 2 bp on 15 December"
    }
   ],
   "softbank": [
