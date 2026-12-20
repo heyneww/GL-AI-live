@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:56:18Z",
+ "generated_at": "2026-12-20T22:46:56Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-20, https://heyneww.github.io/GL-AI-live/",
@@ -4885,6 +4885,48 @@
    "contingent_usd": 0
   },
   {
+   "id": "nvidia-sb-energy-2026-08-equity-investment",
+   "kind": "investment",
+   "subkind": "equity investment (prepaid forward + private placement at IPO)",
+   "subkind_zh": "股权投资（预付远期合约加首次公开发行时的私募配售）",
+   "from": "nvidia",
+   "to": "sb-energy",
+   "amount_usd": 3000000000,
+   "amount_text": "$3.0B in total: $1.5B already prepaid under a forward contract for non-voting Class N shares at 90% of the IPO price, plus a $1.5B private placement at the IPO price that closes with the IPO",
+   "amount_text_zh": "合计 30 亿美元：已根据预付远期合约预付 15 亿美元，按首次公开发行价的 90% 认购无投票权 N 类股份；另以发行价私募配售 15 亿美元，与首次公开发行同时完成",
+   "announced": "2026-08-17",
+   "term": null,
+   "status": "signed",
+   "confidence": "confirmed",
+   "last_checked": "2026-12-20",
+   "title_en": "NVIDIA invests $3B in SB Energy around its IPO",
+   "title_zh": "英伟达围绕 SB Energy 首次公开发行投资 30 亿美元",
+   "summary_en": "Alongside its guarantee for OpenAI's PORTS-Pike campus in Ohio (its own edge), NVIDIA agreed on 17 August 2026 to invest in SoftBank's SB Energy: $1.5B prepaid for shares at 90% of the IPO price and a further $1.5B in shares at the IPO price, both settling when SB Energy lists on Nasdaq (filed in September, not yet priced).",
+   "summary_zh": "在为 OpenAI 俄亥俄州 PORTS-Pike 园区提供担保（另列为边）的同时，英伟达于 2026 年 8 月 17 日同意投资软银旗下的 SB Energy：已预付 15 亿美元，按首次公开发行价的 90% 认购股份，另按发行价认购 15 亿美元股份；两笔均在 SB Energy 于纳斯达克上市时交割（9 月提交上市申请，尚未定价）。",
+   "distinct_from": [
+    "nvidia-sb-energy-2026-08-ohio-lease-guarantee"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/sbeoainvidia-portsrelease.htm",
+     "publisher": "NVIDIA (8-K exhibit)",
+     "date": "2026-08-17",
+     "title": "NVIDIA Guarantees SB Energy's PORTS-Pike Technology Campus in Ohio to Exclusively Host NVIDIA AI Compute",
+     "type": "filing"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+     "publisher": "SB Energy (S-1/A)",
+     "date": "2026-11-19",
+     "title": "SB Energy, Inc. registration statement on Form S-1/A (Amendment No. 3)",
+     "type": "filing"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 3000000000,
+   "contingent_usd": 0
+  },
+  {
    "id": "nvidia-sb-energy-2026-08-ohio-lease-guarantee",
    "kind": "guarantee",
    "subkind": "lease and power payment guarantee",
@@ -4899,8 +4941,8 @@
    "confidence": "confirmed",
    "title_en": "Nvidia guarantees up to $105B of OpenAI's Ohio lease payments to SB Energy",
    "title_zh": "英伟达为 OpenAI 向 SB Energy 支付的俄亥俄园区租金提供最高 1050 亿美元担保",
-   "summary_en": "Nvidia guaranteed up to $105B of OpenAI's lease and power payments to SoftBank's SB Energy for the PORTS-Pike campus in Piketon, Ohio (initially 4.25 GW from 2028), payable only if OpenAI defaults; OpenAI is the obligor. Nvidia is also investing $1.5B in SB Energy.",
-   "summary_zh": "英伟达为 OpenAI 向软银旗下 SB Energy 租用俄亥俄州派克顿 PORTS-Pike 园区（2028 年起首期 4.25 吉瓦）应付的租金和电费提供最高 1050 亿美元担保，仅在 OpenAI 违约时触发，付款义务人为 OpenAI；英伟达另向 SB Energy 投资 15 亿美元。",
+   "summary_en": "Nvidia guaranteed up to $105B of OpenAI's lease and power payments to SoftBank's SB Energy for the PORTS-Pike campus in Piketon, Ohio (initially 4.25 GW from 2028), payable only if OpenAI defaults; OpenAI is the obligor. Nvidia is also investing $3B in SB Energy (its own edge).",
+   "summary_zh": "英伟达为 OpenAI 向软银旗下 SB Energy 租用俄亥俄州派克顿 PORTS-Pike 园区（2028 年起首期 4.25 吉瓦）应付的租金和电费提供最高 1050 亿美元担保，仅在 OpenAI 违约时触发，付款义务人为 OpenAI；英伟达另向 SB Energy 投资 30 亿美元（另列为边）。",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm",
@@ -4927,6 +4969,9 @@
      "title": "Form 10-Q for the quarter ended 25 October 2026: guarantees with SB Energy capped at $105 billion (PORTS Technology Campus, Pike County, Ohio)",
      "type": "filing"
     }
+   ],
+   "distinct_from": [
+    "nvidia-sb-energy-2026-08-equity-investment"
    ],
    "origin": "curated",
    "counted_usd": 0,
@@ -13665,6 +13710,45 @@
    ],
    "origin": "curated",
    "counted_usd": 9500000000,
+   "contingent_usd": 0
+  },
+  {
+   "id": "nvidia-nokia-2025-10-equity",
+   "kind": "investment",
+   "subkind": "equity investment (directed share issue)",
+   "subkind_zh": "股权投资（定向增发）",
+   "from": "nvidia",
+   "to": "nokia",
+   "amount_usd": 1000000000,
+   "amount_text": "$1.0B: 166,389,351 new shares at $6.01, about 2.9% of Nokia",
+   "amount_text_zh": "10 亿美元：以每股 6.01 美元认购 166,389,351 股新股，约占诺基亚股本的 2.9%",
+   "announced": "2025-10-28",
+   "term": null,
+   "status": "completed",
+   "confidence": "confirmed",
+   "last_checked": "2026-12-20",
+   "title_en": "NVIDIA invests $1B in Nokia",
+   "title_zh": "英伟达向诺基亚投资 10 亿美元",
+   "summary_en": "NVIDIA bought about 2.9% of Nokia for $1B in a directed share issue, announced with a partnership under which Nokia builds its AI radio-network (AI-RAN) products on NVIDIA computing; the shares were registered on 13 November 2025.",
+   "summary_zh": "英伟达通过定向增发以 10 亿美元认购诺基亚约 2.9% 的股份，同时宣布合作：诺基亚基于英伟达计算平台开发 AI 无线接入网（AI-RAN）产品；新股于 2025 年 11 月 13 日完成登记。",
+   "sources": [
+    {
+     "url": "https://www.nokia.com/newsroom/nvidia-and-nokia-to-pioneer-the-AI-platform-for-6g--powering-americas-return-to-telecommunications-leadership/",
+     "publisher": "Nokia",
+     "date": "2025-10-28",
+     "title": "NVIDIA and Nokia to Pioneer the AI Platform for 6G — Powering America's Return to Telecommunications Leadership",
+     "type": "official"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465925111065/tm2531166d1_6k.htm",
+     "publisher": "Nokia (Form 6-K)",
+     "date": "2025-11-13",
+     "title": "Directed share issuance to NVIDIA completed – a change in the total number of Nokia shares",
+     "type": "filing"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 1000000000,
    "contingent_usd": 0
   },
   {

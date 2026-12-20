@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:56:18Z",
+ "generated_at": "2026-12-20T22:46:56Z",
  "monitor": {
   "last_run": "2026-12-20T21:55:44Z",
   "sec_items": 272,
@@ -8117,6 +8117,76 @@
    }
   },
   {
+   "id": "nokia",
+   "name": "Nokia",
+   "name_zh": "诺基亚",
+   "group": "other",
+   "ticker": "NOK",
+   "country": "FI",
+   "origin": "research",
+   "stats": {
+    "inflow_usd": {
+     "order": 0,
+     "investment": 1000000000,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "inflow_count": {
+     "order": 0,
+     "investment": 1,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "guaranteed_out_usd": 0,
+    "guaranteed_in_usd": 0,
+    "degree": 1,
+    "degree_curated": 1,
+    "candidate_edges": 0,
+    "by_status_usd": {
+     "announced": 0,
+     "signed": 0,
+     "in_progress": 0,
+     "completed": 1000000000,
+     "reported": 0
+    },
+    "confirmed_usd": 1000000000,
+    "binding_usd": 1000000000,
+    "last_edge": "2025-10-28",
+    "last_source": "2025-11-13",
+    "counterparties": 1,
+    "inflow_total_usd": 1000000000,
+    "outflow_total_usd": 0,
+    "top_counterparties": [
+     {
+      "id": "nvidia",
+      "usd": 1000000000,
+      "share": 1.0
+     }
+    ],
+    "concentration_top3": 1.0
+   }
+  },
+  {
    "id": "nscale",
    "name": "Nscale",
    "name_zh": "Nscale",
@@ -8220,7 +8290,7 @@
     },
     "outflow_usd": {
      "order": 36800000000,
-     "investment": 82000000000,
+     "investment": 86000000000,
      "debt": 3500000000,
      "lease": 21100000000,
      "vendor_financing": 15700000000,
@@ -8236,7 +8306,7 @@
     },
     "outflow_count": {
      "order": 10,
-     "investment": 21,
+     "investment": 23,
      "debt": 1,
      "lease": 3,
      "vendor_financing": 1,
@@ -8244,51 +8314,51 @@
     },
     "guaranteed_out_usd": 105000000000,
     "guaranteed_in_usd": 0,
-    "degree": 47,
-    "degree_curated": 47,
+    "degree": 49,
+    "degree_curated": 49,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 8000000000,
-     "signed": 69900000000,
+     "signed": 72900000000,
      "in_progress": 40000000000,
-     "completed": 106200000000,
+     "completed": 107200000000,
      "reported": 0
     },
-    "confirmed_usd": 64900000000,
-    "binding_usd": 216100000000,
+    "confirmed_usd": 68900000000,
+    "binding_usd": 220100000000,
     "last_edge": "2026-12-15",
     "last_source": "2026-12-16",
-    "counterparties": 33,
+    "counterparties": 34,
     "inflow_total_usd": 65000000000,
-    "outflow_total_usd": 159100000000,
+    "outflow_total_usd": 163100000000,
     "top_counterparties": [
      {
       "id": "oracle",
       "usd": 55700000000,
-      "share": 0.24854975457385095
+      "share": 0.24419114423498467
      },
      {
       "id": "openai",
       "usd": 30000000000,
-      "share": 0.13386880856760375
+      "share": 0.131521262604121
      },
      {
       "id": "bond-investors",
       "usd": 25000000000,
-      "share": 0.11155734047300313
+      "share": 0.10960105217010083
      },
      {
       "id": "tsmc",
       "usd": 23200000000,
-      "share": 0.1035252119589469
+      "share": 0.10170977641385358
      },
      {
       "id": "hut-8",
       "usd": 19600000000,
-      "share": 0.08746095493083444
+      "share": 0.08592722490135905
      }
     ],
-    "concentration_top3": 0.4939759036144578
+    "concentration_top3": 0.4853134590092065
    }
   },
   {
@@ -9571,7 +9641,7 @@
    "stats": {
     "inflow_usd": {
      "order": 0,
-     "investment": 1000000000,
+     "investment": 4000000000,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -9587,7 +9657,7 @@
     },
     "inflow_count": {
      "order": 0,
-     "investment": 2,
+     "investment": 3,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -9603,33 +9673,38 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 105000000000,
-    "degree": 3,
-    "degree_curated": 3,
+    "degree": 4,
+    "degree_curated": 4,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 0,
+     "signed": 3000000000,
      "in_progress": 0,
      "completed": 1000000000,
      "reported": 0
     },
-    "confirmed_usd": 1000000000,
-    "binding_usd": 1000000000,
+    "confirmed_usd": 4000000000,
+    "binding_usd": 4000000000,
     "last_edge": "2026-08-17",
     "last_source": "2026-12-09",
     "counterparties": 3,
-    "inflow_total_usd": 1000000000,
+    "inflow_total_usd": 4000000000,
     "outflow_total_usd": 0,
     "top_counterparties": [
      {
+      "id": "nvidia",
+      "usd": 3000000000,
+      "share": 0.75
+     },
+     {
       "id": "openai",
       "usd": 500000000,
-      "share": 0.5
+      "share": 0.125
      },
      {
       "id": "softbank",
       "usd": 500000000,
-      "share": 0.5
+      "share": 0.125
      }
     ],
     "concentration_top3": 1.0
@@ -16389,6 +16464,46 @@
    "origin": "curated"
   },
   {
+   "id": "nvidia-sb-energy-2026-08-equity-investment",
+   "kind": "investment",
+   "subkind": "equity investment (prepaid forward + private placement at IPO)",
+   "subkind_zh": "股权投资（预付远期合约加首次公开发行时的私募配售）",
+   "from": "nvidia",
+   "to": "sb-energy",
+   "amount_usd": 3000000000,
+   "amount_text": "$3.0B in total: $1.5B already prepaid under a forward contract for non-voting Class N shares at 90% of the IPO price, plus a $1.5B private placement at the IPO price that closes with the IPO",
+   "amount_text_zh": "合计 30 亿美元：已根据预付远期合约预付 15 亿美元，按首次公开发行价的 90% 认购无投票权 N 类股份；另以发行价私募配售 15 亿美元，与首次公开发行同时完成",
+   "announced": "2026-08-17",
+   "term": null,
+   "status": "signed",
+   "confidence": "confirmed",
+   "last_checked": "2026-12-20",
+   "title_en": "NVIDIA invests $3B in SB Energy around its IPO",
+   "title_zh": "英伟达围绕 SB Energy 首次公开发行投资 30 亿美元",
+   "summary_en": "Alongside its guarantee for OpenAI's PORTS-Pike campus in Ohio (its own edge), NVIDIA agreed on 17 August 2026 to invest in SoftBank's SB Energy: $1.5B prepaid for shares at 90% of the IPO price and a further $1.5B in shares at the IPO price, both settling when SB Energy lists on Nasdaq (filed in September, not yet priced).",
+   "summary_zh": "在为 OpenAI 俄亥俄州 PORTS-Pike 园区提供担保（另列为边）的同时，英伟达于 2026 年 8 月 17 日同意投资软银旗下的 SB Energy：已预付 15 亿美元，按首次公开发行价的 90% 认购股份，另按发行价认购 15 亿美元股份；两笔均在 SB Energy 于纳斯达克上市时交割（9 月提交上市申请，尚未定价）。",
+   "distinct_from": [
+    "nvidia-sb-energy-2026-08-ohio-lease-guarantee"
+   ],
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/sbeoainvidia-portsrelease.htm",
+     "publisher": "NVIDIA (8-K exhibit)",
+     "date": "2026-08-17",
+     "title": "NVIDIA Guarantees SB Energy's PORTS-Pike Technology Campus in Ohio to Exclusively Host NVIDIA AI Compute",
+     "type": "filing"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2133037/000162828026075026/sbenergy-sx1a3.htm",
+     "publisher": "SB Energy (S-1/A)",
+     "date": "2026-11-19",
+     "title": "SB Energy, Inc. registration statement on Form S-1/A (Amendment No. 3)",
+     "type": "filing"
+    }
+   ],
+   "origin": "curated"
+  },
+  {
    "id": "nvidia-sb-energy-2026-08-ohio-lease-guarantee",
    "kind": "guarantee",
    "subkind": "lease and power payment guarantee",
@@ -16403,8 +16518,8 @@
    "confidence": "confirmed",
    "title_en": "Nvidia guarantees up to $105B of OpenAI's Ohio lease payments to SB Energy",
    "title_zh": "英伟达为 OpenAI 向 SB Energy 支付的俄亥俄园区租金提供最高 1050 亿美元担保",
-   "summary_en": "Nvidia guaranteed up to $105B of OpenAI's lease and power payments to SoftBank's SB Energy for the PORTS-Pike campus in Piketon, Ohio (initially 4.25 GW from 2028), payable only if OpenAI defaults; OpenAI is the obligor. Nvidia is also investing $1.5B in SB Energy.",
-   "summary_zh": "英伟达为 OpenAI 向软银旗下 SB Energy 租用俄亥俄州派克顿 PORTS-Pike 园区（2028 年起首期 4.25 吉瓦）应付的租金和电费提供最高 1050 亿美元担保，仅在 OpenAI 违约时触发，付款义务人为 OpenAI；英伟达另向 SB Energy 投资 15 亿美元。",
+   "summary_en": "Nvidia guaranteed up to $105B of OpenAI's lease and power payments to SoftBank's SB Energy for the PORTS-Pike campus in Piketon, Ohio (initially 4.25 GW from 2028), payable only if OpenAI defaults; OpenAI is the obligor. Nvidia is also investing $3B in SB Energy (its own edge).",
+   "summary_zh": "英伟达为 OpenAI 向软银旗下 SB Energy 租用俄亥俄州派克顿 PORTS-Pike 园区（2028 年起首期 4.25 吉瓦）应付的租金和电费提供最高 1050 亿美元担保，仅在 OpenAI 违约时触发，付款义务人为 OpenAI；英伟达另向 SB Energy 投资 30 亿美元（另列为边）。",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm",
@@ -16431,6 +16546,9 @@
      "title": "Form 10-Q for the quarter ended 25 October 2026: guarantees with SB Energy capped at $105 billion (PORTS Technology Campus, Pike County, Ohio)",
      "type": "filing"
     }
+   ],
+   "distinct_from": [
+    "nvidia-sb-energy-2026-08-equity-investment"
    ],
    "origin": "curated"
   },
@@ -24710,6 +24828,43 @@
    "origin": "curated"
   },
   {
+   "id": "nvidia-nokia-2025-10-equity",
+   "kind": "investment",
+   "subkind": "equity investment (directed share issue)",
+   "subkind_zh": "股权投资（定向增发）",
+   "from": "nvidia",
+   "to": "nokia",
+   "amount_usd": 1000000000,
+   "amount_text": "$1.0B: 166,389,351 new shares at $6.01, about 2.9% of Nokia",
+   "amount_text_zh": "10 亿美元：以每股 6.01 美元认购 166,389,351 股新股，约占诺基亚股本的 2.9%",
+   "announced": "2025-10-28",
+   "term": null,
+   "status": "completed",
+   "confidence": "confirmed",
+   "last_checked": "2026-12-20",
+   "title_en": "NVIDIA invests $1B in Nokia",
+   "title_zh": "英伟达向诺基亚投资 10 亿美元",
+   "summary_en": "NVIDIA bought about 2.9% of Nokia for $1B in a directed share issue, announced with a partnership under which Nokia builds its AI radio-network (AI-RAN) products on NVIDIA computing; the shares were registered on 13 November 2025.",
+   "summary_zh": "英伟达通过定向增发以 10 亿美元认购诺基亚约 2.9% 的股份，同时宣布合作：诺基亚基于英伟达计算平台开发 AI 无线接入网（AI-RAN）产品；新股于 2025 年 11 月 13 日完成登记。",
+   "sources": [
+    {
+     "url": "https://www.nokia.com/newsroom/nvidia-and-nokia-to-pioneer-the-AI-platform-for-6g--powering-americas-return-to-telecommunications-leadership/",
+     "publisher": "Nokia",
+     "date": "2025-10-28",
+     "title": "NVIDIA and Nokia to Pioneer the AI Platform for 6G — Powering America's Return to Telecommunications Leadership",
+     "type": "official"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/924613/000110465925111065/tm2531166d1_6k.htm",
+     "publisher": "Nokia (Form 6-K)",
+     "date": "2025-11-13",
+     "title": "Directed share issuance to NVIDIA completed – a change in the total number of Nokia shares",
+     "type": "filing"
+    }
+   ],
+   "origin": "curated"
+  },
+  {
    "id": "openai-microsoft-2025-10-azure",
    "last_checked": "2026-11-09",
    "kind": "order",
@@ -31361,9 +31516,9 @@
   }
  ],
  "stats": {
-  "entities": 158,
-  "edges": 475,
-  "curated_edges": 475,
+  "entities": 159,
+  "edges": 477,
+  "curated_edges": 477,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
@@ -31374,8 +31529,8 @@
     "superseded": 0
    },
    "investment": {
-    "count": 155,
-    "usd": 999179282167,
+    "count": 157,
+    "usd": 1003179282167,
     "undisclosed": 46,
     "cancelled": 4,
     "superseded": 1
@@ -31435,20 +31590,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3837438853426,
+  "total_usd": 3841438853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2484017000000,
-  "broad_usd": 6532776853426,
+  "broad_usd": 6536776853426,
   "by_status_usd": {
    "announced": 9000000000,
-   "signed": 1855395571259,
+   "signed": 1858395571259,
    "in_progress": 341136000000,
-   "completed": 1594407282167,
+   "completed": 1595407282167,
    "reported": 37500000000
   },
-  "confirmed_usd": 2544909853426,
+  "confirmed_usd": 2548909853426,
   "reported_usd": 1292529000000,
-  "binding_usd": 3790938853426,
+  "binding_usd": 3794938853426,
   "announced_usd": 46500000000,
   "circular": [
    {
@@ -33501,12 +33656,12 @@
    },
    {
     "month": "2025-10",
-    "count": 27,
-    "usd": 416225000000,
-    "cumulative_usd": 1159970000000,
+    "count": 28,
+    "usd": 417225000000,
+    "cumulative_usd": 1160970000000,
     "by_kind": {
      "order": 250000000000,
-     "investment": 51600000000,
+     "investment": 52600000000,
      "debt": 100125000000,
      "lease": 14500000000,
      "vendor_financing": 0,
@@ -33517,7 +33672,7 @@
     "month": "2025-11",
     "count": 19,
     "usd": 170528000000,
-    "cumulative_usd": 1330498000000,
+    "cumulative_usd": 1331498000000,
     "by_kind": {
      "order": 97900000000,
      "investment": 2565000000,
@@ -33531,7 +33686,7 @@
     "month": "2025-12",
     "count": 10,
     "usd": 21437500000,
-    "cumulative_usd": 1351935500000,
+    "cumulative_usd": 1352935500000,
     "by_kind": {
      "order": 0,
      "investment": 8250000000,
@@ -33545,7 +33700,7 @@
     "month": "2026-01",
     "count": 26,
     "usd": 55617571259,
-    "cumulative_usd": 1407553071259,
+    "cumulative_usd": 1408553071259,
     "by_kind": {
      "order": 21800000000,
      "investment": 24177000000,
@@ -33559,7 +33714,7 @@
     "month": "2026-02",
     "count": 22,
     "usd": 310700000000,
-    "cumulative_usd": 1718253071259,
+    "cumulative_usd": 1719253071259,
     "by_kind": {
      "order": 101400000000,
      "investment": 139450000000,
@@ -33573,7 +33728,7 @@
     "month": "2026-03",
     "count": 24,
     "usd": 189917500000,
-    "cumulative_usd": 1908170571259,
+    "cumulative_usd": 1909170571259,
     "by_kind": {
      "order": 55800000000,
      "investment": 22000000000,
@@ -33587,7 +33742,7 @@
     "month": "2026-04",
     "count": 23,
     "usd": 346180690000,
-    "cumulative_usd": 2254351261259,
+    "cumulative_usd": 2255351261259,
     "by_kind": {
      "order": 258300000000,
      "investment": 46740690000,
@@ -33601,7 +33756,7 @@
     "month": "2026-05",
     "count": 26,
     "usd": 129250000000,
-    "cumulative_usd": 2383601261259,
+    "cumulative_usd": 2384601261259,
     "by_kind": {
      "order": 7600000000,
      "investment": 68850000000,
@@ -33615,7 +33770,7 @@
     "month": "2026-06",
     "count": 21,
     "usd": 263732000000,
-    "cumulative_usd": 2647333261259,
+    "cumulative_usd": 2648333261259,
     "by_kind": {
      "order": 0,
      "investment": 136200000000,
@@ -33629,7 +33784,7 @@
     "month": "2026-07",
     "count": 29,
     "usd": 134209430000,
-    "cumulative_usd": 2781542691259,
+    "cumulative_usd": 2782542691259,
     "by_kind": {
      "order": 3500000000,
      "investment": 45502430000,
@@ -33641,12 +33796,12 @@
    },
    {
     "month": "2026-08",
-    "count": 26,
-    "usd": 124249000000,
-    "cumulative_usd": 2905791691259,
+    "count": 27,
+    "usd": 127249000000,
+    "cumulative_usd": 2909791691259,
     "by_kind": {
      "order": 10000000000,
-     "investment": 36700000000,
+     "investment": 39700000000,
      "debt": 63749000000,
      "lease": 13800000000,
      "vendor_financing": 0,
@@ -33657,7 +33812,7 @@
     "month": "2026-09",
     "count": 31,
     "usd": 169781000000,
-    "cumulative_usd": 3075572691259,
+    "cumulative_usd": 3079572691259,
     "by_kind": {
      "order": 34400000000,
      "investment": 47221000000,
@@ -33671,7 +33826,7 @@
     "month": "2026-10",
     "count": 29,
     "usd": 460938000000,
-    "cumulative_usd": 3536510691259,
+    "cumulative_usd": 3540510691259,
     "by_kind": {
      "order": 6400000000,
      "investment": 59200000000,
@@ -33685,7 +33840,7 @@
     "month": "2026-11",
     "count": 27,
     "usd": 245088162382,
-    "cumulative_usd": 3781598853641,
+    "cumulative_usd": 3785598853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
@@ -33699,7 +33854,7 @@
     "month": "2026-12",
     "count": 12,
     "usd": 55839999785,
-    "cumulative_usd": 3837438853426,
+    "cumulative_usd": 3841438853426,
     "by_kind": {
      "order": 0,
      "investment": 17499999785,
