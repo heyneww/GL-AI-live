@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T22:46:56Z",
+ "generated_at": "2026-12-21T10:47:00Z",
  "version": 1,
  "licence": "CC BY 4.0",
- "citation": "AI Orders & Debt Map, heyneww, 2026-12-20, https://heyneww.github.io/GL-AI-live/",
+ "citation": "AI Orders & Debt Map, heyneww, 2026-12-21, https://heyneww.github.io/GL-AI-live/",
  "entities": [
   {
    "id": "aep",
@@ -7100,7 +7100,7 @@
     },
     "outflow_usd": {
      "order": 1800000000,
-     "investment": 1000000000,
+     "investment": 1600000000,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -7116,7 +7116,7 @@
     },
     "outflow_count": {
      "order": 1,
-     "investment": 2,
+     "investment": 3,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -7124,41 +7124,46 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 5,
-    "degree_curated": 5,
+    "degree": 6,
+    "degree_curated": 6,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 0,
+     "signed": 600000000,
      "in_progress": 0,
      "completed": 4550000000,
      "reported": 0
     },
-    "confirmed_usd": 2750000000,
-    "binding_usd": 4550000000,
-    "last_edge": "2026-11-10",
-    "last_source": "2026-11-25",
-    "counterparties": 4,
+    "confirmed_usd": 3350000000,
+    "binding_usd": 5150000000,
+    "last_edge": "2026-12-16",
+    "last_source": "2026-12-17",
+    "counterparties": 5,
     "inflow_total_usd": 1750000000,
-    "outflow_total_usd": 2800000000,
+    "outflow_total_usd": 3400000000,
     "top_counterparties": [
      {
       "id": "psmc",
       "usd": 1800000000,
-      "share": 0.3956043956043956
+      "share": 0.34951456310679613
      },
      {
       "id": "bond-investors",
       "usd": 1750000000,
-      "share": 0.38461538461538464
+      "share": 0.33980582524271846
      },
      {
       "id": "anthropic",
       "usd": 1000000000,
-      "share": 0.21978021978021978
+      "share": 0.1941747572815534
+     },
+     {
+      "id": "wolfspeed",
+      "usd": 600000000,
+      "share": 0.11650485436893204
      }
     ],
-    "concentration_top3": 1.0
+    "concentration_top3": 0.883495145631068
    }
   },
   {
@@ -11476,6 +11481,76 @@
       "id": "bitdeer",
       "usd": 4700000000,
       "share": 0.3197278911564626
+     }
+    ],
+    "concentration_top3": 1.0
+   }
+  },
+  {
+   "id": "wolfspeed",
+   "name": "Wolfspeed",
+   "name_zh": "Wolfspeed",
+   "group": "chip",
+   "ticker": "WOLF",
+   "country": "US",
+   "origin": "research",
+   "stats": {
+    "inflow_usd": {
+     "order": 0,
+     "investment": 600000000,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "inflow_count": {
+     "order": 0,
+     "investment": 1,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "guaranteed_out_usd": 0,
+    "guaranteed_in_usd": 0,
+    "degree": 1,
+    "degree_curated": 1,
+    "candidate_edges": 0,
+    "by_status_usd": {
+     "announced": 0,
+     "signed": 600000000,
+     "in_progress": 0,
+     "completed": 0,
+     "reported": 0
+    },
+    "confirmed_usd": 600000000,
+    "binding_usd": 600000000,
+    "last_edge": "2026-12-16",
+    "last_source": "2026-12-17",
+    "counterparties": 1,
+    "inflow_total_usd": 600000000,
+    "outflow_total_usd": 0,
+    "top_counterparties": [
+     {
+      "id": "micron",
+      "usd": 600000000,
+      "share": 1.0
      }
     ],
     "concentration_top3": 1.0

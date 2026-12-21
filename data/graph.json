@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:46:56Z",
+ "generated_at": "2026-12-21T10:47:00Z",
  "monitor": {
   "last_run": "2026-12-20T21:55:44Z",
   "sec_items": 272,
@@ -7141,7 +7141,7 @@
     },
     "outflow_usd": {
      "order": 1800000000,
-     "investment": 1000000000,
+     "investment": 1600000000,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -7157,7 +7157,7 @@
     },
     "outflow_count": {
      "order": 1,
-     "investment": 2,
+     "investment": 3,
      "debt": 0,
      "lease": 0,
      "vendor_financing": 0,
@@ -7165,41 +7165,46 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 5,
-    "degree_curated": 5,
+    "degree": 6,
+    "degree_curated": 6,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 0,
+     "signed": 600000000,
      "in_progress": 0,
      "completed": 4550000000,
      "reported": 0
     },
-    "confirmed_usd": 2750000000,
-    "binding_usd": 4550000000,
-    "last_edge": "2026-11-10",
-    "last_source": "2026-11-25",
-    "counterparties": 4,
+    "confirmed_usd": 3350000000,
+    "binding_usd": 5150000000,
+    "last_edge": "2026-12-16",
+    "last_source": "2026-12-17",
+    "counterparties": 5,
     "inflow_total_usd": 1750000000,
-    "outflow_total_usd": 2800000000,
+    "outflow_total_usd": 3400000000,
     "top_counterparties": [
      {
       "id": "psmc",
       "usd": 1800000000,
-      "share": 0.3956043956043956
+      "share": 0.34951456310679613
      },
      {
       "id": "bond-investors",
       "usd": 1750000000,
-      "share": 0.38461538461538464
+      "share": 0.33980582524271846
      },
      {
       "id": "anthropic",
       "usd": 1000000000,
-      "share": 0.21978021978021978
+      "share": 0.1941747572815534
+     },
+     {
+      "id": "wolfspeed",
+      "usd": 600000000,
+      "share": 0.11650485436893204
      }
     ],
-    "concentration_top3": 1.0
+    "concentration_top3": 0.883495145631068
    }
   },
   {
@@ -11523,6 +11528,76 @@
    }
   },
   {
+   "id": "wolfspeed",
+   "name": "Wolfspeed",
+   "name_zh": "Wolfspeed",
+   "group": "chip",
+   "ticker": "WOLF",
+   "country": "US",
+   "origin": "research",
+   "stats": {
+    "inflow_usd": {
+     "order": 0,
+     "investment": 600000000,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "inflow_count": {
+     "order": 0,
+     "investment": 1,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "guaranteed_out_usd": 0,
+    "guaranteed_in_usd": 0,
+    "degree": 1,
+    "degree_curated": 1,
+    "candidate_edges": 0,
+    "by_status_usd": {
+     "announced": 0,
+     "signed": 600000000,
+     "in_progress": 0,
+     "completed": 0,
+     "reported": 0
+    },
+    "confirmed_usd": 600000000,
+    "binding_usd": 600000000,
+    "last_edge": "2026-12-16",
+    "last_source": "2026-12-17",
+    "counterparties": 1,
+    "inflow_total_usd": 600000000,
+    "outflow_total_usd": 0,
+    "top_counterparties": [
+     {
+      "id": "micron",
+      "usd": 600000000,
+      "share": 1.0
+     }
+    ],
+    "concentration_top3": 1.0
+   }
+  },
+  {
    "id": "world-labs",
    "name": "World Labs",
    "name_zh": "World Labs（李飞飞创立的 AI 实验室）",
@@ -11881,6 +11956,46 @@
    ],
    "distinct_from": [
     "amazon-stmicroelectronics-2026-02-semiconductor-supply"
+   ],
+   "origin": "curated"
+  },
+  {
+   "id": "micron-wolfspeed-2026-12-strategic-agreement",
+   "kind": "investment",
+   "subkind": "equity investment with prepaid leases and engineering fees",
+   "subkind_zh": "股权投资，附预付租金和工程费",
+   "from": "micron",
+   "to": "wolfspeed",
+   "amount_usd": 600000000,
+   "amount_text": "~$600M in all: ~$200M for new shares and pre-funded warrants at a 20% premium, a $275M one-time rent prepayment for cleanroom space and land at Wolfspeed's Mohawk Valley fab, and $125M of prepaid engineering fees under a five-year joint development agreement ($25M a year)",
+   "amount_text_zh": "合计约 6 亿美元：约 2 亿美元按 20% 溢价认购新股和预融资认股权证；一次性预付 2.75 亿美元租金，租用 Wolfspeed 莫霍克谷晶圆厂的洁净室和土地；另按五年联合开发协议预付 1.25 亿美元工程费（每年 2,500 万美元）",
+   "announced": "2026-12-16",
+   "term": "5-year development agreement; land sublease to April 2060",
+   "term_zh": "联合开发协议 5 年；土地转租至 2060 年 4 月",
+   "status": "signed",
+   "confidence": "confirmed",
+   "last_checked": "2026-12-21",
+   "title_en": "Micron puts ~$600M into Wolfspeed for HBM packaging",
+   "title_zh": "美光向 Wolfspeed 投入约 6 亿美元用于 HBM 封装",
+   "summary_en": "Micron agreed to buy about $200M of Wolfspeed stock, prepay $275M of rent to sublease cleanroom space and land at Wolfspeed's Mohawk Valley fab in New York for its planned HBM advanced-packaging plant, and prepay $125M of engineering fees to develop 300mm silicon-carbide packaging materials for AI data centres. Closing was set for 18 December 2026; Wolfspeed plans to repay its remaining first-lien debt with the proceeds.",
+   "summary_zh": "美光同意认购约 2 亿美元 Wolfspeed 股份，预付 2.75 亿美元租金转租 Wolfspeed 纽约莫霍克谷晶圆厂的洁净室和土地，用于其计划中的 HBM 先进封装工厂，并预付 1.25 亿美元工程费，共同开发面向 AI 数据中心的 300 毫米碳化硅封装材料。交割定于 2026 年 12 月 18 日；Wolfspeed 计划用所得款项偿还剩余的第一留置权债务。",
+   "note_en": "Micron may end either sublease on 60 days' notice without refund of the rent prepayment, so the $275M is counted as paid.",
+   "note_zh": "美光可提前 60 天通知终止任一转租，已预付租金不予退还，因此 2.75 亿美元按已支付计入。",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/d77365d8k.htm",
+     "publisher": "Wolfspeed (Form 8-K)",
+     "date": "2026-12-17",
+     "title": "Wolfspeed, Inc. Form 8-K: securities purchase agreement, joint development agreement and subleases with Micron",
+     "type": "filing"
+    },
+    {
+     "url": "https://www.fool.com/investing/2026/12/17/why-wolfspeed-stock-just-jumped/",
+     "publisher": "The Motley Fool",
+     "date": "2026-12-17",
+     "title": "Why Wolfspeed Stock Is Up Today",
+     "type": "news"
+    }
    ],
    "origin": "curated"
   },
@@ -14372,6 +14487,7 @@
      "title": "Neocloud Nebius secures $3.5bn in financing from Citi"
     }
    ],
+   "last_checked": "2026-12-21",
    "origin": "curated"
   },
   {
@@ -14487,6 +14603,7 @@
      "title": "Amkor Rises 4.7% on New $1.3 Billion NVIDIA Deal Highlighting the \"Critical Role\" of Packaging"
     }
    ],
+   "last_checked": "2026-12-21",
    "origin": "curated"
   },
   {
@@ -14528,6 +14645,7 @@
    ],
    "currency": "USD",
    "amount_native": 1100000000,
+   "last_checked": "2026-12-21",
    "origin": "curated"
   },
   {
@@ -14565,6 +14683,7 @@
      "type": "news"
     }
    ],
+   "last_checked": "2026-12-21",
    "origin": "curated"
   },
   {
@@ -14598,6 +14717,7 @@
      "title": "AEP Plans $4 Billion Fuel Cell Power Plant for Google, Signs Up to 1.6 GW Mainspring Generator Deal"
     }
    ],
+   "last_checked": "2026-12-21",
    "origin": "curated"
   },
   {
@@ -14707,6 +14827,7 @@
      "type": "news"
     }
    ],
+   "last_checked": "2026-12-21",
    "origin": "curated"
   },
   {
@@ -14746,6 +14867,7 @@
      "type": "filing"
     }
    ],
+   "last_checked": "2026-12-21",
    "origin": "curated"
   },
   {
@@ -14825,6 +14947,7 @@
      "title": "Lambda Closes $1 Billion Loan for Contracted GPU Deployments"
     }
    ],
+   "last_checked": "2026-12-21",
    "origin": "curated"
   },
   {
@@ -14923,6 +15046,7 @@
      "type": "filing"
     }
    ],
+   "last_checked": "2026-12-21",
    "origin": "curated"
   },
   {
@@ -14960,6 +15084,7 @@
      "type": "news"
     }
    ],
+   "last_checked": "2026-12-21",
    "origin": "curated"
   },
   {
@@ -16477,7 +16602,7 @@
    "term": null,
    "status": "signed",
    "confidence": "confirmed",
-   "last_checked": "2026-12-20",
+   "last_checked": "2026-12-21",
    "title_en": "NVIDIA invests $3B in SB Energy around its IPO",
    "title_zh": "英伟达围绕 SB Energy 首次公开发行投资 30 亿美元",
    "summary_en": "Alongside its guarantee for OpenAI's PORTS-Pike campus in Ohio (its own edge), NVIDIA agreed on 17 August 2026 to invest in SoftBank's SB Energy: $1.5B prepaid for shares at 90% of the IPO price and a further $1.5B in shares at the IPO price, both settling when SB Energy lists on Nasdaq (filed in September, not yet priced).",
@@ -22367,6 +22492,7 @@
      "type": "filing"
     }
    ],
+   "last_checked": "2026-12-21",
    "origin": "curated"
   },
   {
@@ -31516,9 +31642,9 @@
   }
  ],
  "stats": {
-  "entities": 159,
-  "edges": 477,
-  "curated_edges": 477,
+  "entities": 160,
+  "edges": 478,
+  "curated_edges": 478,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
@@ -31529,8 +31655,8 @@
     "superseded": 0
    },
    "investment": {
-    "count": 157,
-    "usd": 1003179282167,
+    "count": 158,
+    "usd": 1003779282167,
     "undisclosed": 46,
     "cancelled": 4,
     "superseded": 1
@@ -31590,20 +31716,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3841438853426,
+  "total_usd": 3842038853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2484017000000,
-  "broad_usd": 6536776853426,
+  "broad_usd": 6537376853426,
   "by_status_usd": {
    "announced": 9000000000,
-   "signed": 1858395571259,
+   "signed": 1858995571259,
    "in_progress": 341136000000,
    "completed": 1595407282167,
    "reported": 37500000000
   },
-  "confirmed_usd": 2548909853426,
+  "confirmed_usd": 2549509853426,
   "reported_usd": 1292529000000,
-  "binding_usd": 3794938853426,
+  "binding_usd": 3795538853426,
   "announced_usd": 46500000000,
   "circular": [
    {
@@ -33852,12 +33978,12 @@
    },
    {
     "month": "2026-12",
-    "count": 12,
-    "usd": 55839999785,
-    "cumulative_usd": 3841438853426,
+    "count": 13,
+    "usd": 56439999785,
+    "cumulative_usd": 3842038853426,
     "by_kind": {
      "order": 0,
-     "investment": 17499999785,
+     "investment": 18099999785,
      "debt": 22640000000,
      "lease": 0,
      "vendor_financing": 15700000000,

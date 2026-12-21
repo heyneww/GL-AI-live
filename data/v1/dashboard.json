@@ -1,30 +1,30 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T22:46:56Z",
- "built_at": "2026-12-20T22:47:19Z",
+ "generated_at": "2026-12-21T10:47:00Z",
+ "built_at": "2026-12-21T10:47:25Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3841438853426,
+  "total_usd": 3842038853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2484017000000,
-  "broad_usd": 6536776853426,
-  "confirmed_usd": 2548909853426,
+  "broad_usd": 6537376853426,
+  "confirmed_usd": 2549509853426,
   "reported_usd": 1292529000000,
-  "binding_usd": 3794938853426,
-  "deals": 477,
-  "deals_with_amount": 314,
-  "companies": 159,
+  "binding_usd": 3795538853426,
+  "deals": 478,
+  "deals_with_amount": 315,
+  "companies": 160,
   "new_7d": {
-   "count": 6,
-   "usd": 20950000000
+   "count": 7,
+   "usd": 21550000000
   },
   "new_30d": {
    "count": 18,
-   "usd": 116799999785
+   "usd": 73399999785
   },
   "announced_30d": {
    "count": 18,
-   "usd": 116799999785
+   "usd": 73399999785
   },
   "latest_announced": "2026-12-17"
  },
@@ -497,6 +497,12 @@
    "group": "neocloud",
    "ticker": null
   },
+  "wolfspeed": {
+   "name": "Wolfspeed",
+   "name_zh": "Wolfspeed",
+   "group": "chip",
+   "ticker": "WOLF"
+  },
   "xai": {
    "name": "xAI (merged into SpaceX, Feb 2026)",
    "name_zh": "xAI（2026 年 2 月并入 SpaceX）",
@@ -530,6 +536,35 @@
     "date": "2026-12-17"
    },
    "added": "2026-12-18",
+   "tags": [
+    "new"
+   ]
+  },
+  {
+   "id": "micron-wolfspeed-2026-12-strategic-agreement",
+   "kind": "investment",
+   "subkind": "equity investment with prepaid leases and engineering fees",
+   "subkind_zh": "股权投资，附预付租金和工程费",
+   "from": "micron",
+   "to": "wolfspeed",
+   "amount_usd": 600000000,
+   "counted_usd": 600000000,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "~$600M in all: ~$200M for new shares and pre-funded warrants at a 20% premium, a $275M one-time rent prepayment for cleanroom space and land at Wolfspeed's Mohawk Valley fab, and $125M of prepaid engineering fees under a five-year joint development agreement ($25M a year)",
+   "announced": "2026-12-16",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Micron puts ~$600M into Wolfspeed for HBM packaging",
+   "title_zh": "美光向 Wolfspeed 投入约 6 亿美元用于 HBM 封装",
+   "summary_en": "Micron agreed to buy about $200M of Wolfspeed stock, prepay $275M of rent to sublease cleanroom space and land at Wolfspeed's Mohawk Valley fab in New York for its planned HBM advanced-packaging plant, and prepay $125M of engineering fees to develop 300mm silicon-carbide…",
+   "summary_zh": "美光同意认购约 2 亿美元 Wolfspeed 股份，预付 2.75 亿美元租金转租 Wolfspeed 纽约莫霍克谷晶圆厂的洁净室和土地，用于其计划中的 HBM 先进封装工厂，并预付 1.25 亿美元工程费，共同开发面向 AI 数据中心的 300 毫米碳化硅封装材料。交割定于…",
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/d77365d8k.htm",
+    "publisher": "Wolfspeed (Form 8-K)",
+    "date": "2026-12-17"
+   },
+   "added": "2026-12-21",
    "tags": [
     "new"
    ]
@@ -2166,37 +2201,7 @@
    },
    "added": "2026-10-27",
    "tags": [
-    "big",
-    "recent"
-   ]
-  },
-  {
-   "id": "coreweave-powerhouse-data-centers-2026-09-richmond-lease",
-   "kind": "lease",
-   "subkind": "15-year data-centre lease",
-   "subkind_zh": null,
-   "from": "coreweave",
-   "to": "powerhouse-data-centers",
-   "amount_usd": 2940000000,
-   "counted_usd": 2940000000,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "$2.94B over 15 years (per Bloomberg, from the bond marketing)",
-   "announced": "2026-09-21",
-   "status": "signed",
-   "confidence": "reported",
-   "title_en": "CoreWeave 15-year, $2.94B lease of Richmond Digital Drive campus",
-   "title_zh": "CoreWeave 以 29.4 亿美元租用里士满 Digital Drive 园区 15 年",
-   "summary_en": "CoreWeave leases all 76 MW of IT capacity at the Digital Drive campus near Richmond, Virginia, under a 15-year contract worth $2.94B; its rent services the project's $1.1B junk bonds.",
-   "summary_zh": "CoreWeave 以价值 29.4 亿美元的 15 年合同租下弗吉尼亚州里士满附近 Digital Drive 园区全部 76 兆瓦 IT 容量；租金用于偿付该项目 11 亿美元垃圾债。",
-   "source": {
-    "url": "https://www.bloomberg.com/news/articles/2026-09-21/coreweave-tied-data-center-project-kicks-off-junk-bond-offering",
-    "publisher": "Bloomberg",
-    "date": "2026-09-21"
-   },
-   "added": "2026-10-27",
-   "tags": [
-    "recent"
+    "big"
    ]
   },
   {
@@ -4727,6 +4732,7 @@
   "jane-street-coreweave-2026-12-equity",
   "bank-lenders-low-carbon-infrastructure-2026-12-broadwing-loan",
   "bond-investors-applied-digital-2026-12-delta-forge-1-notes",
+  "micron-wolfspeed-2026-12-strategic-agreement",
   "meta-applied-digital-2026-12-delta-forge-1-lease",
   "alphabet-oracle-2026-12-oci-contracts",
   "anthropic-macquarie-technology-2026-12-ic3-superwest-lease",
@@ -4870,8 +4876,8 @@
   },
   {
    "kind": "investment",
-   "count": 157,
-   "usd": 1003179282167,
+   "count": 158,
+   "usd": 1003779282167,
    "undisclosed": 46
   },
   {
@@ -4907,8 +4913,8 @@
   },
   {
    "status": "signed",
-   "usd": 1858395571259,
-   "count": 166
+   "usd": 1858995571259,
+   "count": 167
   },
   {
    "status": "in_progress",
@@ -5233,11 +5239,11 @@
   },
   {
    "month": "2026-12",
-   "count": 12,
-   "usd": 55839999785,
+   "count": 13,
+   "usd": 56439999785,
    "by_kind": {
     "order": 0,
-    "investment": 17499999785,
+    "investment": 18099999785,
     "debt": 22640000000,
     "lease": 0,
     "vendor_financing": 15700000000,
@@ -5534,8 +5540,8 @@
  ],
  "debt": {
   "recent_90d": {
-   "count": 30,
-   "usd": 355688000000
+   "count": 29,
+   "usd": 344588000000
   },
   "top_borrowers": [
    {
