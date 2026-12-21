@@ -1,32 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T16:15:02Z",
- "built_at": "2026-12-21T16:15:24Z",
+ "generated_at": "2026-12-21T22:48:09Z",
+ "built_at": "2026-12-21T22:48:32Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3842038853426,
+  "total_usd": 3842238853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2484017000000,
-  "broad_usd": 6537376853426,
-  "confirmed_usd": 2549509853426,
+  "broad_usd": 6537576853426,
+  "confirmed_usd": 2549709853426,
   "reported_usd": 1292529000000,
-  "binding_usd": 3795538853426,
-  "deals": 478,
+  "binding_usd": 3795738853426,
+  "deals": 479,
   "deals_with_amount": 315,
   "companies": 160,
   "new_7d": {
-   "count": 7,
+   "count": 8,
    "usd": 21550000000
   },
   "new_30d": {
-   "count": 18,
-   "usd": 73399999785
+   "count": 19,
+   "usd": 73599999785
   },
   "announced_30d": {
-   "count": 18,
-   "usd": 73399999785
+   "count": 19,
+   "usd": 73599999785
   },
-  "latest_announced": "2026-12-17"
+  "latest_announced": "2026-12-21"
  },
  "entities": {
   "aip": {
@@ -197,6 +197,12 @@
    "group": "other",
    "ticker": null
   },
+  "core-scientific": {
+   "name": "Core Scientific",
+   "name_zh": "Core Scientific",
+   "group": "datacenter",
+   "ticker": "CORZ"
+  },
   "coreweave": {
    "name": "CoreWeave",
    "name_zh": "CoreWeave",
@@ -219,12 +225,6 @@
    "name": "DeepSeek",
    "name_zh": "深度求索（DeepSeek）",
    "group": "model_lab",
-   "ticker": null
-  },
-  "eagle-point": {
-   "name": "Eagle Point Credit",
-   "name_zh": "Eagle Point Credit（鹰点信贷）",
-   "group": "financier",
    "ticker": null
   },
   "firmus": {
@@ -449,12 +449,6 @@
    "group": "other",
    "ticker": "SNPS"
   },
-  "taalas": {
-   "name": "Taalas",
-   "name_zh": "Taalas（AI 推理芯片初创公司）",
-   "group": "chip",
-   "ticker": null
-  },
   "tencent": {
    "name": "Tencent",
    "name_zh": "腾讯",
@@ -491,6 +485,12 @@
    "group": "other",
    "ticker": "VZ"
   },
+  "vistra": {
+   "name": "Vistra",
+   "name_zh": "Vistra 能源",
+   "group": "energy",
+   "ticker": "VST"
+  },
   "volta": {
    "name": "Volta",
    "name_zh": "Volta",
@@ -511,6 +511,35 @@
   }
  },
  "deals": [
+  {
+   "id": "amazon-vistra-2026-12-beaver-valley-ppa",
+   "kind": "order",
+   "subkind": "power purchase agreement (nuclear)",
+   "subkind_zh": "购电协议（核电）",
+   "from": "amazon",
+   "to": "vistra",
+   "amount_usd": null,
+   "counted_usd": 0,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "Not disclosed; 1,872 MW of carbon-free energy, capacity and attributes from the Beaver Valley nuclear plant (Pennsylvania) for 20 years, from 1 Jan 2027, ramping to full volume by 1 Jan 2029",
+   "announced": "2026-12-21",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Amazon 20-year power purchase agreement for Vistra's Beaver Valley nuclear plant (1,872 MW)",
+   "title_zh": "亚马逊与 Vistra 签订 Beaver Valley 核电站 20 年购电协议（1,872 兆瓦）",
+   "summary_en": "On 21 December 2026 Vistra said it had signed a 20-year agreement to supply Amazon with 1,872 MW of carbon-free energy, capacity and attributes from its Beaver Valley nuclear plant in Pennsylvania, starting 1 January 2027 and ramping fully by 1 January 2029; the price was not…",
+   "summary_zh": "Vistra 于 2026 年 12 月 21 日宣布，已与亚马逊签订 20 年协议，由其宾夕法尼亚州 Beaver Valley 核电站向亚马逊供应 1,872 兆瓦无碳电力、容量及环境属性，2027 年 1 月 1 日开始，2029 年 1 月 1 日前全面达产；价格未披露…",
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+    "publisher": "Vistra (SEC Form 8-K)",
+    "date": "2026-12-21"
+   },
+   "added": "2026-12-21",
+   "tags": [
+    "new"
+   ]
+  },
   {
    "id": "bank-lenders-khazna-2026-12-ajman-ai-facility",
    "kind": "debt",
@@ -989,6 +1018,36 @@
    ]
   },
   {
+   "id": "morgan-stanley-core-scientific-2026-11-bridge-loan",
+   "kind": "debt",
+   "subkind": "364-day delayed-draw bridge term loan",
+   "subkind_zh": "364 天延迟提款过桥定期贷款",
+   "from": "morgan-stanley",
+   "to": "core-scientific",
+   "amount_usd": 1125000000,
+   "counted_usd": 1125000000,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "$1.125B senior secured delayed-draw bridge facility (Term SOFR + 3.50%, stepping up every 90 days), fully drawn: $925M on 23 Nov 2026 and the remaining $200M on 18 Dec 2026",
+   "announced": "2026-11-23",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Morgan Stanley-led $1.125B bridge loan to Core Scientific",
+   "title_zh": "摩根士丹利牵头向 Core Scientific 提供 11.25 亿美元过桥贷款",
+   "summary_en": "On 23 November 2026 Core Scientific signed a 364-day delayed-draw bridge credit agreement with Morgan Stanley Senior Funding as administrative agent, for up to $1.125B secured on substantially all its assets, and drew $925M at closing. Proceeds fund the development of its…",
+   "summary_zh": "Core Scientific 于 2026 年 11 月 23 日签订 364 天延迟提款过桥信贷协议，摩根士丹利为行政代理行，额度最高 11.25 亿美元，以其几乎全部资产作担保，交割时提取 9.25 亿美元。所得资金用于开发其数据中心资产（用于得州佩科斯县项目的不超过一半…",
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000033/core-20261123.htm",
+    "publisher": "Core Scientific (SEC Form 8-K)",
+    "date": "2026-11-30"
+   },
+   "added": "2026-12-01",
+   "tags": [
+    "changed",
+    "recent"
+   ]
+  },
+  {
    "id": "bond-investors-apollo-spacex-gpu-lessor-2026-11-notes",
    "kind": "debt",
    "subkind": "senior and subordinated asset-backed notes (GPU lease financing)",
@@ -1077,6 +1136,35 @@
    "added": "2026-11-14",
    "tags": [
     "recent"
+   ]
+  },
+  {
+   "id": "amazon-blackstone-2026-11-sale-leaseback",
+   "kind": "lease",
+   "subkind": "data-centre sale-leaseback (75.1% JV stake, triple-net leases)",
+   "subkind_zh": "数据中心售后回租（合资公司 75.1% 权益，三净租约）",
+   "from": "amazon",
+   "to": "blackstone",
+   "amount_usd": null,
+   "counted_usd": 0,
+   "contingent_usd": 0,
+   "headline_usd": 5000000000,
+   "amount_text": "Portfolio gross value $5.0B at a 7.0% initial cap rate; at closing BXDC contributed $1.9B of cash for 75.1% and the joint venture took non-recourse mortgage loans with $2.5B of net proceeds ($1.8B Indiana, $0.7B Mississippi), paying AWS a $4.3B cash distribution for the properties, AWS keeping 24.9%; rent not disclosed; 13 data centres, 647 MW",
+   "announced": "2026-11-11",
+   "status": "completed",
+   "confidence": "confirmed",
+   "title_en": "AWS sells 75.1% of 13 data centres to Blackstone's BXDC and leases them back ($5.0B portfolio)",
+   "title_zh": "AWS 将 13 座数据中心 75.1% 权益出售给黑石旗下 BXDC 并回租（资产组合 50 亿美元）",
+   "summary_en": "Blackstone Digital Infrastructure Trust (BXDC) agreed on 11 November 2026 to take 75.1% of two joint ventures that will own 13 new AWS data centres in northern Indiana and Mississippi (647 MW), valued at $5.0 billion; AWS leases all of them back on long-term triple-net leases…",
+   "summary_zh": "黑石数字基础设施信托（BXDC）于 2026 年 11 月 11 日同意取得两家合资公司 75.1% 的权益，合资公司将持有 AWS 位于印第安纳州北部和密西西比州的 13 座新建数据中心（647 兆瓦），估值 50 亿美元；AWS 以长期三净租约回租全部设施，亚马逊为其子公司…",
+   "source": {
+    "url": "https://www.sec.gov/Archives/edgar/data/2100161/000119312526461954/d115778d8k.htm",
+    "publisher": "Blackstone Digital Infrastructure Trust (SEC 8-K)",
+    "date": "2026-11-16"
+   },
+   "added": "2026-11-16",
+   "tags": [
+    "changed"
    ]
   },
   {
@@ -2379,35 +2467,6 @@
    ]
   },
   {
-   "id": "eagle-point-nexus-data-centers-2026-08-mezzanine-loan",
-   "kind": "debt",
-   "subkind": "private credit mezzanine loan (project finance)",
-   "subkind_zh": null,
-   "from": "eagle-point",
-   "to": "nexus-data-centers",
-   "amount_usd": 1300000000,
-   "counted_usd": 1300000000,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "~$1.3B mezzanine loan led by Eagle Point Credit Management, part of a ~$16B project-finance package (≈$15B senior debt led by Morgan Stanley, reported to be guaranteed by Google); pricing undisclosed",
-   "announced": "2026-08-19",
-   "status": "signed",
-   "confidence": "reported",
-   "title_en": "Eagle Point $1.3B private-credit loan for Nexus Data Centers' Anthropic-anchored Texas campus",
-   "title_zh": "Eagle Point 向 Nexus Data Centers 提供 13 亿美元私募信贷，用于以 Anthropic 为主租户的得州园区",
-   "summary_en": "Eagle Point Credit Management led a roughly $1.3 billion mezzanine loan to Nexus Data Centers for its campus in Hubbard, Texas, where Anthropic is to be the primary tenant; the loan sits below about $15 billion of bank senior debt in a ~$16 billion project financing, according…",
-   "summary_zh": "据彭博报道，Eagle Point Credit Management 牵头向 Nexus Data Centers 提供约 13 亿美元夹层贷款，用于其位于得州 Hubbard、以 Anthropic 为主租户的园区；该贷款在约 160 亿美元项目融资中位列约 150 亿美元…",
-   "source": {
-    "url": "https://www.bloomberg.com/news/articles/2026-08-19/anthropic-tied-data-center-inks-1-3-billion-private-credit-loan",
-    "publisher": "Bloomberg",
-    "date": "2026-08-19"
-   },
-   "added": "2026-10-29",
-   "tags": [
-    "changed"
-   ]
-  },
-  {
    "id": "public-equity-investors-intel-2026-08-share-sale",
    "kind": "investment",
    "subkind": "public common stock offering",
@@ -2463,35 +2522,6 @@
    "added": "2026-10-27",
    "tags": [
     "big"
-   ]
-  },
-  {
-   "id": "amd-taalas-2026-08-acquisition",
-   "kind": "investment",
-   "subkind": "acquisition",
-   "subkind_zh": "收购",
-   "from": "amd",
-   "to": "taalas",
-   "amount_usd": 1500000000,
-   "counted_usd": 1500000000,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "~$2.9B in cash and stock per AMD's Q3 2026 10-Q, of which up to ~$1.4B is contingent consideration; only the ~$1.5B firm part is counted (committed-amount rule); completed 17 Nov 2026",
-   "announced": "2026-08-06",
-   "status": "completed",
-   "confidence": "confirmed",
-   "title_en": "AMD to acquire AI inference chip start-up Taalas (~$2.9B)",
-   "title_zh": "AMD 收购 AI 推理芯片初创公司 Taalas（约 29 亿美元）",
-   "summary_en": "AMD agreed to buy Taalas, a Toronto start-up that hard-wires AI models into specialised inference chips, to pair its silicon with AMD Instinct GPUs. AMD did not give a price at announcement; its Q3 2026 10-Q values the deal at about $2.9B in cash and stock, including up to…",
-   "summary_zh": "AMD 同意收购多伦多初创公司 Taalas，该公司将 AI 模型固化到专用推理芯片中，AMD 计划将其芯片与 AMD Instinct GPU 搭配。宣布时 AMD 未披露价格；其 2026 年第三季度 10-Q 显示交易价值约 29 亿美元（现金加股票），其中或有对价最多约…",
-   "source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm",
-    "publisher": "AMD (SEC 10-Q)",
-    "date": "2026-11-04"
-   },
-   "added": "2026-11-04",
-   "tags": [
-    "changed"
    ]
   },
   {
@@ -4737,7 +4767,8 @@
   "alphabet-oracle-2026-12-oci-contracts",
   "anthropic-macquarie-technology-2026-12-ic3-superwest-lease",
   "amazon-stmicroelectronics-2026-12-laser-supply",
-  "bank-lenders-khazna-2026-12-ajman-ai-facility"
+  "bank-lenders-khazna-2026-12-ajman-ai-facility",
+  "amazon-vistra-2026-12-beaver-valley-ppa"
  ],
  "top_ids": [
   "openai-oracle-2025-09-cloud",
@@ -4762,6 +4793,30 @@
   "jpmorgan-vantage-2025-10-oracle-loans"
  ],
  "changes": [
+  {
+   "id": "amazon-blackstone-2026-11-sale-leaseback",
+   "date": "2026-12-21",
+   "title_en": "AWS sells 75.1% of 13 data centres to Blackstone's BXDC and leases them back ($5.0B portfolio)",
+   "title_zh": "AWS 将 13 座数据中心 75.1% 权益出售给黑石旗下 BXDC 并回租（资产组合 50 亿美元）",
+   "fields": {
+    "status": {
+     "from": "signed",
+     "to": "completed"
+    }
+   }
+  },
+  {
+   "id": "morgan-stanley-core-scientific-2026-11-bridge-loan",
+   "date": "2026-12-21",
+   "title_en": "Morgan Stanley-led $1.125B bridge loan to Core Scientific",
+   "title_zh": "摩根士丹利牵头向 Core Scientific 提供 11.25 亿美元过桥贷款",
+   "fields": {
+    "amount_usd": {
+     "from": 925000000,
+     "to": 1125000000
+    }
+   }
+  },
   {
    "id": "bond-investors-terawulf-2026-12-hawesville-notes",
    "date": "2026-12-17",
@@ -4837,42 +4892,14 @@
      "to": "cancelled"
     }
    }
-  },
-  {
-   "id": "amd-taalas-2026-08-acquisition",
-   "date": "2026-12-07",
-   "title_en": "AMD to acquire AI inference chip start-up Taalas (~$2.9B)",
-   "title_zh": "AMD 收购 AI 推理芯片初创公司 Taalas（约 29 亿美元）",
-   "fields": {
-    "amount_usd": {
-     "from": 2900000000,
-     "to": 1500000000
-    },
-    "status": {
-     "from": "signed",
-     "to": "completed"
-    }
-   }
-  },
-  {
-   "id": "eagle-point-nexus-data-centers-2026-08-mezzanine-loan",
-   "date": "2026-12-07",
-   "title_en": "Eagle Point $1.3B private-credit loan for Nexus Data Centers' Anthropic-anchored Texas campus",
-   "title_zh": "Eagle Point 向 Nexus Data Centers 提供 13 亿美元私募信贷，用于以 Anthropic 为主租户的得州园区",
-   "fields": {
-    "status": {
-     "from": "reported",
-     "to": "signed"
-    }
-   }
   }
  ],
  "by_kind": [
   {
    "kind": "order",
-   "count": 126,
+   "count": 127,
    "usd": 1276189000000,
-   "undisclosed": 82
+   "undisclosed": 83
   },
   {
    "kind": "investment",
@@ -4883,7 +4910,7 @@
   {
    "kind": "debt",
    "count": 148,
-   "usd": 1201954571259,
+   "usd": 1202154571259,
    "undisclosed": 9
   },
   {
@@ -4913,7 +4940,7 @@
   },
   {
    "status": "signed",
-   "usd": 1858995571259,
+   "usd": 1859195571259,
    "count": 167
   },
   {
@@ -4924,7 +4951,7 @@
   {
    "status": "completed",
    "usd": 1595407282167,
-   "count": 196
+   "count": 197
   },
   {
    "status": "cancelled",
@@ -5227,11 +5254,11 @@
   {
    "month": "2026-11",
    "count": 27,
-   "usd": 245088162382,
+   "usd": 245288162382,
    "by_kind": {
     "order": 0,
     "investment": 146078162382,
-    "debt": 99010000000,
+    "debt": 99210000000,
     "lease": 0,
     "vendor_financing": 0,
     "guarantee": 0
@@ -5239,7 +5266,7 @@
   },
   {
    "month": "2026-12",
-   "count": 13,
+   "count": 14,
    "usd": 56439999785,
    "by_kind": {
     "order": 0,
@@ -5275,7 +5302,7 @@
    "out_usd": 88400000000,
    "in_usd": 471860000000,
    "borrowed_usd": 223860000000,
-   "deals": 32,
+   "deals": 33,
    "group": "hyperscaler",
    "cds": {
     "bp": 80,
@@ -5494,7 +5521,7 @@
   },
   {
    "id": "morgan-stanley",
-   "out_usd": 43571000000,
+   "out_usd": 43771000000,
    "in_usd": 0,
    "borrowed_usd": 0,
    "deals": 11,
@@ -5541,7 +5568,7 @@
  "debt": {
   "recent_90d": {
    "count": 29,
-   "usd": 344588000000
+   "usd": 344788000000
   },
   "top_borrowers": [
    {
