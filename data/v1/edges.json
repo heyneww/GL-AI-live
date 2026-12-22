@@ -1,9 +1,52 @@
 {
- "generated_at": "2026-12-22T14:38:50Z",
+ "generated_at": "2026-12-22T22:46:45Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-22, https://heyneww.github.io/GL-AI-live/",
  "edges": [
+  {
+   "id": "israel-government-nebius-2026-12-ai-compute",
+   "kind": "order",
+   "subkind": "cloud compute contract",
+   "subkind_zh": "云算力合同",
+   "from": "israel-government",
+   "to": "nebius",
+   "amount_usd": 780000000,
+   "amount_text": "NIS 2.6B (~US$780M at ~0.30) over six years for NVIDIA GPU computing capacity, services available from November 2027",
+   "amount_text_zh": "26 亿新谢克尔（按约 0.30 折合约 7.8 亿美元），为期六年，采购英伟达 GPU 算力，服务预计自 2027 年 11 月起提供",
+   "currency": "ILS",
+   "amount_native": 2600000000,
+   "fx_rate": 0.3,
+   "fx_date": "2026-12-22",
+   "announced": "2026-12-22",
+   "term": "6 years; compute available from November 2027",
+   "term_zh": "6 年；算力自 2027 年 11 月起提供",
+   "status": "signed",
+   "confidence": "reported",
+   "title_en": "Israel's six-year AI compute contract with Nebius (NIS 2.6B)",
+   "title_zh": "以色列政府与 Nebius 签订六年 AI 算力合同（26 亿新谢克尔）",
+   "summary_en": "The National AI Directorate in Israel's Prime Minister's Office and the Finance Ministry's Accountant General signed a six-year, NIS 2.6 billion (about $780 million) agreement with Nebius for computing capacity on NVIDIA's most advanced GPUs, to be offered to Israeli researchers, companies and public bodies from November 2027. Nebius buys and hosts the GPUs in data centres abroad and sells the computing power to the state.",
+   "summary_zh": "以色列总理办公室下属的国家人工智能局与财政部总会计师办公室与 Nebius 签订为期六年、金额 26 亿新谢克尔（约 7.8 亿美元）的协议，采购基于英伟达最先进 GPU 的算力，自 2027 年 11 月起向以色列研究人员、企业和公共机构提供。Nebius 负责采购 GPU 并部署在境外数据中心，再向政府出售算力。",
+   "sources": [
+    {
+     "url": "https://www.calcalistech.com/ctechnews/article/h60nlehil",
+     "publisher": "Calcalist (Ctech)",
+     "date": "2026-12-22",
+     "title": "Israel signs NIS 2.6 billion deal with Nebius to buy AI computing power abroad",
+     "type": "news"
+    },
+    {
+     "url": "https://whtc.com/2026/12/22/israel-signs-780-million-deal-with-nebius-for-ai-computing-power/",
+     "publisher": "Reuters (via WHTC)",
+     "date": "2026-12-22",
+     "title": "Israel signs $780 million deal with Nebius for AI computing power",
+     "type": "news"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 780000000,
+   "contingent_usd": 0
+  },
   {
    "id": "amazon-vistra-2026-12-beaver-valley-ppa",
    "kind": "order",
@@ -184,8 +227,8 @@
    "confidence": "reported",
    "title_en": "NVIDIA's $15.7B equipment loan facility for Oracle (reported)",
    "title_zh": "英伟达向甲骨文提供 157 亿美元设备贷款额度（据报道）",
-   "summary_en": "In its quarterly report Oracle disclosed a secured delayed-draw term loan of up to $15.7B from a supplier, signed in the quarter to 30 Nov 2026, at a fixed 5.50%, usable only for specified equipment for approved data-centre deployments and secured on that equipment. Semafor, relayed by Reuters, reported that the supplier is NVIDIA; NVIDIA did not comment and Oracle declined to comment.",
-   "summary_zh": "甲骨文在季度报告中披露，截至 2026 年 11 月 30 日的季度内与一家供应商签署了最高 157 亿美元的有担保延迟提款定期贷款，固定年利率 5.50%，只能用于为获批数据中心部署购买指定设备，并以该设备作抵押。Semafor 报道（路透社转述）该供应商为英伟达；英伟达未予置评，甲骨文拒绝置评。",
+   "summary_en": "In its quarterly report Oracle disclosed a secured delayed-draw term loan of up to $15.7B from a supplier, signed in the quarter to 30 Nov 2026, at a fixed 5.50%, usable only for specified equipment for approved data-centre deployments and secured on that equipment. Semafor, relayed by Reuters, reported that the supplier is NVIDIA; NVIDIA did not comment and Oracle declined to comment. Broadcom's annual report (filed 16 December 2026) discloses a matching facility: in October 2026 it agreed a secured delayed-draw term loan of up to $15.7B with an unnamed customer for AI rack purchases, drawable from 30 October 2026 to 29 March 2029, each tranche maturing in five years and secured on the racks, with nothing drawn at 1 November. The identical size and dates suggest the supplier is Broadcom rather than NVIDIA, though neither filing names the other party.",
+   "summary_zh": "甲骨文在季度报告中披露，截至 2026 年 11 月 30 日的季度内与一家供应商签署了最高 157 亿美元的有担保延迟提款定期贷款，固定年利率 5.50%，只能用于为获批数据中心部署购买指定设备，并以该设备作抵押。Semafor 报道（路透社转述）该供应商为英伟达；英伟达未予置评，甲骨文拒绝置评。博通 2026 年 12 月 16 日提交的年报披露了一笔条款相同的贷款：其于 2026 年 10 月与一名未具名客户签订最高 157 亿美元的有担保延迟提款定期贷款，用于采购 AI 机柜，可于 2026 年 10 月 30 日至 2029 年 3 月 29 日分批提取，每批期限五年，以机柜作担保，截至 11 月 1 日尚未提款。金额和日期完全一致，表明供应商可能是博通而非英伟达，但两份文件均未点名对方。",
    "note_en": "The facility and its amount are in Oracle's filing; the lender's identity is reported, not confirmed by either company. Broadcom's 10-K (16 Dec 2026) separately discloses an October 2026 secured delayed-draw loan commitment of up to $15.7B to an unnamed customer for AI rack purchases, drawable from 30 Oct 2026 to 29 Mar 2029 in five-year tranches, the same terms as Oracle's facility; neither filing names the other party, so the lender may be Broadcom rather than NVIDIA. Counted once.",
    "note_zh": "贷款额度及金额见甲骨文申报文件；贷款方身份为媒体报道，双方均未确认。博通 2026 年 12 月 16 日提交的 10-K 另行披露，其于 2026 年 10 月与一名未具名客户签署最高 157 亿美元的有担保延迟提款贷款承诺，用于购买 AI 机架，可在 2026 年 10 月 30 日至 2029 年 3 月 29 日分批提款、每批期限五年，条款与甲骨文的贷款相同；两份文件均未披露对方名称，因此贷款方可能是博通而非英伟达。只计算一次。",
    "sources": [
@@ -216,9 +259,16 @@
      "date": "2026-12-16",
      "title": "Broadcom Inc. Form 10-K for fiscal year 2026 (Loan Commitment)",
      "type": "filing"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+     "publisher": "Broadcom (SEC Form 10-K)",
+     "date": "2026-12-16",
+     "title": "Broadcom Form 10-K for fiscal 2026: loan commitment of up to $15.7 billion to a customer for AI rack purchases",
+     "type": "filing"
     }
    ],
-   "last_checked": "2026-12-17",
+   "last_checked": "2026-12-22",
    "origin": "curated",
    "counted_usd": 15700000000,
    "contingent_usd": 0

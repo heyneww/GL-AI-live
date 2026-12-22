@@ -1,32 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-22T14:38:50Z",
- "built_at": "2026-12-22T14:39:07Z",
+ "generated_at": "2026-12-22T22:46:45Z",
+ "built_at": "2026-12-22T22:47:08Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3842238853426,
+  "total_usd": 3843018853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2484017000000,
-  "broad_usd": 6537576853426,
+  "broad_usd": 6538356853426,
   "confirmed_usd": 2549709853426,
-  "reported_usd": 1292529000000,
-  "binding_usd": 3795738853426,
-  "deals": 479,
-  "deals_with_amount": 315,
-  "companies": 160,
+  "reported_usd": 1293309000000,
+  "binding_usd": 3796518853426,
+  "deals": 480,
+  "deals_with_amount": 316,
+  "companies": 161,
   "new_7d": {
-   "count": 8,
-   "usd": 21550000000
+   "count": 9,
+   "usd": 22330000000
   },
   "new_30d": {
-   "count": 19,
-   "usd": 73599999785
+   "count": 20,
+   "usd": 74379999785
   },
   "announced_30d": {
-   "count": 19,
-   "usd": 73599999785
+   "count": 20,
+   "usd": 74379999785
   },
-  "latest_announced": "2026-12-21"
+  "latest_announced": "2026-12-22"
  },
  "entities": {
   "aip": {
@@ -262,6 +262,12 @@
    "name_zh": "英特尔",
    "group": "chip",
    "ticker": "INTC"
+  },
+  "israel-government": {
+   "name": "Government of Israel",
+   "name_zh": "以色列政府",
+   "group": "other",
+   "ticker": null
   },
   "jane-street": {
    "name": "Jane Street",
@@ -511,6 +517,35 @@
   }
  },
  "deals": [
+  {
+   "id": "israel-government-nebius-2026-12-ai-compute",
+   "kind": "order",
+   "subkind": "cloud compute contract",
+   "subkind_zh": "云算力合同",
+   "from": "israel-government",
+   "to": "nebius",
+   "amount_usd": 780000000,
+   "counted_usd": 780000000,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "NIS 2.6B (~US$780M at ~0.30) over six years for NVIDIA GPU computing capacity, services available from November 2027",
+   "announced": "2026-12-22",
+   "status": "signed",
+   "confidence": "reported",
+   "title_en": "Israel's six-year AI compute contract with Nebius (NIS 2.6B)",
+   "title_zh": "以色列政府与 Nebius 签订六年 AI 算力合同（26 亿新谢克尔）",
+   "summary_en": "The National AI Directorate in Israel's Prime Minister's Office and the Finance Ministry's Accountant General signed a six-year, NIS 2.6 billion (about $780 million) agreement with Nebius for computing capacity on NVIDIA's most advanced GPUs, to be offered to Israeli…",
+   "summary_zh": "以色列总理办公室下属的国家人工智能局与财政部总会计师办公室与 Nebius 签订为期六年、金额 26 亿新谢克尔（约 7.8 亿美元）的协议，采购基于英伟达最先进 GPU 的算力，自 2027 年 11 月起向以色列研究人员、企业和公共机构提供。Nebius 负责采购 GPU…",
+   "source": {
+    "url": "https://www.calcalistech.com/ctechnews/article/h60nlehil",
+    "publisher": "Calcalist (Ctech)",
+    "date": "2026-12-22"
+   },
+   "added": "2026-12-22",
+   "tags": [
+    "new"
+   ]
+  },
   {
    "id": "amazon-vistra-2026-12-beaver-valley-ppa",
    "kind": "order",
@@ -4762,6 +4797,7 @@
   "jane-street-coreweave-2026-12-equity",
   "bank-lenders-low-carbon-infrastructure-2026-12-broadwing-loan",
   "bond-investors-applied-digital-2026-12-delta-forge-1-notes",
+  "israel-government-nebius-2026-12-ai-compute",
   "micron-wolfspeed-2026-12-strategic-agreement",
   "meta-applied-digital-2026-12-delta-forge-1-lease",
   "alphabet-oracle-2026-12-oci-contracts",
@@ -4897,8 +4933,8 @@
  "by_kind": [
   {
    "kind": "order",
-   "count": 127,
-   "usd": 1276189000000,
+   "count": 128,
+   "usd": 1276969000000,
    "undisclosed": 83
   },
   {
@@ -4940,8 +4976,8 @@
   },
   {
    "status": "signed",
-   "usd": 1859195571259,
-   "count": 167
+   "usd": 1859975571259,
+   "count": 168
   },
   {
    "status": "in_progress",
@@ -5266,10 +5302,10 @@
   },
   {
    "month": "2026-12",
-   "count": 14,
-   "usd": 56439999785,
+   "count": 15,
+   "usd": 57219999785,
    "by_kind": {
-    "order": 0,
+    "order": 780000000,
     "investment": 18099999785,
     "debt": 22640000000,
     "lease": 0,
@@ -5477,9 +5513,9 @@
   {
    "id": "nebius",
    "out_usd": 2600000000,
-   "in_usd": 52147500000,
+   "in_usd": 52927500000,
    "borrowed_usd": 16747500000,
-   "deals": 10,
+   "deals": 11,
    "group": "neocloud",
    "cds": null
   },

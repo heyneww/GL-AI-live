@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:38:50Z",
+ "generated_at": "2026-12-22T22:46:45Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-22, https://heyneww.github.io/GL-AI-live/",
@@ -5722,6 +5722,76 @@
    }
   },
   {
+   "id": "israel-government",
+   "name": "Government of Israel",
+   "name_zh": "以色列政府",
+   "group": "other",
+   "ticker": null,
+   "country": "IL",
+   "origin": "research",
+   "stats": {
+    "inflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_usd": {
+     "order": 780000000,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "inflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_count": {
+     "order": 1,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "guaranteed_out_usd": 0,
+    "guaranteed_in_usd": 0,
+    "degree": 1,
+    "degree_curated": 1,
+    "candidate_edges": 0,
+    "by_status_usd": {
+     "announced": 0,
+     "signed": 780000000,
+     "in_progress": 0,
+     "completed": 0,
+     "reported": 0
+    },
+    "confirmed_usd": 0,
+    "binding_usd": 780000000,
+    "last_edge": "2026-12-22",
+    "last_source": "2026-12-22",
+    "counterparties": 1,
+    "inflow_total_usd": 0,
+    "outflow_total_usd": 780000000,
+    "top_counterparties": [
+     {
+      "id": "nebius",
+      "usd": 780000000,
+      "share": 1.0
+     }
+    ],
+    "concentration_top3": 1.0
+   }
+  },
+  {
    "id": "jane-street",
    "name": "Jane Street",
    "name_zh": "Jane Street",
@@ -7861,7 +7931,7 @@
    "origin": "core",
    "stats": {
     "inflow_usd": {
-     "order": 33400000000,
+     "order": 34180000000,
      "investment": 2000000000,
      "debt": 16747500000,
      "lease": 0,
@@ -7877,7 +7947,7 @@
      "guarantee": 0
     },
     "inflow_count": {
-     "order": 4,
+     "order": 5,
      "investment": 1,
      "debt": 4,
      "lease": 0,
@@ -7894,51 +7964,51 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 10,
-    "degree_curated": 10,
+    "degree": 11,
+    "degree_curated": 11,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
-     "signed": 19100000000,
+     "signed": 19880000000,
      "in_progress": 20400000000,
      "completed": 15247500000,
      "reported": 0
     },
     "confirmed_usd": 48747500000,
-    "binding_usd": 54747500000,
-    "last_edge": "2026-10-22",
-    "last_source": "2026-11-12",
-    "counterparties": 7,
-    "inflow_total_usd": 52147500000,
+    "binding_usd": 55527500000,
+    "last_edge": "2026-12-22",
+    "last_source": "2026-12-22",
+    "counterparties": 8,
+    "inflow_total_usd": 52927500000,
     "outflow_total_usd": 2600000000,
     "top_counterparties": [
      {
       "id": "microsoft",
       "usd": 17400000000,
-      "share": 0.31782273163158137
+      "share": 0.31335824591418665
      },
      {
       "id": "meta",
       "usd": 15000000000,
-      "share": 0.27398511347550114
+      "share": 0.2701364188915402
      },
      {
       "id": "bond-investors",
       "usd": 13247500000,
-      "share": 0.24197451938444678
+      "share": 0.23857548061771194
      },
      {
       "id": "citigroup",
       "usd": 3500000000,
-      "share": 0.06392985981095027
+      "share": 0.06303183107469272
      },
      {
       "id": "bloom-energy",
       "usd": 2600000000,
-      "share": 0.0474907530024202
+      "share": 0.04682364594120031
      }
     ],
-    "concentration_top3": 0.8337823644915293
+    "concentration_top3": 0.8220701454234388
    }
   },
   {
