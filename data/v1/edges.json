@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-24T23:16:31Z",
+ "generated_at": "2026-12-25T10:46:51Z",
  "version": 1,
  "licence": "CC BY 4.0",
- "citation": "AI Orders & Debt Map, heyneww, 2026-12-24, https://heyneww.github.io/GL-AI-live/",
+ "citation": "AI Orders & Debt Map, heyneww, 2026-12-25, https://heyneww.github.io/GL-AI-live/",
  "edges": [
   {
    "id": "israel-government-nebius-2026-12-ai-compute",
@@ -3589,7 +3589,10 @@
      "type": "news"
     }
    ],
-   "last_checked": "2026-12-14",
+   "last_checked": "2026-12-25",
+   "distinct_from": [
+    "anthropic-akamai-2026-05-cloud"
+   ],
    "origin": "curated",
    "counted_usd": 11600000000,
    "contingent_usd": 0
@@ -8438,6 +8441,56 @@
    ],
    "origin": "curated",
    "counted_usd": 0,
+   "contingent_usd": 0
+  },
+  {
+   "id": "anthropic-akamai-2026-05-cloud",
+   "kind": "order",
+   "subkind": "cloud compute contract",
+   "subkind_zh": "云算力合同",
+   "from": "anthropic",
+   "to": "akamai",
+   "amount_usd": 1800000000,
+   "amount_text": "$1.8B over seven years per Akamai (consumption-based); Akamai named the customer only as a leading US frontier model provider",
+   "amount_text_zh": "据阿卡迈，七年期合同 18 亿美元（按用量计费）；阿卡迈仅称客户为一家美国领先的前沿模型公司",
+   "announced": "2026-05-07",
+   "term": "Seven years",
+   "term_zh": "七年",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Anthropic signs $1.8B cloud contract with Akamai",
+   "title_zh": "Anthropic 与阿卡迈签署 18 亿美元云算力合同",
+   "summary_en": "Akamai announced with its first-quarter 2026 results that a leading US frontier model provider had committed $1.8B over seven years for its cloud infrastructure services; Bloomberg identified the customer as Anthropic. Akamai's third-quarter 10-Q lists a master services agreement with Anthropic dated 5 May 2026, and its September $11.6B contract consists of two further project plans under that agreement, so the two contracts are separate and both are counted.",
+   "summary_zh": "阿卡迈在公布 2026 年第一季度业绩时宣布，一家美国领先的前沿模型公司承诺在七年内为其云基础设施服务支付 18 亿美元；彭博社称该客户为 Anthropic。阿卡迈第三季度 10-Q 列出了其与 Anthropic 于 2026 年 5 月 5 日签订的主服务协议，9 月的 116 亿美元合同是该协议下另外两项项目计划，因此两份合同相互独立，均计入总额。",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000054/exhibit991-q12026.htm",
+     "publisher": "Akamai (SEC 8-K)",
+     "date": "2026-05-07",
+     "title": "Akamai Reports First Quarter 2026 Financial Results",
+     "type": "filing"
+    },
+    {
+     "url": "https://www.bloomberg.com/news/articles/2026-05-08/anthropic-inks-1-8-billion-computing-deal-with-akamai",
+     "publisher": "Bloomberg",
+     "date": "2026-05-08",
+     "title": "Anthropic Inks $1.8 Billion Computing Deal With Akamai",
+     "type": "news"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1086222/000108622226000100/akam-20260930.htm",
+     "publisher": "Akamai (SEC 10-Q)",
+     "date": "2026-11-06",
+     "title": "Akamai Technologies Form 10-Q for the quarter ended September 30, 2026",
+     "type": "filing"
+    }
+   ],
+   "distinct_from": [
+    "anthropic-akamai-2026-09-cloud"
+   ],
+   "last_checked": "2026-12-25",
+   "origin": "curated",
+   "counted_usd": 1800000000,
    "contingent_usd": 0
   },
   {
