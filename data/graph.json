@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:45:31Z",
+ "generated_at": "2026-12-27T10:46:13Z",
  "monitor": {
   "last_run": "2026-12-26T22:25:47Z",
   "sec_items": 280,
@@ -3797,7 +3797,7 @@
      "order": 3,
      "investment": 2,
      "debt": 3,
-     "lease": 0,
+     "lease": 1,
      "vendor_financing": 0,
      "guarantee": 0
     },
@@ -3811,8 +3811,8 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 8,
-    "degree_curated": 8,
+    "degree": 9,
+    "degree_curated": 9,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
@@ -3825,7 +3825,7 @@
     "binding_usd": 14050000000,
     "last_edge": "2026-11-06",
     "last_source": "2026-11-06",
-    "counterparties": 7,
+    "counterparties": 8,
     "inflow_total_usd": 27050000000,
     "outflow_total_usd": 0,
     "top_counterparties": [
@@ -7319,14 +7319,14 @@
      "order": 10,
      "investment": 3,
      "debt": 0,
-     "lease": 0,
+     "lease": 1,
      "vendor_financing": 0,
      "guarantee": 0
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 16,
-    "degree_curated": 16,
+    "degree": 17,
+    "degree_curated": 17,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
@@ -7339,7 +7339,7 @@
     "binding_usd": 363300000000,
     "last_edge": "2026-11-10",
     "last_source": "2026-11-25",
-    "counterparties": 13,
+    "counterparties": 14,
     "inflow_total_usd": 322200000000,
     "outflow_total_usd": 41100000000,
     "top_counterparties": [
@@ -21575,6 +21575,50 @@
    "origin": "curated"
   },
   {
+   "id": "microsoft-crusoe-2026-03-abilene-campus",
+   "kind": "lease",
+   "subkind": "data-centre lease",
+   "from": "microsoft",
+   "to": "crusoe",
+   "amount_usd": null,
+   "amount_text": "Undisclosed; 900 MW campus (two buildings of 336 MW critical IT load each, plus an onsite power plant)",
+   "amount_text_zh": "金额未披露；900 兆瓦园区（两栋各 336 兆瓦关键 IT 负载的建筑，另配现场电厂）",
+   "announced": "2026-03-27",
+   "term": "Not disclosed; first building due to be powered by mid-2027",
+   "term_zh": "未披露；首栋建筑预计 2027 年年中通电",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Microsoft takes Crusoe's new 900 MW AI campus in Abilene, Texas",
+   "title_zh": "微软租用 Crusoe 在得州阿比林新建的 900 兆瓦 AI 园区",
+   "summary_en": "Crusoe announced a dedicated 900 MW AI factory campus next to its existing Abilene, Texas site to run Microsoft's AI workloads, with a Microsoft executive quoted in the release; Bloomberg reported that Microsoft agreed to rent the project after Oracle and OpenAI walked away from expanding there. The first building is due to be powered by mid-2027; rent and term were not disclosed.",
+   "summary_zh": "Crusoe 宣布在其得州阿比林现有园区旁新建一座 900 兆瓦的专用 AI 工厂园区，用于运行微软的 AI 工作负载，新闻稿引述了微软高管的讲话；据彭博社报道，甲骨文和 OpenAI 放弃在该处扩建后，微软同意租用该项目。首栋建筑预计 2027 年年中通电；租金和期限未披露。",
+   "sources": [
+    {
+     "url": "https://crusoe.ai/resources/newsroom/crusoe-announces-new-900-mw-ai-factory-campus-in-abilene-texas-to-support-microsoft-ai-infrastructure",
+     "publisher": "Crusoe",
+     "date": "2026-03-27",
+     "title": "Crusoe Announces New 900 MW AI Factory Campus in Abilene, Texas to Support Microsoft AI Infrastructure",
+     "type": "official"
+    },
+    {
+     "url": "https://www.bloomberg.com/news/articles/2026-03-27/microsoft-rents-data-center-project-developed-for-oracle-openai",
+     "publisher": "Bloomberg",
+     "date": "2026-03-27",
+     "title": "Microsoft Rents Data Center Project Developed for Oracle, OpenAI",
+     "type": "news"
+    },
+    {
+     "url": "https://www.theregister.com/2026/03/27/microsoft_ai_crusoe/",
+     "publisher": "The Register",
+     "date": "2026-03-27",
+     "title": "Microsoft takes up residence next to OpenAI, Oracle at Crusoe's 900 MW Texas datacenter expansion",
+     "type": "news"
+    }
+   ],
+   "last_checked": "2026-12-27",
+   "origin": "curated"
+  },
+  {
    "id": "meta-arm-2026-03-agi-cpu",
    "kind": "order",
    "subkind": "data-centre CPU purchase (Arm AGI CPU)",
@@ -31972,8 +32016,8 @@
  ],
  "stats": {
   "entities": 161,
-  "edges": 483,
-  "curated_edges": 483,
+  "edges": 484,
+  "curated_edges": 484,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
@@ -31998,9 +32042,9 @@
     "superseded": 4
    },
    "lease": {
-    "count": 33,
+    "count": 34,
     "usd": 344416000000,
-    "undisclosed": 11,
+    "undisclosed": 12,
     "cancelled": 0,
     "superseded": 0
    },
@@ -34181,7 +34225,7 @@
    },
    {
     "month": "2026-03",
-    "count": 24,
+    "count": 25,
     "usd": 189917500000,
     "cumulative_usd": 1909170571259,
     "by_kind": {
