@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T17:16:03Z",
- "built_at": "2026-12-28T17:16:27Z",
+ "generated_at": "2026-12-28T22:46:32Z",
+ "built_at": "2026-12-28T22:46:57Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
   "total_usd": 3847518853426,
@@ -692,9 +692,9 @@
    "counted_usd": 5250000000,
    "contingent_usd": 0,
    "headline_usd": null,
-   "amount_text": "$5.25B of 10.250% senior secured notes due 2031, priced 16 Dec 2026 at 97.5% by subsidiary Raylan Finance LLC (144A / Reg S); closing expected 28 Dec 2026. Anthropic bears 1.6875 points of the 10.25% interest cost and TeraWulf 8.5625 points",
+   "amount_text": "$5.25B of 10.250% senior secured notes due 2031, priced 16 Dec 2026 at 97.5% by subsidiary Raylan Finance LLC (144A / Reg S); closed 28 Dec 2026. Anthropic bears 1.6875 points of the 10.25% interest cost and TeraWulf 8.5625 points",
    "announced": "2026-12-14",
-   "status": "signed",
+   "status": "completed",
    "confidence": "confirmed",
    "title_en": "TeraWulf's $5.25B notes for Anthropic's Hawesville campus",
    "title_zh": "TeraWulf 为 Anthropic 的霍斯维尔园区发行 52.5 亿美元票据",
@@ -901,7 +901,7 @@
    "headline_usd": null,
    "amount_text": "$13.0B of 0.75% convertible senior notes due 15 Jan 2030, priced 1 Dec 2026 (initial conversion price ~$341.23, a ~30% premium); initial purchasers may buy up to $2.0B more (not counted); ~$12.96B net proceeds; closing expected 4 Dec 2026",
    "announced": "2026-12-01",
-   "status": "signed",
+   "status": "completed",
    "confidence": "confirmed",
    "title_en": "Amazon's $13B convertible notes due 2030",
    "title_zh": "亚马逊 130 亿美元可转换票据（2030 年到期）",
@@ -914,6 +914,7 @@
    },
    "added": "2026-12-03",
    "tags": [
+    "changed",
     "big",
     "recent"
    ]
@@ -4751,6 +4752,30 @@
  ],
  "changes": [
   {
+   "id": "bond-investors-amazon-2026-12-convertible-notes",
+   "date": "2026-12-28",
+   "title_en": "Amazon's $13B convertible notes due 2030",
+   "title_zh": "亚马逊 130 亿美元可转换票据（2030 年到期）",
+   "fields": {
+    "status": {
+     "from": "signed",
+     "to": "completed"
+    }
+   }
+  },
+  {
+   "id": "bond-investors-terawulf-2026-12-hawesville-notes",
+   "date": "2026-12-28",
+   "title_en": "TeraWulf's $5.25B notes for Anthropic's Hawesville campus",
+   "title_zh": "TeraWulf 为 Anthropic 的霍斯维尔园区发行 52.5 亿美元票据",
+   "fields": {
+    "status": {
+     "from": "signed",
+     "to": "completed"
+    }
+   }
+  },
+  {
    "id": "bond-investors-meta-2026-11-notes-2",
    "date": "2026-12-28",
    "title_en": "Meta €9B debut euro bond sale",
@@ -4885,8 +4910,8 @@
   },
   {
    "status": "signed",
-   "usd": 1826725571259,
-   "count": 168
+   "usd": 1808475571259,
+   "count": 166
   },
   {
    "status": "in_progress",
@@ -4895,8 +4920,8 @@
   },
   {
    "status": "completed",
-   "usd": 1633157282167,
-   "count": 201
+   "usd": 1651407282167,
+   "count": 203
   },
   {
    "status": "cancelled",
