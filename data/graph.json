@@ -1,41 +1,41 @@
 {
- "generated_at": "2026-12-29T10:49:43Z",
+ "generated_at": "2026-12-29T15:28:46Z",
  "monitor": {
-  "last_run": "2026-12-29T02:05:04Z",
-  "sec_items": 291,
-  "news_items": 3189,
+  "last_run": "2026-12-29T15:27:22Z",
+  "sec_items": 292,
+  "news_items": 3302,
   "candidates": 0,
   "claude_enabled": false,
   "model": null,
   "sources": {
    "sec": {
-    "last_run": "2026-12-29T02:05:04Z",
+    "last_run": "2026-12-29T15:27:22Z",
     "ok": true,
     "tickers": 32,
     "fetched": 32,
-    "matched": 178,
-    "added": 7,
-    "total": 291,
-    "fulltext_hits": 12,
+    "matched": 179,
+    "added": 1,
+    "total": 292,
+    "fulltext_hits": 13,
     "fulltext_errors": [],
     "errors": []
    },
    "news": {
-    "last_run": "2026-12-29T02:05:04Z",
+    "last_run": "2026-12-29T15:27:22Z",
     "ok": true,
     "feeds": 23,
     "fetched": 23,
-    "items": 658,
-    "added": 189,
-    "evicted": 401,
-    "unread": 189,
+    "items": 697,
+    "added": 302,
+    "evicted": 189,
+    "unread": 302,
     "retagged": 0,
     "matcher_version": "3.2",
-    "total": 3189,
+    "total": 3302,
     "errors": []
    },
    "claude": {
-    "last_run": "2026-12-29T02:05:04Z",
+    "last_run": "2026-12-29T15:27:22Z",
     "enabled": false,
     "ok": true,
     "model": "claude-opus-5-5",
@@ -29891,6 +29891,139 @@
  ],
  "news": [
   {
+   "id": "n84e30e33b0965202",
+   "title": "Anthropic Signs $5.2 Billion Data Center Lease With Cipher Digital",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nVUJHLVQxeHl4WF9kdjl2YkdCUXUwQTdobU55RE9yekxNcUltNW9YMjFwaUFxSlFQS2VuczRBRWVDNzZwaFBEVE9UYkxLREtROWtDZnk3NzE?oc=5",
+   "publisher_url": null,
+   "publisher": "TOKENPOST",
+   "published": "2026-12-29T14:41:49Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
+   "entities": [
+    "anthropic",
+    "cipher-mining"
+   ],
+   "fetched_at": "2026-12-29T15:27:37Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nbb4f2c2ec05fd295",
+   "title": "Google’s $6.1 billion Utah tax deal counts on power it hasn’t bought yet",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95OWExb0FxSnhGenBudnlrSzJTTkV5aWRrazJhWUJjQmx3cXE5X2pDSjcta3VzeTVlSjQwNzB6eWN3eDh3d3hnWWFFS3diaHVIREJhelcybDJkQ1dEY3h5UDhxaG90b1JvMkp4NXZrVnNuYjc5R1BV?oc=5",
+   "publisher_url": null,
+   "publisher": "Techi",
+   "published": "2026-12-29T13:36:13Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
+   "entities": [
+    "alphabet"
+   ],
+   "fetched_at": "2026-12-29T15:27:37Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nb555c43b0c162c1e",
+   "title": "TeraWulf subsidiary closes $5.25 billion notes sale to fund Anthropic-leased Kentucky data center campus.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ0hBVU5DQ2VwakdJdG9rSzNBeUlzSHJvNDF0SU91eWF2M1BNY2J5cjdBaF9IbkRCNzUzQ3hIOXllcFZiME1IdUMxN1FqN3FscFpNZXRpOE5HaU82Qm43ODItLVJNdGFJUmdkSHJFYzJYNUJoWWtxY0lyV3ZxWHE1M2pwUFljdw?oc=5",
+   "publisher_url": null,
+   "publisher": "Pluang",
+   "published": "2026-12-29T13:32:56Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
+   "entities": [
+    "anthropic",
+    "terawulf"
+   ],
+   "fetched_at": "2026-12-29T15:27:37Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nfeab8a0a8fe844ec",
+   "title": "CoreWeave's valuation falls to $55 billion per gigawatt, approaching self-build computing cost; Microsoft and Amazon could be buyers",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PV2lMb09LcER1QTQ3U1YySUo5djhiMk5NdkJUcy1yWmRfTmNETUJZa2xoeERqT2xIWHlLUUlRcC05bHJDcHNtNEVSTGZuWFJ4Q0QyZU1aejVIV2l2eEowV1hVajgyRUhnZFJCY1BVSnlON3E2Q2c?oc=5",
+   "publisher_url": null,
+   "publisher": "BigGo Finance",
+   "published": "2026-12-29T08:26:00Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "AI data center financing debt when:2d",
+   "entities": [
+    "amazon",
+    "coreweave",
+    "microsoft"
+   ],
+   "fetched_at": "2026-12-29T15:27:37Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nad9cbc86d2874780",
+   "title": "Tipsy Chat Doubles Valuation to $1 Billion Despite Apple App Store Removal",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vUUEzclYzMVp4MFhwekVjTG8xNExzXzVCVjVHdUQtMV9IYUxJaEN0TEZfc2s1TWxfRkVPTTBPUUsxYUhMSXBBSS1XRFBjR3VmSUZXMXpmM2xVcXFCeXNVdFllX2pTVmhXVy1FS2xHUjNHRWN5QUE?oc=5",
+   "publisher_url": null,
+   "publisher": "BigGo Finance",
+   "published": "2026-12-29T04:05:00Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
+   "entities": [
+    "apple"
+   ],
+   "fetched_at": "2026-12-29T15:27:37Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nda0ef07f14f6879c",
+   "title": "英伟达，成NAVER第3大股东…投资10亿美元",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU21GY3hTU2UwTFVEMlJ6MVdEWWpYbjhpM3ktUUw4UmxyNlVaMkxDYUVwX05yQUxIaC13NWhSWmZSd2hTMzRpQ2s3UzgxMXlzdThaZnNwRkZCM0NkTzVCU2dPRWctSGtPWV9PT2dlOVBId3p2cktaY2F0TkRzUGZyVjJ2cmZabGFZbUNCaWVrajZpaFNNckRnbF96Nmo5UHBQ?oc=5",
+   "publisher_url": null,
+   "publisher": "朝鮮日報中文版",
+   "published": "2026-12-29T03:27:15Z",
+   "date": "2026-12-29",
+   "lang": "zh-CN",
+   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
+   "entities": [
+    "naver",
+    "nvidia"
+   ],
+   "fetched_at": "2026-12-29T15:27:37Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n7aaf2e40da12febf",
+   "title": "TeraWulf Prices $5.25 Billion in Notes for Kentucky Data Center",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS2xLV2U3ZllSSjJOcjFCNTU0MERRMHBEZWpqYzZUa3BmUi1MS3k3M0tHLWpaM0lic3ZMYXBGNkhMYzdrRW1rbjVYTUVGOHRZRHkxM3pQYmVuMEdFZTZFRnNvRFJLbm1fLVFMNHR1OTdiUnk3WUFhYV9YQWJBc05ORzJha3RZaHZtNE95b053UE5GZjFDYThiaEc3cWFza1dMM3k0UWZoTjh0eTBPRnozMkpFdkVkeUlkMGg3NHQ3YzQ?oc=5",
+   "publisher_url": null,
+   "publisher": "WEEX",
+   "published": "2026-12-29T03:20:59Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
+   "entities": [
+    "terawulf"
+   ],
+   "fetched_at": "2026-12-29T15:27:37Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n4a446e6ab453b66a",
+   "title": "Dolphin Daily | OpenAI revenue stalls: who pays the $90bn compute bill?",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IVHVaY3NaS1R6eEI1dWFLOE1ISS1lM1lFZ2VVWmU4VnRLNWFMd2hMQTh2Zjl3endLT29DWlFST2ZwcVpOOVJiUFhxWUhqLUk?oc=5",
+   "publisher_url": null,
+   "publisher": "Longbridge",
+   "published": "2026-12-29T00:55:11Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "(DeepSeek OR Moonshot OR Kimi OR Zhipu OR MiniMax OR StepFun OR \"Z.ai\") (raises OR funding OR IPO OR listing) when:2d",
+   "entities": [
+    "openai"
+   ],
+   "fetched_at": "2026-12-29T15:27:37Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "na5680bce9c2489f0",
    "title": "TeraWulf closes $5.25 billion Anthropic campus bond at a 10.25% coupon",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLUxOYWhKT2VDc2FRdHZoX2hCSWlVcHhIUEZzaEdTMGIwbHJaSDI5Q253d0Itakk4a0s2NS1mUkNjQ3R6cVp3MWhheVRZS1RsNDJEcWFFemVMYTJGZTVlSFJCeFYxek93Zk5VSTZCUGE5by1nbmNpcklfVFZtY0ktVVlxU3VxU3VxOEZaWHJqbmE?oc=5",
@@ -30699,140 +30832,29 @@
    "entities": [],
    "fetched_at": "2026-12-26T13:44:10Z",
    "matcher_version": "3.2"
-  },
-  {
-   "id": "n1f286b299e59217b",
-   "title": "CoreWeave Debt: a 15% Loan Costs $150M a Year per $1B",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVVVWVjVSSE5rcnF1Y3pBbkswZXlsYnppam5xbFphQktaWm1CVU5mNjRZWVRWM3lUOWV0NnFua0lxd21KcTcxakV5RHhtTi1pMVZpQmhoaXBDdWJBRkI0Yk44cENoS0gxb2laVm5QMlRURXg3Y1NGWUloRXp3YmpKSw?oc=5",
-   "publisher_url": null,
-   "publisher": "FourWeekMBA",
-   "published": "2026-12-25T21:34:36Z",
-   "date": "2026-12-25",
-   "lang": "en-US",
-   "query": "AI data center financing debt when:2d",
-   "entities": [
-    "coreweave"
-   ],
-   "fetched_at": "2026-12-25T23:12:44Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "naee63eedfe936a0a",
-   "title": "SpaceX Caps Landmark Year With Record $85.7 Billion IPO, First Double Starship Catch and a Pulled Tesla Deal",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xNjAzM2NFcGV5d0VBLU9LVHQ5ZGllU3dJMzVENGFDblZmeXRCeGJxN0VQc1BhSEtWR0t1N2JkaUF4NzQyYlBZRWVDRXV2TWNyQ3A0aWhuSTQ1ODZKRG1hT0Jic2s2U09QYlhZOUxVZTk0Q0lRVUE?oc=5",
-   "publisher_url": null,
-   "publisher": "BigGo Finance",
-   "published": "2026-12-25T17:35:00Z",
-   "date": "2026-12-25",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "spacex",
-    "tesla"
-   ],
-   "fetched_at": "2026-12-26T22:26:02Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n08ce730ad8208d75",
-   "title": "Private Credit Closes 2026 With Easing Redemptions as Q3 PIK Loans Double and Restructurings Surge to $2.73 Billion",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQUpLV1RwbG9TVDNaVHRfamd4R0FKbkw3a3lveDIxY2FJOGZLZTRHdENfd0ZtMC1VZHdTNFJ1ckVKZHB4R3p0Mk9BNlk1SzV2dEh0dWVFRzcwdjJNNDVua1ctT1FkZEN6NXI5a285MURBMWh5cENLMW9KLVN1XzA3NGNnV1NpdFpMTWpaVTZQdzhJaUtVdEtiaWZyS0c4WEM4aHBHMmJTVm9lU2ZlMEloSXFFY3lGdWtNUU5iUmRhU2JUN2dXYnNsUXpWbWNORTd6TDNqcXlVWGdSQUNwaUdGTmdyc0YwSTQ?oc=5",
-   "publisher_url": null,
-   "publisher": "HedgeCo.Net",
-   "published": "2026-12-25T15:57:44Z",
-   "date": "2026-12-25",
-   "lang": "en-US",
-   "query": "private credit AI data center loan when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-26T22:26:02Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nfcc3fdb62792b2eb",
-   "title": "Anthropic’s Revenue Grew 1,200% in Nine Months, but So Did a $104 Billion Loss. Is Its Stock Worth Buying for 2027?",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0FRLWg5SmZOdHFuTlV4SS1JZTFRUTgzdzU1cDh4TnIxbXlrTHZNemZYaWVmTXREblZtTTZFcjROWFJsQUp5SEFkeXAyWXhldE9HcnI2NEVydm5BUlRVSGZEcHVZQXhFNDJ6Um5CS1Z0QzhwWmxiMUU4TGxLNm5IbFE1dXZwRjVMOVhHaVBhTHE0a05lRUhZ?oc=5",
-   "publisher_url": null,
-   "publisher": "Yahoo Finance",
-   "published": "2026-12-25T15:42:01Z",
-   "date": "2026-12-25",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "anthropic"
-   ],
-   "fetched_at": "2026-12-25T23:12:44Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n78ef215d3806c879",
-   "title": "NVIDIA invests $70 billion annually, yet financing thresholds for AI clients are rising.",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVFJ6TWdwdC1mdE1tUG1aTmptdDY3Zno4SndNRHhLM1ZIOGVwVTBtSHpNZ09QU1d5cERLTHJoRWRBRmF0X3E5ekR0NDJXNEVaYm0yT2g2ZmR2R3JaOVcwYVk0ZEhEQ1R3LXJXclFKR0VJSTlpWWpfMjlyMWpCN2txVmZOSDRLUEptLXNBZVo1b1owNENlVTVxMDI4aG1lQ3psMGZRcmNrZVZ4VktKRXc?oc=5",
-   "publisher_url": null,
-   "publisher": "富途牛牛",
-   "published": "2026-12-25T14:24:00Z",
-   "date": "2026-12-25",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "nvidia"
-   ],
-   "fetched_at": "2026-12-27T13:59:06Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nd6e8ec8312f6bf32",
-   "title": "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly—Which Orbit Bet Punishes Late Money?",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS1B6X3pXZXdvVjJqNUVZTTZ4a21MMWMxQjJuZUYyVzlTUHdBaHZBNkxFY1d3YjFGTExlWHk4VEM3azhhMWF2cjhmNV8yemNUcG9PWHdqaTlBVTRKZTY0VlF6UjhPbnVzNTYxOXhJYkhhbk9GSGRNVmh5a1lVQjZtQUNZZEREZ3UtTXFobXI2VHNJaU5XMDUzLWZIVm1ra2xnWWMySnNhT1FvbFY0OHJEcUVzMlNlenA5VlhlcEJmdWE5cTQxN19iUkVuWnBsazRGbVE?oc=5",
-   "publisher_url": null,
-   "publisher": "24/7 Wall St.",
-   "published": "2026-12-25T13:38:00Z",
-   "date": "2026-12-25",
-   "lang": "en-US",
-   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
-   "entities": [
-    "spacex"
-   ],
-   "fetched_at": "2026-12-26T13:44:10Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n54416d4402359192",
-   "title": "SpaceX拟购2500亿美元英伟达芯片，OpenAI算力账单900亿美元",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVnhzeWs1bXlqZ2h6aF9pYXg2RE12TXZFVXdLcnpzYVBIckpmTGRfdDlUUmQ4VVE2a3JUN0U0MVVxVGtUSkg0SExTVFQ1X29mU1BIcktWeG4xbWlvSnZ3bnFfRDIxQ05zX1ZsU1FQZnozSjUwRE1tTmVhaFBRVThOSw?oc=5",
-   "publisher_url": null,
-   "publisher": "新浪网",
-   "published": "2026-12-25T13:17:57Z",
-   "date": "2026-12-25",
-   "lang": "zh-CN",
-   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
-   "entities": [
-    "nvidia",
-    "openai",
-    "spacex"
-   ],
-   "fetched_at": "2026-12-25T14:18:42Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "ne797d452e2273947",
-   "title": "Michael Burry Buys Broadcom (AVGO) After Exiting Nvidia: The $42B and $63B Anthropic Contradiction",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjblI0Yml6M1d5ajZ4OW53R0d3ME96cFQ0alNHakdTUTBvX0tPX3ItTExfazBVaFRBVUxZbkg0SktHVU9ybnpuaXpjVTM2eU1lU3B5WDFoaUZkdU00SEYwQVdCMA?oc=5",
-   "publisher_url": null,
-   "publisher": "theoptimist.news",
-   "published": "2026-12-25T08:20:54Z",
-   "date": "2026-12-25",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "anthropic",
-    "broadcom",
-    "nvidia"
-   ],
-   "fetched_at": "2026-12-25T14:18:42Z",
-   "matcher_version": "3.2"
   }
  ],
  "filings": [
+  {
+   "id": "0000950103-26-019885",
+   "accession": "0000950103-26-019885",
+   "entity": null,
+   "ticker": null,
+   "cik": 1000275,
+   "company": "ROYAL BANK OF CANADA  (RY, RYLBF)",
+   "form": "424B2",
+   "items": [],
+   "filed": "2026-12-29",
+   "accepted": null,
+   "report_date": null,
+   "description": "FORM 424B2",
+   "title_en": "ROYAL BANK OF CANADA  (RY, RYLBF) 424B2: Prospectus (securities / bond offering)",
+   "title_zh": "ROYAL BANK OF CANADA  (RY, RYLBF) 424B2：招股说明书（证券/债券发行）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1000275/000095010326019885/dp259245_424b2-us4918ant.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1000275/000095010326019885/0000950103-26-019885-index.htm",
+   "via": "fulltext: \"Anthropic\" (agreement OR notes OR lease OR investment)",
+   "fetched_at": "2026-12-29T15:27:22Z"
+  },
   {
    "id": "0001628280-26-081321",
    "accession": "0001628280-26-081321",
@@ -31071,7 +31093,7 @@
    "description": "PRICING SUPPLEMENT",
    "title_en": "Nomura America Finance, LLC 424B2: Prospectus (securities / bond offering)",
    "title_zh": "Nomura America Finance, LLC 424B2：招股说明书（证券/债券发行）",
-   "url": "https://www.sec.gov/Archives/edgar/data/1383951/000110465926140873/tm2630993d85_424b2.pdf",
+   "url": "https://www.sec.gov/Archives/edgar/data/1383951/000110465926140873/tm2630993d85_424b2.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/1383951/000110465926140873/0001104659-26-140873-index.htm",
    "via": "fulltext: \"Anthropic\" (agreement OR notes OR lease OR investment)",
    "fetched_at": "2026-12-28T17:15:22Z"
@@ -32054,26 +32076,6 @@
    "title_zh": "HSBC USA INC /MD/ 424B2：招股说明书（证券/债券发行）",
    "url": "https://www.sec.gov/Archives/edgar/data/83246/000110465926133839/tm2630992d40_424b2.pdf",
    "index_url": "https://www.sec.gov/Archives/edgar/data/83246/000110465926133839/0001104659-26-133839-index.htm",
-   "via": "fulltext: \"Anthropic\" (agreement OR notes OR lease OR investment)",
-   "fetched_at": "2026-12-03T03:00:35Z"
-  },
-  {
-   "id": "0001104659-26-133832",
-   "accession": "0001104659-26-133832",
-   "entity": null,
-   "ticker": null,
-   "cik": 83246,
-   "company": "HSBC USA INC /MD/",
-   "form": "424B2",
-   "items": [],
-   "filed": "2026-12-02",
-   "accepted": null,
-   "report_date": null,
-   "description": "PRICING SUPPLEMENT",
-   "title_en": "HSBC USA INC /MD/ 424B2: Prospectus (securities / bond offering)",
-   "title_zh": "HSBC USA INC /MD/ 424B2：招股说明书（证券/债券发行）",
-   "url": "https://www.sec.gov/Archives/edgar/data/83246/000110465926133832/tm2630992d48_424b2.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/83246/000110465926133832/0001104659-26-133832-index.htm",
    "via": "fulltext: \"Anthropic\" (agreement OR notes OR lease OR investment)",
    "fetched_at": "2026-12-03T03:00:35Z"
   }
