@@ -267,6 +267,34 @@
      ],
      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
     },
+    "maturity": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "final maturity of a debt deal: YYYY, YYYY-MM or YYYY-MM-DD"
+    },
+    "maturity_first": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "first maturity of a bond sold in tranches"
+    },
+    "coupon_pct": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "fixed coupon in percent (the highest tranche's)"
+    },
+    "spread_bp": {
+     "type": [
+      "number",
+      "null"
+     ],
+     "description": "floating margin over the reference rate, basis points"
+    },
     "part_of": {
      "type": [
       "string",

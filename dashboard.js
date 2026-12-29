@@ -31,108 +31,234 @@
   var STR = {
     en: {
       eyebrow: "Live data · AI capital flows", title: "Key AI Deals at a Glance", alt: "AI 重点交易",
-      sub: "The deals that matter among the AI giants: compute orders, investments and debt, from the curated map. Money flows from → to.",
+      sub: "What the AI giants have promised to pay each other, what they have borrowed, and what changed lately. In plain words, from the curated map.",
       asof: "Data as of {t}", ago_min: "{n} min ago", ago_h: "{n} h ago", ago_d: "{n} days ago", ago_now: "just now",
       live: "Open the map →", lang: "Language", nav: "Pages", nav_map: "Deal Map", nav_dash: "Key Deals", nav_inv: "Investor Guide",
       intro: "The important deals at a glance, chosen from every deal on the map: the filters above do not apply here. Data as of {t}.",
       open_page: "Open as a full page ↗",
       loading: "Loading the dashboard…",
-      k_total: "Committed between companies", k_conf: "Filing / official", k_rep: "Press report",
-      k_binding: "Signed or under way: {v}", k_broad: "Broad view {v} adds guarantees and headline plans (ambitions and contingencies, not committed money)",
-      k_cont: "Guarantees", k_cont_tag: "Contingent · not in the total", k_cont_note: "Face amount of guarantees, shown separately",
-      k_new7: "Added in the last 7 days", k_new30: "Added in the last 30 days", k_ann30: "Announced in the last 30 days", k_deals_n: "{n} deals",
+      k_total: "Money committed between AI companies", k_conf: "Confirmed by the companies", k_rep: "Press reports only",
+      k_explain: "Only money a company is [[counted|bound to pay or has paid]]. A further {h} has been [[headline|announced but is not binding]] and {g} is [[guarantee|guaranteed]]; adding both gives the [[broad|broad view]] of {b}.",
+      k_rule_q: "Why is this lower than in mid-November?",
+      k_rule: "Since {d} only binding amounts are counted. {n} deals were restated then, and {v} moved out of the total into “announced, not binding”. No deal was cancelled; the way of counting became stricter.",
+      k_take: "{p}% of the total is [[confirmed|confirmed by the companies themselves]]; the rest rests on [[reported|press reports]].",
+      k_cont: "Guarantees", k_cont_tag: "Not in the total", k_cont_note: "Promises to pay if someone else cannot. Nothing is owed unless that happens.",
+      k_new7: "Added to the map, last 7 days", k_new30: "Added to the map, last 30 days",
+      k_new30_note: "{n} deals added. By announcement date, as the map counts it: {m} deals, {v}",
+      k_ann30: "Announced in the last 30 days", k_deals_n: "{n} deals",
+      take: "What to take from this", watch: "What to watch", gloss_h: "Plain-words glossary", gloss_sub: "The finance terms this page uses, each in a sentence.", gloss_what: "What does “{t}” mean?",
+      b_h: "What matters now", b_sub: "What the data says today, in plain words. Each point links to where you can see it for yourself.",
+      b_pay: "Two buyers carry most of it. {a} and {b} have promised {p}% of all the money in orders and leases on the map ({v} of {t}).",
+      b_pay_go: "See who is hit if {a} pays less",
+      b_firm_down: "Fewer of the new orders are firm. Of the orders announced in {h}, {p}% ({v}) is money a buyer is [[counted|bound to pay]]; the other {u} is [[headline|announced but not binding]]. In {h0} it was {p0}%.",
+      b_firm_up: "More of the new orders are firm. Of the orders announced in {h}, {p}% ({v}) is money a buyer is [[counted|bound to pay]]; the other {u} is [[headline|announced but not binding]]. In {h0} it was {p0}%.",
+      b_firm_one: "Of the orders announced in {h}, {p}% ({v}) is money a buyer is [[counted|bound to pay]]; the other {u} is [[headline|announced but not binding]].",
+      b_firm_go: "See every order in the map's table",
+      b_mix_fin: "New money is now mostly borrowing and leases, not orders. In {q}{sofar}, bonds, loans and leases are {f}% of the new money and orders {o}%; in {q0} orders were {o0}%.",
+      b_mix_ord: "Orders still lead the new money. In {q}{sofar}, orders are {o}% of the new money and bonds, loans and leases {f}%; in {q0} orders were {o0}%.",
+      b_mix_one: "In {q}{sofar}, orders are {o}% of the new money and bonds, loans and leases {f}%.",
+      b_sofar: " so far", b_mix_go: "See it month by month",
+      b_move_new: "Largest change of the last 30 days: a new deal, {t} ({v}).",
+      b_move_up: "Largest change of the last 30 days: {t} now counts {v} more.",
+      b_move_down: "Largest change of the last 30 days: {t} now counts {v} less.",
+      b_move_cancelled: "Largest change of the last 30 days: {t} was cancelled, taking {v} off the total.",
+      b_move_go: "Open this deal",
+      b_cds_up: "Lenders charge most to insure {c}'s debt: {v} a year for every $10,000 of it, up from {v0} on {d0}. A rising price means lenders see more risk of not being repaid.",
+      b_cds_down: "Lenders charge most to insure {c}'s debt: {v} a year for every $10,000 of it, down from {v0} on {d0}.",
+      b_cds_one: "Lenders charge most to insure {c}'s debt: {v} a year for every $10,000 of it (one news quote, {d}).",
+      b_cds_go: "See {c}'s deals and what it owes",
+      b_note: "Facts to look at and check, not advice to buy or sell anything.",
+      half_1: "the first half of {y}", half_2: "the second half of {y}", quarter: "Q{q} {y}", usd_plain: "${v}",
       k_new_note: "{n} deals new to the map, not older deals filled in later",
       k_deals: "Deals tracked", k_deals_note: "{a} with a disclosed amount · {c} companies",
-      new_h: "What's new", new_sub: "Deals added to the map in the last 14 days, largest first", new_empty: "No deals were added in the last 14 days.",
+      new_h: "What's new", new_sub: "Deals that appeared in the last 14 days, largest first. Tap one for the details.", new_empty: "No deals were added in the last 14 days.",
+      new_take: "{n} new deals in two weeks, {v} in all; most of that money is {k}.", new_take_0: "{n} new deals in two weeks, none with a firm amount yet.",
       added: "added {d}", more: "Show {n} more", less: "Show fewer",
-      chg_h: "Material changes", chg_sub: "Amount, status, confidence or parties revised in the last 14 days", chg_empty: "No material changes in the last 14 days.",
+      chg_h: "What changed", chg_sub: "Changes in the last 14 days to deals already on the map. The ones that move money come first.", chg_empty: "No deal on the map changed in a way that matters in the last 14 days.",
+      chg_none: "No change moved money in the last 14 days.",
+      m_cancelled: "Cancelled: {v} comes off the total", m_cancelled_0: "Cancelled", m_removed: "Removed from the map",
+      m_replaced: "[[replaced|Replaced by a newer deal]], which now carries the amount",
+      m_amount: "Counted amount: {a} → {b}", m_counted: "Now firm: {b} is counted (before, it was only announced)", m_uncounted: "No longer counted: {a} is now treated as announced, not binding",
+      m_firm: "Became firm: {a} → {b}", m_party: "A party changed: {a} → {b}", m_kind: "Type changed: {a} → {b}", m_confidence: "Source changed: {a} → {b}",
+      m_headline: "Announced figure: {a} → {b} (not counted)", m_status: "Status: {a} → {b}",
+      m_routine: "{n} deals settled as planned (signed → completed), {b} of them bond sales. No money changed.", m_routine_0: "{n} deals moved on as planned. No money changed.",
+      chg_take_net: "The changes add {v} to the total, net.", chg_take_net_down: "The changes take {v} off the total, net.", chg_take_quiet: "Nothing in the last two weeks changed how much money is on the map; the rest is paperwork catching up.",
       f_amount_usd: "Amount", f_status: "Status", f_confidence: "Confidence", f_from: "From", f_to: "To", f_kind: "Type",
-      deals_h: "Biggest deals", deals_sub: "{n} important deals: new or changed, the 20 largest, deals in circular loops, $10B+ deals and recent deals of $1B or more. Select a row for details.",
+      deals_h: "Biggest deals", deals_sub: "{n} deals worth knowing: the largest, the newest, the ones that changed and the ones in [[loop|circular loops]]. Tap a row for details.",
+      deals_take: "The {n} largest deals alone are {p}% of all the money counted ({v}). A few contracts carry the picture.",
       all: "All", search: "Search companies or deals", co_chip: "Company: {c}", clear: "Clear filters",
       col_date: "Announced", col_from: "From (pays / funds)", col_to: "To (receives)", col_deal: "Deal", col_kind: "Type", col_status: "Status", col_amount: "Amount",
       showing: "Showing {a} of {b} deals", show_all: "Show all {n}", show_less: "Show the first {n}", none: "No deals match these filters.",
-      undisclosed: "Undisclosed", contingent: "contingent", headline: "headline {v}",
-      tl_h: "Deals by month", tl_sub: "Counted amount by announcement month, last 24 months. Guarantees are contingent and not included.",
+      undisclosed: "Undisclosed", nofirm: "No firm amount", contingent: "guarantee, not counted", headline: "announced: {v}",
+      tl_h: "Deals by month", tl_sub: "How much new money was announced each month over the last 24 months (firm amounts only, no guarantees).",
+      tl_take: "The busiest month was {m} ({v}).", tl_take_fin: " In {q}, {f}% of the new money is borrowing and leases and {o}% is orders.",
       tl_kind: "By type", tl_total: "Total", tl_table: "Show the numbers as a table", tl_month: "Month", tl_count: "Deals", tl_usd: "Counted", tl_deals: "{n} deals",
       kc_order: "Orders", kc_investment: "Investments", kc_debt: "Debt", kc_other: "Leases & vendor financing",
-      co_h: "Companies", co_sub: "Largest by money paid out plus money received. Select a company to filter the deals table.",
-      co_sub_map: "Largest by money paid out plus money received. Select a company to filter the deals table and open its panel on the map.",
-      co_name: "Company", co_out: "Pays / funds", co_in: "Receives", co_bor: "Borrowed", co_cds: "CDS (bp)",
-      debt_h: "Debt and financing", debt_counted: "Debt counted", debt_vf: "Vendor financing", debt_90: "Debt and financing leases, last 90 days", debt_spv: "Borrowed by AI SPVs",
+      co_h: "Who pays, who is paid", co_sub: "Dark bar: money the company has promised to others. Blue bar: money promised to it. Tap a company to list its deals.",
+      co_sub_map: "Dark bar: money the company has promised to others. Blue bar: money promised to it. Tap a company to list its deals and open its panel on the map.",
+      co_name: "Company", co_out: "Pays / funds", co_in: "Receives", co_bor: "Borrowed", co_cds: "[[cds|CDS]] ([[bp|bp]])", co_cds_short: "CDS",
+      co_take: "{a} and {b} have promised the most; {r} is due to receive the most ({v}).", co_watch: "whether the biggest payers earn enough to pay. Each company has a page with its deals next to its own sales and cash.", co_go: "Company pages",
+      debt_h: "Borrowed money", debt_sub: "Bonds and loans raised to pay for the build-out, and credit from suppliers.",
+      debt_counted: "Bonds and loans", debt_vf: "[[vf|Supplier credit]]", debt_90: "Borrowed in the last 90 days", debt_spv: "Borrowed by [[spv|special-purpose companies]]",
+      debt_take: "The three largest borrowers owe {p}% of the debt on the map; {s}% was borrowed by [[spv|special-purpose companies]], which keeps it off the balance sheet of the company that uses the equipment.",
+      debt_take_0: "The three largest borrowers owe {p}% of the debt on the map.",
       tb_h: "Largest borrowers", n_deals: "{n} deals",
-      cds_h: "Credit default swaps", cds_sub: "Yearly cost to insure a company's debt, as quoted in the news (100 bp = 1% a year). Higher means the market sees more risk. Widest first.",
-      bp: "{v} bp", cds_ch: "{c} since {d}", cds_flat: "unchanged since {d}", cds_one: "one quote, {d}",
-      loops_h: "Circular deals", loops_sub: "Money that comes back around: A pays B, B pays C, C pays A. Largest first, as in the map's Loops tab; a loop is only as strong as its smallest leg.",
-      loop_2: "Two-way loop", loop_3: "Three-way loop", loop_n: "{n}-way loop", loop_min: "smallest leg {v}", loop_map: "Show on the map",
+      cds_h: "What it costs to insure their debt", cds_sub: "A [[cds|credit default swap (CDS)]] is insurance against a company not repaying its debt. The figure is the yearly price of insuring $10,000 of it, as quoted in the news (100 [[bp|basis points]] = 1% = $100). A high or rising price means lenders see more risk. Largest rise first.",
+      bp: "{v} bp", cds_per: "{v} a year", cds_up: "up {c} since {d}", cds_down: "down {c} since {d}", cds_flat: "unchanged since {d}", cds_one: "one quote, {d}", cds_spark: "{n} news quotes from {a} to {b}",
+      cds_take: "{m}'s price has risen the most (up {c}, to {v} a year per $10,000); {t}'s is the highest ({tv}).", cds_take_top: "{t}'s price is the highest: {tv} a year per $10,000 of debt.",
+      cds_watch: "the date of each quote. These are levels printed in news articles, not live prices.",
+      loops_h: "Money that goes round in a circle", loops_sub: "In a [[loop|circular deal]] A pays B while B pays or invests in A. The same dollars can show up as one company's sales and another's investment, so growth can look bigger than it is. A loop is only as strong as its smallest step.",
+      loop_2: "Two-way loop", loop_3: "Three-way loop", loop_n: "{n}-way loop", loop_min: "smallest step {v}", loop_map: "Show on the map",
+      loops_all: "Show the {n} largest loops", loops_less: "Show the first {n}",
+      loops_take: "The map holds {n} loops. In the largest, {c}, the biggest step is {x} but only {v} can travel the whole circle.", loops_take_0: "The map holds {n} loops; the largest is {c}.", loops_go: "All loops on the map",
       notes_h: "How the totals are counted",
       disc: "Descriptive only, not investment advice. 仅作描述，不构成投资建议。",
       licence: "Data CC BY 4.0 · code MIT. Cite as", built: "Figures built {t} from the map's graph.json and change log.",
       nodata_h: "No dashboard data here yet", nodata_p: "The figures come from data/v1/dashboard.json, which is rebuilt with the map at every publish. Try again in a moment, or open the map.",
       nodata_local: "Serving the repository locally? Run python -m monitor dashboard first; it writes _dashboard/dashboard.json, which this page reads.",
       retry: "Try again",
-      close: "Close", d_amount: "Counted amount", d_stated: "As stated", d_status: "Status", d_conf: "Confidence", d_ann: "Announced", d_added: "Added to the map", d_src: "Source", d_id: "Deal id",
-      d_headline: "Headline figure {v}: shown in the broad view only, not a committed amount.", d_cont: "Guarantee: contingent exposure of {v}, not counted in the totals.",
+      d_what: { order: "An order: {a} agrees to pay {b} for goods or services, such as chips or computing power.", investment: "An investment: {a} puts money into {b}, usually for a share of the company.",
+        debt: "A debt: {a} lends money to {b}, which must pay it back with interest.", lease: "A lease: {a} pays rent to {b} for data-centre space or equipment.",
+        vendor_financing: "Supplier credit: {a} lends to its own customer {b}, so that the customer can buy.", guarantee: "A guarantee: {a} promises to pay {b} if the party that owes the money cannot." },
+      gl: { counted: ["Counted (committed) amount", "Money a company is legally bound to pay, or has already paid. Only this is in the totals."],
+        headline: ["Announced, not binding", "A figure from a press release, such as “up to $100B” or a plan. Nobody is yet obliged to pay it, so it is left out of the totals."],
+        broad: ["Broad view", "The total plus guarantees and announced-but-not-binding figures. It shows ambitions, not money owed."],
+        guarantee: ["Guarantee", "A promise to pay if someone else cannot. Nothing is owed unless that happens (a “contingent” amount), so it is never in a total."],
+        confirmed: ["Confirmed", "Stated in a company filing with a regulator or in an official release."],
+        reported: ["Press report", "Reported by a major news outlet with named sources, but not confirmed by the companies."],
+        replaced: ["Replaced (superseded)", "A newer deal, such as a refinancing or an expansion, took this one's place. Only the newer one is counted, so the money is not counted twice."],
+        loop: ["Circular deal (loop)", "Money that goes round: A pays B, and B pays or invests in A. The same dollars can count as sales for one and investment for the other."],
+        cds: ["Credit default swap (CDS)", "Insurance that a lender buys against a company not repaying its debt. The price is quoted per year; the higher it is, the more risk lenders see."],
+        bp: ["Basis point (bp)", "One hundredth of one percent. A CDS price of 100 bp means paying 1% a year: $100 for every $10,000 of debt insured."],
+        spv: ["Special-purpose company (SPV)", "A separate company set up for one project, for example to own chips or a data centre and borrow against them. Its debt does not sit on the books of the company that uses the equipment."],
+        vf: ["Supplier credit (vendor financing)", "A supplier lends its customer the money to buy the supplier's own products." ] },
+      close: "Close", d_amount: "[[counted|Counted amount]]", d_stated: "As stated", d_status: "Status", d_conf: "Confidence", d_ann: "Announced", d_added: "Added to the map", d_src: "Source", d_id: "Deal id",
+      d_headline: "Announced figure {v}: [[headline|not binding]], so it is not in the totals.", d_cont: "A [[guarantee|guarantee]] of up to {v}: owed only if the other party fails to pay, so it is not in the totals.",
       d_map: "See it on the map, with every source →", d_party: "See {c} on the map",
       roles: { order: ["Buyer (pays)", "Seller (receives)"], investment: ["Investor (funds)", "Investee (receives)"], debt: ["Lender (funds)", "Borrower (receives)"],
         lease: ["Lessee (pays rent)", "Lessor (receives)"], vendor_financing: ["Financier (funds)", "Beneficiary (receives)"], guarantee: ["Guarantor", "Protected party"] },
       tags: { "new": "New", top: "Top 20", changed: "Changed", circular: "In a loop", big: "$10B+", recent: "Recent, $1B+" },
+      kinds_plain: { order: "orders", investment: "investments", debt: "bonds and loans", lease: "leases", vendor_financing: "supplier credit", guarantee: "guarantees" },
       kind: { order: "Order", investment: "Investment", debt: "Debt", lease: "Lease", vendor_financing: "Vendor financing", guarantee: "Guarantee" },
-      status: { announced: "Announced", signed: "Signed", in_progress: "In progress", completed: "Completed", cancelled: "Cancelled", reported: "Not yet announced" },
-      conf: { confirmed: "Filing / official", reported: "Press report", unverified: "Unverified" },
-      group: { hyperscaler: "Hyperscaler", model_lab: "AI lab", chip: "Chips", neocloud: "Neocloud", datacenter: "Data center", energy: "Energy", financier: "Financier", spv: "SPV / JV", other: "Other" },
+      status: { announced: "Announced", signed: "Signed", in_progress: "In progress", completed: "Completed", cancelled: "Cancelled", reported: "Reported, not announced" },
+      conf: { confirmed: "Confirmed (filing / official)", reported: "Press report", unverified: "Unverified" },
+      group: { hyperscaler: "Cloud giant", model_lab: "AI lab", chip: "Chips", neocloud: "AI cloud provider", datacenter: "Data center", energy: "Energy", financier: "Financier", spv: "Project company (SPV / JV)", other: "Other" },
       mon: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
     },
     zh: {
       eyebrow: "实时数据 · AI 资金流向", title: "AI 重点交易速览", alt: "Key AI Deals",
-      sub: "AI 巨头之间的重要交易：算力订单、投资与债务，取自人工核实的关系图。资金由“支付方”流向“收款方”。",
+      sub: "AI 巨头之间承诺支付了多少、借了多少、近期有什么变化。用平实的话说明，数据取自人工核实的关系图。",
       asof: "数据截至 {t}", ago_min: "{n} 分钟前", ago_h: "{n} 小时前", ago_d: "{n} 天前", ago_now: "刚刚",
       live: "打开关系图 →", lang: "语言", nav: "页面", nav_map: "关系图", nav_dash: "重点交易", nav_inv: "投资者指南",
       intro: "重点交易一览，从关系图的全部交易中选出：上方的筛选条件不适用于此页。数据截至 {t}。",
       open_page: "在单独页面打开 ↗",
       loading: "正在加载看板…",
-      k_total: "公司间已承诺金额", k_conf: "公告确认", k_rep: "媒体报道",
-      k_binding: "已签署或进行中：{v}", k_broad: "广义口径 {v}，另含担保与公布的计划规模（属意向与或有事项，并非已承诺资金）",
-      k_cont: "担保", k_cont_tag: "或有 · 不计入合计", k_cont_note: "担保面额，单独列示",
-      k_new7: "近 7 天新增", k_new30: "近 30 天新增", k_ann30: "近 30 天公布", k_deals_n: "{n} 笔交易",
+      k_total: "AI 公司之间已承诺的金额", k_conf: "公司已确认", k_rep: "仅有媒体报道",
+      k_explain: "只计入公司[[counted|有义务支付或已经支付]]的金额。另有 {h} [[headline|已公布但不具约束力]]，{g} 属于[[guarantee|担保]]；三者相加即[[broad|广义口径]] {b}。",
+      k_rule_q: "为什么低于 11 月中旬的数字？",
+      k_rule: "自 {d} 起只计入有约束力的金额。当时有 {n} 笔交易被重新核定，{v} 由合计转入“已公布但不具约束力”。并没有交易取消，只是统计口径更严格了。",
+      k_take: "合计中有 {p}% [[confirmed|由公司自己确认]]，其余来自[[reported|媒体报道]]。",
+      k_cont: "担保", k_cont_tag: "不计入合计", k_cont_note: "承诺在他人无力付款时代为支付；只有发生这种情况才需要付款。",
+      take: "要点", watch: "值得关注", gloss_h: "名词解释", gloss_sub: "本页用到的金融术语，每个用一句话说明。", gloss_what: "“{t}”是什么意思？",
+      b_h: "当前要点", b_sub: "用平实的话说明今天的数据。每一条都附有链接，可以自己查看。",
+      b_pay: "两家买方承担了大部分金额。在关系图的全部订单与租赁中，{a} 和 {b} 承诺支付的金额占 {p}%（{t} 中的 {v}）。",
+      b_pay_go: "查看如果 {a} 少付，谁会受影响",
+      b_firm_down: "新订单中确定的部分变少了。{h} 公布的订单里，买方[[counted|有义务支付]]的金额占 {p}%（{v}），其余 {u} [[headline|已公布但不具约束力]]；{h0} 这一比例为 {p0}%。",
+      b_firm_up: "新订单中确定的部分变多了。{h} 公布的订单里，买方[[counted|有义务支付]]的金额占 {p}%（{v}），其余 {u} [[headline|已公布但不具约束力]]；{h0} 这一比例为 {p0}%。",
+      b_firm_one: "{h} 公布的订单里，买方[[counted|有义务支付]]的金额占 {p}%（{v}），其余 {u} [[headline|已公布但不具约束力]]。",
+      b_firm_go: "在关系图的表格中查看全部订单",
+      b_mix_fin: "新增资金现在以借款和租赁为主，而不是订单。{q}{sofar}，债券、贷款与租赁占新增资金的 {f}%，订单占 {o}%；{q0} 订单占 {o0}%。",
+      b_mix_ord: "新增资金仍以订单为主。{q}{sofar}，订单占新增资金的 {o}%，债券、贷款与租赁占 {f}%；{q0} 订单占 {o0}%。",
+      b_mix_one: "{q}{sofar}，订单占新增资金的 {o}%，债券、贷款与租赁占 {f}%。",
+      b_sofar: "至今", b_mix_go: "按月查看",
+      b_move_new: "近 30 天最大的变动：新增一笔交易，{t}（{v}）。",
+      b_move_up: "近 30 天最大的变动：{t} 的计入金额增加 {v}。",
+      b_move_down: "近 30 天最大的变动：{t} 的计入金额减少 {v}。",
+      b_move_cancelled: "近 30 天最大的变动：{t} 已取消，合计因此减少 {v}。",
+      b_move_go: "打开这笔交易",
+      b_cds_up: "为 {c} 的债务投保，费用最高：每 1 万美元债务每年 {v}，高于 {d0} 的 {v0}。价格上升，说明贷款方认为收不回钱的风险在加大。",
+      b_cds_down: "为 {c} 的债务投保，费用最高：每 1 万美元债务每年 {v}，低于 {d0} 的 {v0}。",
+      b_cds_one: "为 {c} 的债务投保，费用最高：每 1 万美元债务每年 {v}（仅一次媒体报价，{d}）。",
+      b_cds_go: "查看 {c} 的交易与负债",
+      b_note: "这些是可供查看和核对的事实，不是买卖任何资产的建议。",
+      half_1: "{y} 年上半年", half_2: "{y} 年下半年", quarter: "{y} 年第 {q} 季度", usd_plain: "{v} 美元",
+      k_new7: "近 7 天新收录", k_new30: "近 30 天新收录",
+      k_new30_note: "新收录 {n} 笔。按公布日期计（与关系图一致）：{m} 笔，{v}",
+      k_ann30: "近 30 天公布", k_deals_n: "{n} 笔交易",
       k_new_note: "{n} 笔新收录的交易，不含后来补录的旧交易",
       k_deals: "收录交易", k_deals_note: "{a} 笔披露金额 · {c} 家公司",
-      new_h: "最新收录", new_sub: "近 14 天新加入关系图的交易，按金额从大到小", new_empty: "近 14 天没有新增交易。",
+      new_h: "最新收录", new_sub: "近 14 天新出现的交易，按金额从大到小。点击可查看详情。", new_empty: "近 14 天没有新增交易。",
+      new_take: "两周内新增 {n} 笔交易，合计 {v}；其中金额最多的是 {k}。", new_take_0: "两周内新增 {n} 笔交易，目前都没有确定的金额。",
       added: "{d} 收录", more: "再显示 {n} 条", less: "收起",
-      chg_h: "重要变动", chg_sub: "近 14 天金额、状态、可信度或交易方有修订的交易", chg_empty: "近 14 天没有重要变动。",
+      chg_h: "有何变动", chg_sub: "关系图上已有交易在近 14 天的变动，涉及金额的排在前面。", chg_empty: "近 14 天，关系图上的交易没有值得注意的变动。",
+      chg_none: "近 14 天没有涉及金额的变动。",
+      m_cancelled: "已取消：合计因此减少 {v}", m_cancelled_0: "已取消", m_removed: "已从关系图中移除",
+      m_replaced: "[[replaced|已被更新的交易取代]]，金额由新交易承载",
+      m_amount: "计入金额：{a} → {b}", m_counted: "现已确定：{b} 计入合计（此前仅为公布的规模）", m_uncounted: "不再计入：{a} 现视为已公布但不具约束力",
+      m_firm: "已经落实：{a} → {b}", m_party: "交易方变更：{a} → {b}", m_kind: "类型变更：{a} → {b}", m_confidence: "信息来源变更：{a} → {b}",
+      m_headline: "公布规模：{a} → {b}（不计入合计）", m_status: "状态：{a} → {b}",
+      m_routine: "{n} 笔交易按计划完成交割（已签署 → 已完成），其中 {b} 笔为债券发行。金额没有变化。", m_routine_0: "{n} 笔交易按计划推进。金额没有变化。",
+      chg_take_net: "这些变动使合计净增 {v}。", chg_take_net_down: "这些变动使合计净减 {v}。", chg_take_quiet: "近两周没有任何变动改变关系图上的金额，其余只是手续陆续办结。",
       f_amount_usd: "金额", f_status: "状态", f_confidence: "可信度", f_from: "支付方", f_to: "收款方", f_kind: "类型",
-      deals_h: "最大交易", deals_sub: "共 {n} 笔重要交易：新增或变动的交易、金额前 20 位、循环交易、100 亿美元以上的交易，以及近期 10 亿美元以上的交易。点击一行查看详情。",
+      deals_h: "最大交易", deals_sub: "共 {n} 笔值得了解的交易：金额最大的、最新的、有变动的，以及处于[[loop|循环交易]]中的。点击一行查看详情。",
+      deals_take: "仅最大的 {n} 笔交易就占全部计入金额的 {p}%（{v}）。少数几份合同决定了全局。",
       all: "全部", search: "搜索公司或交易", co_chip: "公司：{c}", clear: "清除筛选",
       col_date: "公布日期", col_from: "支付方（付款 / 出资）", col_to: "收款方", col_deal: "交易", col_kind: "类型", col_status: "状态", col_amount: "金额",
       showing: "显示 {a} / {b} 笔交易", show_all: "显示全部 {n} 笔", show_less: "只显示前 {n} 笔", none: "没有符合筛选条件的交易。",
-      undisclosed: "未披露", contingent: "或有", headline: "公布规模 {v}",
-      tl_h: "按月交易额", tl_sub: "按公布月份统计的计入金额，最近 24 个月。担保属或有事项，不计入。",
+      undisclosed: "未披露", nofirm: "无确定金额", contingent: "担保，不计入", headline: "公布规模 {v}",
+      tl_h: "按月交易额", tl_sub: "最近 24 个月每月新公布的金额（只含确定的金额，不含担保）。",
+      tl_take: "金额最高的月份是 {m}（{v}）。", tl_take_fin: "{q}，新增资金中 {f}% 是借款与租赁，{o}% 是订单。",
       tl_kind: "按类型", tl_total: "合计", tl_table: "以表格查看数字", tl_month: "月份", tl_count: "笔数", tl_usd: "计入金额", tl_deals: "{n} 笔交易",
       kc_order: "订单", kc_investment: "投资", kc_debt: "债务", kc_other: "租赁与供应商融资",
-      co_h: "公司排行", co_sub: "按支出与收入合计排序。点击公司即可筛选交易表。",
-      co_sub_map: "按支出与收入合计排序。点击公司即可筛选交易表，并在关系图上打开该公司的详情。",
-      co_name: "公司", co_out: "支付 / 出资", co_in: "收入", co_bor: "借款", co_cds: "CDS（基点）",
-      debt_h: "债务与融资", debt_counted: "计入的债务", debt_vf: "供应商融资", debt_90: "近 90 天新增债务与融资租赁", debt_spv: "AI 特殊目的实体借款",
+      co_h: "谁付款，谁收款", co_sub: "深色条：该公司承诺付给别人的金额；蓝色条：别人承诺付给它的金额。点击公司可列出它的交易。",
+      co_sub_map: "深色条：该公司承诺付给别人的金额；蓝色条：别人承诺付给它的金额。点击公司可列出它的交易，并在关系图上打开该公司的详情。",
+      co_name: "公司", co_out: "支付 / 出资", co_in: "收入", co_bor: "借款", co_cds: "[[cds|CDS]]（[[bp|基点]]）", co_cds_short: "CDS",
+      co_take: "{a} 和 {b} 承诺支付的金额最多；{r} 应收的金额最多（{v}）。", co_watch: "付款最多的公司是否赚得到足够的钱来付款。每家公司都有单独页面，把它的交易与自身的收入和现金放在一起。", co_go: "公司页面",
+      debt_h: "借来的钱", debt_sub: "为建设算力而发行的债券、取得的贷款，以及供应商提供的融资。",
+      debt_counted: "债券与贷款", debt_vf: "[[vf|供应商融资]]", debt_90: "近 90 天新增借款", debt_spv: "[[spv|特殊目的实体]]借款",
+      debt_take: "最大的三家借款方占关系图上全部债务的 {p}%；{s}% 由[[spv|特殊目的实体]]借入，这类债务不计入实际使用设备的公司的资产负债表。",
+      debt_take_0: "最大的三家借款方占关系图上全部债务的 {p}%。",
       tb_h: "最大借款方", n_deals: "{n} 笔",
-      cds_h: "信用违约互换", cds_sub: "为该公司债务购买违约保险每年需支付的费用，据媒体报道（100 个基点 = 每年 1%）。数值越高，代表市场认为风险越大。按利差从高到低。",
-      bp: "{v} 个基点", cds_ch: "自 {d} 起 {c}", cds_flat: "自 {d} 起未变", cds_one: "仅一次报价（{d}）",
-      loops_h: "循环交易", loops_sub: "资金绕一圈回到原处：A 付给 B，B 付给 C，C 再付给 A。按最大一段从大到小排列，与关系图的循环交易页相同；循环的强度取决于最小的一段。",
+      cds_h: "为它们的债务投保要花多少钱", cds_sub: "[[cds|信用违约互换（CDS）]]是防范公司不还债的保险。下列数字是为 1 万美元债务投保一年的价格，据媒体报道（100 个[[bp|基点]] = 1% = 100 美元）。价格高或者上升，说明贷款方认为风险更大。按涨幅从大到小。",
+      bp: "{v} 个基点", cds_per: "每年 {v}", cds_up: "自 {d} 起上升 {c}", cds_down: "自 {d} 起下降 {c}", cds_flat: "自 {d} 起未变", cds_one: "仅一次报价（{d}）", cds_spark: "{a} 至 {b} 的 {n} 次媒体报价",
+      cds_take: "{m} 的价格涨幅最大（上升 {c}，至每 1 万美元每年 {v}）；{t} 的价格最高（{tv}）。", cds_take_top: "{t} 的价格最高：每 1 万美元债务每年 {tv}。",
+      cds_watch: "每个报价的日期。这些是新闻报道中刊出的水平，并非实时价格。",
+      loops_h: "绕圈流动的资金", loops_sub: "[[loop|循环交易]]指 A 付款给 B，同时 B 又付款给 A 或投资 A。同一笔钱可能既算作一家公司的收入，又算作另一家的投资，增长因此可能显得比实际更大。循环的强度取决于金额最小的一段。",
       loop_2: "双向循环", loop_3: "三方循环", loop_n: "{n} 方循环", loop_min: "最小一段 {v}", loop_map: "在关系图中显示",
+      loops_all: "显示最大的 {n} 个循环", loops_less: "只显示前 {n} 个",
+      loops_take: "关系图上共有 {n} 个循环。最大的一个是 {c}，其中最大一段为 {x}，但能走完整个循环的只有 {v}。", loops_take_0: "关系图上共有 {n} 个循环，最大的一个是 {c}。", loops_go: "关系图上的全部循环",
       notes_h: "合计的统计口径",
       disc: "仅作描述，不构成投资建议。Descriptive only, not investment advice.",
       licence: "数据 CC BY 4.0 · 代码 MIT。引用格式", built: "数据于 {t} 依据关系图的 graph.json 与变动记录生成。",
       nodata_h: "暂无看板数据", nodata_p: "数据来自 data/v1/dashboard.json，每次发布时与关系图一同重建。请稍后再试，或打开关系图。",
       nodata_local: "在本地运行代码库？请先运行 python -m monitor dashboard，它会写出本页读取的 _dashboard/dashboard.json。",
       retry: "重试",
-      close: "关闭", d_amount: "计入金额", d_stated: "金额说明（英文原文）", d_status: "状态", d_conf: "可信度", d_ann: "公布日期", d_added: "收录日期", d_src: "来源", d_id: "交易编号",
-      d_headline: "公布规模 {v}：仅在广义口径中显示，并非已承诺金额。", d_cont: "担保：或有风险敞口 {v}，不计入合计。",
+      d_what: { order: "订单：{a} 同意向 {b} 付款，购买芯片、算力等商品或服务。", investment: "投资：{a} 向 {b} 出资，通常换取该公司的股权。",
+        debt: "债务：{a} 把钱借给 {b}，{b} 须还本付息。", lease: "租赁：{a} 向 {b} 支付租金，租用数据中心场地或设备。",
+        vendor_financing: "供应商融资：{a} 借钱给自己的客户 {b}，让客户有钱采购。", guarantee: "担保：{a} 承诺，如果欠款的一方付不出钱，就由它付给 {b}。" },
+      gl: { counted: ["计入金额（已承诺金额）", "公司在法律上有义务支付或已经支付的钱。合计只包含这一部分。"],
+        headline: ["已公布但不具约束力", "新闻稿中的数字，例如“最高 1000 亿美元”或某项计划。目前没有人有义务支付，因此不计入合计。"],
+        broad: ["广义口径", "合计加上担保和已公布但不具约束力的数字。它反映的是意向，不是欠款。"],
+        guarantee: ["担保", "承诺在他人无力付款时代为支付。只有发生这种情况才需要付款（属于“或有”金额），因此从不计入合计。"],
+        confirmed: ["公司已确认", "载于公司向监管机构提交的文件或官方公告。"],
+        reported: ["媒体报道", "由主要媒体援引具名消息来源报道，但未获公司确认。"],
+        replaced: ["已被取代", "一笔更新的交易（如再融资或扩容）取代了这一笔。只计入新的那一笔，同一笔钱不会算两次。"],
+        loop: ["循环交易", "资金绕一圈：A 付款给 B，B 又付款给 A 或投资 A。同一笔钱可能既算作一方的收入，又算作另一方的投资。"],
+        cds: ["信用违约互换（CDS）", "贷款方为防范公司不还债而购买的保险。价格按年报价；价格越高，说明贷款方认为风险越大。"],
+        bp: ["基点", "万分之一，即 0.01%。CDS 价格为 100 个基点，意味着每年支付 1%：每为 1 万美元债务投保，一年需付 100 美元。"],
+        spv: ["特殊目的实体（SPV）", "为某一个项目单独设立的公司，例如用来持有芯片或数据中心并以其作抵押借款。它的债务不计入实际使用设备的公司的账目。"],
+        vf: ["供应商融资", "供应商把钱借给客户，让客户购买供应商自己的产品。"] },
+      close: "关闭", d_amount: "[[counted|计入金额]]", d_stated: "金额说明（英文原文）", d_status: "状态", d_conf: "可信度", d_ann: "公布日期", d_added: "收录日期", d_src: "来源", d_id: "交易编号",
+      d_headline: "公布规模 {v}：[[headline|不具约束力]]，因此不计入合计。", d_cont: "[[guarantee|担保]]金额最高 {v}：只有对方付不出钱时才需要支付，因此不计入合计。",
       d_map: "在关系图中查看（含全部来源）→", d_party: "在关系图中查看{c}",
       roles: { order: ["买方（付款）", "卖方（收款）"], investment: ["投资方（出资）", "被投资方（收款）"], debt: ["贷款方（出资）", "借款方（收款）"],
         lease: ["承租方（付租金）", "出租方（收款）"], vendor_financing: ["融资提供方", "受益方（收款）"], guarantee: ["担保方", "被担保方"] },
       tags: { "new": "新增", top: "前 20 位", changed: "有变动", circular: "循环交易", big: "100 亿美元以上", recent: "近期 10 亿美元以上" },
+      kinds_plain: { order: "订单", investment: "投资", debt: "债券与贷款", lease: "租赁", vendor_financing: "供应商融资", guarantee: "担保" },
       kind: { order: "订单", investment: "投资", debt: "债务", lease: "租赁", vendor_financing: "供应商融资", guarantee: "担保" },
       status: { announced: "已公布", signed: "已签署", in_progress: "进行中", completed: "已完成", cancelled: "已取消", reported: "仅有报道" },
-      conf: { confirmed: "公告确认", reported: "媒体报道", unverified: "未核实" },
-      group: { hyperscaler: "云巨头", model_lab: "大模型公司", chip: "芯片", neocloud: "新兴算力云", datacenter: "数据中心", energy: "能源", financier: "金融机构", spv: "SPV 与合资公司", other: "其他" }
+      conf: { confirmed: "公司已确认（文件或公告）", reported: "媒体报道", unverified: "未核实" },
+      group: { hyperscaler: "云巨头", model_lab: "大模型公司", chip: "芯片", neocloud: "新兴算力云", datacenter: "数据中心", energy: "能源", financier: "金融机构", spv: "项目公司（SPV 与合资公司）", other: "其他" }
     }
   };
 
@@ -149,7 +275,7 @@
   }
   var D = null, ROOT = null, HOST = "page", OPTS = {};
   var state = { lang: "en", status: "loading", kind: "all", q: "", company: null, sort: { key: "amount", dir: -1 }, all: false,
-    tl: store.get(LS_TL) === "total" ? "total" : "kind", newMore: false, chgMore: false, coMore: false, drawer: null, lastFocus: null };
+    tl: store.get(LS_TL) === "total" ? "total" : "kind", newMore: false, chgMore: false, coMore: false, loopsAll: false, cdsMore: false, debtMore: false, drawer: null, lastFocus: null };
 
   function T(key, vars) {
     var s = STR[state.lang][key];
@@ -157,6 +283,8 @@
     if (s == null) return key;
     if (vars && typeof s === "string") s = s.replace(/\{(\w+)\}/g, function (m, k) { return vars[k] != null ? vars[k] : m; });
     if (vars && String(vars.n) === "1" && state.lang === "en") s = s.replace(/\bdeals\b/, "deal");
+    /* Chinese: a space only between Chinese and Latin text or digits, so a filled-in Chinese name loses the template's space */
+    if (vars && state.lang === "zh" && typeof s === "string") s = s.replace(/([\u3000-\u303f\u3400-\u9fff\uff00-\uffef“”]) +(?=[\u3000-\u303f\u3400-\u9fff\uff00-\uffef“”])/g, "$1");
     return s;
   }
   function colon() { return state.lang === "zh" ? "：" : ": "; }
@@ -203,6 +331,12 @@
     return ["$" + Math.round(n).toLocaleString("en-US"), ""];
   }
   function usd(n) { var p = usdParts(n); return p ? p[0] + p[1] : "—"; }
+  /* two amounts that round to the same figure: three more digits */
+  function usdFine(n) {
+    if (!isNum(n) || Math.abs(n) < 1e8) return usd(n);
+    if (state.lang === "zh") return Math.abs(n) >= 1e12 ? trimNum(n / 1e12, 4) + " 万亿美元" : trimNum(n / 1e8, 2) + " 亿美元";
+    return Math.abs(n) >= 1e12 ? "$" + trimNum(n / 1e12, 4) + "T" : "$" + trimNum(n / 1e9, 3) + "B";
+  }
   function usdOr(n) { return isNum(n) ? usd(n) : T("undisclosed"); }
   function bigNum(n) {
     var w = el("span"), p = usdParts(n);
@@ -257,9 +391,89 @@
     var c = el("section", "card"); c.id = "dash-" + id; c.setAttribute("aria-labelledby", c.id + "-h");
     var head = el("div", "card__head"), box = el("div");
     var h2 = el("h2", null, h); h2.id = c.id + "-h";
-    add(box, h2, sub ? el("p", "card__sub", sub) : null);
+    add(box, h2, sub ? rich(el("p", "card__sub"), sub) : null);
     add(head, box); add(c, head);
     return c;
+  }
+  function narrow() { return ((ROOT && ROOT.clientWidth) || window.innerWidth) < 760; }
+  /* shares arrive as fractions (0.7738): formatting only */
+  function pct(x) { if (!isNum(x)) return "—"; var v = x * 100; return v > 0 && v < 10 ? trimNum(v, v < 1 ? 1 : 0) : String(Math.round(v)); }
+  function usdPlain(n) { return isNum(n) ? T("usd_plain", { v: fmtInt(n) }) : "—"; }
+  function signedUsd(n) { return isNum(n) && n ? (n > 0 ? "+" : "−") + usd(Math.abs(n)) : ""; }
+  function halfName(h) { var m = /^(\d{4})-H([12])$/.exec(h || ""); return m ? T("half_" + m[2], { y: m[1] }) : String(h || "—"); }
+  function quarterName(q) { var m = /^(\d{4})-Q([1-4])$/.exec(q || ""); return m ? T("quarter", { y: m[1], q: m[2] }) : String(q || "—"); }
+  function companyHref(id) { return (state.lang === "zh" ? "zh/" : "") + "company/" + encodeURIComponent(id) + ".html"; }
+  function go(text, href) { var a = el("a", "dgo", text + " →"); a.href = href; return a; }
+  /* a link to a section of this page: the address is written from location.pathname (zh/dashboard.html has <base href="../">) */
+  function jump(id, text) {
+    var a = el("a", "dgo", text + " ↓"); a.href = location.pathname + location.search + "#dash-" + id;
+    a.addEventListener("click", function (ev) {
+      var t = $(id); if (!t) return;
+      ev.preventDefault(); t.scrollIntoView({ block: "start" });
+      var h = t.querySelector("h2"); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); }
+    });
+    return a;
+  }
+
+  /* ---------------------------------------------------------------- plain-words explainers
+     A string may mark a finance term as [[key|words shown]]: the words become a button that opens the term's
+     one-sentence explanation (STR.gl) next to it, by tap, click, Enter or Space; Escape or a tap elsewhere closes it. */
+  var gloss = { btn: null };
+  function glossEntry(key) { var g = STR[state.lang].gl || {}; return g[key] || STR.en.gl[key] || null; }
+  function rich(parent, text) {
+    var re = /\[\[(\w+)\|([^\]]+)\]\]/g, last = 0, m;
+    text = String(text == null ? "" : text);
+    while ((m = re.exec(text))) {
+      if (m.index > last) add(parent, text.slice(last, m.index));
+      add(parent, glossEntry(m[1]) ? termBtn(m[1], m[2]) : m[2]);
+      last = m.index + m[0].length;
+    }
+    if (last < text.length) add(parent, text.slice(last));
+    return parent;
+  }
+  function termBtn(key, label) {
+    var b = el("button", "dterm", label); b.type = "button";
+    b.setAttribute("aria-expanded", "false"); b.setAttribute("aria-controls", "dash-gloss"); b.title = T("gloss_what", { t: label });
+    b.addEventListener("click", function (ev) { ev.stopPropagation(); if (gloss.btn === b) closeGloss(true); else openGloss(key, b); });
+    return b;
+  }
+  function placeGloss() {
+    var box = $("gloss"), b = gloss.btn; if (!box || !b) return;
+    var r = b.getBoundingClientRect(), vw = document.documentElement.clientWidth, vh = window.innerHeight;
+    var w = Math.min(340, vw - 24); box.style.width = w + "px";
+    var left = Math.max(12, Math.min(r.left, vw - w - 12)), h = box.offsetHeight;
+    var top = r.bottom + 6; if (top + h > vh - 8 && r.top - h - 6 > 8) top = r.top - h - 6;
+    box.style.left = left + "px"; box.style.top = top + "px";
+  }
+  function openGloss(key, b) {
+    var g = glossEntry(key), box = $("gloss"); if (!g || !box) return;
+    closeGloss(false);
+    clear(box); add(box, el("strong", null, g[0]), el("span", null, g[1]));
+    gloss.btn = b; b.setAttribute("aria-expanded", "true");
+    box.hidden = false; placeGloss();
+  }
+  function closeGloss(refocus) {
+    var box = $("gloss"), b = gloss.btn;
+    if (box) box.hidden = true;
+    gloss.btn = null;
+    if (b) { b.setAttribute("aria-expanded", "false"); if (refocus && document.body.contains(b)) b.focus(); }
+  }
+  function buildGloss() {
+    var box = el("div", "dgloss"); box.id = "dash-gloss"; box.hidden = true; box.setAttribute("role", "note"); box.setAttribute("aria-live", "polite");
+    add(ROOT, box);
+    document.addEventListener("click", function (ev) { if (gloss.btn && !box.contains(ev.target)) closeGloss(false); });
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && gloss.btn) { ev.stopPropagation(); closeGloss(true); } }, true);
+    window.addEventListener("scroll", function () { if (gloss.btn) placeGloss(); }, true);
+    window.addEventListener("resize", function () { if (gloss.btn) closeGloss(false); });
+  }
+  /* the sentence a panel ends with, and where it helps what to keep an eye on (with a link to it) */
+  function takeaway(card, text, watch, link) {
+    if (!text && !watch && !link) return;
+    var box = el("div", "dtake");
+    if (text) add(box, rich(add(el("p"), el("b", null, T("take") + colon())), text));
+    if (watch) { var w = rich(add(el("p", "dtake__w"), el("b", null, T("watch") + colon())), watch); if (link) add(w, " ", link); add(box, w); }
+    else if (link) add(box, add(el("p", "dtake__w"), link));
+    add(card, box);
   }
 
   var DEALS = [], BYID = {};
@@ -374,6 +588,51 @@
     add(box, a);
   }
 
+  /* ---------------------------------------------------------------- what matters now
+     Three to five sentences from D.insights (monitor/dashboard.py computes every fact), each with a place to look. */
+  function renderBrief(main) {
+    var ins = D.insights; if (!ins || typeof ins !== "object") return;
+    var items = [], page = !isMap();
+    var pay = ins.payers;
+    if (pay && arr(pay.top).length === 2 && isNum(pay.share)) {
+      items.push([T("b_pay", { a: name(pay.top[0].id), b: name(pay.top[1].id), p: pct(pay.share), v: usd(pay.usd), t: usd(pay.base_usd) }),
+        page ? go(T("b_pay_go", { a: name(pay.top[0].id) }), "investors.html#whatif") : null]);
+    }
+    var of = ins.orders_firm || {}, h1 = of.latest, h0 = of.previous;
+    if (h1 && isNum(h1.firm_share)) {
+      var hv = { h: halfName(h1.half), p: pct(h1.firm_share), v: usd(h1.firm_usd), u: usd(h1.announced_usd) };
+      if (h0 && isNum(h0.firm_share)) { hv.h0 = halfName(h0.half); hv.p0 = pct(h0.firm_share); }
+      items.push([T(hv.h0 ? (h1.firm_share < h0.firm_share ? "b_firm_down" : "b_firm_up") : "b_firm_one", hv), page ? go(T("b_firm_go"), MAP_URL + "?view=table") : null]);
+    }
+    var mix = ins.mix || {}, q1 = mix.latest, q0 = mix.compare;
+    if (q1 && isNum(q1.order_share) && isNum(q1.financing_share)) {
+      var qv = { q: quarterName(q1.quarter), sofar: mix.partial ? T("b_sofar") : "", f: pct(q1.financing_share), o: pct(q1.order_share) };
+      if (q0 && isNum(q0.order_share)) { qv.q0 = quarterName(q0.quarter); qv.o0 = pct(q0.order_share); }
+      items.push([T(qv.q0 ? (q1.financing_share > q1.order_share ? "b_mix_fin" : "b_mix_ord") : "b_mix_one", qv), page ? jump("timeline", T("b_mix_go")) : null]);
+    }
+    var mv = ins.largest_move;
+    if (mv && mv.id && isNum(mv.impact_usd) && mv.impact_usd) {
+      var mk = mv.type === "new" ? "b_move_new" : mv.type === "cancelled" ? "b_move_cancelled" : mv.impact_usd > 0 ? "b_move_up" : "b_move_down", act = null;
+      if (BYID[mv.id]) { act = el("button", "dgo", T("b_move_go") + " →"); act.type = "button"; act.addEventListener("click", function (ev) { openDeal(mv.id, act, ev); }); }
+      items.push([T(mk, { t: title(mv), v: usd(Math.abs(mv.impact_usd)) }), act]);
+    }
+    var ct = (ins.cds || {}).top;
+    if (ct && ct.id && isNum(ct.per_10k_usd)) {
+      var cv = { c: name(ct.id), v: usdPlain(ct.per_10k_usd), d: fmtDate(ct.as_of) }, ck = "b_cds_one";
+      if (isNum(ct.change_bp) && ct.change_bp) { ck = ct.change_bp > 0 ? "b_cds_up" : "b_cds_down"; cv.v0 = usdPlain(ct.first_bp); cv.d0 = fmtDate(ct.first_as_of); }
+      items.push([T(ck, cv), page ? go(T("b_cds_go", { c: name(ct.id) }), companyHref(ct.id)) : null]);
+    }
+    if (!items.length) return;
+    var c = section("brief", T("b_h"), T("b_sub")), ol = el("ol", "dbrief");
+    c.className += " card--brief";
+    items.forEach(function (it) {
+      var li = el("li"), p = rich(el("p"), it[0]);
+      add(li, p, it[1] ? add(el("p", "dbrief__go"), it[1]) : null); add(ol, li);
+    });
+    add(c, ol, el("p", "dbrief__note", T("b_note")));
+    add(main, c);
+  }
+
   /* ---------------------------------------------------------------- KPIs */
   function kpiTile(label, value, note) {
     var t = el("div", "kpi"), tv = el("div", "kpi__value"); add(tv, bigNum(value));
@@ -391,9 +650,10 @@
       return add(main, r3);
     }
     var row = el("section", "kpis"); row.setAttribute("aria-label", T("k_total"));
-    var hero = el("div", "kpi kpi--hero");
+    var hero = el("div", "kpi kpi--hero"), ins = D.insights || {};
     var v = el("div", "kpi__value"); add(v, bigNum(k.total_usd));
     add(hero, el("div", "kpi__label", T("k_total")), v);
+    if (isNum(k.broad_usd)) add(hero, rich(el("p", "kpi__explain"), T("k_explain", { h: usd(k.headline_usd), g: usd(k.contingent_usd), b: usd(k.broad_usd) })));
     var c = isNum(k.confirmed_usd) ? k.confirmed_usd : 0, r = isNum(k.reported_usd) ? k.reported_usd : 0, s = c + r;
     if (s > 0) {
       var split = el("div", "split"); split.setAttribute("role", "img");
@@ -406,15 +666,22 @@
       add(lg, add(el("span"), i1, T("k_conf") + " " + usd(c) + " · " + pc + "%"), add(el("span"), i2, T("k_rep") + " " + usd(r) + " · " + (100 - pc) + "%"));
       add(hero, split, lg);
     }
-    if (isNum(k.binding_usd)) add(hero, el("div", "kpi__note", T("k_binding", { v: usd(k.binding_usd) })));
-    if (isNum(k.broad_usd)) add(hero, el("div", "broad", T("k_broad", { v: usd(k.broad_usd) })));
+    if (isNum(ins.confirmed_share)) takeaway(hero, T("k_take", { p: pct(ins.confirmed_share) }));
+    var rule = ins.rule;
+    if (rule && rule.restated && rule.cut_usd) {
+      var why = el("details", "kpi__rule");
+      add(hero, add(why, el("summary", null, T("k_rule_q")), el("p", null, T("k_rule", { d: fmtDate(rule.date), n: fmtInt(rule.restated), v: usd(rule.cut_usd) }))));
+    }
     add(row, hero);
 
     var cont = el("div", "kpi kpi--cont"), cv = el("div", "kpi__value"); add(cv, bigNum(k.contingent_usd));
-    add(cont, el("div", "kpi__label", T("k_cont")), cv, el("span", "tagline", T("k_cont_tag")), el("div", "kpi__note", T("k_cont_note")));
+    add(cont, add(el("div", "kpi__label"), termBtn("guarantee", T("k_cont"))), cv, el("span", "tagline", T("k_cont_tag")), el("div", "kpi__note", T("k_cont_note")));
     add(row, cont);
     add(row, kpiTile(T("k_new7"), (k.new_7d || {}).usd, T("k_deals_n", { n: fmtInt((k.new_7d || {}).count) })),
-      kpiTile(T("k_new30"), (k.new_30d || {}).usd, T("k_deals_n", { n: fmtInt((k.new_30d || {}).count) })));
+      /* the map's "last 30 days" card counts by announcement date; say both here so the two pages agree */
+      kpiTile(T("k_new30"), (k.new_30d || {}).usd, isNum((k.announced_30d || {}).usd)
+        ? T("k_new30_note", { n: fmtInt((k.new_30d || {}).count), m: fmtInt(k.announced_30d.count), v: usd(k.announced_30d.usd) })
+        : T("k_deals_n", { n: fmtInt((k.new_30d || {}).count) })));
     var dt = el("div", "kpi"), dv = el("div", "kpi__value", fmtInt(k.deals));
     add(dt, el("div", "kpi__label", T("k_deals")), dv, el("div", "kpi__note", T("k_deals_note", { a: fmtInt(k.deals_with_amount), c: fmtInt(k.companies) })));
     add(row, dt);
@@ -435,17 +702,19 @@
     var c = section("new", T("new_h"), T("new_sub"));
     var ids = arr(D.new_ids).filter(function (id) { return BYID[id]; });
     if (!ids.length) { add(c, el("p", "dempty", T("new_empty"))); return add(parent, c); }
-    var lim = state.newMore ? ids.length : 6, ul = el("ul", "dfeed");
+    var page = narrow() ? 4 : 6, lim = state.newMore ? ids.length : page, ul = el("ul", "dfeed");
     ids.slice(0, lim).forEach(function (id) {
       var d = BYID[id], amt = dealAmount(d);
       add(ul, feedItem(d, isNum(amt) ? usd(amt) : T("undisclosed"), [name(d.from) + " → " + name(d.to) + " · " + L("kind", d.kind) + (d.added ? " · " + T("added", { d: fmtDate(d.added) }) : "")]));
     });
     add(c, ul);
-    if (ids.length > 6) {
-      var m = el("button", "more", state.newMore ? T("less") : T("more", { n: ids.length - 6 })); m.type = "button";
+    if (ids.length > page) {
+      var m = el("button", "more", state.newMore ? T("less") : T("more", { n: ids.length - page })); m.type = "button";
       m.addEventListener("click", function () { state.newMore = !state.newMore; render(); });
       add(c, m);
     }
+    var nw = (D.insights || {}).new;
+    if (nw && nw.count) takeaway(c, nw.usd && nw.top_kind ? T("new_take", { n: fmtInt(nw.count), v: usd(nw.usd), k: L("kinds_plain", nw.top_kind) }) : T("new_take_0", { n: fmtInt(nw.count) }));
     add(parent, c);
   }
   function fieldVal(f, v) {
@@ -457,31 +726,59 @@
     if (f === "from" || f === "to") return name(v);
     return String(v);
   }
-  function renderChanges(parent) {
-    var c = section("changes", T("chg_h"), T("chg_sub"));
-    var list = arr(D.changes).filter(function (x) { return x && x.fields && typeof x.fields === "object"; });
-    if (!list.length) { add(c, el("p", "dempty", T("chg_empty"))); return add(parent, c); }
-    var lim = state.chgMore ? list.length : 6, ul = el("ul", "dfeed");
-    list.slice(0, lim).forEach(function (x) {
-      var d = BYID[x.id], diffs = [];
-      Object.keys(x.fields).forEach(function (f) {
-        var fv = x.fields[f] || {};
-        var line = el("span", "diff");
-        add(line, el("b", null, T("f_" + f) + colon()), fieldVal(f, fv.from) + " → ", el("span", "to", fieldVal(f, fv.to)));
-        diffs.push(line);
-      });
-      diffs.push(el("span", "small", fmtDate(x.date)));
-      var li = feedItem(d || { id: x.id, title_en: x.title_en, title_zh: x.title_zh, kind: null }, "", diffs);
-      li.querySelector(".dfeed__title").textContent = title(x.title_en || x.title_zh ? x : d);
-      if (d) li.querySelector(".kdot").replaceWith(kdot(d.kind));
-      add(ul, li);
-    });
-    add(c, ul);
-    if (list.length > 6) {
-      var m = el("button", "more", state.chgMore ? T("less") : T("more", { n: list.length - 6 })); m.type = "button";
-      m.addEventListener("click", function () { state.chgMore = !state.chgMore; render(); });
-      add(c, m);
+  /* what happened to a deal, in words (D.moves: monitor/dashboard.py names the type and the money it moves) */
+  function moveText(m) {
+    var f = m.fields || {}, st = f.status || {}, am = f.amount_usd || {};
+    function ab(field, o) { return { a: fieldVal(field, o.from), b: fieldVal(field, o.to) }; }
+    switch (m.type) {
+      case "cancelled": return isNum(m.impact_usd) && m.impact_usd ? T("m_cancelled", { v: usd(Math.abs(m.impact_usd)) }) : T("m_cancelled_0");
+      case "removed": return T("m_removed");
+      case "replaced": return T("m_replaced");
+      case "amount":
+        var v = ab("amount_usd", am);
+        if (v.a === v.b && isNum(am.from) && isNum(am.to)) v = { a: usdFine(am.from), b: usdFine(am.to) };   /* $4.3B → $4.347B */
+        return T(am.from == null ? "m_counted" : am.to == null ? "m_uncounted" : "m_amount", v);
+      case "firm": return T("m_firm", ab("status", st));
+      case "party": return T("m_party", f.from ? ab("from", f.from) : ab("to", f.to || {}));
+      case "kind": return T("m_kind", ab("kind", f.kind || {}));
+      case "confidence": return T("m_confidence", ab("confidence", f.confidence || {}));
+      case "headline": return T("m_headline", ab("amount_usd", f.headline_usd || {}));
+      default: return T("m_status", ab("status", st));
     }
+  }
+  function renderChanges(parent) {
+    var c = section("changes", T("chg_h"), T("chg_sub")), mv = D.moves && typeof D.moves === "object" ? D.moves : {};
+    var list = arr(mv.items).filter(function (x) { return x && x.id && x.type; }), rt = mv.routine || {}, quiet = arr(rt.items);
+    if (!list.length && !rt.count) { add(c, el("p", "dempty", T("chg_empty"))); return add(parent, c); }
+    if (!list.length) add(c, el("p", "dempty", T("chg_none")));
+    else {
+      var page = narrow() ? 4 : 6, lim = state.chgMore ? list.length : page, ul = el("ul", "dfeed");
+      list.slice(0, lim).forEach(function (x) {
+        var d = BYID[x.id];
+        var li = feedItem(d || { id: x.id, title_en: x.title_en, title_zh: x.title_zh, kind: x.kind }, signedUsd(x.impact_usd),
+          [rich(el("span", "diff"), moveText(x)), el("span", "small", fmtDate(x.date))]);
+        li.querySelector(".dfeed__title").textContent = title(x.title_en || x.title_zh ? x : d);
+        add(ul, li);
+      });
+      add(c, ul);
+      if (list.length > page) {
+        var m = el("button", "more", state.chgMore ? T("less") : T("more", { n: list.length - page })); m.type = "button";
+        m.addEventListener("click", function () { state.chgMore = !state.chgMore; render(); });
+        add(c, m);
+      }
+    }
+    if (rt.count) {
+      /* the settlements, one line: open it for the list */
+      var det = el("details", "dfold"), ql = el("ul", "dfold__list");
+      add(det, el("summary", null, rt.settled ? T("m_routine", { n: fmtInt(rt.settled), b: fmtInt(rt.bond_sales) }) : T("m_routine_0", { n: fmtInt(rt.count) })));
+      quiet.forEach(function (x) {
+        var li = el("li"), b = el("button", "dfold__btn", title(BYID[x.id] || x)); b.type = "button";
+        if (BYID[x.id]) b.addEventListener("click", function (ev) { openDeal(x.id, b, ev); }); else b.disabled = true;
+        add(ql, add(li, b, el("span", "small", fmtDate(x.date))));
+      });
+      add(c, add(det, ql));
+    }
+    takeaway(c, !mv.money_count || !mv.net_usd ? T("chg_take_quiet") : T(mv.net_usd > 0 ? "chg_take_net" : "chg_take_net_down", { v: usd(Math.abs(mv.net_usd)) }));
     add(parent, c);
   }
 
@@ -546,6 +843,8 @@
     var coBox = el("span"); coBox.id = "dash-co-filter"; add(bar, coBox);
     add(c, bar);
     var holder = el("div"); holder.id = "dash-deal-table"; add(c, holder);
+    var dl = (D.insights || {}).deals;
+    if (dl && dl.top_n && isNum(dl.share)) takeaway(c, T("deals_take", { n: fmtInt(dl.top_n), p: pct(dl.share), v: usd(dl.top_usd) }));
     add(main, c);
     fillTable();
   }
@@ -580,7 +879,7 @@
       add(holder, add(e, cl));
       return;
     }
-    var page = (ROOT.clientWidth || window.innerWidth) < 760 ? 10 : 25, shown = state.all ? list : list.slice(0, page);
+    var page = narrow() ? 6 : 25, shown = state.all ? list : list.slice(0, page);
     var wrap = el("div", "tablewrap"), tbl = el("table"), thead = el("thead"), hr = el("tr");
     var cols = [["date", "c-date", "col_date"], [null, "c-party", "col_from"], [null, "c-party", "col_to"], [null, "c-deal", "col_deal"],
       ["kind", "c-kind", "col_kind"], ["status", "c-status", "col_status"], ["amount", "c-amt", "col_amount"]];
@@ -607,10 +906,10 @@
       if (state.drawer === d.id) tr.className = "sel";
       var amt = dealAmount(d), ac = el("td", "c-amt");
       if (isNum(amt)) { add(ac, usd(amt)); if (d.kind === "guarantee") add(ac, el("span", "small", T("contingent"))); }
-      else { add(ac, el("span", "undis", T("undisclosed"))); if (isNum(d.headline_usd)) add(ac, el("span", "small", T("headline", { v: usd(d.headline_usd) }))); }
+      else { add(ac, el("span", "undis", T(isNum(d.headline_usd) ? "nofirm" : "undisclosed"))); if (isNum(d.headline_usd)) add(ac, el("span", "small", T("headline", { v: usd(d.headline_usd) }))); }
       var dc = el("td", "c-deal");
       add(dc, el("div", "t", title(d)), el("div", "p", name(d.from) + " → " + name(d.to)));
-      var m = el("div", "m"); add(m, add(el("span", "kindcell"), kdot(d.kind), L("kind", d.kind)), " · " + L("status", d.status)); add(dc, m);
+      var m = el("div", "m"); add(m, add(el("span", "kindcell"), kdot(d.kind), L("kind", d.kind)), " · " + L("status", d.status) + " · " + fmtDate(d.announced)); add(dc, m);
       add(tr, el("td", "c-date", fmtDate(d.announced)), el("td", "c-party", name(d.from)), el("td", "c-party", name(d.to)), dc,
         add(el("td", "c-kind"), add(el("span", "kindcell"), kdot(d.kind), L("kind", d.kind))),
         add(el("td", "c-status"), el("span", "pill" + (BINDING[d.status] ? " bind" : ""), L("status", d.status))), ac);
@@ -678,6 +977,9 @@
       var tw = el("div", "tablewrap"); add(tw, tbl);
       add(det, sum, tw); add(c, det);
     }
+    var ins = D.insights || {}, pk = ins.peak_month, q1 = (ins.mix || {}).latest;
+    if (pk && pk.month) takeaway(c, T("tl_take", { m: fmtMonth(pk.month), v: usd(pk.usd) }) +
+      (q1 && isNum(q1.financing_share) && isNum(q1.order_share) ? T("tl_take_fin", { q: quarterName(q1.quarter), f: pct(q1.financing_share), o: pct(q1.order_share) }) : ""));
     add(main, c);
     drawTimeline();
   }
@@ -757,9 +1059,9 @@
     var max = 1;
     list.forEach(function (x) { max = Math.max(max, x.out_usd || 0, x.in_usd || 0); });
     var g = el("div", "co"), h = el("div", "co__head");
-    add(h, el("span", null, T("co_name")), el("span", "r", T("co_out") + " ◀"), el("span", null, "▶ " + T("co_in")), el("span", "r", T("co_bor")), el("span", "r", T("co_cds")));
+    add(h, el("span", null, T("co_name")), el("span", "r", T("co_out") + " ◀"), el("span", null, "▶ " + T("co_in")), el("span", "r", T("co_bor")), rich(el("span", "r"), T("co_cds")));
     add(g, h);
-    var lim = state.coMore ? list.length : 12;
+    var page = narrow() ? 6 : 12, lim = state.coMore ? list.length : page;
     list.slice(0, lim).forEach(function (x) {
       var b = el("button", "co__row"); b.type = "button"; b.id = "dash-co-" + x.id;
       b.setAttribute("aria-pressed", state.company === x.id ? "true" : "false");
@@ -770,7 +1072,7 @@
         return s;
       }
       var bo = el("span", "r co__bor dnum", isNum(x.borrowed_usd) && x.borrowed_usd > 0 ? usd(x.borrowed_usd) : "—"); bo.setAttribute("data-l", T("co_bor"));
-      var cd = el("span", "co__cds"); add(cd, cdsCell(x.cds)); cd.setAttribute("data-l", "CDS");
+      var cd = el("span", "co__cds"); add(cd, cdsCell(x.cds)); cd.setAttribute("data-l", T("co_cds_short"));
       add(b, nm, bar("bar--out", x.out_usd, T("co_out")), bar("bar--in", x.in_usd, T("co_in")), bo, cd);
       b.addEventListener("click", function (ev) {
         var on = state.company !== x.id;
@@ -788,11 +1090,14 @@
       add(g, b);
     });
     add(c, g);
-    if (list.length > 12) {
-      var m = el("button", "more", state.coMore ? T("less") : T("more", { n: list.length - 12 })); m.type = "button";
+    if (list.length > page) {
+      var m = el("button", "more", state.coMore ? T("less") : T("more", { n: list.length - page })); m.type = "button";
       m.addEventListener("click", function () { state.coMore = !state.coMore; render(); });
       add(c, m);
     }
+    var ins = D.insights || {}, pay = ins.payers, rc = ins.receiver;
+    if (pay && arr(pay.top).length === 2 && rc && rc.id) takeaway(c, T("co_take", { a: name(pay.top[0].id), b: name(pay.top[1].id), r: name(rc.id), v: usd(rc.usd) }),
+      isMap() ? null : T("co_watch"), isMap() ? null : go(T("co_go"), (state.lang === "zh" ? "zh/" : "") + "company/"));
     add(parent, c);
   }
 
@@ -808,39 +1113,71 @@
     });
     return w;
   }
+  function moreBtn(id, open, n, flip) {
+    var m = el("button", "more", open ? T("less") : T("more", { n: n })); m.type = "button"; m.id = "dash-" + id;
+    m.addEventListener("click", function () { flip(); render(); focusEl($(id)); });
+    return m;
+  }
   function renderDebt(parent) {
-    var c = section("debt", T("debt_h"), null), dbt = D.debt || {};
+    var c = section("debt", T("debt_h"), T("debt_sub")), dbt = D.debt || {};
     var bk = {}; arr(D.by_kind).forEach(function (k) { if (k && k.kind) bk[k.kind] = k; });
     var figs = el("div", "figs");
-    function fig(v, l, n) { var f = el("div"), fv = el("div", "fig__v"); add(fv, bigNum(v)); add(f, fv, el("div", "fig__l", l + (n != null ? " · " + T("n_deals", { n: fmtInt(n) }) : ""))); return f; }
+    function fig(v, l, n) { var f = el("div"), fv = el("div", "fig__v"); add(fv, bigNum(v)); add(f, fv, add(rich(el("div", "fig__l"), l), n != null ? " · " + T("n_deals", { n: fmtInt(n) }) : null)); return f; }
     add(figs, fig((bk.debt || {}).usd, T("debt_counted"), (bk.debt || {}).count), fig((bk.vendor_financing || {}).usd, T("debt_vf"), (bk.vendor_financing || {}).count),
       fig((dbt.recent_90d || {}).usd, T("debt_90"), (dbt.recent_90d || {}).count), fig(dbt.spv_usd, T("debt_spv"), null));
     add(c, figs);
     var tb = arr(dbt.top_borrowers).filter(function (x) { return x && x.id; });
     if (tb.length) {
       add(c, el("h3", null, T("tb_h")));
-      var mx = Math.max.apply(null, tb.map(function (x) { return x.usd || 0; }).concat([1]));
-      add(c, hbars(tb.map(function (x) { return { name: name(x.id), v: x.usd, label: usd(x.usd) + " · " + T("n_deals", { n: fmtInt(x.count) }) }; }), "hbar--debt", mx));
+      var mx = Math.max.apply(null, tb.map(function (x) { return x.usd || 0; }).concat([1])), few = narrow() ? 5 : tb.length;
+      add(c, hbars((state.debtMore ? tb : tb.slice(0, few)).map(function (x) { return { name: name(x.id), v: x.usd, label: usd(x.usd) + " · " + T("n_deals", { n: fmtInt(x.count) }) }; }), "hbar--debt", mx));
+      if (tb.length > few) add(c, moreBtn("debt-more", state.debtMore, tb.length - few, function () { state.debtMore = !state.debtMore; }));
     }
-    var cds = arr(D.cds).filter(function (x) { return x && x.id && isNum(x.bp); }).sort(function (a, b) { return b.bp - a.bp; });
-    if (cds.length) {
-      var h3 = el("h3", null, T("cds_h")); add(c, h3, el("p", "card__sub", T("cds_sub")));
-      var cm = cds[0].bp, w = el("div", "hbars"); w.style.marginTop = "8px";
-      cds.forEach(function (x) {
-        var row = el("div", "hbar hbar--cds"), nm = el("span", "nm", name(x.id));
-        var sub;
-        if (isNum(x.first_bp) && x.first_as_of && x.first_as_of !== x.as_of) {
-          var ch = Math.round(x.bp - x.first_bp);
-          sub = ch ? T("cds_ch", { c: (ch > 0 ? "+" : "") + ch, d: fmtDate(x.first_as_of) }) : T("cds_flat", { d: fmtDate(x.first_as_of) });
-          var s = el("span", "sub"); add(s, ch ? el("span", ch > 0 ? "up" : "down", ch > 0 ? "▲ " : "▼ ") : null, sub); add(nm, s);
-        } else add(nm, el("span", "sub", T("cds_one", { d: fmtDate(x.as_of) })));
-        var tr = el("span", "tr"), f = el("span", "f"); f.style.width = Math.max(1, x.bp / cm * 60) + "%";
-        add(tr, f, el("span", "v", T("bp", { v: fmtInt(x.bp) }) + (x.tenor ? " · " + x.tenor : "")));
-        tr.title = fmtDate(x.as_of);
-        add(w, add(row, nm, tr));
-      });
-      add(c, w);
-    }
+    var di = (D.insights || {}).debt;
+    if (di && isNum(di.top3_share)) takeaway(c, isNum(di.spv_share) && di.spv_share > 0 ? T("debt_take", { p: pct(di.top3_share), s: pct(di.spv_share) }) : T("debt_take_0", { p: pct(di.top3_share) }));
+    add(parent, c);
+  }
+  /* a company's quotes as a small line: where the price started, where it is now (the points are news quotes) */
+  function spark(series, label) {
+    var W = 84, H = 26, pad = 3, pts = arr(series).filter(function (q) { return q && isNum(q.bp) && parseTs(q.as_of); });
+    var svg = sv("svg", { viewBox: "0 0 " + W + " " + H, width: W, height: H, role: "img", "aria-label": label, "class": "dspark" });
+    if (!pts.length) return svg;
+    var xs = pts.map(function (q) { return parseTs(q.as_of).getTime(); }), ys = pts.map(function (q) { return q.bp; });
+    var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys);
+    function px(t) { return x1 > x0 ? pad + (t - x0) / (x1 - x0) * (W - 2 * pad) : W - pad; }
+    function py(v) { return y1 > y0 ? H - pad - (v - y0) / (y1 - y0) * (H - 2 * pad) : H / 2; }
+    if (pts.length > 1) add(svg, sv("polyline", { points: pts.map(function (q, i) { return px(xs[i]).toFixed(1) + "," + py(q.bp).toFixed(1); }).join(" "), fill: "none", stroke: "var(--cds)", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }));
+    add(svg, sv("circle", { cx: px(xs[xs.length - 1]).toFixed(1), cy: py(ys[ys.length - 1]).toFixed(1), r: 3, fill: "var(--cds)" }));
+    return svg;
+  }
+  function renderCds(parent) {
+    var byId = {}, rows = [];
+    arr(D.cds).forEach(function (x) { if (x && x.id && isNum(x.bp)) byId[x.id] = x; });
+    var ci = (D.insights || {}).cds || {};
+    arr(ci.order_by_change).forEach(function (id) { if (byId[id]) { rows.push(byId[id]); delete byId[id]; } });
+    arr(D.cds).forEach(function (x) { if (x && byId[x.id]) rows.push(x); });
+    if (!rows.length) return;
+    var c = section("cds", T("cds_h"), T("cds_sub")), w = el("div", "dcds");
+    var few = narrow() ? 5 : rows.length;
+    (state.cdsMore ? rows : rows.slice(0, few)).forEach(function (x) {
+      var row = el("div", "dcds__row"), nm = el("div", "dcds__n"), sub = el("span", "sub"), ch = x.change_bp;
+      var per = isNum(x.per_10k_usd) ? x.per_10k_usd : Math.round(x.bp);
+      if (isMap()) add(nm, el("span", "dcds__c", name(x.id)));
+      else { var a = el("a", "dcds__c", name(x.id)); a.href = companyHref(x.id); add(nm, a); }
+      if (isNum(ch) && ch) add(sub, el("span", ch > 0 ? "up" : "down", ch > 0 ? "▲ " : "▼ "), T(ch > 0 ? "cds_up" : "cds_down", { c: usdPlain(Math.abs(Math.round(ch))), d: fmtDate(x.first_as_of) }));
+      else if (isNum(ch)) add(sub, T("cds_flat", { d: fmtDate(x.first_as_of) }));
+      else add(sub, T("cds_one", { d: fmtDate(x.as_of) }));
+      add(nm, sub);
+      var ser = arr(x.series), val = el("div", "dcds__v");
+      add(val, el("b", "dnum", T("cds_per", { v: usdPlain(per) })), el("span", "small", T("bp", { v: fmtInt(x.bp) }) + (x.tenor ? " · " + x.tenor : "")), el("span", "small", fmtDate(x.as_of)));
+      add(w, add(row, nm, spark(ser, T("cds_spark", { n: fmtInt(ser.length), a: fmtDate(x.first_as_of || x.as_of), b: fmtDate(x.as_of) })), val));
+    });
+    add(c, w);
+    if (rows.length > few) add(c, moreBtn("cds-more", state.cdsMore, rows.length - few, function () { state.cdsMore = !state.cdsMore; }));
+    var top = ci.top, mv = ci.mover;
+    if (top && top.id) takeaway(c, mv && mv.id && isNum(mv.change_bp) && mv.change_bp > 0
+      ? T("cds_take", { m: name(mv.id), c: usdPlain(Math.round(mv.change_bp)), v: usdPlain(mv.per_10k_usd), t: name(top.id), tv: usdPlain(top.per_10k_usd) })
+      : T("cds_take_top", { t: name(top.id), tv: usdPlain(top.per_10k_usd) }), T("cds_watch"));
     add(parent, c);
   }
 
@@ -848,8 +1185,8 @@
   function renderLoops(main) {
     var loops = arr(D.circular).filter(function (l) { return l && arr(l.legs).length; });
     if (!loops.length) return;
-    var c = section("loops", T("loops_h"), T("loops_sub")), g = el("div", "dloops");
-    loops.forEach(function (l) {
+    var c = section("loops", T("loops_h"), T("loops_sub")), g = el("div", "dloops"), first = 3;
+    (state.loopsAll ? loops : loops.slice(0, first)).forEach(function (l) {
       var n = arr(l.entities).length || arr(l.legs).length;
       var card = el("div", "loop"), h = el("div", "loop__h");
       add(h, el("span", null, n === 2 ? T("loop_2") : n === 3 ? T("loop_3") : T("loop_n", { n: n })), el("span", null, T("loop_min", { v: usdOr(l.legs.some(function (g) { return !isNum(g.usd) || !(g.usd > 0); }) ? null : l.min_usd) })));
@@ -874,7 +1211,25 @@
       }
       add(card, h, el("p", "loop__chain", path.join(" → ")), ch, go); add(g, card);
     });
-    add(c, g); add(main, c);
+    add(c, g);
+    if (loops.length > first) {
+      var mb = el("button", "dbtn dloops__more", state.loopsAll ? T("loops_less", { n: first }) : T("loops_all", { n: loops.length })); mb.type = "button"; mb.id = "dash-loops-more";
+      mb.addEventListener("click", function () { state.loopsAll = !state.loopsAll; render(); focusEl($("loops-more")); });
+      add(c, mb);
+    }
+    var li = (D.insights || {}).loops, big = li && li.largest;
+    if (li && li.count && big && arr(big.entities).length) {
+      var chain = big.entities.map(name).concat([name(big.entities[0])]).join(" → ");
+      takeaway(c, isNum(big.min_usd) && big.min_usd > 0 && isNum(big.max_usd) ? T("loops_take", { n: fmtInt(li.count), c: chain, x: usd(big.max_usd), v: usd(big.min_usd) }) : T("loops_take_0", { n: fmtInt(li.count), c: chain }),
+        null, isMap() ? null : go(T("loops_go"), MAP_URL + "?view=loops"));
+    }
+    add(main, c);
+  }
+  function renderGlossary(main) {
+    var g = STR[state.lang].gl || STR.en.gl, det = el("details", "card dglossary"), dl = el("dl"); det.id = "dash-glossary";
+    add(det, el("summary", null, T("gloss_h")), el("p", "card__sub", T("gloss_sub")));
+    Object.keys(STR.en.gl).forEach(function (k) { var e = g[k] || STR.en.gl[k]; add(dl, el("dt", null, e[0]), el("dd", null, e[1])); });
+    add(main, add(det, dl));
   }
 
   /* ---------------------------------------------------------------- footer */
@@ -914,10 +1269,12 @@
     var pt = el("div", "parties");
     add(pt, party(roles[0], d.from), el("span", "ar", "→"), party(roles[1], d.to));
     add(dr, x, kicker, h, pt);
+    var what = (STR[state.lang].d_what || STR.en.d_what)[d.kind];
+    if (what) add(dr, el("p", "d-what", what.replace(/\{a\}/g, name(d.from)).replace(/\{b\}/g, name(d.to))));
     var amt = dealAmount(d);
-    add(dr, el("div", "kpi__label", T("d_amount")), el("div", "d-amt", d.kind === "guarantee" ? (isNum(amt) ? usd(amt) : T("undisclosed")) : isNum(d.counted_usd) && d.counted_usd ? usd(d.counted_usd) : (isNum(d.amount_usd) ? usd(d.amount_usd) : T("undisclosed"))));
-    if (d.kind === "guarantee") add(dr, el("p", "d-note", T("d_cont", { v: usdOr(amt) })));
-    if (isNum(d.headline_usd)) add(dr, el("p", "d-note", T("d_headline", { v: usd(d.headline_usd) })));
+    add(dr, rich(el("div", "kpi__label"), T("d_amount")), el("div", "d-amt", d.kind === "guarantee" ? (isNum(amt) ? usd(amt) : T("undisclosed")) : isNum(d.counted_usd) && d.counted_usd ? usd(d.counted_usd) : (isNum(d.amount_usd) ? usd(d.amount_usd) : T("undisclosed"))));
+    if (d.kind === "guarantee") add(dr, rich(el("p", "d-note"), T("d_cont", { v: usdOr(amt) })));
+    if (isNum(d.headline_usd)) add(dr, rich(el("p", "d-note"), T("d_headline", { v: usd(d.headline_usd) })));
     if (d.amount_text) { var at = el("div", "d-text"); add(at, el("span", "small", T("d_stated")), el("span", null, d.amount_text)); at.lang = "en"; add(dr, at); }
     var sum = state.lang === "zh" ? d.summary_zh || d.summary_en : d.summary_en || d.summary_zh;
     if (sum) add(dr, el("p", "d-sum", sum));
@@ -948,6 +1305,7 @@
     x.focus();
   }
   function closeDrawer() {
+    closeGloss(false);
     state.drawer = null;
     var dr = $("drawer"); if (!dr) return;
     dr.hidden = true; $("scrim").hidden = true;
@@ -971,16 +1329,19 @@
   function render() {
     if (!ROOT) return;
     if (isMap()) renderIntro(); else renderHeader();
+    closeGloss(false);
     var main = clear($("main"));
     try {
       if (!valid(D)) renderNoData(main);
       else {
+        renderBrief(main);
         renderKpis(main);
         var g = el("div", "grid2"); renderNew(g); renderChanges(g); add(main, g);
         renderDeals(main);
         if (!isMap()) renderTimeline(main);
-        var g2 = el("div", "grid75"); renderCompanies(g2); renderDebt(g2); add(main, g2);
+        var g2 = el("div", "grid75"), col = el("div", "dcol"); renderCompanies(g2); renderDebt(col); renderCds(col); add(main, add(g2, col));
         renderLoops(main);
+        renderGlossary(main);
       }
     } catch (err) {
       if (window.console) console.error(err);
@@ -999,6 +1360,7 @@
     ROOT.classList.add("dash", isMap() ? "dash--embed" : "dash--page");
     clear(ROOT);
     if (isMap()) buildEmbed(); else buildPage();
+    buildGloss();
     if (OPTS.data) setData(OPTS.data); else render();
   }
   function setData(d) {

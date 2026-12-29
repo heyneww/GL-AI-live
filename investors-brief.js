@@ -4,7 +4,8 @@
    reader can use: how much of their money sits in the flagged companies, the one name behind most of their
    holdings, what a payment cut by that name would take from a company they hold (WhatIf.compute, whatif.js), a short
    watch list (news-quoted CDS levels, the largest deal no party has confirmed, companies to follow) and the two
-   largest payers of the whole map with their yearly bill. Facts and arithmetic on the map's deals, no forecast, no
+   largest payers of the whole map with their yearly bill, and the next steps (nextSteps: what to open, watch or
+   check, each from the reader's own result). Facts and arithmetic on the map's deals, no forecast, no
    probability, no advice.
 
    Pure functions, no DOM: tests/test_brief.py runs them under node. investors.js draws the result. */
@@ -127,5 +128,28 @@
     return { payers: payers, usd: usd, total_usd: total, share: total ? usd / total : null };
   }
 
-  root.InvestorsBrief = { brief: brief, picture: picture, CUT: CUT };
+  /* "What you can do with this": three to five things to open, watch or check, taken from the reader's own result
+     (b = brief(), p = the portfolio it was made from). Descriptive actions only, never what to do with the money.
+     An empty portfolio gives no step; one with nothing on the map gives the single step "none_on_map". */
+  var MAX_STEPS = 5;
+  function nextSteps(b, p) {
+    var hs = ((p && p.holdings) || []).filter(function (h) { return h && num(h.w) && h.w > 0; });
+    if (!b || !hs.length) return [];
+    var W = weights(p), steps = [];
+    if (b.payer) steps.push({ kind: "open_payer", id: b.payer.id });
+    if (b.whatif) steps.push({ kind: "whatif", payer: b.whatif.payer, to: b.whatif.to, cut: b.whatif.cut });
+    if (b.flagged && b.flagged.n) {
+      var id = b.flagged.ids[0], tk = null, best = 0;
+      hs.forEach(function (h) { if (h.entity === id && h.ticker && (tk === null || h.w > best)) { tk = h.ticker; best = h.w; } });
+      if (tk) steps.push({ kind: "why_flagged", id: id, ticker: tk });
+    }
+    var u = b.watch && b.watch.unconfirmed;
+    if (u) steps.push({ kind: "unconfirmed", edge: u.id, to: u.to, amount_usd: u.amount_usd });
+    var follow = (b.watch && b.watch.follow) || [];
+    if (follow.length) steps.push({ kind: "watch", ids: follow.slice(), n: follow.length });
+    if (!steps.length || !Object.keys(W).length) return [{ kind: "none_on_map" }];
+    return steps.slice(0, MAX_STEPS);
+  }
+
+  root.InvestorsBrief = { brief: brief, picture: picture, nextSteps: nextSteps, CUT: CUT };
 })(typeof window !== "undefined" ? window : globalThis);

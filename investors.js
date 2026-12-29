@@ -442,6 +442,13 @@
     if (zh()) return y + " 年 " + mo + " 月 " + d + " 日" + (tm ? " " + tm + "（UTC）" : "");
     return d + " " + MON[mo - 1] + " " + y + (tm ? ", " + tm + " UTC" : "");
   }
+  var REF_STALE_DAYS = 7;
+  /* whole days by which the oldest reference price trails the deal data; null when either date is missing */
+  function refLagDays(ref, metrics) {
+    var oldest = ((ref && ref.price_dates) || []).filter(Boolean).slice().sort()[0] || (ref && ref.as_of);
+    var a = Date.parse(String(oldest || "").slice(0, 10)), b = Date.parse(String((metrics && metrics.asof) || "").slice(0, 10));
+    return isFinite(a) && isFinite(b) ? Math.round((b - a) / 86400000) : null;
+  }
   function dayRange(list) {
     var ds = (list || []).filter(Boolean).slice().sort();
     if (!ds.length) return "–";
@@ -927,7 +934,7 @@
         return el("span", null, [j ? " · " : "", el("a", { href: x.url, rel: "noopener", text: L(x.label) })]);
       })) : null]);
       src.setAttribute("data-l", t("th_src"));
-      tb.appendChild(el("tr", null, [el("th", { scope: "row", text: LT(d.name) || k }), el("td", { class: "w", text: LT(d.measure) }),
+      tb.appendChild(el("tr", null, [el("th", { scope: "row" }, [LT(d.name) || k, LT(d.plain) ? el("span", { class: "inv-dim__q", text: LT(d.plain) }) : null]), el("td", { class: "w", text: LT(d.measure) }),
         el("td", { class: "v", "data-l": t("th_elev"), text: th ? fmtDim(k, th.elevated) : "–" }),
         el("td", { class: "v", "data-l": t("th_high"), text: th ? fmtDim(k, th.high) : "–" }), src]));
     });
@@ -953,6 +960,9 @@
     Array.prototype.forEach.call(document.querySelectorAll("[data-k]"), function (n) { setText(n, LT(path(state.content, n.getAttribute("data-k")))); });
     setText($("asof-deals"), state.metrics ? t("asofDeals", { date: day(state.metrics.asof, true) }) : "");
     setText($("asof-ref"), state.ref ? t("asofRef", { date: dayRange(state.ref.price_dates || [state.ref.as_of]) }) : "");
+    /* the reference file is refreshed by its own workflow; when that stops (an expired token) the page must say so */
+    var lag = refLagDays(state.ref, state.metrics), stale = $("asof-stale");
+    if (stale) { stale.hidden = !(lag > REF_STALE_DAYS); setText(stale, stale.hidden ? "" : t("asofRefStale", { n: String(lag) })); }
     $("loading-banner").hidden = state.loaded;
     $("ref-error").hidden = !state.loaded || !!state.ref || !$("ref-error").textContent;
     $("tool").hidden = state.loaded && (!state.ref || !state.content);   // no labels without the content
@@ -1040,7 +1050,7 @@
       pr.appendChild(c);
     });
     $("presets-row").hidden = !pr.childNodes.length || !state.ref;
-    var sample = arr("examples").filter(function (x) { return x && x.sample && Array.isArray(x.holdings); })[0];
+    var sample = starter() || arr("examples").filter(function (x) { return x && x.sample && Array.isArray(x.holdings); })[0];
     if (state.sample === true && state.ref && sample) {
       state.sample = "shown";
       state.rows = exampleRows(sample.holdings).map(function (r) { return { id: String(r.id || ""), w: r.w }; });
@@ -1048,7 +1058,53 @@
       renderMode(); renderRows(); compute();
     }
     var sn = $("sample-note");
-    if (sn) { sn.hidden = state.sample !== "shown"; sn.textContent = t("sampleNote"); }
+    if (sn) { sn.hidden = state.sample !== "shown"; sn.textContent = (starter() && t("starterNote")) || t("sampleNote"); }
+    var ts = $("try-starter"); if (ts) ts.hidden = !starter() || !state.ref;
+  }
+  /* the one-tap example: a few familiar holdings (content: starter.holdings), shown on a first visit too */
+  function starter() {
+    var st = path(state.content, "starter");
+    return st && Array.isArray(st.holdings) && st.holdings.length ? st : null;
+  }
+  function loadStarter() {
+    var st = starter();
+    if (!st) return;
+    loadHoldings(exampleRows(st.holdings), "pct");
+    state.sample = "shown";
+    var sn = $("sample-note"); if (sn) { sn.hidden = false; sn.textContent = t("starterNote") || t("sampleNote"); }
+    showResult();
+  }
+  /* "Show my result": the result is worked out as the reader types; the button takes a phone reader down to it */
+  function showResult() {
+    var r = $("results");
+    if (!r) return;
+    r.scrollIntoView({ block: "start" });
+    r.focus({ preventScroll: true });
+  }
+  /* plain-word explainers: a row of buttons, each opens its definition below (tap, Enter or Space; Escape closes) */
+  var termSeq = 0;
+  function termRow(keys) {
+    var defs = keys.map(function (k) { return { k: k, o: path(state.content, "plain_terms." + k) }; }).filter(function (x) { return x.o && LT(x.o.term) && LT(x.o.def); });
+    if (!defs.length || !hasT("termsL")) return null;
+    var id = "term-def-" + (++termSeq), note = el("p", { class: "inv-terms__def", id: id, role: "note" }), btns = [];
+    note.hidden = true;
+    function close() { btns.forEach(function (b) { b.setAttribute("aria-expanded", "false"); }); note.hidden = true; }
+    defs.forEach(function (x) {
+      var b = el("button", { type: "button", class: "inv-term", "aria-expanded": "false", "aria-controls": id, text: LT(x.o.term) });
+      b.addEventListener("click", function () {
+        var open = b.getAttribute("aria-expanded") === "true";
+        close();
+        if (open) return;
+        b.setAttribute("aria-expanded", "true");
+        clear(note);
+        note.appendChild(el("b", { text: LT(x.o.term) + (zh() ? "：" : ": ") }));
+        note.appendChild(document.createTextNode(LT(x.o.def)));
+        note.hidden = false;
+      });
+      b.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !note.hidden) { ev.preventDefault(); close(); } });
+      btns.push(b);
+    });
+    return el("div", { class: "inv-terms" }, [el("span", { class: "inv-terms__l", text: t("termsL") })].concat(btns, [note]));
   }
 
   /* ---------- the result ---------- */
@@ -1066,6 +1122,12 @@
     var sent = sentence(p);
     host.appendChild(el("p", { class: "inv-sent", id: "summary", text: sent }));
     if (lo && hi) host.appendChild(el("p", { class: "inv-sent inv-sent--range", text: t("rangeLine", { lo: labWord(lo.label), hi: labWord(hi.label) }) }));
+    if (hasT("meanH")) {
+      host.appendChild(el("div", { class: "inv-mean", id: "label-meaning" }, [el("h3", { class: "inv-sub", text: t("meanH") }),
+        el("ul", null, ["limited", "notable", "concentrated"].map(function (k) {
+          return el("li", { class: k === lab ? "is-now" : null }, [el("span", { class: "sw x-" + k + (k === "concentrated" ? " hatch" : ""), "aria-hidden": "true", text: ICON[k] }), t("mean_lab_" + k)]);
+        })), el("p", { class: "inv-hint", text: t("meanNote") })]));
+    }
     return word + (zh() ? "。" : ". ") + sent;
   }
   /* the result in three sentences: the money in flagged companies, the name behind most of it, what a cut by that
@@ -1082,11 +1144,6 @@
     if (w) {
       s3 = t(w.share_of_revenue === null ? "lead3NoRev" : "lead3", { name: entName(w.payer), cut: pct(w.cut), to: entName(w.to),
         usd: usdShort(w.per_year_usd), pct: pct(w.share_of_revenue) });
-      more = el("a", { href: "#whatif", class: "inv-lead__more", text: t("lead3Link") });
-      more.addEventListener("click", function () {
-        if (window.WhatIf && typeof window.WhatIf.show === "function") window.WhatIf.show(w.payer, Math.round(w.cut * 100));
-        openSection("whatif");
-      });
     } else if (b.payer) s3 = t("lead3None", { name: entName(b.payer.id) });
     var ol = el("ol", { class: "inv-lead", id: "lead" });
     [s1, s2, s3].forEach(function (s, i) {
@@ -1096,6 +1153,53 @@
     });
     host.appendChild(el("div", null, [el("h3", { class: "inv-sub inv-sub--lead", text: t("leadH") }), ol]));
     return said.join(" ");
+  }
+  /* "What you can do with this": InvestorsBrief.nextSteps, each step a link or a button that does that one thing.
+     Things to open, watch or check; never what to do with the money. */
+  function renderSteps(host, b, p) {
+    var B = window.InvestorsBrief, steps = B && typeof B.nextSteps === "function" ? B.nextSteps(b, p) : [];
+    if (!steps.length || !hasT("stepsH")) return;
+    var ol = el("ol", { class: "inv-next__list", id: "next-steps" });
+    steps.forEach(function (s) {
+      var act = null, extra = null, k = s.kind;
+      if (k === "open_payer" && state.ents[s.id]) {
+        act = el("a", { href: "./#n-" + encodeURIComponent(s.id), text: t("step_open_payer", { name: entName(s.id) }) });
+      } else if (k === "whatif") {
+        act = el("a", { href: "#whatif", text: t("step_whatif", { name: entName(s.payer), to: entName(s.to), cut: pct(s.cut) }) });
+        act.addEventListener("click", function () {
+          if (window.WhatIf && typeof window.WhatIf.show === "function") window.WhatIf.show(s.payer, Math.round(s.cut * 100), s.to);
+          openSection("whatif");
+        });
+      } else if (k === "why_flagged") {
+        act = el("button", { type: "button", class: "inv-linkbtn", text: t("step_why_flagged", { name: entName(s.id) }) });
+        act.addEventListener("click", function () { openHolding(s.ticker); });
+      } else if (k === "unconfirmed" && state.edges[s.edge]) {
+        act = el("a", { href: "./#e-" + encodeURIComponent(s.edge), text: t("step_unconfirmed", { name: edgeTitle(s.edge), usd: usdShort(s.amount_usd) }) });
+      } else if (k === "watch") {
+        var ids = s.ids.filter(function (i) { return /^[a-z0-9][a-z0-9-]*$/.test(i) && state.ents[i]; });
+        if (!ids.length) return;
+        var status = el("span", { class: "inv-watch__st", role: "status" });
+        act = el("button", { type: "button", class: "inv-linkbtn", id: "follow-btn",
+          text: t(ids.length === 1 ? "step_watchOne" : "step_watch", { n: String(ids.length), names: nameList(ids.map(entName)) }) });
+        act.addEventListener("click", function () {
+          var cur = watchIds();
+          ids.forEach(function (i) { if (cur.indexOf(i) < 0) cur.push(i); });
+          store.set(LS_WATCH, JSON.stringify(cur.slice(0, 60)));
+          clear(status);
+          status.appendChild(document.createTextNode(t("wFollowDone") + " "));
+          status.appendChild(el("a", { href: "./", text: t("wFollowMap") }));
+        });
+        extra = status;
+      } else if (k === "none_on_map") {
+        act = el("a", { href: "./", text: t("step_none_on_map") });
+      }
+      if (!act) return;
+      var why = t("step_" + k + "_why");
+      ol.appendChild(el("li", { "data-step": k }, [act, why ? el("span", { class: "inv-next__why", text: why }) : null, extra]));
+    });
+    if (!ol.childNodes.length) return;
+    host.appendChild(el("div", { class: "inv-next" }, [el("h3", { class: "inv-sub", id: "next-h", text: t("stepsH") }),
+      el("p", { class: "inv-hint", text: t("stepsP") }), ol]));
   }
   function watchIds() {
     try {
@@ -1108,7 +1212,8 @@
     var w = b.watch, ul = el("ul", { class: "inv-watch", id: "watch-you" });
     w.cds.forEach(function (q) {
       var a = { name: entName(q.id), bp: bp(q.bp), date: day(q.as_of) };
-      ul.appendChild(el("li", null, [q.first_bp === null ? t("wCds", a) : t("wCdsWas", { name: a.name, bp: a.bp, date: a.date, lo: bp(q.first_bp), date0: day(q.first_as_of) })]));
+      var key = q.first_bp === null ? "wCds" : q.bp > q.first_bp ? "wCdsUp" : q.bp < q.first_bp ? "wCdsDown" : "wCdsWas";
+      ul.appendChild(el("li", null, [key === "wCds" ? t("wCds", a) : t(key, { name: a.name, bp: a.bp, date: a.date, lo: bp(q.first_bp), date0: day(q.first_as_of) })]));
     });
     if (!w.cds.length) ul.appendChild(el("li", { text: t("wCdsNone") }));
     var u = w.unconfirmed;
@@ -1117,21 +1222,8 @@
         el("a", { href: "./#e-" + encodeURIComponent(u.id), title: t("openDeal") || null, text: edgeTitle(u.id) }),
         (zh() ? "。" : ". ") + (u.last_checked ? t("wChecked", { date: day(u.last_checked) }) : "")]));
     } else ul.appendChild(el("li", { text: t("wUnconfNone") }));
-    var ids = w.follow.filter(function (i) { return /^[a-z0-9][a-z0-9-]*$/.test(i) && state.ents[i]; });
-    if (ids.length) {
-      var status = el("span", { class: "inv-watch__st", role: "status" });
-      var btn = el("button", { type: "button", class: "btn btn--sm", id: "follow-btn", text: t("wFollowBtn") });
-      btn.addEventListener("click", function () {
-        var cur = watchIds();
-        ids.forEach(function (i) { if (cur.indexOf(i) < 0) cur.push(i); });
-        store.set(LS_WATCH, JSON.stringify(cur.slice(0, 60)));
-        clear(status);
-        status.appendChild(document.createTextNode(t("wFollowDone") + " "));
-        status.appendChild(el("a", { href: "./", text: t("wFollowMap") }));
-      });
-      ul.appendChild(el("li", { class: "inv-watch__follow" }, [el("span", { text: t("wFollowP", { names: nameList(ids.map(entName)) }) }), btn, status]));
-    }
-    host.appendChild(el("div", null, [el("h3", { class: "inv-sub", text: t("watchYouH") }), el("p", { class: "inv-hint", text: t("watchYouP") }), ul]));
+    host.appendChild(el("div", null, [el("h3", { class: "inv-sub", text: t("watchYouH") }), el("p", { class: "inv-hint", text: t("watchYouP") }), ul,
+      termRow(["on_map", "high", "orders_leases", "unconfirmed", "cds"])]));
   }
   function renderShares(host, p) {
     var s = p.share || {}, dl = el("dl", { class: "inv-shares" });
@@ -1140,7 +1232,9 @@
       if (!(v > 0) && k !== "no_data" && k !== "off_map") return;
       dl.appendChild(el("div", null, [swatch(k), el("dt", { text: t("sh_" + k) }), el("dd", { text: pct(v) })]));
     });
-    host.appendChild(el("div", null, [el("h3", { class: "inv-sub", text: t("sharesL") }), dl]));
+    host.appendChild(el("div", null, [el("h3", { class: "inv-sub", text: t("sharesL") }), dl,
+      el("ul", { class: "inv-mean inv-mean--bands" }, ["low", "elevated", "high", "no_data"].map(function (k) { return el("li", null, [swatch(k), t("mean_b_" + k)]); })),
+      termRow(["exposure", "measures", "counted", "circular", "guarantee", "unpriced"])]));
   }
   function renderDims(host, p) {
     var ul = el("ul", { class: "inv-dims" }), by = p.by_dim || {};
@@ -1151,7 +1245,7 @@
         el("span", { class: "x-high hatch", style: "width:" + (h * 100).toFixed(2) + "%" }), el("span", { class: "x-elevated", style: "width:" + (e * 100).toFixed(2) + "%" })]);
       var why = el("details", null, [el("summary", { text: t("dimWhy") }), el("p", { text: LT(d.measure) }),
         el("p", null, [el("b", { text: t("refSource") + " " }), th ? t("refLine", { lo: fmtDim(k, th.elevated), hi: fmtDim(k, th.high) }) + ". " : "", LT(d.anchor)])]);
-      ul.appendChild(el("li", { class: "inv-dim" }, [el("span", { class: "inv-dim__n", text: LT(d.name) || k }), bar,
+      ul.appendChild(el("li", { class: "inv-dim" }, [el("span", { class: "inv-dim__n" }, [LT(d.name) || k, LT(d.plain) ? el("span", { class: "inv-dim__q", text: LT(d.plain) }) : null]), bar,
         el("span", { class: "inv-dim__v" }, [el("span", null, [el("span", { class: "ic-ink-high", "aria-hidden": "true", text: "■ " }), txt])]), why]));
     });
     host.appendChild(el("div", null, [el("h3", { class: "inv-sub", text: t("dimsH") }), el("p", { class: "inv-hint", text: t("dimsP") }), ul]));
@@ -1381,7 +1475,7 @@
       if (ref && metrics && hasT("legendP")) {   // what the result will show: the bands, with icon and word
         out.appendChild(el("p", { class: "inv-hint", text: t("legendP") }));
         out.appendChild(el("ul", { class: "inv-legend" }, ["low", "elevated", "high", "no_data"].map(function (k) {
-          return el("li", null, [swatch(k), bandLabel(k)]);
+          return el("li", null, [swatch(k), t("mean_b_" + k) || bandLabel(k)]);
         })));
       }
       announce(""); return;
@@ -1410,7 +1504,7 @@
       if (B) b = B.brief(p, state.comps, state.graph, ref, { whatIf: WI && WI.compute, termYears: X.termYears });
     } catch (err2) { if (window.console) console.warn("investors: brief", err2 && err2.message); }
     var said = "";
-    if (b) { said = renderLead(out, p, b); renderWatch(out, b); }
+    if (b) { said = renderLead(out, p, b); renderSteps(out, b, p); renderWatch(out, b); }
     out.appendChild(el("p", { class: "inv-res__foot" }, [el("span", { text: t("resultNote") })]));
 
     renderDeps(det, p);
@@ -1534,7 +1628,9 @@
     state.rows.push({ id: "", w: null }); saveRows(); renderRows(); compute();
     var last = $("h-id-" + (state.rows.length - 1)); if (last) last.focus();
   });
-  $("clear-rows").addEventListener("click", function () { loadHoldings([]); $("share-box").hidden = true; var f = $("h-id-0"); if (f) f.focus(); });
+  $("try-starter").addEventListener("click", loadStarter);
+  $("go-result").addEventListener("click", showResult);
+  $("clear-rows").addEventListener("click", function () { loadHoldings([], "amt"); $("share-box").hidden = true; var f = $("h-id-0"); if (f) f.focus(); });
   $("paste-btn").addEventListener("click", function () { togglePaste($("paste-box").hidden); });
   $("paste-text").addEventListener("input", renderPaste);
   $("paste-cancel").addEventListener("click", function () { togglePaste(false); $("paste-btn").focus(); });

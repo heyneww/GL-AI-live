@@ -111,6 +111,67 @@
     });
     return el;
   }
+  /* ---------- plain words ---------- */
+  /* A sentence in i18n.js may mark a finance term as [[key|the words shown]]: rich() turns it into a small button
+     (dotted underline) that opens the term's explanation (gl_t_<key>, gl_<key>) in a popover, by click, tap or
+     keyboard; Escape, a click elsewhere or scrolling closes it. The precise term stays in the sentence. */
+  var GLOSS = ["order", "lease", "investment", "debt", "vendor_financing", "guarantee", "contingent", "spv", "cds", "bp", "loop",
+    "confirmed", "reported", "counted", "headline", "pooled"];
+  function rich(str) {
+    var out = [], re = /\[\[([a-z_]+)\|([^\]]+)\]\]/g, last = 0, m;
+    str = String(str == null ? "" : str);
+    while ((m = re.exec(str))) {
+      if (m.index > last) out.push(str.slice(last, m.index));
+      out.push(h("button", { type: "button", class: "term", "data-term": m[1], "aria-expanded": "false", text: m[2] }));
+      last = m.index + m[0].length;
+    }
+    if (last < str.length) out.push(str.slice(last));
+    return out;
+  }
+  function setRich(el, str) { el.textContent = ""; rich(str).forEach(function (n) { el.appendChild(typeof n === "string" ? document.createTextNode(n) : n); }); }
+  var termOpen = null;
+  function closeTerm(refocus) {
+    var pop = document.getElementById("term-pop");
+    if (pop) pop.hidden = true;
+    if (termOpen) {
+      termOpen.setAttribute("aria-expanded", "false"); termOpen.removeAttribute("aria-describedby");
+      if (refocus && termOpen.isConnected) termOpen.focus({ preventScroll: true });
+    }
+    termOpen = null;
+  }
+  function openTerm(btn) {
+    var key = btn.getAttribute("data-term"), pop = document.getElementById("term-pop");
+    if (!pop) {
+      pop = h("div", { class: "term-pop", id: "term-pop", role: "status", hidden: true });
+      document.body.appendChild(pop);
+    }
+    closeTerm(false);
+    pop.textContent = "";
+    pop.appendChild(h("b", { class: "term-pop__t", text: t("gl_t_" + key) }));
+    pop.appendChild(h("span", { class: "term-pop__d", text: t("gl_" + key) }));
+    pop.hidden = false;
+    var r = btn.getBoundingClientRect(), vw = document.documentElement.clientWidth, vh = window.innerHeight;
+    var w = Math.min(320, vw - 16);
+    pop.style.width = w + "px";
+    pop.style.left = Math.max(8, Math.min(r.left, vw - w - 8)) + "px";
+    var ph = pop.offsetHeight;
+    pop.style.top = (r.bottom + 6 + ph > vh - 8 && r.top - 6 - ph > 8 ? r.top - 6 - ph : r.bottom + 6) + "px";
+    termOpen = btn;
+    btn.setAttribute("aria-expanded", "true"); btn.setAttribute("aria-describedby", "term-pop");
+  }
+  function wireTerms() {
+    document.addEventListener("click", function (ev) {
+      var b = ev.target && ev.target.closest ? ev.target.closest(".term") : null;
+      if (b) { ev.preventDefault(); ev.stopPropagation(); if (termOpen === b) closeTerm(false); else openTerm(b); return; }
+      if (termOpen && !(ev.target.closest && ev.target.closest("#term-pop"))) closeTerm(false);
+    }, true);
+    document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && termOpen) { ev.stopPropagation(); closeTerm(true); } }, true);
+    window.addEventListener("scroll", function () { if (termOpen) closeTerm(false); }, true);
+    window.addEventListener("resize", function () { if (termOpen) closeTerm(false); });
+  }
+  /* a small dollar amount in a sentence ("$12.94", "12.94 美元"): cents below 100, whole dollars above */
+  function usdSmall(x) { return t("usd_small", { v: x < 100 && Math.round(x) !== x ? x.toFixed(2) : String(Math.round(x)) }); }
+
   var SVGNS = "http://www.w3.org/2000/svg";
   function svgEl(tag, attrs) {
     var el = document.createElementNS(SVGNS, tag);
@@ -691,7 +752,14 @@
     var zh = state.lang === "zh";
     document.documentElement.lang = zh ? "zh-CN" : "en";
     document.title = t("doc_title");
-    document.querySelectorAll("[data-i18n]").forEach(function (el) { el.textContent = t(el.getAttribute("data-i18n")); });
+    closeTerm(false);
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      var s = t(el.getAttribute("data-i18n"));
+      if (s.indexOf("[[") >= 0) setRich(el, s); else el.textContent = s;
+    });
+    var gdl = $("glossary-dl");
+    gdl.textContent = "";
+    GLOSS.forEach(function (k) { gdl.appendChild(h("dt", { text: t("gl_t_" + k) })); gdl.appendChild(h("dd", { text: t("gl_" + k) })); });
     document.querySelectorAll("[data-i18n-title]").forEach(function (el) {
       var s = t(el.getAttribute("data-i18n-title"));
       el.title = s; el.setAttribute("aria-label", s);
@@ -1127,7 +1195,6 @@
     $("graph-tools").hidden = v !== "graph";
     $("graph-scope").hidden = v !== "graph";
     $("graph-min").hidden = v !== "graph";
-    $("graph-cap").hidden = v !== "graph" || !$("graph-cap").textContent;
     $("legend").hidden = v !== "graph";
     $("csv").hidden = v !== "table";
     $("table-sort-wrap").hidden = v !== "table";
@@ -1149,6 +1216,7 @@
     // phones and tablets: a company sheet left open from the graph would cover the table or the lists
     if (v !== "graph" && state.sel && window.matchMedia && window.matchMedia("(max-width: 1080px)").matches) select(null);
     renderVizCount();
+    renderTake();
   }
 
   /* the open tab as ?view= in the address (the default tab as none), keeping ?snapshot= and the #selection */
@@ -1319,6 +1387,7 @@
     if (state.view === "table") renderTable();
     if (state.view === "loops") renderLoops();
     if (state.view === "changes" && !refit) renderChanges();
+    renderTake();
     $("loops-n").textContent = state.visibleLoops.length ? String(state.visibleLoops.length) : "";
     renderTimeline(first || langOnly);
     renderEmpty();
@@ -1381,47 +1450,48 @@
     var zh = state.lang === "zh", sep = zh ? "、" : ", ";
     function deal(id) { var e = state.edgeById.get(id); return e ? edgeTitle(e) : id; }
     var big = f.largest && state.edgeById.has(f.largest.id) ? f.largest : null;
-    $("findings-lede").textContent = t("find_lede", { usd: usd(f.total_usd), n: f.n_deals, pct: pctText(f.confirmed_share || 0), d: day(f.asof) }) +
-      (big ? (zh ? "" : " ") + t(big.confidence === "confirmed" ? "find_big_confirmed" : "find_big_reported", { name: deal(big.id), usd: usd(big.usd) }) : "");
+    setRich($("findings-lede"), t("find_lede", { usd: usd(f.total_usd), n: f.n_deals, pct: pctText(f.confirmed_share || 0), d: day(f.asof) }) +
+      (big ? (zh ? "" : " ") + t(big.confidence === "confirmed" ? "find_big_confirmed" : "find_big_reported", { name: deal(big.id), usd: usd(big.usd) }) : ""));
     $("totals-v").textContent = t("totals_v", { usd: usd(f.total_usd), n: f.n_deals });
     var cards = [];
     if (f.payers && state.ents.has(f.payers.list[0].id)) {
       var a = f.payers.list[0].id, b = f.payers.list[1].id;
-      cards.push({ k: "pay", text: t("find_pay", { a: entName(a), b: entName(b), usd: usd(f.payers.usd), pct: pctText(f.payers.share || 0), raised: usd(f.payers.raised_usd) }),
+      cards.push({ k: "pay", text: t("find_pay", { a: entName(a), b: entName(b), usd: usd(f.payers.usd), pct: pctText(f.payers.share || 0) }),
+        so: f.payers.cover != null ? t("find_pay_so", { raised: usd(f.payers.raised_usd), cover: usdSmall(Math.round(f.payers.cover * 100)) }) : null,
         act: t("find_show", { name: shortName(a) }), fn: function () { goNode(a); } });
     }
     if (f.suppliers && state.ents.has(f.suppliers.list[0].id)) {
-      var top = f.suppliers.list[0].id;
+      var top = f.suppliers.list[0].id, dep = f.suppliers.top_dep;
       cards.push({ k: "paid", text: t("find_paid", { n: f.suppliers.list.length, pct: pctText(f.suppliers.share || 0),
           names: f.suppliers.list.map(function (x) { return entName(x.id) + (zh ? "" : " ") + usd(x.usd); }).join(sep) }),
+        so: dep && state.ents.has(dep.payer) ? t(dep.share >= 0.995 ? "find_paid_so_all" : "find_paid_so", { name: shortName(top), payer: shortName(dep.payer), pct: pctText(dep.share) }) : null,
         act: t("find_show", { name: shortName(top) }), fn: function () { goNode(top); } });
     }
     if (f.lenders) {
       var L = f.lenders, labs = L.top_group === "model_lab";
       cards.push({ k: "debt", text: t(labs ? "find_debt_one" : "find_debt", { usd: usd(L.usd), group: I.group(state.lang, L.top_group), pct: pctText(L.top_group_share),
           labs: pctText(L.labs_share), pool: pctText(L.pooled_share) }),
-        act: t("find_debt_act"), fn: function () {
-          select(null); setView("graph");
-          state.filters = defaultFilters(); state.filters.kinds = new Set(["debt"]);
-          buildFilterControls(); filtersChanged(); toWorkspace();
-        } });
+        so: t("find_debt_so", { share: pctText(L.share_of_total || 0) }),
+        act: t("find_debt_act"), fn: debtOnly });
     }
     if (f.loops && f.loops.deals) {
       cards.push({ k: "loops", text: t("find_loops", { deals: f.loops.deals, usd: usd(f.loops.usd), pct: pctText(f.loops.share || 0), n: f.loops.n }),
+        so: t("find_loops_so"),
         act: t("find_loops_act"), fn: function () { select(null); setView("loops"); toWorkspace(); } });
     }
     if (f.credit && state.ents.has(f.credit.id)) {
       var c = f.credit;
-      cards.push({ k: "cds", text: c.first_bp === null
-          ? t("find_cds", { name: entName(c.id), bp: t("cds_bp", { bp: Math.round(c.bp) }), d: day(c.as_of) })
-          : t("find_cds_was", { name: entName(c.id), bp: t("cds_bp", { bp: Math.round(c.bp) }), d: day(c.as_of), lo: t("cds_bp", { bp: Math.round(c.first_bp) }), d0: day(c.first_as_of) }),
+      cards.push({ k: "cds", text: t("find_cds", { name: entName(c.id), bp: t("cds_bp", { bp: Math.round(c.bp) }), d: day(c.as_of) }),
+        so: c.first_cost_per_100 === null ? t("find_cds_so", { cost: usdSmall(c.cost_per_100) })
+          : t("find_cds_so_was", { cost: usdSmall(c.cost_per_100), cost0: usdSmall(c.first_cost_per_100), d0: day(c.first_as_of) }),
         act: t("find_show", { name: shortName(c.id) }), fn: function () { goNode(c.id); } });
     }
     if (f.month && f.month.n) {
       var m = f.month, from = isoDay(new Date(Date.parse(f.asof) - m.days * 864e5));
       cards.push({ k: "new", text: m.largest && state.edgeById.has(m.largest.id)
-          ? t("find_new", { n: m.n, usd: usd(m.usd), name: deal(m.largest.id), v: usd(m.largest.usd) })
-          : t("find_new_plain", { n: m.n, usd: usd(m.usd) }),
+          ? t("find_new", { n: m.n, days: m.days, usd: usd(m.usd), name: deal(m.largest.id), v: usd(m.largest.usd) })
+          : t("find_new_plain", { n: m.n, days: m.days, usd: usd(m.usd) }),
+        so: t(m.unpriced_n ? "find_new_so" : "find_new_so_plain", { n: m.n, c: m.confirmed_n, u: m.unpriced_n }),
         act: t("find_new_act"), fn: function () {
           select(null); setView("table");
           state.filters = defaultFilters(); state.filters.period = "custom"; state.filters.from = from;
@@ -1432,12 +1502,107 @@
     cards.forEach(function (cd) {
       list.appendChild(h("li", { class: "finding finding--" + cd.k }, [
         h("span", { class: "finding__k", text: t("find_k_" + cd.k) }),
-        h("p", { class: "finding__t", text: cd.text }),
+        h("p", { class: "finding__t" }, rich(cd.text)),
+        cd.so ? h("p", { class: "finding__so" }, [h("b", { text: t("find_so") + (zh ? "" : " ") })].concat(rich(cd.so))) : null,
         h("button", { type: "button", class: "linkbtn finding__go", onclick: cd.fn }, [cd.act, h("span", { "aria-hidden": "true", text: " →" })])
       ]));
     });
     box.hidden = !cards.length;
   }
+
+  /* ---------- what to take from each view ---------- */
+  function debtOnly() {
+    select(null); setView("graph");
+    state.filters = defaultFilters(); state.filters.kinds = new Set(["debt"]);
+    buildFilterControls(); filtersChanged(); toWorkspace();
+  }
+  /* the folded totals, opened on the switch between firm amounts and announced plans */
+  function showFirmSwitch() {
+    var d = $("totals");
+    d.open = true;
+    if (d.scrollIntoView) d.scrollIntoView({ block: "start", behavior: RM.matches ? "auto" : "smooth" });
+    $("tv-broad").focus({ preventScroll: true });
+  }
+  function actOpen(id) { return { label: t("act_open", { name: shortName(id) }), fn: function () { goNode(id); } }; }
+  function actWatch(id) {
+    var on = isWatched(id);
+    return { label: t(on ? "act_watching" : "act_watch", { name: shortName(id) }), pressed: on,
+      fn: function () { toggleWatch(id); renderFollow(); renderNewBar(false); renderPanel(); renderTake("act-watch"); } };
+  }
+  function actDeal(id) { return { label: t("act_open_deal"), fn: function (ev) { select({ type: "edge", id: id }, { kbd: ev.detail === 0 }); } }; }
+  function actFirm() { return { label: t("act_firm"), fn: showFirmSwitch }; }
+  function dealName(id) { var e = state.edgeById.get(id); return e ? edgeTitle(e) : id; }
+
+  /* One line on what the open view shows, then two or three facts computed from the deals it shows (the current
+     filter; findings.js viewFacts / loopFacts / changeFacts), each with something to open, watch or check, and the
+     view's reading instructions folded below. Facts and things to look at: never a verdict on a company. */
+  function renderTake(refocus) {
+    var F = window.MapFindings, box = $("vtake"), ul = $("vtake-list"), v = state.view;
+    if (!F || !F.viewFacts || !state.raw) { box.hidden = true; return; }
+    var vf = F.viewFacts(state.visible), items = [];
+    function unpricedItem() {
+      var u = vf.unpriced;
+      if (u) items.push({ text: u.headline_usd ? t("vt_unpriced", { n: u.n, usd: usd(u.headline_usd) }) : t("vt_unpriced_plain", { n: u.n }), acts: [actFirm()] });
+    }
+    if (v === "flows") {
+      var tp = vf.top_payer, tf = vf.top_flow;
+      if (tp && state.ents.has(tp.id)) items.push({ text: t("vt_payer", { name: entName(tp.id), usd: usd(tp.usd), pct: pctText(tp.share) }), acts: [actOpen(tp.id), actWatch(tp.id)] });
+      if (tf && state.ents.has(tf.from) && state.ents.has(tf.to)) items.push({ text: t("vt_flow", { a: shortName(tf.from), b: shortName(tf.to), usd: usd(tf.usd), pct: pctText(tf.to_share) }),
+        acts: [{ label: t("act_whatif", { name: shortName(tf.from) }), href: "investors.html#whatif" }] });
+      unpricedItem();
+    } else if (v === "graph") {
+      if (vf.hub && state.ents.has(vf.hub.id)) items.push({ text: t("vt_hub", { name: entName(vf.hub.id), n: vf.hub.partners }), acts: [actOpen(vf.hub.id)] });
+      if (vf.pooled && vf.pooled.usd) items.push({ text: t("vt_pooled", { pct: pctText(vf.pooled.share) }), acts: [{ label: t("act_debt_only"), fn: debtOnly }] });
+      unpricedItem();
+    } else if (v === "table") {
+      var on = state.filters.confirmedOnly;
+      if (vf.reported) items.push({ text: t("vt_confirmed", { pct: pctText(vf.confirmed_share || 0), usd: usd(vf.reported.usd), n: vf.reported.n }),
+        acts: [{ label: t("act_confirmed_on"), fn: function () { state.filters.confirmedOnly = true; filtersChanged(); } }] });
+      else if (vf.total_usd) items.push({ text: t("vt_confirmed_all"), acts: on ? [{ label: t("act_confirmed_off"), fn: function () { state.filters.confirmedOnly = false; filtersChanged(); } }] : [] });
+      if (vf.reported && vf.reported.largest) items.push({ text: t("vt_reported_big", { name: dealName(vf.reported.largest.id), usd: usd(vf.reported.largest.usd) }), acts: [actDeal(vf.reported.largest.id)] });
+      unpricedItem();
+    } else if (v === "loops") {
+      var loops = state.visibleLoops || [], lf = F.loopFacts(loops), all = state.findings && state.findings.loops;
+      if (lf && lf.top_member && lf.top_member.n > 1 && state.ents.has(lf.top_member.id)) {
+        items.push({ text: t("vt_loop_member", { name: entName(lf.top_member.id), k: lf.top_member.n, n: lf.n }), acts: [actOpen(lf.top_member.id), actWatch(lf.top_member.id)] });
+      }
+      if (lf && lf.widest && lf.widest.ratio > 1) {
+        var lp = loops[lf.widest.i];
+        items.push({ text: t("vt_loop_widest", { name: loopLabel(lp), min: usd(lf.widest.min_usd), max: usd(lf.widest.max_usd), x: String(Math.round(lf.widest.ratio * 10) / 10) }),
+          acts: [{ label: t("act_loop"), fn: function (ev) { setView("graph"); select({ type: "loop", id: lp.key }, { kbd: ev.detail === 0 }); toWorkspace(); } }] });
+      }
+      if (lf && all && all.usd) items.push({ text: t("vt_loop_share", { usd: usd(all.usd), pct: pctText(all.share || 0) }),
+        acts: state.findings.payers ? [{ label: t("act_whatif", { name: shortName(state.findings.payers.list[0].id) }), href: "investors.html#whatif" }] : [] });
+    } else if (v === "changes") {
+      var cf = F.changeFacts(state.changes || [], state.edges, 7);
+      if (cf) {
+        items.push({ text: t("vt_ch_week", { days: cf.days, d: day(cf.to), added: cf.added, status: cf.status, restated: cf.restated }),
+          acts: [{ label: t("act_follow"), fn: function () { $("follow-open").click(); } }] });
+        var la = cf.largest_added;
+        if (la && state.edgeById.has(la.id)) items.push({ text: la.usd ? t("vt_ch_big", { name: dealName(la.id), usd: usd(la.usd) }) : t("vt_ch_big_plain", { name: dealName(la.id) }), acts: [actDeal(la.id)] });
+        items.push({ text: cf.restated ? t("vt_ch_restated", { up: cf.up, down: cf.down }) : t("vt_ch_weekly"), acts: [{ label: t("act_weekly"), href: "weekly.html" }] });
+      }
+    }
+    setRich($("vtake-what"), t("vt_what_" + v));
+    ul.textContent = "";
+    items.forEach(function (it) {
+      ul.appendChild(h("li", { class: "vtake__item" }, [
+        h("p", { class: "vtake__t" }, rich(it.text)),
+        it.acts.length ? h("p", { class: "vtake__acts" }, it.acts.map(function (a) {
+          return a.href ? h("a", { class: "vtake__act", href: a.href }, [a.label, h("span", { "aria-hidden": "true", text: " →" })])
+            : h("button", { type: "button", class: "vtake__act" + (a.pressed != null ? " vtake__act--watch" : ""), "aria-pressed": a.pressed != null ? String(a.pressed) : null,
+                "data-act": a.pressed != null ? "act-watch" : null, onclick: a.fn, text: a.label });
+        })) : null
+      ]));
+    });
+    ul.parentNode.hidden = !items.length;
+    var how = (state.caps && state.caps[v]) || "";
+    $("vtake-how").hidden = !how;
+    $("vtake-how-t").textContent = how;
+    box.hidden = false;
+    if (refocus) { var again = ul.querySelector('[data-act="' + refocus + '"]'); if (again) again.focus({ preventScroll: true }); }
+  }
+  function setCap(view, text) { if (!state.caps) state.caps = {}; state.caps[view] = text || ""; }
 
   /* ---------- largest flows: who pays whom, ranked, widths in proportion to the money ---------- */
   function flowSel(f) { return f.deals === 1 ? { type: "edge", id: f.top } : { type: "bundle", id: f.key }; }
@@ -1453,13 +1618,13 @@
     });
   }
   function renderFlows() {
-    var F = window.MapFindings, box = $("flows-chart"), cap = $("flows-cap"), empty = $("flows-empty");
+    var F = window.MapFindings, box = $("flows-chart"), empty = $("flows-empty");
     box.textContent = "";
     if (!F || !state.raw) return;
     var fl = F.flows(state.visible, FLOWS_N), list = fl.list;
     empty.hidden = !!list.length;
     empty.textContent = list.length ? "" : t("flows_none");
-    cap.textContent = list.length ? t(list.length < fl.n_all ? "flows_cap" : "flows_cap_all", { n: list.length, total: fl.n_all, pct: pctText(fl.share || 0), usd: usd(fl.total_usd) }) : "";
+    setCap("flows", list.length ? t(list.length < fl.n_all ? "flows_cap" : "flows_cap_all", { n: list.length, total: fl.n_all, pct: pctText(fl.share || 0), usd: usd(fl.total_usd) }) : "");
     if (!list.length) return;
     var W = box.clientWidth || $("flows-view").clientWidth || 800;
     var zh = state.lang === "zh";
@@ -1652,8 +1817,7 @@
     var cb = $("sig-cds"), ul = $("sig-cds-list");
     cb.hidden = !rows.length;
     ul.textContent = "";
-    $("sig-cds-l").textContent = t("sig_cds_l");
-    $("sig-cds-l").title = t("cds_note");
+    setRich($("sig-cds-l"), t("sig_cds_l"));
     rows.forEach(function (r) {
       var chg = r.quotes > 1 && typeof r.first_bp === "number" ? Math.round(r.bp - r.first_bp) : null;
       var label = entName(r.id) + ": " + t("cds_bp", { bp: Math.round(r.bp) }) + " " + t("cds_on", { d: day(r.as_of) }) +
@@ -1968,10 +2132,8 @@
     var ranked = links.filter(function (l) { return l.counted > 0; }).sort(function (a, b) { return b.counted - a.counted; });
     var drawn = ranked.reduce(function (sum, l) { return sum + l.counted; }, 0), top10 = ranked.slice(0, 10);
     G.amtLinks = top10;
-    var capEl = $("graph-cap");
-    capEl.textContent = ranked.length > 10 ? t("graph_cap", { n: 10, total: ranked.length, pct: pctText(top10.reduce(function (sum, l) { return sum + l.counted; }, 0) / drawn),
-      usd: usd(drawn), a: entName(top10[0].from), b: entName(top10[0].to), v: usd(top10[0].counted) }) : "";
-    capEl.hidden = state.view !== "graph" || !capEl.textContent;
+    setCap("graph", ranked.length > 10 ? t("graph_cap", { n: 10, total: ranked.length, pct: pctText(top10.reduce(function (sum, l) { return sum + l.counted; }, 0) / drawn),
+      usd: usd(drawn), a: entName(top10[0].from), b: entName(top10[0].to), v: usd(top10[0].counted) }) : "");
     G.nodeList = nodes;
 
     var forceLinks = [];
@@ -2984,6 +3146,26 @@
       body.appendChild(h("p", { class: "panel__take" }, [sent.join(state.lang === "zh" ? "" : " ")]));
       body.appendChild(h("p", { class: "psec__note panel__take-note", text: t("p_take_note") }));
     }
+    /* what to watch: facts about this company's deals that tell the reader which news matters for it */
+    var F = window.MapFindings, w = F && F.companyWatch ? F.companyWatch(state.visible, id, state.raw && state.raw.stats && state.raw.stats.cds ? state.raw.stats.cds.latest : null) : null;
+    if (w) {
+      var watch = [];
+      if (w.customer && w.customer.share >= 0.25 && state.ents.has(w.customer.id)) {
+        watch.push(t(w.customer.share >= 0.995 ? "pw_customer_all" : "pw_customer", { pct: pctText(w.customer.share), name: shortName(w.customer.id), usd: usd(w.customer.usd) }));
+      } else if (w.promised) {
+        watch.push(t(w.promised.raised_usd ? "pw_promised" : "pw_promised_none", { usd: usd(w.promised.usd), raised: usd(w.promised.raised_usd) }));
+      }
+      if (w.unconfirmed && state.edgeById.has(w.unconfirmed.id)) watch.push(t("pw_unconfirmed", { name: edgeTitle(state.edgeById.get(w.unconfirmed.id)), usd: usd(w.unconfirmed.usd) }));
+      else if (w.unpriced_n) watch.push(t("pw_unpriced", { n: w.unpriced_n }));
+      if (w.credit) {
+        watch.push(w.credit.first_cost_per_100 === null ? t("pw_cds", { cost: usdSmall(w.credit.cost_per_100), d: day(w.credit.as_of) })
+          : t("pw_cds_was", { cost: usdSmall(w.credit.cost_per_100), d: day(w.credit.as_of), cost0: usdSmall(w.credit.first_cost_per_100), d0: day(w.credit.first_as_of) }));
+      }
+      if (watch.length) {
+        body.appendChild(h("section", { class: "pwatch" }, [h("h4", { class: "pwatch__h", text: t("pw_h") }),
+          h("ul", { class: "pwatch__list" }, watch.map(function (s) { return h("li", {}, rich(s)); }))]));
+      }
+    }
     [["p_cp_pays_it", groups.paysIt], ["p_cp_funds_it", groups.fundsIt], ["p_cp_it_pays", groups.itPays], ["p_cp_it_funds", groups.itFunds]].forEach(function (g) {
       var grp = g[1];
       if (!grp.rows.length || !grp.total) return;
@@ -3297,7 +3479,7 @@
   function renderLoops() {
     var list = $("loops-list"), empty = $("loops-empty");
     list.textContent = "";
-    $("loops-hint").textContent = t("loops_hint");
+    setCap("loops", t("loops_hint"));
     var loops = state.visibleLoops;
     empty.hidden = !!loops.length || !state.raw;
     empty.textContent = loops.length ? "" : t("loops_empty");
@@ -3360,7 +3542,8 @@
     var rows = all.slice().sort(function (a, b) { return String(b.date || "") < String(a.date || "") ? -1 : 1; }).slice(0, CHANGES_MAX);
     empty.hidden = !!rows.length;
     empty.textContent = rows.length ? "" : (state.changesState === "loading" ? t("loading") : t("changes_none"));
-    if (!rows.length) { hint.textContent = ""; return; }
+    hint.textContent = "";
+    if (!rows.length) { hint.hidden = true; setCap("changes", ""); if (state.view === "changes") renderTake(); return; }
     var n = { added: 0, removed: 0, facts: 0, minor: 0 };
     rows.forEach(function (c) {
       c._facts = c.kind === "changed" || !c.kind ? changeFacts(c) : [];
@@ -3368,11 +3551,12 @@
       else if (c._facts.length) n.facts++;
       else n.minor++;
     });
-    hint.textContent = t("changes_hint", { n: rows.length, added: n.added, removed: n.removed, changed: n.facts });
+    setCap("changes", t("changes_hint", { n: rows.length, added: n.added, removed: n.removed, changed: n.facts }));
+    if (state.view === "changes") renderTake();
+    hint.hidden = !n.minor;
     if (n.minor) {
       var tog = h("button", { type: "button", class: "linkbtn changes__more", "aria-pressed": String(!!state.changesAll),
         text: t(state.changesAll ? "changes_less" : "changes_more", { n: n.minor }), onclick: function () { state.changesAll = !state.changesAll; renderChanges(); } });
-      hint.appendChild(document.createTextNode(" "));
       hint.appendChild(tog);
     }
     var zh = state.lang === "zh";
@@ -3622,6 +3806,7 @@
     if (mq("(max-width: 760px)").matches) $("legend").open = false;
     applyStatic();
     wireControls();
+    wireTerms();
     setupGraph();
     setView(VIEW_PARAM, true);
     load();

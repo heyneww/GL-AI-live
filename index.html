@@ -53,7 +53,7 @@
     <div class="brand">
       <p class="brand__kicker" data-i18n="kicker">Live data · AI capital flows</p>
       <h1 class="brand__title" data-i18n="brand">AI Orders &amp; Debt Map</h1>
-      <p class="brand__sub" data-i18n="brand_sub">Who owes whom among the AI giants: orders, investments and debt, monitored by Claude</p>
+      <p class="brand__sub" data-i18n="brand_sub">Who has promised to pay, invest in or lend to whom among the AI giants, kept current by Claude</p>
     </div>
     <div class="masthead__right">
       <div class="lang" role="group" data-i18n-aria="aria_lang" aria-label="Language / 语言">
@@ -89,12 +89,17 @@
   <button type="button" class="linkbtn linkbtn--muted" id="new-dismiss" data-i18n="new_dismiss">Dismiss</button>
 </div>
 
-<!-- what the whole map says, computed from the data by findings.js: each card is one sentence and opens the view
-     that shows it; the totals by type and the credit quotes sit folded below -->
+<!-- what the whole map says, computed from the data by findings.js: each card is one plain sentence, a "so what"
+     sentence and a button into the view that shows it; the finance words used on the page are explained in the
+     folded glossary and, where they appear in a sentence, by a tap on the dotted word (app.js, .term) -->
 <section class="findings" id="findings" aria-labelledby="findings-h" hidden>
   <h2 class="findings__h" id="findings-h" data-i18n="find_h">The map in one minute</h2>
   <p class="findings__lede" id="findings-lede"></p>
   <ol class="findings__list" id="findings-list"></ol>
+  <details class="glossary" id="glossary">
+    <summary data-i18n="gl_h">What these words mean</summary>
+    <dl class="glossary__dl" id="glossary-dl"></dl>
+  </details>
 </section>
 
 <section class="filters" id="filters" data-i18n-aria="aria_filters" aria-label="Filters">
@@ -176,13 +181,26 @@
     </div>
     <a class="skip" id="skip-past" href="#side" data-i18n="skip_past">Skip the graph</a>
 
+    <!-- every view opens on one line saying what it shows and "What to take from this": two or three facts
+         computed from the deals shown (findings.js viewFacts / loopFacts / changeFacts), each with something to open,
+         watch or check; the reading instructions are folded below them -->
+    <div class="vtake" id="vtake" hidden>
+      <p class="vtake__what" id="vtake-what"></p>
+      <section class="vtake__box" aria-labelledby="vtake-h">
+        <h3 class="vtake__h" id="vtake-h" data-i18n="vt_h">What to take from this</h3>
+        <ul class="vtake__list" id="vtake-list"></ul>
+      </section>
+      <details class="vtake__how" id="vtake-how">
+        <summary data-i18n="vt_how">How to read this view</summary>
+        <p id="vtake-how-t"></p>
+      </details>
+    </div>
+
     <div class="flows" id="flows-view" role="tabpanel" aria-labelledby="tab-flows">
-      <p class="flows__cap" id="flows-cap"></p>
       <div class="flows__chart" id="flows-chart"></div>
       <div class="empty" id="flows-empty" hidden></div>
     </div>
 
-    <p class="graph__cap" id="graph-cap" hidden></p>
     <div class="graph" id="graph-view" role="tabpanel" aria-labelledby="tab-graph" hidden>
       <svg id="graph-svg" role="group" aria-label="Relationship graph"></svg>
       <p class="graph__loading" id="graph-loading" data-i18n="graph_loading">Loading the map…</p>
@@ -201,7 +219,6 @@
     </div>
 
     <div class="loops" id="loops-view" role="tabpanel" aria-labelledby="tab-loops" hidden>
-      <p class="loops__hint" id="loops-hint"></p>
       <ol class="loops__list" id="loops-list"></ol>
       <div class="empty" id="loops-empty" hidden></div>
     </div>
@@ -254,14 +271,14 @@
 </section>
 
 <details class="totals" id="totals">
-<summary class="totals__sum"><span data-i18n="totals_h">Totals by deal type, and credit quotes</span><span class="totals__v" id="totals-v"></span></summary>
+<summary class="totals__sum"><span data-i18n="totals_h">Totals by deal type, firm vs announced, and debt-insurance prices</span><span class="totals__v" id="totals-v"></span></summary>
 <section class="summary" id="summary" data-i18n-aria="aria_summary" aria-label="Totals">
   <div class="tile tile--money tile--order" id="tile-order"><span class="tile__label" data-i18n="sum_orders">Orders</span><span class="tile__value" id="sum-order">–</span><span class="tile__note" id="sum-order-note"></span></div>
   <div class="tile tile--money tile--investment" id="tile-investment"><span class="tile__label" data-i18n="sum_investments">Investments</span><span class="tile__value" id="sum-investment">–</span><span class="tile__note" id="sum-investment-note"></span></div>
   <div class="tile tile--money tile--debt" id="tile-debt"><span class="tile__label" data-i18n="sum_debt">Debt</span><span class="tile__value" id="sum-debt">–</span><span class="tile__note" id="sum-debt-note"></span></div>
   <div class="tile tile--money tile--lease" id="tile-lease"><span class="tile__label" data-i18n="sum_leases">Leases</span><span class="tile__value" id="sum-lease">–</span><span class="tile__note" id="sum-lease-note"></span></div>
   <div class="tile tile--money tile--guarantee" id="tile-guarantee"><span class="tile__label" data-i18n="sum_guarantees">Guarantees (contingent)</span><span class="tile__value" id="sum-guarantee">–</span><span class="tile__note" id="sum-guarantee-note"></span></div>
-  <div class="tile tile--mix"><span class="tile__label" data-i18n="sum_mix">Mix by deal type</span><div class="seg seg--xs tview" role="group" data-i18n-aria="tv_label" aria-label="Totals"><button type="button" class="seg__btn" id="tv-committed" aria-pressed="true" data-i18n="tv_committed">Committed</button><button type="button" class="seg__btn" id="tv-broad" aria-pressed="false" data-i18n="tv_broad">Broad view</button></div><span class="tile__total" id="sum-total"></span><span class="tile__broad" id="sum-broad" hidden></span><div class="mix" id="sum-mix"></div><span class="tile__split" id="sum-split"></span><span class="tile__note" id="sum-scope"></span></div>
+  <div class="tile tile--mix"><span class="tile__label" data-i18n="sum_mix">Mix by deal type</span><div class="seg seg--xs tview" role="group" data-i18n-aria="tv_label" aria-label="Totals"><button type="button" class="seg__btn" id="tv-committed" aria-pressed="true" data-i18n="tv_committed">Firm only</button><button type="button" class="seg__btn" id="tv-broad" aria-pressed="false" data-i18n="tv_broad">With announced plans</button></div><span class="tile__total" id="sum-total"></span><span class="tile__broad" id="sum-broad" hidden></span><div class="mix" id="sum-mix"></div><span class="tile__split" id="sum-split"></span><span class="tile__note" id="sum-scope"></span></div>
 </section>
 <p class="summary__foot" data-i18n="sum_foot"></p>
 <details class="howread">

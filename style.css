@@ -965,6 +965,9 @@ html[lang^="zh"] #disc-en, html[lang="en"] #disc-zh { font-size: 12px; color: va
   }
   #graph-tools .icon-btn { box-shadow: var(--shadow-sm); }
   #graph-view, #table-view { grid-row: 3; grid-column: 1 / -1; border-top: 1px solid var(--line); }
+  /* every view spans both columns: one left to auto-placement lands in the auto column, takes the whole
+     width and squeezes column 1 (the count label) to nothing */
+  #flows-view { grid-row: 3; grid-column: 1 / -1; }
   .legend { grid-row: 4; grid-column: 1 / -1; }
   .graph { height: min(62vh, 520px); }
   .table-sort { display: flex; flex-direction: row; align-items: center; gap: 6px; }
@@ -1232,11 +1235,12 @@ button.chg__t:focus-visible { outline: 2px solid var(--focus); outline-offset: 2
   .viz__bar > .seg[role="tablist"] { grid-column: 1 / -1; max-width: calc(100% - 16px); overflow-x: auto; scrollbar-width: none; }
   .viz__bar > .seg[role="tablist"]::-webkit-scrollbar { display: none; }
   .viz__bar > .seg[role="tablist"] .seg__btn { flex: none; white-space: nowrap; }
+  .viz:has(#flows-view:not([hidden])) #viz-count,
   .viz:has(#table-view:not([hidden])) #viz-count, .viz:has(#loops-view:not([hidden])) #viz-count, .viz:has(#changes-view:not([hidden])) #viz-count, .viz:has(#dashboard-view:not([hidden])) #viz-count { grid-row: 2; grid-column: 1; margin-top: 6px; }
   #table-sort-wrap { grid-row: 2; }
   /* the CSV button shared that cell and covered the sort control */
   .viz:has(#table-view:not([hidden])) #csv { grid-row: 3; grid-column: 1 / -1; justify-self: start; margin: 0 8px 8px; }
-  .viz:has(#table-view:not([hidden])) #table-view { grid-row: 4; }
+  .viz:has(#table-view:not([hidden])) #table-view { grid-row: 5; }
   .loops, .changes, .dashv { grid-row: 3; grid-column: 1 / -1; border-top: 1px solid var(--line); max-height: none; padding: 8px 10px 12px; }
   .loop-row { grid-template-columns: 20px minmax(0, 1fr); }
   .loop-row__v { grid-column: 2; align-items: flex-start; text-align: left; }
@@ -1394,3 +1398,80 @@ button.starts__q { cursor: pointer; font: inherit; font-size: 13.5px; }
   .findings__lede { font-size: 13.5px; }
   .flows { padding: 10px 8px; }
 }
+
+/* ---------- plain words: "so what" lines, glossary terms, what to take from a view, what to watch ---------- */
+.finding__so { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); text-wrap: pretty; }
+.finding__so b { color: var(--ink); font-weight: 650; }
+.finding__t { flex: none; }
+.finding__go { margin-top: auto; }
+/* a finance term inside a sentence: the words stay, a tap or Enter opens the explanation */
+.term {
+  all: unset; cursor: help; color: inherit; font: inherit; text-decoration: underline dotted; text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px; text-decoration-color: var(--accent); border-radius: 3px;
+}
+.term:hover, .term[aria-expanded="true"] { background: var(--accent-wash); color: var(--ink); }
+.term:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.term-pop {
+  position: fixed; z-index: 1000; box-sizing: border-box; padding: 10px 12px; background: var(--surface); color: var(--ink-2);
+  border: 1px solid var(--line-strong); border-radius: var(--r); box-shadow: var(--shadow);
+  font: 400 13.5px/1.5 var(--f-body); text-transform: none; letter-spacing: 0; text-align: left;
+}
+.term-pop[hidden] { display: none; }
+.term-pop__t { display: block; color: var(--ink); font-weight: 650; margin-bottom: 2px; }
+.glossary { margin-top: 8px; font-size: 13.5px; color: var(--ink-2); }
+.glossary > summary, .vtake__how > summary { cursor: pointer; color: var(--accent); font-weight: 600; width: fit-content; min-height: 24px; }
+.glossary > summary:focus-visible, .vtake__how > summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+.glossary__dl { margin: 2px 0 0; columns: 300px 3; column-gap: 24px; }
+.glossary__dl dt { font-weight: 650; color: var(--ink); break-after: avoid; margin-top: 8px; }
+.glossary__dl dd { margin: 0; break-inside: avoid; }
+
+.vtake { padding: 10px 12px 8px; border-bottom: 1px solid var(--line); }
+.vtake__what { margin: 0; font-size: 14.5px; line-height: 1.45; color: var(--ink); max-width: 100ch; text-wrap: pretty; }
+.vtake__box { margin-top: 8px; padding: 8px 12px 10px; background: var(--accent-wash); border-radius: var(--r); border-left: 3px solid var(--accent); }
+.vtake__box[hidden] { display: none; }
+.vtake__h { margin: 0; font: 700 12px/1.4 var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+:lang(zh) .vtake__h { letter-spacing: 0; font-size: 13px; }
+.vtake__list { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 10px 18px; grid-template-columns: 1fr; }
+@media (min-width: 900px) { .vtake__list { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.vtake__item { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.vtake__t { margin: 0; font-size: 13.5px; line-height: 1.45; color: var(--ink); text-wrap: pretty; overflow-wrap: anywhere; }
+.vtake__acts { margin: auto 0 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.vtake__act {
+  all: unset; cursor: pointer; font-size: 13px; font-weight: 600; color: var(--accent); text-decoration: underline; text-underline-offset: 2px;
+  min-height: 24px; display: inline-flex; align-items: center; overflow-wrap: anywhere;
+}
+.vtake__act:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+.vtake__act--watch { text-decoration: none; }
+.vtake__act--watch[aria-pressed="true"] { color: var(--ink); }
+.vtake__how { margin-top: 6px; font-size: 13px; color: var(--ink-2); }
+.vtake__how[hidden] { display: none; }
+.vtake__how p { margin: 4px 0 2px; max-width: 100ch; line-height: 1.5; }
+.changes__hint[hidden] { display: none; }
+
+.pwatch { margin: 12px 0 0; padding: 8px 12px 10px; background: var(--accent-wash); border-radius: var(--r); border-left: 3px solid var(--accent); }
+.pwatch__h { margin: 0; font: 700 12px/1.4 var(--f-body); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+:lang(zh) .pwatch__h { letter-spacing: 0; font-size: 13px; }
+.pwatch__list { margin: 4px 0 0; padding-left: 18px; font-size: 13.5px; line-height: 1.45; color: var(--ink); }
+.pwatch__list li { margin: 4px 0; text-wrap: pretty; }
+.tile__label .term, .sig__l .term { text-transform: inherit; letter-spacing: inherit; }
+/* phones and tablets: the viz card is a grid (see "viz card" above); the takeaways sit between the toolbar rows and
+   the view, and every view gets an explicit row so none is auto-placed under the count */
+@media (max-width: 760px) {
+  #vtake { grid-row: 4; grid-column: 1 / -1; border-top: 1px solid var(--line); border-bottom: 0; padding: 8px 10px; }
+  #graph-view, #table-view, #flows-view, #loops-view, #changes-view { grid-row: 5; grid-column: 1 / -1; min-width: 0; }
+  #flows-view, #loops-view, #changes-view { border-top: 1px solid var(--line); }
+  #graph-tools, .viz:has(#graph-view:not([hidden])) #viz-count { grid-row: 5; }
+  .legend { grid-row: 6; }
+  .vtake__what { font-size: 13.5px; }
+  .vtake__box { padding: 8px 10px; }
+  .vtake__list { gap: 8px; }
+  .finding__so { font-size: 13px; }
+}
+/* the graph keeps its place under the toolbar on phones (the company sheet covers the lower half of the screen):
+   its takeaways follow it */
+@media (max-width: 760px) {
+  .viz:has(#graph-view:not([hidden])) #vtake { grid-row: 6; }
+  .viz:has(#graph-view:not([hidden])) .legend { grid-row: 7; }
+}
+/* a full sentence now: sentence case in the body face reads better than small capitals */
+#sig-cds-l { font: 400 13px/1.45 var(--f-body); letter-spacing: 0; text-transform: none; color: var(--ink-2); }
