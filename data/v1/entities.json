@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:28:46Z",
+ "generated_at": "2026-12-29T22:47:55Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-29, https://heyneww.github.io/GL-AI-live/",
@@ -3575,7 +3575,7 @@
      "order": 0,
      "investment": 0,
      "debt": 4425000000,
-     "lease": 0,
+     "lease": 10200000000,
      "vendor_financing": 0,
      "guarantee": 0
     },
@@ -3591,7 +3591,7 @@
      "order": 0,
      "investment": 1,
      "debt": 4,
-     "lease": 1,
+     "lease": 2,
      "vendor_financing": 0,
      "guarantee": 1
     },
@@ -3605,33 +3605,38 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 7,
-    "degree_curated": 7,
+    "degree": 8,
+    "degree_curated": 8,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
      "signed": 1125000000,
-     "in_progress": 0,
+     "in_progress": 10200000000,
      "completed": 3300000000,
      "reported": 0
     },
-    "confirmed_usd": 4425000000,
-    "binding_usd": 4425000000,
+    "confirmed_usd": 14625000000,
+    "binding_usd": 14625000000,
     "last_edge": "2026-11-23",
     "last_source": "2026-12-21",
     "counterparties": 5,
-    "inflow_total_usd": 4425000000,
+    "inflow_total_usd": 14625000000,
     "outflow_total_usd": 0,
     "top_counterparties": [
      {
+      "id": "coreweave",
+      "usd": 10200000000,
+      "share": 0.6974358974358974
+     },
+     {
       "id": "bond-investors",
       "usd": 3300000000,
-      "share": 0.7457627118644068
+      "share": 0.22564102564102564
      },
      {
       "id": "morgan-stanley",
       "usd": 1125000000,
-      "share": 0.2542372881355932
+      "share": 0.07692307692307693
      }
     ],
     "concentration_top3": 1.0
@@ -3658,7 +3663,7 @@
      "order": 0,
      "investment": 0,
      "debt": 0,
-     "lease": 13940000000,
+     "lease": 24140000000,
      "vendor_financing": 0,
      "guarantee": 0
     },
@@ -3674,57 +3679,57 @@
      "order": 1,
      "investment": 1,
      "debt": 0,
-     "lease": 4,
+     "lease": 5,
      "vendor_financing": 0,
      "guarantee": 0
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 33,
-    "degree_curated": 33,
+    "degree": 34,
+    "degree_curated": 34,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
      "signed": 72787000000,
-     "in_progress": 47600000000,
+     "in_progress": 57800000000,
      "completed": 26809499785,
      "reported": 0
     },
-    "confirmed_usd": 120056499785,
-    "binding_usd": 147196499785,
+    "confirmed_usd": 130256499785,
+    "binding_usd": 157396499785,
     "last_edge": "2026-12-07",
     "last_source": "2026-12-14",
     "counterparties": 17,
     "inflow_total_usd": 133256499785,
-    "outflow_total_usd": 13940000000,
+    "outflow_total_usd": 24140000000,
     "top_counterparties": [
      {
       "id": "meta",
       "usd": 35200000000,
-      "share": 0.23913612111303098
+      "share": 0.22363902658624804
      },
      {
       "id": "openai",
       "usd": 22400000000,
-      "share": 0.15217753161738334
+      "share": 0.14231574419124876
      },
      {
       "id": "bond-investors",
       "usd": 20809500000,
-      "share": 0.1413722475085687
+      "share": 0.13221069101552638
      },
      {
       "id": "applied-digital",
       "usd": 11000000000,
-      "share": 0.07473003784782219
+      "share": 0.06988719580820252
      },
      {
-      "id": "morgan-stanley",
-      "usd": 10047000000,
-      "share": 0.06825569911427905
+      "id": "core-scientific",
+      "usd": 10200000000,
+      "share": 0.06480449065851505
      }
     ],
-    "concentration_top3": 0.532685900238983
+    "concentration_top3": 0.4981654617930232
    }
   },
   {

@@ -1,18 +1,18 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T15:28:46Z",
- "built_at": "2026-12-29T15:29:11Z",
+ "generated_at": "2026-12-29T22:47:55Z",
+ "built_at": "2026-12-29T22:48:16Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3847518853426,
+  "total_usd": 3857718853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2484017000000,
-  "broad_usd": 6542856853426,
-  "confirmed_usd": 2551509853426,
+  "broad_usd": 6553056853426,
+  "confirmed_usd": 2561709853426,
   "reported_usd": 1296009000000,
-  "binding_usd": 3801018853426,
-  "deals": 484,
-  "deals_with_amount": 319,
+  "binding_usd": 3811218853426,
+  "deals": 485,
+  "deals_with_amount": 320,
   "companies": 161,
   "new_7d": {
    "count": 1,
@@ -4592,6 +4592,35 @@
    ]
   },
   {
+   "id": "coreweave-core-scientific-2024-06-hosting-contracts",
+   "kind": "lease",
+   "subkind": "data-centre hosting (colocation) contracts",
+   "subkind_zh": "数据中心托管（主机托管）合同",
+   "from": "coreweave",
+   "to": "core-scientific",
+   "amount_usd": 10200000000,
+   "counted_usd": 10200000000,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "~$10.2B of projected revenue over 12-year contract terms for ~590 MW of critical IT load across six Core Scientific sites (Core Scientific, 26 Feb 2025), built up from the first ~200 MW contracts of June 2024 through options CoreWeave exercised in 2024 and 2025",
+   "announced": "2024-06-03",
+   "status": "in_progress",
+   "confidence": "confirmed",
+   "title_en": "CoreWeave's 12-year hosting contracts with Core Scientific (~590 MW, ~$10.2B)",
+   "title_zh": "CoreWeave 与 Core Scientific 的 12 年托管合同（约 590 兆瓦，约 102 亿美元）",
+   "summary_en": "CoreWeave rents data-centre capacity for its GPUs at Core Scientific sites under 12-year hosting contracts, first signed in June 2024 for about 200 MW and enlarged as CoreWeave exercised options. After the February 2025 Denton, Texas expansion, Core Scientific said the…",
+   "summary_zh": "CoreWeave 根据 12 年期托管合同在 Core Scientific 的园区租用数据中心容量运行其 GPU；首批合同于 2024 年 6 月签署，约 200 兆瓦，此后随 CoreWeave 行使选择权而扩大。2025 年 2 月得州丹顿园区扩容后，Core Scie…",
+   "source": {
+    "url": "https://investors.corescientific.com/news-events/press-releases/detail/110/core-scientific-and-coreweave-expand-partnership-with-new-70-mw-contract",
+    "publisher": "Core Scientific (investor relations)",
+    "date": "2025-02-26"
+   },
+   "added": "2026-12-29",
+   "tags": [
+    "big"
+   ]
+  },
+  {
    "id": "amazon-anthropic-2023-equity",
    "kind": "investment",
    "subkind": "equity investment (convertible notes)",
@@ -4824,8 +4853,8 @@
   },
   {
    "kind": "lease",
-   "count": 34,
-   "usd": 344416000000,
+   "count": 35,
+   "usd": 354616000000,
    "undisclosed": 12
   },
   {
@@ -4854,8 +4883,8 @@
   },
   {
    "status": "in_progress",
-   "usd": 341136000000,
-   "count": 62
+   "usd": 351336000000,
+   "count": 63
   },
   {
    "status": "completed",
@@ -5306,6 +5335,21 @@
    }
   },
   {
+   "id": "coreweave",
+   "out_usd": 24140000000,
+   "in_usd": 133256499785,
+   "borrowed_usd": 57356500000,
+   "deals": 34,
+   "group": "neocloud",
+   "cds": {
+    "bp": 1294,
+    "as_of": "2026-12-15",
+    "tenor": "5y",
+    "first_bp": 1038,
+    "first_as_of": "2026-10-15"
+   }
+  },
+  {
    "id": "softbank",
    "out_usd": 62500000000,
    "in_usd": 94700000000,
@@ -5333,21 +5377,6 @@
     "tenor": "5y",
     "first_bp": 284.3,
     "first_as_of": "2026-11-05"
-   }
-  },
-  {
-   "id": "coreweave",
-   "out_usd": 13940000000,
-   "in_usd": 133256499785,
-   "borrowed_usd": 57356500000,
-   "deals": 33,
-   "group": "neocloud",
-   "cds": {
-    "bp": 1294,
-    "as_of": "2026-12-15",
-    "tenor": "5y",
-    "first_bp": 1038,
-    "first_as_of": "2026-10-15"
    }
   },
   {
@@ -6331,19 +6360,19 @@
  },
  "insights": {
   "payers": {
-   "base_usd": 1623185000000,
+   "base_usd": 1633385000000,
    "usd": 1256000000000,
-   "share": 0.7738,
+   "share": 0.769,
    "top": [
     {
      "id": "openai",
      "usd": 730400000000,
-     "share": 0.45
+     "share": 0.4472
     },
     {
      "id": "anthropic",
      "usd": 525600000000,
-     "share": 0.3238
+     "share": 0.3218
     }
    ]
   },
@@ -6537,7 +6566,7 @@
    "restated": 19,
    "cut_usd": 403700000000
   },
-  "confirmed_share": 0.6632,
+  "confirmed_share": 0.664,
   "new": {
    "count": 9,
    "usd": 22330000000,
@@ -6548,7 +6577,7 @@
   "deals": {
    "top_n": 10,
    "top_usd": 1354128162382,
-   "share": 0.3519,
+   "share": 0.351,
    "largest_id": "openai-oracle-2025-09-cloud"
   },
   "peak_month": {

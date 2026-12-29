@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29T15:28:46Z",
+ "generated_at": "2026-12-29T22:47:55Z",
  "monitor": {
-  "last_run": "2026-12-29T15:27:22Z",
+  "last_run": "2026-12-29T22:45:11Z",
   "sec_items": 292,
-  "news_items": 3302,
+  "news_items": 3456,
   "candidates": 0,
   "claude_enabled": false,
   "model": null,
@@ -21,17 +21,17 @@
     "errors": []
    },
    "news": {
-    "last_run": "2026-12-29T15:27:22Z",
+    "last_run": "2026-12-29T22:45:11Z",
     "ok": true,
     "feeds": 23,
     "fetched": 23,
-    "items": 697,
-    "added": 302,
-    "evicted": 189,
-    "unread": 302,
+    "items": 710,
+    "added": 154,
+    "evicted": 0,
+    "unread": 456,
     "retagged": 0,
     "matcher_version": "3.2",
-    "total": 3302,
+    "total": 3456,
     "errors": []
    },
    "claude": {
@@ -3616,7 +3616,7 @@
      "order": 0,
      "investment": 0,
      "debt": 4425000000,
-     "lease": 0,
+     "lease": 10200000000,
      "vendor_financing": 0,
      "guarantee": 0
     },
@@ -3632,7 +3632,7 @@
      "order": 0,
      "investment": 1,
      "debt": 4,
-     "lease": 1,
+     "lease": 2,
      "vendor_financing": 0,
      "guarantee": 1
     },
@@ -3646,33 +3646,38 @@
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 7,
-    "degree_curated": 7,
+    "degree": 8,
+    "degree_curated": 8,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
      "signed": 1125000000,
-     "in_progress": 0,
+     "in_progress": 10200000000,
      "completed": 3300000000,
      "reported": 0
     },
-    "confirmed_usd": 4425000000,
-    "binding_usd": 4425000000,
+    "confirmed_usd": 14625000000,
+    "binding_usd": 14625000000,
     "last_edge": "2026-11-23",
     "last_source": "2026-12-21",
     "counterparties": 5,
-    "inflow_total_usd": 4425000000,
+    "inflow_total_usd": 14625000000,
     "outflow_total_usd": 0,
     "top_counterparties": [
      {
+      "id": "coreweave",
+      "usd": 10200000000,
+      "share": 0.6974358974358974
+     },
+     {
       "id": "bond-investors",
       "usd": 3300000000,
-      "share": 0.7457627118644068
+      "share": 0.22564102564102564
      },
      {
       "id": "morgan-stanley",
       "usd": 1125000000,
-      "share": 0.2542372881355932
+      "share": 0.07692307692307693
      }
     ],
     "concentration_top3": 1.0
@@ -3699,7 +3704,7 @@
      "order": 0,
      "investment": 0,
      "debt": 0,
-     "lease": 13940000000,
+     "lease": 24140000000,
      "vendor_financing": 0,
      "guarantee": 0
     },
@@ -3715,57 +3720,57 @@
      "order": 1,
      "investment": 1,
      "debt": 0,
-     "lease": 4,
+     "lease": 5,
      "vendor_financing": 0,
      "guarantee": 0
     },
     "guaranteed_out_usd": 0,
     "guaranteed_in_usd": 0,
-    "degree": 33,
-    "degree_curated": 33,
+    "degree": 34,
+    "degree_curated": 34,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 0,
      "signed": 72787000000,
-     "in_progress": 47600000000,
+     "in_progress": 57800000000,
      "completed": 26809499785,
      "reported": 0
     },
-    "confirmed_usd": 120056499785,
-    "binding_usd": 147196499785,
+    "confirmed_usd": 130256499785,
+    "binding_usd": 157396499785,
     "last_edge": "2026-12-07",
     "last_source": "2026-12-14",
     "counterparties": 17,
     "inflow_total_usd": 133256499785,
-    "outflow_total_usd": 13940000000,
+    "outflow_total_usd": 24140000000,
     "top_counterparties": [
      {
       "id": "meta",
       "usd": 35200000000,
-      "share": 0.23913612111303098
+      "share": 0.22363902658624804
      },
      {
       "id": "openai",
       "usd": 22400000000,
-      "share": 0.15217753161738334
+      "share": 0.14231574419124876
      },
      {
       "id": "bond-investors",
       "usd": 20809500000,
-      "share": 0.1413722475085687
+      "share": 0.13221069101552638
      },
      {
       "id": "applied-digital",
       "usd": 11000000000,
-      "share": 0.07473003784782219
+      "share": 0.06988719580820252
      },
      {
-      "id": "morgan-stanley",
-      "usd": 10047000000,
-      "share": 0.06825569911427905
+      "id": "core-scientific",
+      "usd": 10200000000,
+      "share": 0.06480449065851505
      }
     ],
-    "concentration_top3": 0.532685900238983
+    "concentration_top3": 0.4981654617930232
    }
   },
   {
@@ -26233,7 +26238,7 @@
   },
   {
    "id": "meta-coreweave-2025-09-cloud",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "kind": "order",
    "subkind": "cloud compute contract",
    "from": "meta",
@@ -26924,7 +26929,7 @@
   },
   {
    "id": "microsoft-nebius-2025-09-gpu",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "kind": "order",
    "subkind": "dedicated GPU capacity contract",
    "from": "microsoft",
@@ -27117,7 +27122,7 @@
   },
   {
    "id": "us-government-intel-2025-08-equity",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "kind": "investment",
    "subkind": "government equity stake (converted CHIPS grants)",
    "from": "us-government",
@@ -27181,7 +27186,7 @@
   },
   {
    "id": "meta-alphabet-2025-08-cloud",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "kind": "order",
    "subkind": "cloud compute contract",
    "from": "meta",
@@ -27448,7 +27453,7 @@
   },
   {
    "id": "tesla-samsung-2025-07-ai6-foundry",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "kind": "order",
    "subkind": "foundry manufacturing contract (AI6 chips, Taylor fab)",
    "from": "tesla",
@@ -27744,7 +27749,7 @@
    "announced": "2025-06-02",
    "term": "~15 years",
    "status": "in_progress",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "confidence": "confirmed",
    "title_en": "CoreWeave leases 250 MW at Applied Digital's Polaris Forge 1 (~$7B)",
    "title_zh": "CoreWeave 租用 Applied Digital Polaris Forge 1 园区 250 兆瓦（约 70 亿美元）",
@@ -27785,7 +27790,7 @@
    "announced": "2025-05-23",
    "term": "Compute leased to OpenAI for 15 years",
    "status": "in_progress",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "confidence": "reported",
    "title_en": "Oracle buys ~$40B of Nvidia chips for OpenAI's Abilene site",
    "title_zh": "甲骨文为 OpenAI 阿比林站点采购约 400 亿美元英伟达芯片",
@@ -28387,7 +28392,7 @@
    "announced": "2025-03-10",
    "term": "Multi-year",
    "status": "in_progress",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "confidence": "confirmed",
    "title_en": "OpenAI cloud contracts with CoreWeave (~$22.4B)",
    "title_zh": "OpenAI 与 CoreWeave 的云算力合同（约 224 亿美元）",
@@ -29139,7 +29144,7 @@
    "announced": "2024-09-27",
    "term": "3 years + 2-year extension option",
    "status": "signed",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "confidence": "reported",
    "title_en": "ByteDance $10.8B offshore syndicated loan",
    "title_zh": "字节跳动 108 亿美元境外银团贷款",
@@ -29463,6 +29468,54 @@
    "origin": "curated"
   },
   {
+   "id": "coreweave-core-scientific-2024-06-hosting-contracts",
+   "kind": "lease",
+   "subkind": "data-centre hosting (colocation) contracts",
+   "subkind_zh": "数据中心托管（主机托管）合同",
+   "from": "coreweave",
+   "to": "core-scientific",
+   "amount_usd": 10200000000,
+   "amount_text": "~$10.2B of projected revenue over 12-year contract terms for ~590 MW of critical IT load across six Core Scientific sites (Core Scientific, 26 Feb 2025), built up from the first ~200 MW contracts of June 2024 through options CoreWeave exercised in 2024 and 2025",
+   "amount_text_zh": "Core Scientific 于 2025 年 2 月 26 日表示，按 12 年合同期计算预计收入约 102 亿美元，涉及其六个园区约 590 兆瓦关键 IT 负载；首批约 200 兆瓦合同签于 2024 年 6 月，此后 CoreWeave 在 2024 年和 2025 年多次行使扩容选择权",
+   "announced": "2024-06-03",
+   "term": "12 years per contract, from each site's delivery",
+   "term_zh": "每份合同 12 年，自各园区交付起算",
+   "status": "in_progress",
+   "confidence": "confirmed",
+   "title_en": "CoreWeave's 12-year hosting contracts with Core Scientific (~590 MW, ~$10.2B)",
+   "title_zh": "CoreWeave 与 Core Scientific 的 12 年托管合同（约 590 兆瓦，约 102 亿美元）",
+   "summary_en": "CoreWeave rents data-centre capacity for its GPUs at Core Scientific sites under 12-year hosting contracts, first signed in June 2024 for about 200 MW and enlarged as CoreWeave exercised options. After the February 2025 Denton, Texas expansion, Core Scientific said the contracts cover about 590 MW across six sites with about $10.2B of projected revenue over their terms. CoreWeave's all-stock bid for Core Scientific was voted down in October 2025; the contracts continue.",
+   "summary_zh": "CoreWeave 根据 12 年期托管合同在 Core Scientific 的园区租用数据中心容量运行其 GPU；首批合同于 2024 年 6 月签署，约 200 兆瓦，此后随 CoreWeave 行使选择权而扩大。2025 年 2 月得州丹顿园区扩容后，Core Scientific 表示合同覆盖六个园区约 590 兆瓦，合同期内预计收入约 102 亿美元。CoreWeave 对 Core Scientific 的全股票收购于 2025 年 10 月被股东否决，托管合同继续执行。",
+   "distinct_from": [
+    "coreweave-core-scientific-2025-07-acquisition"
+   ],
+   "last_checked": "2026-12-29",
+   "sources": [
+    {
+     "url": "https://investors.corescientific.com/news-events/press-releases/detail/110/core-scientific-and-coreweave-expand-partnership-with-new-70-mw-contract",
+     "publisher": "Core Scientific (investor relations)",
+     "date": "2025-02-26",
+     "title": "Core Scientific and CoreWeave Announce $1.2 Billion Expansion at Denton, TX Site",
+     "type": "official"
+    },
+    {
+     "url": "https://www.businesswire.com/news/home/20250226866161/en/Core-Scientific-and-CoreWeave-Announce-1.2-Billion-Expansion-at-Denton-TX-Site",
+     "publisher": "Business Wire",
+     "date": "2025-02-26",
+     "title": "Core Scientific and CoreWeave Announce $1.2 Billion Expansion at Denton, TX Site",
+     "type": "official"
+    },
+    {
+     "url": "https://www.theblock.co/amp/post/301812/bitcoin-miner-core-scientific-says-coreweave-exercising-option-for-70-mw-of-additional-infrastructure",
+     "publisher": "The Block",
+     "date": "2024-06-25",
+     "title": "Bitcoin miner Core Scientific says CoreWeave exercising option for 70 MW of additional infrastructure",
+     "type": "news"
+    }
+   ],
+   "origin": "curated"
+  },
+  {
    "id": "private-investors-xai-2024-05-series-b",
    "kind": "investment",
    "subkind": "venture round",
@@ -29541,7 +29594,7 @@
    "maturity": "2029-05",
    "term_zh": "自 2026 年 1 月起按季度分期还款，每笔提款满五年时整付余额（最晚至 2029 年 5 月）",
    "status": "signed",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "confidence": "confirmed",
    "title_en": "CoreWeave $7.5B debt facility led by Blackstone",
    "title_zh": "黑石牵头向 CoreWeave 提供 75 亿美元债务融资",
@@ -29891,6 +29944,86 @@
  ],
  "news": [
   {
+   "id": "n547fdae723271384",
+   "title": "Erste Upgrades Broadcom Stock to Buy as Contracted Revenue Reaches $186 Billion",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaXRBZmRYUjhfUUpLcUY3N2x5endvdHpwVUZ0R0kxM0ExNHRRaVM5NDcxT3pHVlk5RVRaQWYyZUFobTNzb1gzOTRHY2IyVDlIbTJpUl9DSnJTWTZmTjhUZXVTelJKRWhvaHNDVDFock4wcjVBNzZYS0xoRndDYUhmUXJVOEpOX3dmUVVFNEhBVWF2NWhUaDd6Q29Wc2pxNnlSSDRkYjVDaWNfYUNsaGhhakhGZWZweFJaVHItZVBGRENrcWZtTEo0ekxSUVhmeGtKVHVmTA?oc=5",
+   "publisher_url": null,
+   "publisher": "TradingView",
+   "published": "2026-12-29T20:53:36Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
+   "entities": [
+    "broadcom"
+   ],
+   "fetched_at": "2026-12-29T22:45:11Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n2be6d996b9385fc7",
+   "title": "Cipher Lands $5.2 Billion Anthropic Lease That Won't Pay Rent Until 2037",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rY0QySXEybTQ0TC0yVThPRTZhb2dfNzA0QUZoZzBjQlQ3QnlkdWNpWl92N0dTVXBrVEttczB6QlRCR0lBREZ4dHNCN0VPT3lPM3dLTnkxODh5cFljZ2JBN3RVOXpRLXFnREhCRFV1blRlaG94dWc?oc=5",
+   "publisher_url": null,
+   "publisher": "BigGo Finance",
+   "published": "2026-12-29T18:35:00Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-29T22:45:11Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nf96bf8525d9ed21a",
+   "title": "Bitcoin Miner Lands $5.2B Anthropic Deal That Starts in 2037",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yN3FnMEQyeXVXZmNwUU50cDFMcjBhUjZjRFNoVnQ1UUhmWW5BYkpETTN5VUNaUEdLTERfby1rU3pfazUzU3VaUkRPVDR5dGtoaHl3VDlBa3BmM2tpWVE?oc=5",
+   "publisher_url": null,
+   "publisher": "Coindoo",
+   "published": "2026-12-29T18:14:14Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2026-12-29T22:45:11Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n281015c8c165f1dd",
+   "title": "Anthropic bypasses Fluidstack to sign a 10-year, $5.2 billion data center lease directly with Cipher Digital",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOa0VMajRFZkMxNjlYZnMtMGgyX0pHX01ZbWV4SGRVT2FtSVo0bWZCRzcwdEFuaGdjS25WX3hqWjJOY0R1a2VIaHhTZEFKWmRhOFFBUHczclh6cmt1OUtfZjVweFFkRlA5OGU3T3V6dlhqNUhXZkJ3cGFLYk5WVHlQajZLNnh3R0QyWEpxU1BxZ3J4TTJ1NUE5WDR0M1kxWUg2SDlFR3NVZTdYSFFGTkNxaTdwZlRsWDJ6Vk9PejItUnZhWGpNeWxib181ZHJ1Yk1PaGU0cGY4TU92Z25EcWxDbVpzN2JkSU1BTmZiSzl6LWtDWVZzbWc?oc=5",
+   "publisher_url": null,
+   "publisher": "WEEX",
+   "published": "2026-12-29T15:03:46Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "anthropic",
+    "cipher-mining",
+    "fluidstack"
+   ],
+   "fetched_at": "2026-12-29T22:45:11Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n09dc53cfe0d08c5b",
+   "title": "Cloudflare shares gain 1% as $8.6 billion AI deal and cyber threats boost momentum",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTU3eTJNckVfWDZqSV9wNTRlVUlHN1ZvdlQwV3lJam9rTURQV2w1SlIyRlRhaFV5c1NORDRLUXJGU3BXNXc1WVRhX2JzLUpXRk1iRHQ4YjJqU3YxM0dLQ2RZVnJudHpob1FRcXNQSVhoQjRBYVZSTXBDQ1VlYUNHNG1OWENvcWkyY2ljaEpTS041QmZNb3pwVHE2RlgtVDNPTkY1SE8tVDlhV08yYWliSVFGaHpsM3lBcUFFNkVB?oc=5",
+   "publisher_url": null,
+   "publisher": "scanx.trade",
+   "published": "2026-12-29T14:58:28Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
+   "entities": [],
+   "fetched_at": "2026-12-29T22:45:11Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n84e30e33b0965202",
    "title": "Anthropic Signs $5.2 Billion Data Center Lease With Cipher Digital",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nVUJHLVQxeHl4WF9kdjl2YkdCUXUwQTdobU55RE9yekxNcUltNW9YMjFwaUFxSlFQS2VuczRBRWVDNzZwaFBEVE9UYkxLREtROWtDZnk3NzE?oc=5",
@@ -29938,6 +30071,22 @@
     "terawulf"
    ],
    "fetched_at": "2026-12-29T15:27:37Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n075e47c1cfae4824",
+   "title": "Blackstone Digital Infrastructure Trust Announces $5 Billion Acquisition of Stabilized Data Center Portfolio",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUTlaQmRqSnJ0QmJ3eVdGMzRRbjdEUnRHMDJnOURBLVpnZ3VhU1VfdDAyV3NycmRMOVNxZW1QRll3WU1oR2hFckR2aTdpcEU3X2ZCUFQtVExLd3lfLXA0MENkQ1cxVExyc1NpSXpZWW92QXQ5YXpFQ3hhSVdSREgxUmstSHg4R1Z4MUY2OVVxOHdyZ095UEVjdU11ZmdsbWpPM2U2Zk82RjFEQUVHYVBoY1RCZDJtaEFTUjhTMWpPdWVVQTZLWGd6TWlGMVlBUURQZGRNakhmcXVUa3pHR3QzWktGemhURUw3?oc=5",
+   "publisher_url": null,
+   "publisher": "StorageNewsletter",
+   "published": "2026-12-29T13:05:46Z",
+   "date": "2026-12-29",
+   "lang": "en-US",
+   "query": "(Blue Owl OR Apollo OR Blackstone OR KKR OR Brookfield) data center financing when:2d",
+   "entities": [
+    "blackstone"
+   ],
+   "fetched_at": "2026-12-29T22:45:11Z",
    "matcher_version": "3.2"
   },
   {
@@ -30116,6 +30265,23 @@
    "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
    "entities": [],
    "fetched_at": "2026-12-29T02:05:30Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nad2595a1bf9bfd8f",
+   "title": "IREN’s Secret 1.2 GW Site, SpaceX’s $250B NVDA Order, Inside New Era’s $5.2B AI Lease",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBlOGtieGpfQkdySFZQazJSRTIwR09tall6OWV4ZElENGI5U2ZqTll3MS1vQzJ4cGxOSEtsQmtTWVRNTFF1d1pyWXljYmlabkRxNkEwYldCVXhaXzc2bFNtSmg3RTJDdFdYY2k1MnJCSkxCYnc?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-28T20:57:51Z",
+   "date": "2026-12-28",
+   "lang": "en-US",
+   "query": "(Cipher OR TeraWulf OR \"Core Scientific\" OR \"Applied Digital\" OR \"Hut 8\" OR Galaxy OR \"Riot Platforms\" OR Bitdeer OR IREN) (notes OR lease OR financing) AI data center when:2d",
+   "entities": [
+    "iren",
+    "spacex"
+   ],
+   "fetched_at": "2026-12-29T22:45:11Z",
    "matcher_version": "3.2"
   },
   {
@@ -30721,116 +30887,6 @@
    "query": "(Crusoe OR Lambda OR Fluidstack OR Nscale OR Firmus OR Vantage OR Aligned) (raises OR closes OR secures) (loan OR financing OR funding OR notes) when:2d",
    "entities": [],
    "fetched_at": "2026-12-26T22:26:02Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "na9a5d65dd9d9fb34",
-   "title": "CoreWeave Has a $132 Billion Revenue Backlog. How Much Could That Be Worth to Investors?",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcmdzOUpjSk8tUmI3Z19BOEtaRTd6TXJfTnVYNmJJNERjNGkxZG4wU2I4QzdmMWhoWFpnZHFzZVkwN0tWSzNxQ3M1OS1SbnlVUl9PRFJVSDhPYkF6TkNITVdzUUZOT3BMV3FBMS1DM0VJXzZfSDNVclV6elNaaURBOGgzbnc3VkRYS0swSWU1NHh4TzkwbGpRSEFqanVjNFhoWWV0cUVjOWU5SHNzWmJGQ1I4WVl5Y0lxYmhjNklGYU9pS0t1Rm9HMUI0bHJ0SjNNVkNpcElMQlJJYmoyT2o2VDUxUmJPS1VQWG9HVnk3Nkdja2tpWGxHSm9XcV9DOG8?oc=5",
-   "publisher_url": null,
-   "publisher": "The Globe and Mail",
-   "published": "2026-12-26T15:36:16Z",
-   "date": "2026-12-26",
-   "lang": "en-US",
-   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
-   "entities": [
-    "coreweave"
-   ],
-   "fetched_at": "2026-12-26T22:26:02Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "ndb23ed59fb3f463a",
-   "title": "OpenAI faces $90B compute bill, may push for IPO by spring: report",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNanR3SEpPY3ZSZm1EdEdnV1Exb0JfbHpRUnlsa3E5WmVqR2l6Zjg3MDUxOG1aQjZQSmVkMnA0SV84eF9sUjV3Ym90Nk02NTZGUzhmbFNuWDhCT3hYSU41WGdUVV9HTTd6ekc1VElOVUIwZFJzMkRycTRhZGY4V0wtaHdaTERwMWpGeU5MMDRKM3RNUmN6SUE?oc=5",
-   "publisher_url": null,
-   "publisher": "Crypto Briefing",
-   "published": "2026-12-26T15:32:38Z",
-   "date": "2026-12-26",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "openai"
-   ],
-   "fetched_at": "2026-12-26T22:26:02Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n9d478bfd7aa46d35",
-   "title": "Key facts: Amazon's up-to-$50-billion OpenAI deal; Meta-OpenAI agent talks; film shelved",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMGhmUlc4ZFlLVW4xWUhWNWxwZF94Z2w2V0FlRzVvWURHMHJsMXNQQmhtMWxOUGNxT2k4RVVKU0N0d1FuZy1FdndxbnR3bzhUbnkwS2VPU2dzZGZZTFZSMm1McFU4Ry1NZGhGdmhKNTROMWwxVXpiSmpGMVhEQlFyazY5VV8wN2tmY2FNMEtKUnRfWFU5bTQtbGQ3a3RKS3RRMDZWS3Vlb2JNQ19fbDNqRXFCODlWQ2pGUlFDOUgya2ZnSy1UTlZBc1RjQ3ljUFpodGwyX2x6ZW92M0ZoRVZJ?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-26T08:00:00Z",
-   "date": "2026-12-26",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "amazon",
-    "meta",
-    "openai"
-   ],
-   "fetched_at": "2026-12-26T13:44:10Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n04118871785f92dc",
-   "title": "Memory Long-Term Contracts Stretch to 7 Years: Samsung, SK Hynix Lock Up 2033 Capacity Early; Micron's Remaining Performance Obligations Hit $172 Billion",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RMFplOXlDYktoM0N3S1MwOWxvODhwbzVRUVA2WXljMlNteHNnUS1Vb0NLRVdJcjZwemZ6WmktOE52cnZFS0t6NTBpRzAyU0NHT1hZSVFIMHI5cVN3TUFpemtzWnptN1RfY3pjTnI2bTZ4MlhjaEE?oc=5",
-   "publisher_url": null,
-   "publisher": "BigGo Finance",
-   "published": "2026-12-26T07:05:00Z",
-   "date": "2026-12-26",
-   "lang": "en-US",
-   "query": "(SK hynix OR Samsung OR Micron) HBM supply agreement when:2d",
-   "entities": [
-    "micron",
-    "samsung",
-    "sk-hynix"
-   ],
-   "fetched_at": "2026-12-26T13:44:10Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nd996a45a5d744710",
-   "title": "多亏印度帮忙，孟加拉敲定歼-10订单，21亿美元明年交付？",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sbkpsaVppTDFONHZjNDdMMk0wRjdhUUJzRlltSUdUdEZIYXlEd0hZMXNKVnRGcGx3bzFfa1pzU1ZYRzN5U3FmR3pRUVJlS3BpX1RXOFZn?oc=5",
-   "publisher_url": null,
-   "publisher": "腾讯新闻",
-   "published": "2026-12-26T05:47:48Z",
-   "date": "2026-12-26",
-   "lang": "zh-CN",
-   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-27T13:59:06Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n647261c8d4047bed",
-   "title": "PH secures $1.85B in World Bank loans for jobs, disaster preparedness",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOV9kYk14MlRKOE1DVk5LVGlpQW5xMDRndlF2VzF4bUkyWGhLYVpNeEFWaHhBQ1hpQ3NYSXFfYjJERnlkMzdCa2NDS2FDQXJxQkIwVFVhclI0a0thRnNOX282V1JHRDlTLTZxc2I3LW9jYnhWVnE1MklENGxxMDVWcTdKVENhWmgxZ0QyQ214eTJieURZeU1Ed2MyOFBtZFJ0QXdHVVhaX2VBLTVFV2R1S2oyX1lCSkR1Ry1fWm9ramVJblNkeE4w0gHMAUFVX3lxTE5yeHFMcVhIcHJGbHJETC1MY3RRMlVPVWtOUk5qbFJwOVhxMHdBa1hKaWl5bklYWWtZcFJ3T21qWlhxNEN4VFpsWVdLa0tpcnNXam5PQUNMdmZHU0JMVFVleTBnbXY5Y0RpSXdjVUJ3blNyQ3JXUVJBaEp1bW04T3llQjZNUFQyMEthWFBvQkpad2RXSzZQbGFmLTljcWtCUE02LXFsVGVJd0hENF9jRkhhWkNEeUoxMlJJSF9yTExzNV8wV3lzOU1PVlVwQQ?oc=5",
-   "publisher_url": null,
-   "publisher": "GMA Network",
-   "published": "2026-12-26T03:44:27Z",
-   "date": "2026-12-26",
-   "lang": "en-US",
-   "query": "(Crusoe OR Lambda OR Fluidstack OR Nscale OR Firmus OR Vantage OR Aligned) (raises OR closes OR secures) (loan OR financing OR funding OR notes) when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-26T13:44:10Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "ncd62ddab023d7ef1",
-   "title": "India tech funding holds at $11.9B in 2026 as deal count falls 38%; acquisitions and IPOs slow",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTk9UQnNad1ZqMjhOQWFSbDVPNllHYXp0MWhRbHhHdE1iTzlBaFk1UlBzaWhZOElPdTQwVzhvTXBVNW95NFhZaXkzWFZmd3lNd3ktd181TzFpZVJUY1FUX3V3bEV1NTdfUzFxelpwVFpEc0VncW9YbzY1RnBjSUJGVFh5ZzI3bi1wWkc3U1V6eDVydG4xVWNMVERJOC1naVp6NDEwc0NvcFBmX1ExV2pkaUx1Z9IBuAFBVV95cUxPQ3Z4VkhiaFJldU1MNzlRbjRKSjlldVhMX0xKOGRuUndNV0JFdm50cHNwcVFUVmpGSjJNXzM5UGJEMXRDVkNfYWtJdkZ4MFRhSFZjQVpjcWNJeTZqTHprTUdZLUpTTVdBOGxJTDVrbEpCLWp3a2RVUlRxM1NucWlMTm54YjBkVWpCYS1sNkVfNjMzc3p3QWZHWFdSZTNYTTZoSGVvUm5fZ1BZM2lBU1k2YVduOE1ETGN1?oc=5",
-   "publisher_url": null,
-   "publisher": "Storyboard18",
-   "published": "2026-12-26T03:31:01Z",
-   "date": "2026-12-26",
-   "lang": "en-US",
-   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-26T13:44:10Z",
    "matcher_version": "3.2"
   }
  ],
@@ -32082,8 +32138,8 @@
  ],
  "stats": {
   "entities": 161,
-  "edges": 484,
-  "curated_edges": 484,
+  "edges": 485,
+  "curated_edges": 485,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
@@ -32108,8 +32164,8 @@
     "superseded": 4
    },
    "lease": {
-    "count": 34,
-    "usd": 344416000000,
+    "count": 35,
+    "usd": 354616000000,
     "undisclosed": 12,
     "cancelled": 0,
     "superseded": 0
@@ -32155,20 +32211,20 @@
     "usd": 0
    }
   },
-  "total_usd": 3847518853426,
+  "total_usd": 3857718853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2484017000000,
-  "broad_usd": 6542856853426,
+  "broad_usd": 6553056853426,
   "by_status_usd": {
    "announced": 9000000000,
    "signed": 1808475571259,
-   "in_progress": 341136000000,
+   "in_progress": 351336000000,
    "completed": 1651407282167,
    "reported": 37500000000
   },
-  "confirmed_usd": 2551509853426,
+  "confirmed_usd": 2561709853426,
   "reported_usd": 1296009000000,
-  "binding_usd": 3801018853426,
+  "binding_usd": 3811218853426,
   "announced_usd": 46500000000,
   "circular": [
    {
@@ -33997,14 +34053,14 @@
    },
    {
     "month": "2024-06",
-    "count": 1,
-    "usd": 645000000,
-    "cumulative_usd": 46045000000,
+    "count": 2,
+    "usd": 10845000000,
+    "cumulative_usd": 56245000000,
     "by_kind": {
      "order": 0,
      "investment": 645000000,
      "debt": 0,
-     "lease": 0,
+     "lease": 10200000000,
      "vendor_financing": 0,
      "guarantee": 0
     }
@@ -34013,7 +34069,7 @@
     "month": "2024-07",
     "count": 1,
     "usd": 5000000000,
-    "cumulative_usd": 51045000000,
+    "cumulative_usd": 61245000000,
     "by_kind": {
      "order": 0,
      "investment": 0,
@@ -34027,7 +34083,7 @@
     "month": "2024-08",
     "count": 2,
     "usd": 0,
-    "cumulative_usd": 51045000000,
+    "cumulative_usd": 61245000000,
     "by_kind": {
      "order": 0,
      "investment": 0,
@@ -34041,7 +34097,7 @@
     "month": "2024-09",
     "count": 5,
     "usd": 31900000000,
-    "cumulative_usd": 82945000000,
+    "cumulative_usd": 93145000000,
     "by_kind": {
      "order": 0,
      "investment": 16100000000,
@@ -34055,7 +34111,7 @@
     "month": "2024-10",
     "count": 3,
     "usd": 10600000000,
-    "cumulative_usd": 93545000000,
+    "cumulative_usd": 103745000000,
     "by_kind": {
      "order": 0,
      "investment": 6600000000,
@@ -34069,7 +34125,7 @@
     "month": "2024-11",
     "count": 2,
     "usd": 10000000000,
-    "cumulative_usd": 103545000000,
+    "cumulative_usd": 113745000000,
     "by_kind": {
      "order": 0,
      "investment": 0,
@@ -34083,7 +34139,7 @@
     "month": "2024-12",
     "count": 3,
     "usd": 6000000000,
-    "cumulative_usd": 109545000000,
+    "cumulative_usd": 119745000000,
     "by_kind": {
      "order": 0,
      "investment": 6000000000,
@@ -34097,7 +34153,7 @@
     "month": "2025-01",
     "count": 7,
     "usd": 6300000000,
-    "cumulative_usd": 115845000000,
+    "cumulative_usd": 126045000000,
     "by_kind": {
      "order": 0,
      "investment": 1000000000,
@@ -34111,7 +34167,7 @@
     "month": "2025-02",
     "count": 1,
     "usd": 0,
-    "cumulative_usd": 115845000000,
+    "cumulative_usd": 126045000000,
     "by_kind": {
      "order": 0,
      "investment": 0,
@@ -34125,7 +34181,7 @@
     "month": "2025-03",
     "count": 11,
     "usd": 71500000000,
-    "cumulative_usd": 187345000000,
+    "cumulative_usd": 197545000000,
     "by_kind": {
      "order": 24550000000,
      "investment": 43570000000,
@@ -34139,7 +34195,7 @@
     "month": "2025-04",
     "count": 3,
     "usd": 3750000000,
-    "cumulative_usd": 191095000000,
+    "cumulative_usd": 201295000000,
     "by_kind": {
      "order": 0,
      "investment": 2000000000,
@@ -34153,7 +34209,7 @@
     "month": "2025-05",
     "count": 10,
     "usd": 90100000000,
-    "cumulative_usd": 281195000000,
+    "cumulative_usd": 291395000000,
     "by_kind": {
      "order": 40000000000,
      "investment": 6500000000,
@@ -34167,7 +34223,7 @@
     "month": "2025-06",
     "count": 5,
     "usd": 7750000000,
-    "cumulative_usd": 288945000000,
+    "cumulative_usd": 299145000000,
     "by_kind": {
      "order": 0,
      "investment": 0,
@@ -34181,7 +34237,7 @@
     "month": "2025-07",
     "count": 4,
     "usd": 22380000000,
-    "cumulative_usd": 311325000000,
+    "cumulative_usd": 321525000000,
     "by_kind": {
      "order": 16500000000,
      "investment": 0,
@@ -34195,7 +34251,7 @@
     "month": "2025-08",
     "count": 10,
     "usd": 37139000000,
-    "cumulative_usd": 348464000000,
+    "cumulative_usd": 358664000000,
     "by_kind": {
      "order": 10139000000,
      "investment": 14900000000,
@@ -34209,7 +34265,7 @@
     "month": "2025-09",
     "count": 21,
     "usd": 395281000000,
-    "cumulative_usd": 743745000000,
+    "cumulative_usd": 753945000000,
     "by_kind": {
      "order": 337900000000,
      "investment": 20830000000,
@@ -34223,7 +34279,7 @@
     "month": "2025-10",
     "count": 28,
     "usd": 417225000000,
-    "cumulative_usd": 1160970000000,
+    "cumulative_usd": 1171170000000,
     "by_kind": {
      "order": 250000000000,
      "investment": 52600000000,
@@ -34237,7 +34293,7 @@
     "month": "2025-11",
     "count": 19,
     "usd": 170528000000,
-    "cumulative_usd": 1331498000000,
+    "cumulative_usd": 1341698000000,
     "by_kind": {
      "order": 97900000000,
      "investment": 2565000000,
@@ -34251,7 +34307,7 @@
     "month": "2025-12",
     "count": 10,
     "usd": 21437500000,
-    "cumulative_usd": 1352935500000,
+    "cumulative_usd": 1363135500000,
     "by_kind": {
      "order": 0,
      "investment": 8250000000,
@@ -34265,7 +34321,7 @@
     "month": "2026-01",
     "count": 26,
     "usd": 55617571259,
-    "cumulative_usd": 1408553071259,
+    "cumulative_usd": 1418753071259,
     "by_kind": {
      "order": 21800000000,
      "investment": 24177000000,
@@ -34279,7 +34335,7 @@
     "month": "2026-02",
     "count": 22,
     "usd": 310700000000,
-    "cumulative_usd": 1719253071259,
+    "cumulative_usd": 1729453071259,
     "by_kind": {
      "order": 101400000000,
      "investment": 139450000000,
@@ -34293,7 +34349,7 @@
     "month": "2026-03",
     "count": 25,
     "usd": 189917500000,
-    "cumulative_usd": 1909170571259,
+    "cumulative_usd": 1919370571259,
     "by_kind": {
      "order": 55800000000,
      "investment": 22000000000,
@@ -34307,7 +34363,7 @@
     "month": "2026-04",
     "count": 23,
     "usd": 346180690000,
-    "cumulative_usd": 2255351261259,
+    "cumulative_usd": 2265551261259,
     "by_kind": {
      "order": 258300000000,
      "investment": 46740690000,
@@ -34321,7 +34377,7 @@
     "month": "2026-05",
     "count": 27,
     "usd": 131050000000,
-    "cumulative_usd": 2386401261259,
+    "cumulative_usd": 2396601261259,
     "by_kind": {
      "order": 9400000000,
      "investment": 68850000000,
@@ -34335,7 +34391,7 @@
     "month": "2026-06",
     "count": 22,
     "usd": 264932000000,
-    "cumulative_usd": 2651333261259,
+    "cumulative_usd": 2661533261259,
     "by_kind": {
      "order": 0,
      "investment": 136200000000,
@@ -34349,7 +34405,7 @@
     "month": "2026-07",
     "count": 29,
     "usd": 134209430000,
-    "cumulative_usd": 2785542691259,
+    "cumulative_usd": 2795742691259,
     "by_kind": {
      "order": 3500000000,
      "investment": 45502430000,
@@ -34363,7 +34419,7 @@
     "month": "2026-08",
     "count": 27,
     "usd": 127249000000,
-    "cumulative_usd": 2912791691259,
+    "cumulative_usd": 2922991691259,
     "by_kind": {
      "order": 10000000000,
      "investment": 39700000000,
@@ -34377,7 +34433,7 @@
     "month": "2026-09",
     "count": 31,
     "usd": 169781000000,
-    "cumulative_usd": 3082572691259,
+    "cumulative_usd": 3092772691259,
     "by_kind": {
      "order": 34400000000,
      "investment": 47221000000,
@@ -34391,7 +34447,7 @@
     "month": "2026-10",
     "count": 29,
     "usd": 460938000000,
-    "cumulative_usd": 3543510691259,
+    "cumulative_usd": 3553710691259,
     "by_kind": {
      "order": 6400000000,
      "investment": 59200000000,
@@ -34405,7 +34461,7 @@
     "month": "2026-11",
     "count": 28,
     "usd": 246788162382,
-    "cumulative_usd": 3790298853641,
+    "cumulative_usd": 3800498853641,
     "by_kind": {
      "order": 0,
      "investment": 146078162382,
@@ -34419,7 +34475,7 @@
     "month": "2026-12",
     "count": 15,
     "usd": 57219999785,
-    "cumulative_usd": 3847518853426,
+    "cumulative_usd": 3857718853426,
     "by_kind": {
      "order": 780000000,
      "investment": 18099999785,

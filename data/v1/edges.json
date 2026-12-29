@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T15:28:46Z",
+ "generated_at": "2026-12-29T22:47:55Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-29, https://heyneww.github.io/GL-AI-live/",
@@ -15030,7 +15030,7 @@
   },
   {
    "id": "meta-coreweave-2025-09-cloud",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "kind": "order",
    "subkind": "cloud compute contract",
    "from": "meta",
@@ -15759,7 +15759,7 @@
   },
   {
    "id": "microsoft-nebius-2025-09-gpu",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "kind": "order",
    "subkind": "dedicated GPU capacity contract",
    "from": "microsoft",
@@ -15964,7 +15964,7 @@
   },
   {
    "id": "us-government-intel-2025-08-equity",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "kind": "investment",
    "subkind": "government equity stake (converted CHIPS grants)",
    "from": "us-government",
@@ -16032,7 +16032,7 @@
   },
   {
    "id": "meta-alphabet-2025-08-cloud",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "kind": "order",
    "subkind": "cloud compute contract",
    "from": "meta",
@@ -16315,7 +16315,7 @@
   },
   {
    "id": "tesla-samsung-2025-07-ai6-foundry",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "kind": "order",
    "subkind": "foundry manufacturing contract (AI6 chips, Taylor fab)",
    "from": "tesla",
@@ -16629,7 +16629,7 @@
    "announced": "2025-06-02",
    "term": "~15 years",
    "status": "in_progress",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "confidence": "confirmed",
    "title_en": "CoreWeave leases 250 MW at Applied Digital's Polaris Forge 1 (~$7B)",
    "title_zh": "CoreWeave 租用 Applied Digital Polaris Forge 1 园区 250 兆瓦（约 70 亿美元）",
@@ -16672,7 +16672,7 @@
    "announced": "2025-05-23",
    "term": "Compute leased to OpenAI for 15 years",
    "status": "in_progress",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "confidence": "reported",
    "title_en": "Oracle buys ~$40B of Nvidia chips for OpenAI's Abilene site",
    "title_zh": "甲骨文为 OpenAI 阿比林站点采购约 400 亿美元英伟达芯片",
@@ -17310,7 +17310,7 @@
    "announced": "2025-03-10",
    "term": "Multi-year",
    "status": "in_progress",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "confidence": "confirmed",
    "title_en": "OpenAI cloud contracts with CoreWeave (~$22.4B)",
    "title_zh": "OpenAI 与 CoreWeave 的云算力合同（约 224 亿美元）",
@@ -18106,7 +18106,7 @@
    "announced": "2024-09-27",
    "term": "3 years + 2-year extension option",
    "status": "signed",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "confidence": "reported",
    "title_en": "ByteDance $10.8B offshore syndicated loan",
    "title_zh": "字节跳动 108 亿美元境外银团贷款",
@@ -18450,6 +18450,56 @@
    "contingent_usd": 0
   },
   {
+   "id": "coreweave-core-scientific-2024-06-hosting-contracts",
+   "kind": "lease",
+   "subkind": "data-centre hosting (colocation) contracts",
+   "subkind_zh": "数据中心托管（主机托管）合同",
+   "from": "coreweave",
+   "to": "core-scientific",
+   "amount_usd": 10200000000,
+   "amount_text": "~$10.2B of projected revenue over 12-year contract terms for ~590 MW of critical IT load across six Core Scientific sites (Core Scientific, 26 Feb 2025), built up from the first ~200 MW contracts of June 2024 through options CoreWeave exercised in 2024 and 2025",
+   "amount_text_zh": "Core Scientific 于 2025 年 2 月 26 日表示，按 12 年合同期计算预计收入约 102 亿美元，涉及其六个园区约 590 兆瓦关键 IT 负载；首批约 200 兆瓦合同签于 2024 年 6 月，此后 CoreWeave 在 2024 年和 2025 年多次行使扩容选择权",
+   "announced": "2024-06-03",
+   "term": "12 years per contract, from each site's delivery",
+   "term_zh": "每份合同 12 年，自各园区交付起算",
+   "status": "in_progress",
+   "confidence": "confirmed",
+   "title_en": "CoreWeave's 12-year hosting contracts with Core Scientific (~590 MW, ~$10.2B)",
+   "title_zh": "CoreWeave 与 Core Scientific 的 12 年托管合同（约 590 兆瓦，约 102 亿美元）",
+   "summary_en": "CoreWeave rents data-centre capacity for its GPUs at Core Scientific sites under 12-year hosting contracts, first signed in June 2024 for about 200 MW and enlarged as CoreWeave exercised options. After the February 2025 Denton, Texas expansion, Core Scientific said the contracts cover about 590 MW across six sites with about $10.2B of projected revenue over their terms. CoreWeave's all-stock bid for Core Scientific was voted down in October 2025; the contracts continue.",
+   "summary_zh": "CoreWeave 根据 12 年期托管合同在 Core Scientific 的园区租用数据中心容量运行其 GPU；首批合同于 2024 年 6 月签署，约 200 兆瓦，此后随 CoreWeave 行使选择权而扩大。2025 年 2 月得州丹顿园区扩容后，Core Scientific 表示合同覆盖六个园区约 590 兆瓦，合同期内预计收入约 102 亿美元。CoreWeave 对 Core Scientific 的全股票收购于 2025 年 10 月被股东否决，托管合同继续执行。",
+   "distinct_from": [
+    "coreweave-core-scientific-2025-07-acquisition"
+   ],
+   "last_checked": "2026-12-29",
+   "sources": [
+    {
+     "url": "https://investors.corescientific.com/news-events/press-releases/detail/110/core-scientific-and-coreweave-expand-partnership-with-new-70-mw-contract",
+     "publisher": "Core Scientific (investor relations)",
+     "date": "2025-02-26",
+     "title": "Core Scientific and CoreWeave Announce $1.2 Billion Expansion at Denton, TX Site",
+     "type": "official"
+    },
+    {
+     "url": "https://www.businesswire.com/news/home/20250226866161/en/Core-Scientific-and-CoreWeave-Announce-1.2-Billion-Expansion-at-Denton-TX-Site",
+     "publisher": "Business Wire",
+     "date": "2025-02-26",
+     "title": "Core Scientific and CoreWeave Announce $1.2 Billion Expansion at Denton, TX Site",
+     "type": "official"
+    },
+    {
+     "url": "https://www.theblock.co/amp/post/301812/bitcoin-miner-core-scientific-says-coreweave-exercising-option-for-70-mw-of-additional-infrastructure",
+     "publisher": "The Block",
+     "date": "2024-06-25",
+     "title": "Bitcoin miner Core Scientific says CoreWeave exercising option for 70 MW of additional infrastructure",
+     "type": "news"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 10200000000,
+   "contingent_usd": 0
+  },
+  {
    "id": "private-investors-xai-2024-05-series-b",
    "kind": "investment",
    "subkind": "venture round",
@@ -18532,7 +18582,7 @@
    "maturity": "2029-05",
    "term_zh": "自 2026 年 1 月起按季度分期还款，每笔提款满五年时整付余额（最晚至 2029 年 5 月）",
    "status": "signed",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-29",
    "confidence": "confirmed",
    "title_en": "CoreWeave $7.5B debt facility led by Blackstone",
    "title_zh": "黑石牵头向 CoreWeave 提供 75 亿美元债务融资",
