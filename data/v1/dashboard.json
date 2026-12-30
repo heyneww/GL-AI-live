@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T23:57:22Z",
- "built_at": "2026-12-29T23:57:46Z",
+ "generated_at": "2026-12-30T00:24:30Z",
+ "built_at": "2026-12-30T00:24:53Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
   "total_usd": 3857718853426,
@@ -15,8 +15,8 @@
   "deals_with_amount": 320,
   "companies": 161,
   "new_7d": {
-   "count": 1,
-   "usd": 780000000
+   "count": 0,
+   "usd": 0
   },
   "new_30d": {
    "count": 16,
@@ -293,12 +293,6 @@
    "group": "energy",
    "ticker": null
   },
-  "macquarie-technology": {
-   "name": "Macquarie Technology Group",
-   "name_zh": "Macquarie Technology（澳大利亚数据中心）",
-   "group": "datacenter",
-   "ticker": "MAQ"
-  },
   "meta": {
    "name": "Meta",
    "name_zh": "Meta",
@@ -430,12 +424,6 @@
    "name_zh": "意法半导体",
    "group": "chip",
    "ticker": "STM"
-  },
-  "synopsys": {
-   "name": "Synopsys",
-   "name_zh": "新思科技（Synopsys）",
-   "group": "other",
-   "ticker": "SNPS"
   },
   "tencent": {
    "name": "Tencent",
@@ -701,67 +689,8 @@
    },
    "added": "2026-12-15",
    "tags": [
-    "new",
     "changed",
     "recent"
-   ]
-  },
-  {
-   "id": "anthropic-macquarie-technology-2026-12-ic3-superwest-lease",
-   "kind": "lease",
-   "subkind": "15-year data-centre lease",
-   "subkind_zh": null,
-   "from": "anthropic",
-   "to": "macquarie-technology",
-   "amount_usd": null,
-   "counted_usd": 0,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "Not disclosed as a total; cash base rent of about A$190M a year once all three phases are billing (from June 2027), for 15 years with renewal options; IC3 SuperWest costs about A$1.1B (~US$709.5M) to build",
-   "announced": "2026-12-14",
-   "status": "signed",
-   "confidence": "reported",
-   "title_en": "Anthropic leases Macquarie Technology's IC3 SuperWest data centre in Sydney",
-   "title_zh": "Anthropic 租用 Macquarie Technology 位于悉尼的 IC3 SuperWest 数据中心",
-   "summary_en": "Macquarie Technology Group said an Anthropic subsidiary signed a 15-year lease for all of its IC3 SuperWest data centre at Macquarie Park, Sydney (about 55 MW per Reuters), a roughly A$1.1B build. Rent starts in June 2027 and reaches about A$190M a year when all three phases…",
-   "summary_zh": "Macquarie Technology 集团表示，Anthropic 的一家子公司签署了为期 15 年的租约，租用其位于悉尼麦格理公园的 IC3 SuperWest 数据中心全部容量（路透社称约 55 兆瓦），该数据中心建设成本约 11 亿澳元。租金自 2027 年 6 月开…",
-   "source": {
-    "url": "https://kelo.com/2026/12/14/australias-macquarie-technology-signs-anthropic-lease-for-709-5-million-data-centre/",
-    "publisher": "Reuters (via KELO)",
-    "date": "2026-12-14"
-   },
-   "added": "2026-12-15",
-   "tags": [
-    "new"
-   ]
-  },
-  {
-   "id": "alphabet-oracle-2026-12-oci-contracts",
-   "kind": "order",
-   "subkind": "cloud compute contract",
-   "subkind_zh": null,
-   "from": "alphabet",
-   "to": "oracle",
-   "amount_usd": null,
-   "counted_usd": 0,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "Not disclosed; Oracle said new cloud infrastructure contracts totalling $42B were signed in its fiscal Q2 2027 (Sep–Nov 2026) with Google, Meta and other customers, with no split by customer",
-   "announced": "2026-12-14",
-   "status": "signed",
-   "confidence": "confirmed",
-   "title_en": "Google signs new cloud infrastructure contracts with Oracle",
-   "title_zh": "谷歌与甲骨文签署新的云基础设施合同",
-   "summary_en": "Oracle's Q2 FY27 results release names Google among the customers that signed new Oracle Cloud Infrastructure contracts during the quarter, part of $42B of new contracts that also include Meta; Google's share was not disclosed. It runs alongside the October 2026 partnership…",
-   "summary_zh": "甲骨文 2027 财年第二季度业绩公告称，谷歌是当季签署甲骨文云基础设施新合同的客户之一；当季新合同合计 420 亿美元，客户还包括 Meta，谷歌所占金额未披露。此前双方于 2026 年 10 月达成合作，由甲骨文在其云上提供谷歌 TPU。",
-   "source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
-    "publisher": "Oracle (SEC 8-K, Ex. 99.1)",
-    "date": "2026-12-14"
-   },
-   "added": "2026-12-15",
-   "tags": [
-    "new"
    ]
   },
   {
@@ -2126,35 +2055,6 @@
     "date": "2026-10-01"
    },
    "added": "2026-10-29",
-   "tags": [
-    "recent"
-   ]
-  },
-  {
-   "id": "amazon-synopsys-2026-09-silicon-ip-agreement",
-   "kind": "order",
-   "subkind": "chip design IP and EDA licence agreement",
-   "subkind_zh": "芯片设计 IP 与 EDA 许可协议",
-   "from": "amazon",
-   "to": "synopsys",
-   "amount_usd": 1000000000,
-   "counted_usd": 1000000000,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "More than $1B over several years (licence-plus-royalty model; payments rise with Amazon's chip volumes); Synopsys's CEO said the $1B covers licence fees only, with customisation fees and per-unit royalties on top; counted at the $1B stated",
-   "announced": "2026-09-30",
-   "status": "signed",
-   "confidence": "reported",
-   "title_en": "Amazon's $1B+ chip design IP agreement with Synopsys",
-   "title_zh": "亚马逊与新思科技签订逾 10 亿美元芯片设计 IP 协议",
-   "summary_en": "On 30 September 2026 Synopsys and Amazon announced a multi-year agreement valued at more than $1 billion under which Amazon becomes lead customer for Synopsys's application-optimised silicon IP and expands its use of Synopsys design, simulation and AI tools for its Trainium…",
-   "summary_zh": "新思科技与亚马逊于 2026 年 9 月 30 日宣布一项价值超过 10 亿美元的多年期协议：亚马逊成为新思科技应用优化型芯片 IP 的首家主要客户，并扩大在 Trainium、Graviton 和 Nitro 芯片上使用新思科技的设计、仿真和 AI 工具。作为回报，新思科技采…",
-   "source": {
-    "url": "https://www.tomshardware.com/tech-industry/amazon-and-synopsys-ink-multi-year-billion-dollar-deal-in-multi-year-ip-agreement-to-accelerate-ai-chip-design-efforts-synopsys-to-adopt-amazon-bedrock-to-deploy-ai-agents-harnessing-aws-compute-and-storage-capabilities",
-    "publisher": "Tom's Hardware",
-    "date": "2026-10-02"
-   },
-   "added": "2026-11-25",
    "tags": [
     "recent"
    ]
@@ -4711,11 +4611,8 @@
  ],
  "new_ids": [
   "nvidia-oracle-2026-11-supplier-credit-agreement",
-  "bond-investors-terawulf-2026-12-hawesville-notes",
   "israel-government-nebius-2026-12-ai-compute",
   "micron-wolfspeed-2026-12-strategic-agreement",
-  "alphabet-oracle-2026-12-oci-contracts",
-  "anthropic-macquarie-technology-2026-12-ic3-superwest-lease",
   "amazon-stmicroelectronics-2026-12-laser-supply",
   "bank-lenders-khazna-2026-12-ajman-ai-facility",
   "amazon-vistra-2026-12-beaver-valley-ppa"
@@ -6288,30 +6185,15 @@
       "to": 1125000000
      }
     }
-   },
-   {
-    "id": "morgan-stanley-coreweave-2026-11-meta-gpu-loan",
-    "date": "2026-12-15",
-    "title_en": "CoreWeave's $4.3B Meta-backed GPU loan, arranged by Morgan Stanley and MUFG",
-    "title_zh": "CoreWeave 43 亿美元以 Meta 合同为支持的 GPU 贷款，由摩根士丹利和三菱日联金融集团安排",
-    "kind": "debt",
-    "type": "amount",
-    "impact_usd": 47000000,
-    "fields": {
-     "amount_usd": {
-      "from": 4300000000,
-      "to": 4347000000
-     }
-    }
    }
   ],
-  "count": 3,
-  "money_count": 3,
-  "net_usd": 5497000000,
+  "count": 2,
+  "money_count": 2,
+  "net_usd": 5450000000,
   "routine": {
-   "count": 6,
-   "settled": 6,
-   "bond_sales": 5,
+   "count": 5,
+   "settled": 5,
+   "bond_sales": 4,
    "items": [
     {
      "id": "bond-investors-amazon-2026-12-convertible-notes",
@@ -6347,13 +6229,6 @@
      "title_en": "AWS sells 75.1% of 13 data centres to Blackstone's BXDC and leases them back ($5.0B portfolio)",
      "title_zh": "AWS 将 13 座数据中心 75.1% 权益出售给黑石旗下 BXDC 并回租（资产组合 50 亿美元）",
      "kind": "lease"
-    },
-    {
-     "id": "bond-investors-applied-digital-2026-12-delta-forge-1-notes",
-     "date": "2026-12-15",
-     "title_en": "Applied Digital $1.49B notes for Meta-leased Delta Forge 1 (Louisiana)",
-     "title_zh": "Applied Digital 为租给 Meta 的 Delta Forge 1 园区（路易斯安那州）发行 14.9 亿美元票据",
-     "kind": "debt"
     }
    ]
   }
@@ -6568,8 +6443,8 @@
   },
   "confirmed_share": 0.664,
   "new": {
-   "count": 9,
-   "usd": 22330000000,
+   "count": 6,
+   "usd": 17080000000,
    "largest_id": "nvidia-oracle-2026-11-supplier-credit-agreement",
    "top_kind": "vendor_financing",
    "top_kind_usd": 15700000000
