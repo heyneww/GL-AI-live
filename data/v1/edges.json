@@ -1,9 +1,63 @@
 {
- "generated_at": "2026-12-30T14:44:28Z",
+ "generated_at": "2026-12-30T22:47:37Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-30, https://heyneww.github.io/GL-AI-live/",
  "edges": [
+  {
+   "id": "sk-hynix-asml-2026-12-duv-tools",
+   "kind": "order",
+   "subkind": "DUV lithography equipment purchase",
+   "subkind_zh": "深紫外光刻设备采购",
+   "from": "sk-hynix",
+   "to": "asml",
+   "amount_usd": 6940000000,
+   "amount_text": "₩9.31T (€6.53B; ~US$6.94B at ~0.000745 USD/KRW as reported) of ASML DUV scanners, delivered in stages through 2028 and paid on receipt, per SK hynix's disclosure of 30 Dec 2026",
+   "amount_text_zh": "根据 SK 海力士 2026 年 12 月 30 日的披露，采购 9.31 万亿韩元（65.3 亿欧元，按约 0.000745 美元/韩元折算约 69.4 亿美元）的阿斯麦 DUV 光刻机，2028 年前分批交付、到货付款",
+   "currency": "KRW",
+   "amount_native": 9310000000000,
+   "fx_rate": 0.000745,
+   "fx_date": "2026-12-30",
+   "announced": "2026-12-30",
+   "term": "Staged deliveries through 2028",
+   "term_zh": "2028 年前分批交付",
+   "status": "signed",
+   "confidence": "reported",
+   "title_en": "SK hynix buys ~$6.9B of ASML DUV scanners",
+   "title_zh": "SK 海力士采购约 69 亿美元阿斯麦 DUV 光刻机",
+   "summary_en": "SK hynix disclosed on 30 December 2026 that it will buy ₩9.31T (about $6.94B, €6.53B) of deep-ultraviolet lithography tools from ASML, delivered in stages over about two years to 2028, to expand memory capacity for AI demand, including its Yongin fab. It is separate from the ₩11.95T EUV order of March 2026; together they bring its 2026 ASML commitments to about ₩21.3T.",
+   "summary_zh": "SK 海力士于 2026 年 12 月 30 日披露，将向阿斯麦采购 9.31 万亿韩元（约 69.4 亿美元、65.3 亿欧元）的深紫外光刻设备，在 2028 年前约两年内分批交付，用于扩充面向 AI 需求的存储产能，包括龙仁工厂。该订单独立于 2026 年 3 月 11.95 万亿韩元的 EUV 订单，两者合计使其 2026 年对阿斯麦的采购承诺达约 21.3 万亿韩元。",
+   "distinct_from": [
+    "sk-hynix-asml-2026-03-euv-tools"
+   ],
+   "last_checked": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://www.thestandard.com.hk/innovation/article/352696/SK-Hynix-to-buy-US69-billion-worth-of-DUV-chipmaking-tools-from-ASML",
+     "publisher": "The Standard (HK)",
+     "date": "2026-12-30",
+     "title": "SK Hynix to buy US$6.9 billion worth of DUV chipmaking tools from ASML",
+     "type": "news"
+    },
+    {
+     "url": "https://invezz.com/ca/news/2026/12/30/sk-hynix-stock-rises-as-dollar694b-asml-duv-equipment-deal-boosts-ai-capacity/",
+     "publisher": "Invezz",
+     "date": "2026-12-30",
+     "title": "SK Hynix stock rises as $6.94B ASML DUV equipment deal boosts AI capacity",
+     "type": "news"
+    },
+    {
+     "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64499236/sk-hynix-to-spend-6-9-billion-on-asml-equipment-as-ai-chip-demand-surges",
+     "publisher": "Benzinga",
+     "date": "2026-12-30",
+     "title": "SK Hynix To Spend $6.9 Billion on ASML Equipment as AI Chip Demand Surges",
+     "type": "news"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 6940000000,
+   "contingent_usd": 0
+  },
   {
    "id": "israel-government-nebius-2026-12-ai-compute",
    "kind": "order",
@@ -5574,16 +5628,16 @@
    "from": "morgan-stanley",
    "to": "riot-platforms",
    "amount_usd": 573000000,
-   "amount_text": "Up to $573.0M delayed-draw term loan to Riot DC Logistics; SOFR + 2.75%; matures 2026-12-31; non-recourse to Riot parent",
+   "amount_text": "Up to $573.0M delayed-draw term loan to Riot DC Logistics; SOFR + 2.75% until 29 Dec 2026, then SOFR + 4.00% after the First Amendment; maturity extended from 31 Dec 2026 to 28 Feb 2027; non-recourse to Riot parent",
    "announced": "2026-08-10",
-   "term": "matures 2026-12-31",
+   "term": "matures 2027-02-28 (extended from 2026-12-31)",
    "status": "signed",
-   "last_checked": "2026-12-07",
+   "last_checked": "2026-12-30",
    "confidence": "confirmed",
    "title_en": "Morgan Stanley $573M loan for Riot's 191 MW Rockdale AI build",
    "title_zh": "摩根士丹利向 Riot 提供 5.73 亿美元贷款，建设 Rockdale 191 兆瓦 AI 数据中心",
-   "summary_en": "Lenders led by Morgan Stanley Senior Funding gave Riot's subsidiary Riot DC Logistics a senior secured delayed-draw term loan of up to $573 million to buy long-lead equipment for the 191 MW data centre at Rockdale, Texas, leased to a frontier AI lab reported to be Anthropic. The loan is secured on the project companies only and matures at the end of 2026.",
-   "summary_zh": "以摩根士丹利为行政代理的银团向 Riot 子公司 Riot DC Logistics 提供最高 5.73 亿美元的优先担保延迟提款定期贷款，用于采购得州 Rockdale 191 兆瓦数据中心的长交期设备；该设施租给一家前沿 AI 实验室（据报为 Anthropic）。贷款仅以项目公司资产担保，2026 年底到期。",
+   "summary_en": "Lenders led by Morgan Stanley Senior Funding gave Riot's subsidiary Riot DC Logistics a senior secured delayed-draw term loan of up to $573 million to buy long-lead equipment for the 191 MW data centre at Rockdale, Texas, leased to a frontier AI lab reported to be Anthropic. The loan is secured on the project companies only and was due at the end of 2026; on 29 December 2026 an amendment extended it to 28 February 2027 and raised the margin to SOFR + 4.00%.",
+   "summary_zh": "以摩根士丹利为行政代理的银团向 Riot 子公司 Riot DC Logistics 提供最高 5.73 亿美元的优先担保延迟提款定期贷款，用于采购得州 Rockdale 191 兆瓦数据中心的长交期设备；该设施租给一家前沿 AI 实验室（据报为 Anthropic）。贷款仅以项目公司资产担保，2026 年底到期。2026 年 12 月 29 日的修订将到期日延至 2027 年 2 月 28 日，并将利差提高至 SOFR 加 4.00%。",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926097330/riot-20260810x8k.htm",
@@ -5596,11 +5650,22 @@
      "publisher": "Riot Platforms (SEC 10-Q)",
      "date": "2026-08-10",
      "title": "Riot Platforms Form 10-Q for the quarter ended June 30, 2026"
+    },
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1167419/000110465926141708/riot-20261229x8k.htm",
+     "publisher": "Riot Platforms (SEC 8-K)",
+     "date": "2026-12-30",
+     "title": "Riot Platforms Form 8-K: First Amendment to Credit Agreement (maturity extended to 28 Feb 2027)",
+     "type": "filing"
     }
    ],
    "distinct_from": [
     "anthropic-riot-platforms-2026-08-rockdale-lease"
    ],
+   "amount_text_zh": "向 Riot DC Logistics 提供最高 5.73 亿美元延迟提款定期贷款；2026 年 12 月 29 日前利率为 SOFR 加 2.75%，第一次修订后为 SOFR 加 4.00%；到期日由 2026 年 12 月 31 日延至 2027 年 2 月 28 日；对 Riot 母公司无追索权",
+   "term_zh": "2027 年 2 月 28 日到期（原定 2026 年 12 月 31 日）",
+   "maturity": "2027-02-28",
+   "spread_bp": 400,
    "origin": "curated",
    "counted_usd": 573000000,
    "contingent_usd": 0
@@ -10440,6 +10505,9 @@
      "title": "SK hynix commits $8B to ASML EUV equipment by 2027 in push for AI memory dominance",
      "type": "news"
     }
+   ],
+   "distinct_from": [
+    "sk-hynix-asml-2026-12-duv-tools"
    ],
    "origin": "curated",
    "counted_usd": 7970000000,
@@ -15306,7 +15374,7 @@
   },
   {
    "id": "alphabet-cipher-2025-09-fluidstack-lease-backstop",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "kind": "guarantee",
    "subkind": "lease obligation backstop",
    "from": "alphabet",
@@ -15805,7 +15873,7 @@
   },
   {
    "id": "deutsche-bank-ecodatacenter-2025-09-debt",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "kind": "debt",
    "subkind": "private credit / infrastructure debt facility",
    "from": "deutsche-bank",
@@ -15959,7 +16027,7 @@
   },
   {
    "id": "nvidia-lambda-2025-09-leaseback",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "kind": "lease",
    "subkind": "GPU leaseback",
    "from": "nvidia",
@@ -16164,7 +16232,7 @@
   },
   {
    "id": "china-mobile-kunlunxin-2025-08-inference",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "kind": "order",
    "subkind": "AI inference chip procurement (via H3C and ZTE servers)",
    "from": "china-mobile",
@@ -16266,7 +16334,7 @@
   },
   {
    "id": "deutsche-bank-galaxy-digital-2025-08-helios-term-loan",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "kind": "debt",
    "subkind": "project finance term loan",
    "from": "deutsche-bank",
@@ -16651,7 +16719,7 @@
   },
   {
    "id": "brookfield-crusoe-2025-06-credit-facility",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "kind": "debt",
    "subkind": "credit facility",
    "from": "brookfield",
@@ -17573,7 +17641,7 @@
    "announced": "2025-03-05",
    "term": "10 years",
    "status": "signed",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "confidence": "reported",
    "title_en": "Malaysia pays Arm $250M for chip design licences",
    "title_zh": "马来西亚向 Arm 支付 2.5 亿美元购买芯片设计授权",
@@ -18851,7 +18919,7 @@
    "announced": "2024-02-21",
    "term": null,
    "status": "signed",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "confidence": "confirmed",
    "title_en": "Microsoft chooses Intel 18A to make an in-house chip",
    "title_zh": "微软选择英特尔 18A 工艺生产自研芯片",
@@ -18985,7 +19053,7 @@
    "term": "Quarterly amortisation; final balloon payment due 2028-03-28",
    "term_zh": "按季度摊还，最后一笔整付本金于 2028 年 3 月 28 日到期",
    "status": "signed",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "confidence": "confirmed",
    "title_en": "CoreWeave $2.3B GPU-backed loan (Magnetar, Blackstone)",
    "title_zh": "CoreWeave 获 23 亿美元 GPU 抵押贷款（Magnetar、黑石牵头）",
@@ -19021,7 +19089,7 @@
    "announced": "2023-06-01",
    "term": "Multi-year",
    "status": "in_progress",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "confidence": "confirmed",
    "title_en": "Microsoft, CoreWeave's largest customer, buys GPU cloud capacity",
    "title_zh": "微软向 CoreWeave 采购 GPU 云算力（CoreWeave 最大客户）",

@@ -1,32 +1,32 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T14:44:28Z",
- "built_at": "2026-12-30T14:44:53Z",
+ "generated_at": "2026-12-30T22:47:37Z",
+ "built_at": "2026-12-30T22:48:03Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3879388853426,
+  "total_usd": 3886328853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2484017000000,
-  "broad_usd": 6574726853426,
+  "broad_usd": 6581666853426,
   "confirmed_usd": 2570209853426,
-  "reported_usd": 1309179000000,
-  "binding_usd": 3832888853426,
-  "deals": 488,
-  "deals_with_amount": 323,
+  "reported_usd": 1316119000000,
+  "binding_usd": 3839828853426,
+  "deals": 489,
+  "deals_with_amount": 324,
   "companies": 161,
   "new_7d": {
-   "count": 1,
-   "usd": 8500000000
+   "count": 2,
+   "usd": 15440000000
   },
   "new_30d": {
-   "count": 17,
-   "usd": 66844999785
+   "count": 18,
+   "usd": 73784999785
   },
   "announced_30d": {
-   "count": 16,
-   "usd": 65719999785
+   "count": 17,
+   "usd": 72659999785
   },
-  "latest_announced": "2026-12-22"
+  "latest_announced": "2026-12-30"
  },
  "entities": {
   "aip": {
@@ -112,6 +112,12 @@
    "name_zh": "Applied Digital",
    "group": "datacenter",
    "ticker": "APLD"
+  },
+  "asml": {
+   "name": "ASML",
+   "name_zh": "阿斯麦（ASML）",
+   "group": "chip",
+   "ticker": "ASML"
   },
   "bank-lenders": {
    "name": "Bank lenders (syndicate, not named)",
@@ -487,6 +493,36 @@
   }
  },
  "deals": [
+  {
+   "id": "sk-hynix-asml-2026-12-duv-tools",
+   "kind": "order",
+   "subkind": "DUV lithography equipment purchase",
+   "subkind_zh": "深紫外光刻设备采购",
+   "from": "sk-hynix",
+   "to": "asml",
+   "amount_usd": 6940000000,
+   "counted_usd": 6940000000,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "₩9.31T (€6.53B; ~US$6.94B at ~0.000745 USD/KRW as reported) of ASML DUV scanners, delivered in stages through 2028 and paid on receipt, per SK hynix's disclosure of 30 Dec 2026",
+   "announced": "2026-12-30",
+   "status": "signed",
+   "confidence": "reported",
+   "title_en": "SK hynix buys ~$6.9B of ASML DUV scanners",
+   "title_zh": "SK 海力士采购约 69 亿美元阿斯麦 DUV 光刻机",
+   "summary_en": "SK hynix disclosed on 30 December 2026 that it will buy ₩9.31T (about $6.94B, €6.53B) of deep-ultraviolet lithography tools from ASML, delivered in stages over about two years to 2028, to expand memory capacity for AI demand, including its Yongin fab. It is separate from the…",
+   "summary_zh": "SK 海力士于 2026 年 12 月 30 日披露，将向阿斯麦采购 9.31 万亿韩元（约 69.4 亿美元、65.3 亿欧元）的深紫外光刻设备，在 2028 年前约两年内分批交付，用于扩充面向 AI 需求的存储产能，包括龙仁工厂。该订单独立于 2026 年 3 月 11.9…",
+   "source": {
+    "url": "https://www.thestandard.com.hk/innovation/article/352696/SK-Hynix-to-buy-US69-billion-worth-of-DUV-chipmaking-tools-from-ASML",
+    "publisher": "The Standard (HK)",
+    "date": "2026-12-30"
+   },
+   "added": "2026-12-30",
+   "tags": [
+    "new",
+    "recent"
+   ]
+  },
   {
    "id": "israel-government-nebius-2026-12-ai-compute",
    "kind": "order",
@@ -4643,6 +4679,7 @@
  "new_ids": [
   "nvidia-oracle-2026-11-supplier-credit-agreement",
   "apple-micron-2026-12-us-memory-supply",
+  "sk-hynix-asml-2026-12-duv-tools",
   "israel-government-nebius-2026-12-ai-compute",
   "micron-wolfspeed-2026-12-strategic-agreement",
   "amazon-stmicroelectronics-2026-12-laser-supply",
@@ -4776,8 +4813,8 @@
  "by_kind": [
   {
    "kind": "order",
-   "count": 131,
-   "usd": 1295239000000,
+   "count": 132,
+   "usd": 1302179000000,
    "undisclosed": 83
   },
   {
@@ -4819,8 +4856,8 @@
   },
   {
    "status": "signed",
-   "usd": 1830145571259,
-   "count": 169
+   "usd": 1837085571259,
+   "count": 170
   },
   {
    "status": "in_progress",
@@ -5145,10 +5182,10 @@
   },
   {
    "month": "2026-12",
-   "count": 16,
-   "usd": 65719999785,
+   "count": 17,
+   "usd": 72659999785,
    "by_kind": {
-    "order": 9280000000,
+    "order": 16220000000,
     "investment": 18099999785,
     "debt": 22640000000,
     "lease": 0,
@@ -5399,6 +5436,15 @@
    "cds": null
   },
   {
+   "id": "sk-hynix",
+   "out_usd": 16810000000,
+   "in_usd": 28007100000,
+   "borrowed_usd": 1500000000,
+   "deals": 8,
+   "group": "chip",
+   "cds": null
+  },
+  {
    "id": "morgan-stanley",
    "out_usd": 43771000000,
    "in_usd": 0,
@@ -5432,15 +5478,6 @@
    "borrowed_usd": 40400000000,
    "deals": 4,
    "group": "hyperscaler",
-   "cds": null
-  },
-  {
-   "id": "aip",
-   "out_usd": 40000000000,
-   "in_usd": 0,
-   "borrowed_usd": 0,
-   "deals": 2,
-   "group": "financier",
    "cds": null
   }
  ],
@@ -6294,19 +6331,19 @@
  },
  "insights": {
   "payers": {
-   "base_usd": 1655055000000,
+   "base_usd": 1661995000000,
    "usd": 1261200000000,
-   "share": 0.762,
+   "share": 0.7588,
    "top": [
     {
      "id": "openai",
      "usd": 730400000000,
-     "share": 0.4413
+     "share": 0.4395
     },
     {
      "id": "anthropic",
      "usd": 530800000000,
-     "share": 0.3207
+     "share": 0.3194
     }
    ]
   },
@@ -6335,18 +6372,18 @@
     },
     {
      "half": "2026-H2",
-     "firm_usd": 63580000000,
+     "firm_usd": 70520000000,
      "announced_usd": 950700000000,
-     "count": 24,
-     "firm_share": 0.0627
+     "count": 25,
+     "firm_share": 0.0691
     }
    ],
    "latest": {
     "half": "2026-H2",
-    "firm_usd": 63580000000,
+    "firm_usd": 70520000000,
     "announced_usd": 950700000000,
-    "count": 24,
-    "firm_share": 0.0627
+    "count": 25,
+    "firm_share": 0.0691
    },
    "previous": {
     "half": "2026-H1",
@@ -6423,22 +6460,22 @@
     },
     {
      "quarter": "2026-Q4",
-     "usd": 773446162167,
-     "order_usd": 15680000000,
+     "usd": 780386162167,
+     "order_usd": 22620000000,
      "investment_usd": 223378162167,
      "financing_usd": 534388000000,
-     "order_share": 0.0203,
-     "financing_share": 0.6909
+     "order_share": 0.029,
+     "financing_share": 0.6848
     }
    ],
    "latest": {
     "quarter": "2026-Q4",
-    "usd": 773446162167,
-    "order_usd": 15680000000,
+    "usd": 780386162167,
+    "order_usd": 22620000000,
     "investment_usd": 223378162167,
     "financing_usd": 534388000000,
-    "order_share": 0.0203,
-    "financing_share": 0.6909
+    "order_share": 0.029,
+    "financing_share": 0.6848
    },
    "compare": {
     "quarter": "2025-Q4",
@@ -6500,18 +6537,18 @@
    "restated": 19,
    "cut_usd": 403700000000
   },
-  "confirmed_share": 0.6625,
+  "confirmed_share": 0.6613,
   "new": {
-   "count": 7,
-   "usd": 25580000000,
+   "count": 8,
+   "usd": 32520000000,
    "largest_id": "nvidia-oracle-2026-11-supplier-credit-agreement",
-   "top_kind": "vendor_financing",
-   "top_kind_usd": 15700000000
+   "top_kind": "order",
+   "top_kind_usd": 16220000000
   },
   "deals": {
    "top_n": 10,
    "top_usd": 1354128162382,
-   "share": 0.3491,
+   "share": 0.3484,
    "largest_id": "openai-oracle-2025-09-cloud"
   },
   "peak_month": {
