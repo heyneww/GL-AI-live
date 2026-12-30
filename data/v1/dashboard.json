@@ -1,30 +1,30 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T00:24:30Z",
- "built_at": "2026-12-30T00:24:53Z",
+ "generated_at": "2026-12-30T10:48:57Z",
+ "built_at": "2026-12-30T10:49:22Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
-  "total_usd": 3857718853426,
+  "total_usd": 3879388853426,
   "contingent_usd": 211321000000,
   "headline_usd": 2484017000000,
-  "broad_usd": 6553056853426,
-  "confirmed_usd": 2561709853426,
-  "reported_usd": 1296009000000,
-  "binding_usd": 3811218853426,
-  "deals": 485,
-  "deals_with_amount": 320,
+  "broad_usd": 6574726853426,
+  "confirmed_usd": 2570209853426,
+  "reported_usd": 1309179000000,
+  "binding_usd": 3832888853426,
+  "deals": 488,
+  "deals_with_amount": 323,
   "companies": 161,
   "new_7d": {
-   "count": 0,
-   "usd": 0
+   "count": 1,
+   "usd": 8500000000
   },
   "new_30d": {
-   "count": 16,
-   "usd": 58344999785
+   "count": 17,
+   "usd": 66844999785
   },
   "announced_30d": {
-   "count": 15,
-   "usd": 57219999785
+   "count": 16,
+   "usd": 65719999785
   },
   "latest_announced": "2026-12-22"
  },
@@ -575,6 +575,36 @@
    ]
   },
   {
+   "id": "apple-micron-2026-12-us-memory-supply",
+   "kind": "order",
+   "subkind": "memory chip supply agreement",
+   "subkind_zh": "存储芯片供应协议",
+   "from": "apple",
+   "to": "micron",
+   "amount_usd": 8500000000,
+   "counted_usd": 8500000000,
+   "contingent_usd": 0,
+   "headline_usd": null,
+   "amount_text": "$8.5B of LPDDR5X memory for Apple's cellular modems from Micron's Manassas, Virginia fab; production from 2028 to beyond 2030",
+   "announced": "2026-12-16",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Apple's $8.5B deal for US-made Micron memory",
+   "title_zh": "苹果与美光达成 85 亿美元美国产存储芯片协议",
+   "summary_en": "Apple and Micron announced on 16 December 2026 an $8.5B agreement under which Micron will make LPDDR5X memory for Apple's custom cellular modems at its Manassas, Virginia fab, with production from 2028 to beyond 2030; Micron is adding more than $1B of capacity at the site. It…",
+   "summary_zh": "苹果与美光于 2026 年 12 月 16 日宣布一项 85 亿美元的协议：美光将在其弗吉尼亚州马纳萨斯工厂为苹果自研蜂窝调制解调器生产 LPDDR5X 存储芯片，2028 年起生产并延续至 2030 年以后；美光将为该工厂新增逾 10 亿美元产能。该协议属于苹果“美国制造计划…",
+   "source": {
+    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+    "publisher": "Apple Newsroom",
+    "date": "2026-12-16"
+   },
+   "added": "2026-12-30",
+   "tags": [
+    "new",
+    "recent"
+   ]
+  },
+  {
    "id": "micron-wolfspeed-2026-12-strategic-agreement",
    "kind": "investment",
    "subkind": "equity investment with prepaid leases and engineering fees",
@@ -637,20 +667,20 @@
    "kind": "vendor_financing",
    "subkind": "delayed-draw term loan",
    "subkind_zh": "延迟提款定期贷款",
-   "from": "nvidia",
+   "from": "broadcom",
    "to": "oracle",
    "amount_usd": 15700000000,
    "counted_usd": 15700000000,
    "contingent_usd": 0,
    "headline_usd": null,
-   "amount_text": "Up to $15.7B of commitments (Oracle 10-Q), drawable in tranches until 29 Mar 2029; fixed 5.50%; each tranche repaid over five years; no borrowings outstanding at 30 Nov 2026. Oracle names only \"a supplier\"; Semafor (relayed by Reuters) reports the supplier is NVIDIA",
+   "amount_text": "Up to $15.7B of commitments (Oracle 10-Q), drawable in tranches until 29 Mar 2029; fixed 5.50%; each tranche repaid over five years; no borrowings outstanding at 30 Nov 2026. Oracle names only \"a supplier\"; Broadcom's 10-K discloses a loan of the same size and dates to an unnamed customer, and the Information (relayed by Reuters, 29 Dec 2026) reports Broadcom is the lender, financing Oracle's purchase of OpenAI's Jalapeño chips. Semafor had earlier reported NVIDIA",
    "announced": "2026-12-15",
    "status": "signed",
    "confidence": "reported",
-   "title_en": "NVIDIA's $15.7B equipment loan facility for Oracle (reported)",
-   "title_zh": "英伟达向甲骨文提供 157 亿美元设备贷款额度（据报道）",
-   "summary_en": "In its quarterly report Oracle disclosed a secured delayed-draw term loan of up to $15.7B from a supplier, signed in the quarter to 30 Nov 2026, at a fixed 5.50%, usable only for specified equipment for approved data-centre deployments and secured on that equipment. Semafor…",
-   "summary_zh": "甲骨文在季度报告中披露，截至 2026 年 11 月 30 日的季度内与一家供应商签署了最高 157 亿美元的有担保延迟提款定期贷款，固定年利率 5.50%，只能用于为获批数据中心部署购买指定设备，并以该设备作抵押。Semafor 报道（路透社转述）该供应商为英伟达；英伟达未予…",
+   "title_en": "Broadcom's $15.7B equipment loan facility for Oracle (reported)",
+   "title_zh": "博通向甲骨文提供 157 亿美元设备贷款额度（据报道）",
+   "summary_en": "In its quarterly report Oracle disclosed a secured delayed-draw term loan of up to $15.7B from a supplier, signed in the quarter to 30 Nov 2026, at a fixed 5.50%, usable only for specified equipment for approved data-centre deployments and secured on that equipment. Broadcom's…",
+   "summary_zh": "甲骨文在季度报告中披露，截至 2026 年 11 月 30 日的季度内与一家供应商签署了最高 157 亿美元的有担保延迟提款定期贷款，固定年利率 5.50%，只能用于为获批数据中心部署购买指定设备，并以该设备作抵押。博通 2026 年 12 月 16 日的年报披露了一笔条款相同…",
    "source": {
     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
     "publisher": "Oracle (SEC 10-Q)",
@@ -659,6 +689,7 @@
    "added": "2026-12-16",
    "tags": [
     "new",
+    "changed",
     "big",
     "recent"
    ]
@@ -4611,6 +4642,7 @@
  ],
  "new_ids": [
   "nvidia-oracle-2026-11-supplier-credit-agreement",
+  "apple-micron-2026-12-us-memory-supply",
   "israel-government-nebius-2026-12-ai-compute",
   "micron-wolfspeed-2026-12-strategic-agreement",
   "amazon-stmicroelectronics-2026-12-laser-supply",
@@ -4640,6 +4672,18 @@
   "jpmorgan-vantage-2025-10-oracle-loans"
  ],
  "changes": [
+  {
+   "id": "nvidia-oracle-2026-11-supplier-credit-agreement",
+   "date": "2026-12-30",
+   "title_en": "Broadcom's $15.7B equipment loan facility for Oracle (reported)",
+   "title_zh": "博通向甲骨文提供 157 亿美元设备贷款额度（据报道）",
+   "fields": {
+    "from": {
+     "from": "nvidia",
+     "to": "broadcom"
+    }
+   }
+  },
   {
    "id": "bond-investors-amazon-2026-12-convertible-notes",
    "date": "2026-12-28",
@@ -4732,8 +4776,8 @@
  "by_kind": [
   {
    "kind": "order",
-   "count": 129,
-   "usd": 1278769000000,
+   "count": 131,
+   "usd": 1295239000000,
    "undisclosed": 83
   },
   {
@@ -4750,8 +4794,8 @@
   },
   {
    "kind": "lease",
-   "count": 35,
-   "usd": 354616000000,
+   "count": 36,
+   "usd": 359816000000,
    "undisclosed": 12
   },
   {
@@ -4775,8 +4819,8 @@
   },
   {
    "status": "signed",
-   "usd": 1808475571259,
-   "count": 166
+   "usd": 1830145571259,
+   "count": 169
   },
   {
    "status": "in_progress",
@@ -4984,10 +5028,10 @@
   },
   {
    "month": "2026-03",
-   "count": 25,
-   "usd": 189917500000,
+   "count": 26,
+   "usd": 197887500000,
    "by_kind": {
-    "order": 55800000000,
+    "order": 63770000000,
     "investment": 22000000000,
     "debt": 110117500000,
     "lease": 2000000000,
@@ -5062,13 +5106,13 @@
   },
   {
    "month": "2026-09",
-   "count": 31,
-   "usd": 169781000000,
+   "count": 32,
+   "usd": 174981000000,
    "by_kind": {
     "order": 34400000000,
     "investment": 47221000000,
     "debt": 85220000000,
-    "lease": 2940000000,
+    "lease": 8140000000,
     "vendor_financing": 0,
     "guarantee": 0
    }
@@ -5101,10 +5145,10 @@
   },
   {
    "month": "2026-12",
-   "count": 15,
-   "usd": 57219999785,
+   "count": 16,
+   "usd": 65719999785,
    "by_kind": {
-    "order": 780000000,
+    "order": 9280000000,
     "investment": 18099999785,
     "debt": 22640000000,
     "lease": 0,
@@ -5125,10 +5169,10 @@
   },
   {
    "id": "anthropic",
-   "out_usd": 525600000000,
+   "out_usd": 530800000000,
    "in_usd": 263798162382,
    "borrowed_usd": 15000000000,
-   "deals": 47,
+   "deals": 48,
    "group": "model_lab",
    "cds": null
   },
@@ -5188,10 +5232,10 @@
   },
   {
    "id": "nvidia",
-   "out_usd": 163100000000,
+   "out_usd": 147400000000,
    "in_usd": 65000000000,
    "borrowed_usd": 25000000000,
-   "deals": 49,
+   "deals": 48,
    "group": "chip",
    "cds": {
     "bp": 135.675,
@@ -5199,6 +5243,21 @@
     "tenor": "5y",
     "first_bp": 68,
     "first_as_of": "2026-07-24"
+   }
+  },
+  {
+   "id": "broadcom",
+   "out_usd": 16700000000,
+   "in_usd": 178700000000,
+   "borrowed_usd": 17500000000,
+   "deals": 16,
+   "group": "chip",
+   "cds": {
+    "bp": 136,
+    "as_of": "2026-10-08",
+    "tenor": "5y",
+    "first_bp": 136,
+    "first_as_of": "2026-10-08"
    }
   },
   {
@@ -5214,21 +5273,6 @@
     "tenor": "5y",
     "first_bp": 68,
     "first_as_of": "2026-03-27"
-   }
-  },
-  {
-   "id": "broadcom",
-   "out_usd": 1000000000,
-   "in_usd": 178700000000,
-   "borrowed_usd": 17500000000,
-   "deals": 15,
-   "group": "chip",
-   "cds": {
-    "bp": 136,
-    "as_of": "2026-10-08",
-    "tenor": "5y",
-    "first_bp": 136,
-    "first_as_of": "2026-10-08"
    }
   },
   {
@@ -6185,9 +6229,24 @@
       "to": 1125000000
      }
     }
+   },
+   {
+    "id": "nvidia-oracle-2026-11-supplier-credit-agreement",
+    "date": "2026-12-30",
+    "title_en": "Broadcom's $15.7B equipment loan facility for Oracle (reported)",
+    "title_zh": "博通向甲骨文提供 157 亿美元设备贷款额度（据报道）",
+    "kind": "vendor_financing",
+    "type": "party",
+    "impact_usd": null,
+    "fields": {
+     "from": {
+      "from": "nvidia",
+      "to": "broadcom"
+     }
+    }
    }
   ],
-  "count": 2,
+  "count": 3,
   "money_count": 2,
   "net_usd": 5450000000,
   "routine": {
@@ -6235,19 +6294,19 @@
  },
  "insights": {
   "payers": {
-   "base_usd": 1633385000000,
-   "usd": 1256000000000,
-   "share": 0.769,
+   "base_usd": 1655055000000,
+   "usd": 1261200000000,
+   "share": 0.762,
    "top": [
     {
      "id": "openai",
      "usd": 730400000000,
-     "share": 0.4472
+     "share": 0.4413
     },
     {
      "id": "anthropic",
-     "usd": 525600000000,
-     "share": 0.3218
+     "usd": 530800000000,
+     "share": 0.3207
     }
    ]
   },
@@ -6269,32 +6328,32 @@
     },
     {
      "half": "2026-H1",
-     "firm_usd": 446700000000,
+     "firm_usd": 454670000000,
      "announced_usd": 251160000000,
-     "count": 21,
-     "firm_share": 0.6401
+     "count": 22,
+     "firm_share": 0.6442
     },
     {
      "half": "2026-H2",
-     "firm_usd": 55080000000,
+     "firm_usd": 63580000000,
      "announced_usd": 950700000000,
-     "count": 23,
-     "firm_share": 0.0548
+     "count": 24,
+     "firm_share": 0.0627
     }
    ],
    "latest": {
     "half": "2026-H2",
-    "firm_usd": 55080000000,
+    "firm_usd": 63580000000,
     "announced_usd": 950700000000,
-    "count": 23,
-    "firm_share": 0.0548
+    "count": 24,
+    "firm_share": 0.0627
    },
    "previous": {
     "half": "2026-H1",
-    "firm_usd": 446700000000,
+    "firm_usd": 454670000000,
     "announced_usd": 251160000000,
-    "count": 21,
-    "firm_share": 0.6401
+    "count": 22,
+    "firm_share": 0.6442
    }
   },
   "mix": {
@@ -6337,12 +6396,12 @@
     },
     {
      "quarter": "2026-Q1",
-     "usd": 556235071259,
-     "order_usd": 179000000000,
+     "usd": 564205071259,
+     "order_usd": 186970000000,
      "investment_usd": 185627000000,
      "financing_usd": 191608071259,
-     "order_share": 0.3218,
-     "financing_share": 0.3445
+     "order_share": 0.3314,
+     "financing_share": 0.3396
     },
     {
      "quarter": "2026-Q2",
@@ -6355,31 +6414,31 @@
     },
     {
      "quarter": "2026-Q3",
-     "usd": 431239430000,
+     "usd": 436439430000,
      "order_usd": 47900000000,
      "investment_usd": 132423430000,
-     "financing_usd": 250916000000,
-     "order_share": 0.1111,
-     "financing_share": 0.5818
+     "financing_usd": 256116000000,
+     "order_share": 0.1098,
+     "financing_share": 0.5868
     },
     {
      "quarter": "2026-Q4",
-     "usd": 764946162167,
-     "order_usd": 7180000000,
+     "usd": 773446162167,
+     "order_usd": 15680000000,
      "investment_usd": 223378162167,
      "financing_usd": 534388000000,
-     "order_share": 0.0094,
-     "financing_share": 0.6986
+     "order_share": 0.0203,
+     "financing_share": 0.6909
     }
    ],
    "latest": {
     "quarter": "2026-Q4",
-    "usd": 764946162167,
-    "order_usd": 7180000000,
+    "usd": 773446162167,
+    "order_usd": 15680000000,
     "investment_usd": 223378162167,
     "financing_usd": 534388000000,
-    "order_share": 0.0094,
-    "financing_share": 0.6986
+    "order_share": 0.0203,
+    "financing_share": 0.6909
    },
    "compare": {
     "quarter": "2025-Q4",
@@ -6398,8 +6457,8 @@
    "date": "2026-12-16",
    "impact_usd": 15700000000,
    "kind": "vendor_financing",
-   "title_en": "NVIDIA's $15.7B equipment loan facility for Oracle (reported)",
-   "title_zh": "英伟达向甲骨文提供 157 亿美元设备贷款额度（据报道）",
+   "title_en": "Broadcom's $15.7B equipment loan facility for Oracle (reported)",
+   "title_zh": "博通向甲骨文提供 157 亿美元设备贷款额度（据报道）",
    "fields": {}
   },
   "cds": {
@@ -6441,10 +6500,10 @@
    "restated": 19,
    "cut_usd": 403700000000
   },
-  "confirmed_share": 0.664,
+  "confirmed_share": 0.6625,
   "new": {
-   "count": 6,
-   "usd": 17080000000,
+   "count": 7,
+   "usd": 25580000000,
    "largest_id": "nvidia-oracle-2026-11-supplier-credit-agreement",
    "top_kind": "vendor_financing",
    "top_kind_usd": 15700000000
@@ -6452,7 +6511,7 @@
   "deals": {
    "top_n": 10,
    "top_usd": 1354128162382,
-   "share": 0.351,
+   "share": 0.3491,
    "largest_id": "openai-oracle-2025-09-cloud"
   },
   "peak_month": {
@@ -6473,7 +6532,7 @@
   "loops": {
    "count": 27,
    "shown": 8,
-   "priced": 8,
+   "priced": 7,
    "largest": {
     "entities": [
      "nvidia",

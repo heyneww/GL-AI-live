@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:24:30Z",
+ "generated_at": "2026-12-30T10:48:57Z",
  "version": 1,
  "licence": "CC BY 4.0",
  "citation": "AI Orders & Debt Map, heyneww, 2026-12-30, https://heyneww.github.io/GL-AI-live/",
@@ -172,6 +172,53 @@
    "contingent_usd": 0
   },
   {
+   "id": "apple-micron-2026-12-us-memory-supply",
+   "kind": "order",
+   "subkind": "memory chip supply agreement",
+   "subkind_zh": "存储芯片供应协议",
+   "from": "apple",
+   "to": "micron",
+   "amount_usd": 8500000000,
+   "amount_text": "$8.5B of LPDDR5X memory for Apple's cellular modems from Micron's Manassas, Virginia fab; production from 2028 to beyond 2030",
+   "amount_text_zh": "85 亿美元，采购美光弗吉尼亚州马纳萨斯工厂生产的 LPDDR5X 存储芯片，用于苹果蜂窝调制解调器；2028 年起生产，延续至 2030 年以后",
+   "announced": "2026-12-16",
+   "term": "Production from 2028, running beyond 2030",
+   "term_zh": "2028 年起生产，延续至 2030 年以后",
+   "status": "signed",
+   "confidence": "confirmed",
+   "title_en": "Apple's $8.5B deal for US-made Micron memory",
+   "title_zh": "苹果与美光达成 85 亿美元美国产存储芯片协议",
+   "summary_en": "Apple and Micron announced on 16 December 2026 an $8.5B agreement under which Micron will make LPDDR5X memory for Apple's custom cellular modems at its Manassas, Virginia fab, with production from 2028 to beyond 2030; Micron is adding more than $1B of capacity at the site. It is part of Apple's American Manufacturing Program.",
+   "summary_zh": "苹果与美光于 2026 年 12 月 16 日宣布一项 85 亿美元的协议：美光将在其弗吉尼亚州马纳萨斯工厂为苹果自研蜂窝调制解调器生产 LPDDR5X 存储芯片，2028 年起生产并延续至 2030 年以后；美光将为该工厂新增逾 10 亿美元产能。该协议属于苹果“美国制造计划”。",
+   "last_checked": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+     "publisher": "Apple Newsroom",
+     "date": "2026-12-16",
+     "title": "Micron and Apple expand partnership with American-made memory",
+     "type": "official"
+    },
+    {
+     "url": "https://siliconangle.com/2026/12/16/apple-inks-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/",
+     "publisher": "SiliconANGLE",
+     "date": "2026-12-16",
+     "title": "Apple inks $8.5B deal with Micron to buy its American-made memory chips",
+     "type": "news"
+    },
+    {
+     "url": "https://www.koreajoongangdaily.com/business/micron-apple-seal-85-billion-deal-for-usmade-iphone-memory-chips/13029074",
+     "publisher": "Korea JoongAng Daily",
+     "date": "2026-12-17",
+     "title": "Micron, Apple seal $8.5 billion deal for U.S.-made iPhone memory chips",
+     "type": "news"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 8500000000,
+   "contingent_usd": 0
+  },
+  {
    "id": "micron-wolfspeed-2026-12-strategic-agreement",
    "kind": "investment",
    "subkind": "equity investment with prepaid leases and engineering fees",
@@ -218,22 +265,22 @@
    "kind": "vendor_financing",
    "subkind": "delayed-draw term loan",
    "subkind_zh": "延迟提款定期贷款",
-   "from": "nvidia",
+   "from": "broadcom",
    "to": "oracle",
    "amount_usd": 15700000000,
-   "amount_text": "Up to $15.7B of commitments (Oracle 10-Q), drawable in tranches until 29 Mar 2029; fixed 5.50%; each tranche repaid over five years; no borrowings outstanding at 30 Nov 2026. Oracle names only \"a supplier\"; Semafor (relayed by Reuters) reports the supplier is NVIDIA",
-   "amount_text_zh": "承诺额度最高 157 亿美元（甲骨文 10-Q），可在 2029 年 3 月 29 日前分批提款；固定年利率 5.50%；每批五年内分期偿还；截至 2026 年 11 月 30 日尚未提款。甲骨文仅称贷款方为“一家供应商”；Semafor（路透社转述）报道该供应商为英伟达",
+   "amount_text": "Up to $15.7B of commitments (Oracle 10-Q), drawable in tranches until 29 Mar 2029; fixed 5.50%; each tranche repaid over five years; no borrowings outstanding at 30 Nov 2026. Oracle names only \"a supplier\"; Broadcom's 10-K discloses a loan of the same size and dates to an unnamed customer, and the Information (relayed by Reuters, 29 Dec 2026) reports Broadcom is the lender, financing Oracle's purchase of OpenAI's Jalapeño chips. Semafor had earlier reported NVIDIA",
+   "amount_text_zh": "承诺额度最高 157 亿美元（甲骨文 10-Q），可在 2029 年 3 月 29 日前分批提款；固定年利率 5.50%；每批五年内分期偿还；截至 2026 年 11 月 30 日尚未提款。甲骨文仅称贷款方为“一家供应商”；博通 10-K 披露了一笔金额和日期相同、借给未具名客户的贷款，The Information（路透社 2026 年 12 月 29 日转述）报道贷款方为博通，用于甲骨文采购 OpenAI 的 Jalapeño 芯片。Semafor 此前曾报道贷款方为英伟达",
    "announced": "2026-12-15",
    "term": "Draws until 29 Mar 2029; each tranche five years",
    "term_zh": "可提款至 2029 年 3 月 29 日；每批期限五年",
    "status": "signed",
    "confidence": "reported",
-   "title_en": "NVIDIA's $15.7B equipment loan facility for Oracle (reported)",
-   "title_zh": "英伟达向甲骨文提供 157 亿美元设备贷款额度（据报道）",
-   "summary_en": "In its quarterly report Oracle disclosed a secured delayed-draw term loan of up to $15.7B from a supplier, signed in the quarter to 30 Nov 2026, at a fixed 5.50%, usable only for specified equipment for approved data-centre deployments and secured on that equipment. Semafor, relayed by Reuters, reported that the supplier is NVIDIA; NVIDIA did not comment and Oracle declined to comment. Broadcom's annual report (filed 16 December 2026) discloses a matching facility: in October 2026 it agreed a secured delayed-draw term loan of up to $15.7B with an unnamed customer for AI rack purchases, drawable from 30 October 2026 to 29 March 2029, each tranche maturing in five years and secured on the racks, with nothing drawn at 1 November. The identical size and dates suggest the supplier is Broadcom rather than NVIDIA, though neither filing names the other party.",
-   "summary_zh": "甲骨文在季度报告中披露，截至 2026 年 11 月 30 日的季度内与一家供应商签署了最高 157 亿美元的有担保延迟提款定期贷款，固定年利率 5.50%，只能用于为获批数据中心部署购买指定设备，并以该设备作抵押。Semafor 报道（路透社转述）该供应商为英伟达；英伟达未予置评，甲骨文拒绝置评。博通 2026 年 12 月 16 日提交的年报披露了一笔条款相同的贷款：其于 2026 年 10 月与一名未具名客户签订最高 157 亿美元的有担保延迟提款定期贷款，用于采购 AI 机柜，可于 2026 年 10 月 30 日至 2029 年 3 月 29 日分批提取，每批期限五年，以机柜作担保，截至 11 月 1 日尚未提款。金额和日期完全一致，表明供应商可能是博通而非英伟达，但两份文件均未点名对方。",
-   "note_en": "The facility and its amount are in Oracle's filing; the lender's identity is reported, not confirmed by either company. Broadcom's 10-K (16 Dec 2026) separately discloses an October 2026 secured delayed-draw loan commitment of up to $15.7B to an unnamed customer for AI rack purchases, drawable from 30 Oct 2026 to 29 Mar 2029 in five-year tranches, the same terms as Oracle's facility; neither filing names the other party, so the lender may be Broadcom rather than NVIDIA. Counted once.",
-   "note_zh": "贷款额度及金额见甲骨文申报文件；贷款方身份为媒体报道，双方均未确认。博通 2026 年 12 月 16 日提交的 10-K 另行披露，其于 2026 年 10 月与一名未具名客户签署最高 157 亿美元的有担保延迟提款贷款承诺，用于购买 AI 机架，可在 2026 年 10 月 30 日至 2029 年 3 月 29 日分批提款、每批期限五年，条款与甲骨文的贷款相同；两份文件均未披露对方名称，因此贷款方可能是博通而非英伟达。只计算一次。",
+   "title_en": "Broadcom's $15.7B equipment loan facility for Oracle (reported)",
+   "title_zh": "博通向甲骨文提供 157 亿美元设备贷款额度（据报道）",
+   "summary_en": "In its quarterly report Oracle disclosed a secured delayed-draw term loan of up to $15.7B from a supplier, signed in the quarter to 30 Nov 2026, at a fixed 5.50%, usable only for specified equipment for approved data-centre deployments and secured on that equipment. Broadcom's annual report (16 December 2026) discloses a matching October 2026 loan commitment of up to $15.7B to an unnamed customer for AI rack purchases, drawable to 29 March 2029 in five-year tranches. On 29 December 2026 the Information, relayed by Reuters, reported that Broadcom is the lender and that the loan finances Oracle's purchase of OpenAI's custom Jalapeño inference chips, which Oracle may own and lease back to OpenAI; Reuters could not verify it. Semafor had reported on 15 December that the supplier was NVIDIA.",
+   "summary_zh": "甲骨文在季度报告中披露，截至 2026 年 11 月 30 日的季度内与一家供应商签署了最高 157 亿美元的有担保延迟提款定期贷款，固定年利率 5.50%，只能用于为获批数据中心部署购买指定设备，并以该设备作抵押。博通 2026 年 12 月 16 日的年报披露了一笔条款相同的贷款承诺：2026 年 10 月向一名未具名客户提供最高 157 亿美元，用于采购 AI 机柜，可在 2029 年 3 月 29 日前分批提取，每批期限五年。2026 年 12 月 29 日，The Information 报道（路透社转述）贷款方为博通，资金用于甲骨文采购 OpenAI 自研的 Jalapeño 推理芯片，甲骨文可持有芯片并回租给 OpenAI；路透社未能核实。Semafor 曾于 12 月 15 日报道供应商为英伟达。",
+   "note_en": "The facility and its amount are in Oracle's filing, and a matching commitment is in Broadcom's 10-K; neither names the other, so the lender (Broadcom, per the Information on 29 Dec 2026; NVIDIA, per Semafor on 15 Dec) is reported, not confirmed. The edge id still says nvidia because ids are never renamed. Counted once.",
+   "note_zh": "贷款额度及金额见甲骨文申报文件，博通 10-K 亦披露条款相同的贷款承诺；两份文件均未点名对方，因此贷款方（据 The Information 12 月 29 日报道为博通；Semafor 12 月 15 日报道为英伟达）为媒体报道，未经确认。交易编号因不得更改仍含 nvidia。只计算一次。",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
@@ -269,9 +316,23 @@
      "date": "2026-12-16",
      "title": "Broadcom Form 10-K for fiscal 2026: loan commitment of up to $15.7 billion to a customer for AI rack purchases",
      "type": "filing"
+    },
+    {
+     "url": "https://www.investing.com/news/stock-market-news/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports-5107061",
+     "publisher": "Reuters (via Investing.com)",
+     "date": "2026-12-29",
+     "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports",
+     "type": "news"
+    },
+    {
+     "url": "https://money.usnews.com/investing/news/articles/2026-12-29/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-the-information-reports",
+     "publisher": "Reuters (via U.S. News)",
+     "date": "2026-12-29",
+     "title": "Oracle Borrowing up to $16 Billion to Buy OpenAI's Jalapeño Chips, the Information Reports",
+     "type": "news"
     }
    ],
-   "last_checked": "2026-12-22",
+   "last_checked": "2026-12-30",
    "origin": "curated",
    "counted_usd": 15700000000,
    "contingent_usd": 0
@@ -3693,6 +3754,56 @@
    ],
    "origin": "curated",
    "counted_usd": 11600000000,
+   "contingent_usd": 0
+  },
+  {
+   "id": "anthropic-cipher-mining-2026-09-barber-lake-follow-on-lease",
+   "kind": "lease",
+   "subkind": "data-centre lease (follow-on term)",
+   "subkind_zh": "数据中心租赁（后续租期）",
+   "from": "anthropic",
+   "to": "cipher-mining",
+   "amount_usd": 5200000000,
+   "amount_text": "~$5.2B of incremental contracted revenue over a 10-year lease starting when Fluidstack's 10-year Barber Lake lease ends (Cipher 8-K, 24 Sep 2026, which names only \"a leading AI lab\"); the Information reported on 29 Dec 2026 that the lab is Anthropic",
+   "amount_text_zh": "Fluidstack 在 Barber Lake 的 10 年租约结束后起算的 10 年租约，新增合同收入约 52 亿美元（Cipher 2026 年 9 月 24 日 8-K，仅称“一家领先的 AI 实验室”）；The Information 于 2026 年 12 月 29 日报道该实验室为 Anthropic",
+   "announced": "2026-09-24",
+   "term": "10 years, starting after Fluidstack's lease (about 2036-2046)",
+   "term_zh": "10 年，自 Fluidstack 租约结束后起算（约 2036 至 2046 年）",
+   "status": "signed",
+   "confidence": "reported",
+   "title_en": "Anthropic's follow-on 10-year lease of Cipher's Barber Lake campus (~$5.2B, reported)",
+   "title_zh": "Anthropic 承租 Cipher Barber Lake 园区的后续 10 年租约（约 52 亿美元，据报道）",
+   "summary_en": "On 24 September 2026 Cipher (now Cipher Digital) disclosed a binding commitment from a leading AI lab to lease its Barber Lake data centre in Texas for ten years after Fluidstack's lease ends, worth about $5.2B, taking the site's contracted term to 20 years; the lab also shares cost overruns above $359.3M. The Information reported on 29 December 2026 that the lab is Anthropic, which is taking over as tenant after Fluidstack missed deadlines; neither company has confirmed it.",
+   "summary_zh": "Cipher（现名 Cipher Digital）于 2026 年 9 月 24 日披露，一家领先的 AI 实验室作出具有约束力的承诺，将在 Fluidstack 租约结束后租用其位于得州的 Barber Lake 数据中心十年，价值约 52 亿美元，使该园区合同期延长至 20 年；该实验室还分担超出 3.593 亿美元部分的成本超支。The Information 于 2026 年 12 月 29 日报道，该实验室为 Anthropic，在 Fluidstack 错过工期后接任租户；两家公司均未证实。",
+   "distinct_from": [
+    "fluidstack-cipher-mining-2025-09-barber-lake-lease"
+   ],
+   "last_checked": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000043/cifr-20260924.htm",
+     "publisher": "Cipher Mining (SEC 8-K)",
+     "date": "2026-09-24",
+     "title": "Cipher Mining Form 8-K: Barber Lake lease amendment and ten-year follow-on lease commitment",
+     "type": "filing"
+    },
+    {
+     "url": "https://dealroom.co/news/185423-anthropic-s-neocloud-fluidstack-loses-data-centre-partners-as-deals-unra/",
+     "publisher": "Dealroom (relaying The Information)",
+     "date": "2026-12-29",
+     "title": "Anthropic's neocloud Fluidstack loses data-centre partners as deals unravel",
+     "type": "news"
+    },
+    {
+     "url": "https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers",
+     "publisher": "The Information",
+     "date": "2026-12-29",
+     "title": "Fluidstack's messy race to build AI data centers",
+     "type": "news"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 5200000000,
    "contingent_usd": 0
   },
   {
@@ -10284,6 +10395,57 @@
    "contingent_usd": 0
   },
   {
+   "id": "sk-hynix-asml-2026-03-euv-tools",
+   "kind": "order",
+   "subkind": "EUV lithography equipment purchase",
+   "subkind_zh": "极紫外光刻设备采购",
+   "from": "sk-hynix",
+   "to": "asml",
+   "amount_usd": 7970000000,
+   "amount_text": "₩11.95T (€6.91B; ~US$7.97B at ~0.000667 USD/KRW as reported by Reuters) of ASML EUV scanners to be bought by 31 Dec 2027, per SK hynix's regulatory filing",
+   "amount_text_zh": "根据 SK 海力士监管公告，将于 2027 年 12 月 31 日前采购 11.95 万亿韩元（69.1 亿欧元，路透社按约 0.000667 美元/韩元折算约 79.7 亿美元）的阿斯麦 EUV 光刻机",
+   "currency": "KRW",
+   "amount_native": 11950000000000,
+   "fx_rate": 0.000667,
+   "fx_date": "2026-03-24",
+   "announced": "2026-03-24",
+   "term": "Deliveries through 31 Dec 2027",
+   "term_zh": "2027 年 12 月 31 日前交付",
+   "status": "signed",
+   "confidence": "reported",
+   "title_en": "SK hynix buys ~$8B of ASML EUV scanners",
+   "title_zh": "SK 海力士采购约 80 亿美元阿斯麦 EUV 光刻机",
+   "summary_en": "SK hynix said in a regulatory filing on 24 March 2026 that it will buy ₩11.95T (about $7.97B, €6.91B) of extreme-ultraviolet lithography tools from ASML by the end of 2027, its largest such order, for HBM and advanced DRAM production; Korean press estimated about 30 machines.",
+   "summary_zh": "SK 海力士于 2026 年 3 月 24 日在监管公告中表示，将在 2027 年底前向阿斯麦采购 11.95 万亿韩元（约 79.7 亿美元、69.1 亿欧元）的极紫外光刻设备，为其同类最大订单，用于 HBM 和先进 DRAM 生产；韩国媒体估计约 30 台。",
+   "last_checked": "2026-12-30",
+   "sources": [
+    {
+     "url": "https://www.thestar.com.my/tech/tech-news/2026/03/24/sk-hynix-to-buy-euv-scanners-for-8-billion-from-asml-korea",
+     "publisher": "Reuters (via The Star)",
+     "date": "2026-03-24",
+     "title": "SK Hynix: to buy EUV scanners for $8 billion from ASML Korea",
+     "type": "news"
+    },
+    {
+     "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/sk-hynix-to-buy-8-billion-of-top-end-asml-chipmaking-gear",
+     "publisher": "Bloomberg Law",
+     "date": "2026-03-24",
+     "title": "SK Hynix to Buy $8 Billion of Top-End ASML Chipmaking Gear",
+     "type": "news"
+    },
+    {
+     "url": "https://www.trendforce.com/news/2026/03/24/news-sk-hynix-commits-8b-to-asml-euv-equipment-by-2027-in-push-for-ai-memory-dominance/",
+     "publisher": "TrendForce",
+     "date": "2026-03-24",
+     "title": "SK hynix commits $8B to ASML EUV equipment by 2027 in push for AI memory dominance",
+     "type": "news"
+    }
+   ],
+   "origin": "curated",
+   "counted_usd": 7970000000,
+   "contingent_usd": 0
+  },
+  {
    "id": "amd-samsung-2026-03-hbm4-mou",
    "kind": "order",
    "subkind": "memory supply MOU (HBM4, DDR5)",
@@ -14355,7 +14517,7 @@
   },
   {
    "id": "oracle-applied-digital-2025-10-polaris-forge-2-lease",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "kind": "lease",
    "subkind": "15-year AI data-centre lease",
    "from": "oracle",
@@ -15231,9 +15393,9 @@
    "confidence": "confirmed",
    "title_en": "Fluidstack leases 224 MW at Cipher's Barber Lake (~$3.8B)",
    "title_zh": "Fluidstack 租用 Cipher Barber Lake 园区 224 兆瓦（约 38 亿美元）",
-   "summary_en": "Fluidstack signed a 10-year, 168 MW AI hosting lease at Cipher Mining's Barber Lake site in Texas (~$3B) and added 56 MW in November 2025 (~$830M), ~$3.8B in all. In September 2026 the lease was amended to phase data-hall delivery between Q4 2026 and Q1 2027 and to drop the two 5-year extensions, while an unnamed leading AI lab committed to lease the site for 10 more years after Fluidstack (about $5.2B more contracted revenue, $9.1B in all per Cipher). Google backstops $1.73B of Fluidstack's payments (separate edge).",
-   "summary_zh": "Fluidstack 与 Cipher Mining 签订得州 Barber Lake 园区 168 兆瓦、为期 10 年的 AI 托管租约（约 30 亿美元），2025 年 11 月再追加 56 兆瓦（约 8.3 亿美元），合计约 38 亿美元。2026 年 9 月租约修订：数据机房改为在 2026 年第四季度至 2027 年第一季度分批交付，并取消两次 5 年续租选择权；同时一家未具名的领先 AI 实验室承诺在 Fluidstack 租期结束后再租 10 年（合同收入再增约 52 亿美元，Cipher 称合计 91 亿美元）。谷歌为 Fluidstack 的 17.3 亿美元租金提供兜底（另列一条）。",
-   "last_checked": "2026-11-02",
+   "summary_en": "Fluidstack signed a 10-year, 168 MW AI hosting lease at Cipher Mining's Barber Lake site in Texas (~$3B) and added 56 MW in November 2025 (~$830M), ~$3.8B in all. In September 2026 the lease was amended to phase data-hall delivery between Q4 2026 and Q1 2027 and to drop the two 5-year extensions, while an unnamed leading AI lab committed to lease the site for 10 more years after Fluidstack (about $5.2B more contracted revenue, $9.1B in all per Cipher). Google backstops $1.73B of Fluidstack's payments (separate edge). The Information reported on 29 December 2026 that the AI lab is Anthropic (drawn as a separate edge).",
+   "summary_zh": "Fluidstack 与 Cipher Mining 签订得州 Barber Lake 园区 168 兆瓦、为期 10 年的 AI 托管租约（约 30 亿美元），2025 年 11 月再追加 56 兆瓦（约 8.3 亿美元），合计约 38 亿美元。2026 年 9 月租约修订：数据机房改为在 2026 年第四季度至 2027 年第一季度分批交付，并取消两次 5 年续租选择权；同时一家未具名的领先 AI 实验室承诺在 Fluidstack 租期结束后再租 10 年（合同收入再增约 52 亿美元，Cipher 称合计 91 亿美元）。谷歌为 Fluidstack 的 17.3 亿美元租金提供兜底（另列一条）。The Information 于 2026 年 12 月 29 日报道，该 AI 实验室为 Anthropic（单列为另一笔交易）。",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000050/cifr-20260930.htm",
@@ -15261,6 +15423,9 @@
      "date": "2025-11-20",
      "title": "Cipher Mining Signs Additional 56 MW, 10-Year AI Hosting Agreement with Fluidstack"
     }
+   ],
+   "distinct_from": [
+    "anthropic-cipher-mining-2026-09-barber-lake-follow-on-lease"
    ],
    "origin": "curated",
    "counted_usd": 3800000000,
@@ -15680,7 +15845,7 @@
   },
   {
    "id": "nvidia-coreweave-2025-09-backstop",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "kind": "order",
    "subkind": "capacity purchase backstop",
    "from": "nvidia",
@@ -15891,7 +16056,7 @@
   },
   {
    "id": "coreweave-applied-digital-2025-08-polaris-forge-1-third-lease",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "kind": "lease",
    "subkind": "15-year AI data-centre lease",
    "from": "coreweave",
@@ -15936,7 +16101,7 @@
    "title_zh": "Blue Owl 牵头的 40 亿美元合资为 CoreWeave 兰开斯特园区融资",
    "summary_en": "Blue Owl funds, Chirisa Technology Parks affiliates and Machine Investment Group closed a JV with $4B of funding for the CoreWeave-leased AI campus in Lancaster, Pennsylvania. In February 2026 Business Insider reported that Blue Owl could not line up outside lenders for the project's debt; Blue Owl said the campus is fully funded, on time and on budget, with a $500M bridge loan committed.",
    "summary_zh": "Blue Owl 基金、Chirisa 科技园关联方与 Machine Investment Group 完成合资，为 CoreWeave 承租的宾夕法尼亚州兰开斯特 AI 园区提供 40 亿美元资金。2026 年 2 月 Business Insider 报道称 Blue Owl 未能为该项目找到外部贷款方；Blue Owl 表示园区资金充足、进度和预算均符合计划，并已承诺提供 5 亿美元过桥贷款。",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "url": "https://www.fool.com/investing/2026/02/20/why-coreweave-was-plunging-to-end-the-week-today/",
@@ -16136,7 +16301,7 @@
   },
   {
    "id": "alphabet-terawulf-2025-08-fluidstack-lease-backstop",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "kind": "guarantee",
    "subkind": "lease obligation backstop",
    "from": "alphabet",
@@ -16172,7 +16337,7 @@
   },
   {
    "id": "fluidstack-terawulf-2025-08-lake-mariner-lease",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "kind": "lease",
    "subkind": "10-year AI data-centre hosting lease",
    "from": "fluidstack",
@@ -16280,7 +16445,7 @@
   },
   {
    "id": "morgan-stanley-coreweave-2025-07-ddtl3",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "kind": "debt",
    "subkind": "GPU-backed delayed draw term loan (DDTL 3.0)",
    "from": "morgan-stanley",
@@ -17970,7 +18135,7 @@
    "announced": "2024-11-15",
    "term": null,
    "status": "signed",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "confidence": "reported",
    "title_en": "US CHIPS award gives TSMC Arizona $5B of loans",
    "title_zh": "美国芯片法案向台积电亚利桑那提供 50 亿美元贷款",
@@ -18042,7 +18207,7 @@
    "announced": "2024-10-03",
    "term": null,
    "status": "signed",
-   "last_checked": "2026-11-02",
+   "last_checked": "2026-12-30",
    "confidence": "confirmed",
    "title_en": "OpenAI $4B revolving credit facility",
    "title_zh": "OpenAI 40 亿美元循环信贷额度",
