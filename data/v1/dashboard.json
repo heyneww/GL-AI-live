@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T23:55:18Z",
- "built_at": "2026-12-31T23:55:37Z",
+ "generated_at": "2027-01-01T00:24:15Z",
+ "built_at": "2027-01-01T00:24:31Z",
  "live_url": "https://heyneww.github.io/GL-AI-live/",
  "kpis": {
   "total_usd": 3886328853426,
@@ -23,8 +23,8 @@
    "usd": 72659999785
   },
   "announced_30d": {
-   "count": 17,
-   "usd": 72659999785
+   "count": 16,
+   "usd": 59659999785
   },
   "latest_announced": "2026-12-30"
  },
@@ -419,12 +419,6 @@
    "group": "datacenter",
    "ticker": null
   },
-  "stmicroelectronics": {
-   "name": "STMicroelectronics",
-   "name_zh": "意法半导体",
-   "group": "chip",
-   "ticker": "STM"
-  },
   "tencent": {
    "name": "Tencent",
    "name_zh": "腾讯",
@@ -659,35 +653,6 @@
     "date": "2026-12-17"
    },
    "added": "2026-12-21",
-   "tags": [
-    "new"
-   ]
-  },
-  {
-   "id": "amazon-stmicroelectronics-2026-12-laser-supply",
-   "kind": "order",
-   "subkind": "multi-year laser chip supply agreement with warrants",
-   "subkind_zh": "附认股权证的多年期激光芯片供应协议",
-   "from": "amazon",
-   "to": "stmicroelectronics",
-   "amount_usd": null,
-   "counted_usd": 0,
-   "contingent_usd": 0,
-   "headline_usd": null,
-   "amount_text": "Not disclosed; described as a \"multi-year, multi-billion USD\" agreement. ST issued AWS warrants for up to 13.6 million ST shares at $40.7966 (about $555M at the exercise price), vesting as AWS pays for the laser products; exercisable for seven years",
-   "announced": "2026-12-16",
-   "status": "signed",
-   "confidence": "confirmed",
-   "title_en": "AWS laser chip supply agreement with STMicroelectronics, with warrants",
-   "title_zh": "AWS 与意法半导体签署激光芯片供应协议，附认股权证",
-   "summary_en": "STMicroelectronics signed a second multi-year, multi-billion-dollar agreement with Amazon Web Services to supply indium phosphide (InP) CW lasers for optical interconnects in AWS's AI data centres. ST issued AWS warrants for up to 13.6 million shares that vest as AWS pays for…",
-   "summary_zh": "意法半导体与亚马逊（AWS）签署第二份多年期、数十亿美元的协议，为 AWS AI 数据中心的光互连供应磷化铟（InP）连续波激光器。意法半导体向 AWS 发行最多 1360 万股的认股权证，随 AWS 支付激光器货款而归属，与亚马逊和其他芯片供应商的安排类似，属于循环交易。双方…",
-   "source": {
-    "url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001103/ss7174417_6k-1.htm",
-    "publisher": "STMicroelectronics (SEC 6-K)",
-    "date": "2026-12-16"
-   },
-   "added": "2026-12-17",
    "tags": [
     "new"
    ]
@@ -4645,7 +4610,6 @@
   "sk-hynix-asml-2026-12-duv-tools",
   "israel-government-nebius-2026-12-ai-compute",
   "micron-wolfspeed-2026-12-strategic-agreement",
-  "amazon-stmicroelectronics-2026-12-laser-supply",
   "bank-lenders-khazna-2026-12-ajman-ai-facility",
   "amazon-vistra-2026-12-beaver-valley-ppa"
  ],
@@ -4828,19 +4792,6 @@
   }
  ],
  "timeline": [
-  {
-   "month": "2025-01",
-   "count": 7,
-   "usd": 6300000000,
-   "by_kind": {
-    "order": 0,
-    "investment": 1000000000,
-    "debt": 5300000000,
-    "lease": 0,
-    "vendor_financing": 0,
-    "guarantee": 0
-   }
-  },
   {
    "month": "2025-02",
    "count": 1,
@@ -5137,6 +5088,19 @@
     "debt": 22640000000,
     "lease": 0,
     "vendor_financing": 15700000000,
+    "guarantee": 0
+   }
+  },
+  {
+   "month": "2027-01",
+   "count": 0,
+   "usd": 0,
+   "by_kind": {
+    "order": 0,
+    "investment": 0,
+    "debt": 0,
+    "lease": 0,
+    "vendor_financing": 0,
     "guarantee": 0
    }
   }
@@ -6177,29 +6141,6 @@
   "days": 14,
   "items": [
    {
-    "id": "bond-investors-terawulf-2026-12-hawesville-notes",
-    "date": "2026-12-17",
-    "title_en": "TeraWulf's $5.25B notes for Anthropic's Hawesville campus",
-    "title_zh": "TeraWulf 为 Anthropic 的霍斯维尔园区发行 52.5 亿美元票据",
-    "kind": "debt",
-    "type": "amount",
-    "impact_usd": 5250000000,
-    "fields": {
-     "amount_usd": {
-      "from": null,
-      "to": 5250000000
-     },
-     "headline_usd": {
-      "from": 5250000000,
-      "to": null
-     },
-     "status": {
-      "from": "announced",
-      "to": "signed"
-     }
-    }
-   },
-   {
     "id": "morgan-stanley-core-scientific-2026-11-bridge-loan",
     "date": "2026-12-21",
     "title_en": "Morgan Stanley-led $1.125B bridge loan to Core Scientific",
@@ -6230,9 +6171,9 @@
     }
    }
   ],
-  "count": 3,
-  "money_count": 2,
-  "net_usd": 5450000000,
+  "count": 2,
+  "money_count": 1,
+  "net_usd": 200000000,
   "routine": {
    "count": 5,
    "settled": 5,
@@ -6343,15 +6284,6 @@
   "mix": {
    "quarters": [
     {
-     "quarter": "2025-Q1",
-     "usd": 77800000000,
-     "order_usd": 24550000000,
-     "investment_usd": 44570000000,
-     "financing_usd": 8680000000,
-     "order_share": 0.3156,
-     "financing_share": 0.1116
-    },
-    {
      "quarter": "2025-Q2",
      "usd": 101600000000,
      "order_usd": 40000000000,
@@ -6413,6 +6345,15 @@
      "financing_usd": 534388000000,
      "order_share": 0.029,
      "financing_share": 0.6848
+    },
+    {
+     "quarter": "2027-Q1",
+     "usd": 0,
+     "order_usd": 0,
+     "investment_usd": 0,
+     "financing_usd": 0,
+     "order_share": null,
+     "financing_share": null
     }
    ],
    "latest": {
@@ -6433,7 +6374,7 @@
     "order_share": 0.5711,
     "financing_share": 0.3248
    },
-   "partial": true
+   "partial": false
   },
   "largest_move": {
    "type": "new",
@@ -6486,7 +6427,7 @@
   },
   "confirmed_share": 0.6613,
   "new": {
-   "count": 7,
+   "count": 6,
    "usd": 16820000000,
    "largest_id": "apple-micron-2026-12-us-memory-supply",
    "top_kind": "order",
