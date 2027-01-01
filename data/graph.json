@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T00:24:15Z",
+ "generated_at": "2027-01-01T10:47:00Z",
  "monitor": {
-  "last_run": "2026-12-31T23:54:06Z",
+  "last_run": "2027-01-01T10:45:04Z",
   "sec_items": 307,
-  "news_items": 3128,
+  "news_items": 3150,
   "candidates": 0,
   "claude_enabled": false,
   "model": null,
@@ -21,17 +21,17 @@
     "errors": []
    },
    "news": {
-    "last_run": "2026-12-31T23:54:06Z",
+    "last_run": "2027-01-01T10:45:04Z",
     "ok": true,
     "feeds": 23,
     "fetched": 23,
-    "items": 649,
-    "added": 18,
-    "evicted": 112,
-    "unread": 128,
+    "items": 638,
+    "added": 132,
+    "evicted": 110,
+    "unread": 150,
     "retagged": 0,
     "matcher_version": "3.2",
-    "total": 3128,
+    "total": 3150,
     "errors": []
    },
    "claude": {
@@ -10025,7 +10025,7 @@
     "confirmed_usd": 0,
     "binding_usd": 20980000000,
     "last_edge": "2026-10-26",
-    "last_source": "2026-10-26",
+    "last_source": "2026-12-15",
     "counterparties": 2,
     "inflow_total_usd": 0,
     "outflow_total_usd": 20980000000,
@@ -10340,7 +10340,7 @@
     "confirmed_usd": 0,
     "binding_usd": 21000000000,
     "last_edge": "2026-09-24",
-    "last_source": "2026-09-24",
+    "last_source": "2026-12-15",
     "counterparties": 2,
     "inflow_total_usd": 21000000000,
     "outflow_total_usd": 0,
@@ -25200,7 +25200,7 @@
   },
   {
    "id": "smbc-stack-2025-11-new-mexico-loan",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-01",
    "kind": "debt",
    "subkind": "construction loan (project finance)",
    "from": "smbc",
@@ -25213,8 +25213,8 @@
    "confidence": "reported",
    "title_en": "$18B bank loan for Oracle-linked Project Jupiter, New Mexico",
    "title_zh": "180 亿美元银团贷款支持甲骨文相关的新墨西哥州 Jupiter 项目",
-   "summary_en": "About 20 banks led by SMBC, BNP Paribas, Goldman Sachs and MUFG lent ~$18B to build the Stargate-linked Project Jupiter campus in Doña Ana County that Oracle will lease, developed by Blue Owl's Stack Infrastructure. By Sept 2026 the loans traded at 89–91 cents after gas-pipeline delays, and Oracle sent a force-majeure notice to defer payments if the 2028 opening slips, while saying the project is on schedule.",
-   "summary_zh": "约 20 家银行（三井住友、法国巴黎银行、高盛、三菱日联为代理行）提供约 180 亿美元贷款，建设由 Blue Owl 旗下 STACK Infrastructure 开发、甲骨文承租的星际之门相关新墨西哥 Jupiter 园区。因天然气管道延误，2026 年 9 月贷款报价跌至 89–91 美分；甲骨文发出不可抗力通知，若 2028 年无法投运可推迟付款，但称项目仍按计划推进。",
+   "summary_en": "About 20 banks led by SMBC, BNP Paribas, Goldman Sachs and MUFG lent ~$18B to build the Stargate-linked Project Jupiter campus in Doña Ana County that Oracle will lease, developed by Blue Owl's Stack Infrastructure. By Sept 2026 the loans traded at 89–91 cents after gas-pipeline delays, and Oracle sent a force-majeure notice to defer payments if the 2028 opening slips, while saying the project is on schedule. Bloomberg reported in mid-November 2026 that HSBC had sold about $300M of the loan at about 85 cents on the dollar, and Semafor reported on 7 December that more of the banks were looking for buyers after a limit on selling the debt lapsed.",
+   "summary_zh": "约 20 家银行（三井住友、法国巴黎银行、高盛、三菱日联为代理行）提供约 180 亿美元贷款，建设由 Blue Owl 旗下 STACK Infrastructure 开发、甲骨文承租的星际之门相关新墨西哥 Jupiter 园区。因天然气管道延误，2026 年 9 月贷款报价跌至 89–91 美分；甲骨文发出不可抗力通知，若 2028 年无法投运可推迟付款，但称项目仍按计划推进。彭博社 2026 年 11 月中旬报道，汇丰已以约 85 美分的价格出售约 3 亿美元该贷款；Semafor 于 12 月 7 日报道，在转让限制到期后，更多银行正在为所持份额寻找买家。",
    "sources": [
     {
      "url": "https://www.bloomberg.com/news/articles/2025-11-07/banks-lend-18-billion-for-oracle-tied-data-center-in-new-mexico",
@@ -25233,6 +25233,20 @@
      "publisher": "Albuquerque Journal",
      "date": "2026-09-01",
      "title": "Oracle invokes force majeure on Project Jupiter but says data center still on track (day not given)"
+    },
+    {
+     "url": "https://www.tikr.com/blog/not-good-some-banks-behind-oracles-18-billion-new-mexico-data-center-loans-are-exploring-sales",
+     "publisher": "TIKR (relaying Semafor and Bloomberg)",
+     "date": "2026-12-15",
+     "title": "Not Good: Some Banks Behind Oracle's $18 Billion New Mexico Data Center Loans Are Exploring Sales",
+     "type": "news"
+    },
+    {
+     "url": "https://cryptobriefing.com/banks-sell-oracle-new-mexico-data-center-loans/",
+     "publisher": "Crypto Briefing",
+     "date": "2026-12-07",
+     "title": "Banks explore selling $18 billion in loans tied to Oracle's New Mexico data center",
+     "type": "news"
     }
    ],
    "origin": "curated"
@@ -25386,7 +25400,7 @@
   },
   {
    "id": "microsoft-iren-2025-11-gpu",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-01",
    "kind": "order",
    "subkind": "GPU cloud services contract",
    "from": "microsoft",
@@ -25449,7 +25463,7 @@
   },
   {
    "id": "openai-amazon-2025-11-aws",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-01",
    "kind": "order",
    "subkind": "cloud compute contract",
    "from": "openai",
@@ -25735,7 +25749,7 @@
   },
   {
    "id": "openai-microsoft-2025-10-azure",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-01",
    "kind": "order",
    "subkind": "cloud compute commitment",
    "from": "openai",
@@ -25770,7 +25784,7 @@
   },
   {
    "id": "jpmorgan-vantage-2025-10-oracle-loans",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-01",
    "kind": "debt",
    "subkind": "construction loans (project finance)",
    "from": "jpmorgan",
@@ -25939,7 +25953,7 @@
   },
   {
    "id": "meta-beignet-2025-10-hyperion-lease",
-   "last_checked": "2026-11-02",
+   "last_checked": "2027-01-01",
    "kind": "lease",
    "subkind": "data-centre lease (off-balance-sheet SPV)",
    "from": "meta",
@@ -26185,7 +26199,7 @@
   },
   {
    "id": "microsoft-nscale-2025-10-gpu",
-   "last_checked": "2026-11-05",
+   "last_checked": "2027-01-01",
    "kind": "order",
    "subkind": "GPU capacity contract",
    "from": "microsoft",
@@ -26238,7 +26252,7 @@
   },
   {
    "id": "oracle-amd-2025-10-mi450",
-   "last_checked": "2026-11-02",
+   "last_checked": "2027-01-01",
    "kind": "order",
    "subkind": "GPU purchase",
    "from": "oracle",
@@ -26366,7 +26380,7 @@
   },
   {
    "id": "openai-amd-2025-10-6gw",
-   "last_checked": "2026-11-02",
+   "last_checked": "2027-01-01",
    "kind": "order",
    "subkind": "GPU supply agreement",
    "from": "openai",
@@ -26393,7 +26407,7 @@
   },
   {
    "id": "openai-amd-2025-10-warrant",
-   "last_checked": "2026-11-02",
+   "last_checked": "2027-01-01",
    "kind": "investment",
    "subkind": "warrant (vendor equity incentive)",
    "from": "openai",
@@ -30220,6 +30234,22 @@
  ],
  "news": [
   {
+   "id": "n9e073845c2690aa8",
+   "title": "Key facts: Oracle's up to $15.7B chip deal; ~$24.4B negative FCF; FY27 capex $90-95B expected",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdDZ2MWQ1MWpDdTFzR1lpUmR5MVJ4bmI5eFJQMWJMQU80d3pfX0NyLWtRa1l4WkdWSHRSWU01N21IY2dZTjZDZlM2dU5GRmdWeEQ0REpBV3M5XzVkaUN1TVJXZ1QyTXdZMUpraVctZ2REcGpXaERJcjNfNTVFRWdIZF9iV0RVdFE3NTlpYVBJUTFmQUlCek50WkoxTncyVGlERUUycjQzZUJBVlZGUDRuakstOUQ3NmRoLXpmOHd3Uy0xZ2ZwT3FycTVjSy0tSmpSRExnNUN4cnhTaGZuQXNYM0dn?oc=5",
+   "publisher_url": null,
+   "publisher": "TradingView",
+   "published": "2027-01-01T08:00:00Z",
+   "date": "2027-01-01",
+   "lang": "en-US",
+   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
+   "entities": [
+    "oracle"
+   ],
+   "fetched_at": "2027-01-01T10:45:04Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n59a40920d2974abc",
    "title": "Broadcom Inc. (AVGO) Stock: $15.7B Oracle AI Chip Loan Raises Credit Risks",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkRkUzdETV9kbjJNdk91TXZ3NUpjcHVfOHdXNWZzeWFZX0M1REVxNGVoa3NDdW10WkQ3NGE5c281NThTOGRHOHI0andWVUlRMDZ3UkstLW1JVjV2OFQ5MUZJSjEwN1ZUX1RWeFlPQWhmd1hRUXZ0eVZKZDY1a25VOGlKSU4yRV82NndHVm40bDlfVmJSaENrcQ?oc=5",
@@ -30252,6 +30282,20 @@
     "openai"
    ],
    "fetched_at": "2026-12-31T22:45:01Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n4ff475bc423beb88",
+   "title": "融资周报 | Mural完成1500万美元A轮融资，Tether领投；AI芯片初创公司Tenstorrent完成15亿美元E轮融资",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQWXNTSXFDdURNYUxKem5LQVE0aUs0M3RJSkFsdW51d1owOGtENEk3ZVgteUdSTnlLWFVSTkJEMzVxQWxLdkM2U2NoLWIycm1LSmpoM052U0w3TXNZc2lqRS1yMmpwbEx5YkhINU5yMGI3MWZ5bTJBQ3R4dEx2Vmhtb2VXaG81MGRkQkY1R0JpaUp2WmhWbS14WVFPNUlSTG9GMDVBem1jWVdHTmF1NkZveDBUdzE3REo0T2VJcUg0ZllZQnRzNzNjb3JyZWhtSGZxdzdqVDFJZW5IdUZEbUZlVnI5N3BsRlJCZ2txTFBMdThpTnFvNDlfUnpQTTNPUm9MZXZmbWlmZVIwYW5RX2RGUnE1WktWT1lUdVZCQ19yQUdTMXF4QVJtRTdUaDd5ZG5BZHFIQURHZXNSeldz?oc=5",
+   "publisher_url": null,
+   "publisher": "WEEX",
+   "published": "2026-12-31T20:20:00Z",
+   "date": "2026-12-31",
+   "lang": "zh-CN",
+   "query": "(阿里巴巴 OR 腾讯 OR 字节跳动 OR 百度) (配售 OR 发债 OR 贷款 OR 融资 OR 订单) when:2d",
+   "entities": [],
+   "fetched_at": "2027-01-01T10:45:04Z",
    "matcher_version": "3.2"
   },
   {
@@ -30322,6 +30366,23 @@
     "oracle"
    ],
    "fetched_at": "2026-12-31T22:45:01Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n2ba8588e723d7d48",
+   "title": "Oracle billionaire Larry Ellison's company lines up $15.7 billion loan for OpenAI chips",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSjdHdjloR2syVEZpMHNVeDltWmZUSHNkVWJkOEJka1BLaFlhb0ROVlFMcGhSYzR3dHJxOElJZXNqb21ibmQ0UXJ6OXZBOGhCekxnd1lIbkRETEhrb1ZwWGNrQlgxRVZoZzBfUWsxQVJudUsxdGlkMl90bXRXRFFzMTBQQUo1Z1M5czlBOHJWWDlweldFNzFjaGZ0VU50a2s0VkU1VnNaR2ZRYUotQm16aEViRWRTSy0wUTIxaUlNNUplZTFpdEFMbg?oc=5",
+   "publisher_url": null,
+   "publisher": "Billionaires.Africa",
+   "published": "2026-12-31T17:33:38Z",
+   "date": "2026-12-31",
+   "lang": "en-US",
+   "query": "AI data center financing debt when:2d",
+   "entities": [
+    "openai",
+    "oracle"
+   ],
+   "fetched_at": "2027-01-01T10:45:04Z",
    "matcher_version": "3.2"
   },
   {
@@ -30616,6 +30677,22 @@
    "matcher_version": "3.2"
   },
   {
+   "id": "n52cbf78022870bb7",
+   "title": "Nearly $16 Billion in Additional Debt Secured by Oracle for AI Chips as Rising Financing Needs Test Cash Flow!",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOXNxXzV3X2JYbkxmemw3em5qWXo2TXZkZm93OXJrUEprbm91ZE1aUHFNU3pCdzg1di1vaDZXaVo1d3ZSVTFoV1JCc2JVZ0psV1hZTm03cmRsM09tSVJyTEFFdjBGck5OZEVubmV5LU1wQzNVTktuVHJKVWVYcmg4YQ?oc=5",
+   "publisher_url": null,
+   "publisher": "www.tmgm.com",
+   "published": "2026-12-31T07:58:57Z",
+   "date": "2026-12-31",
+   "lang": "en-US",
+   "query": "AI data center financing debt when:2d",
+   "entities": [
+    "oracle"
+   ],
+   "fetched_at": "2027-01-01T10:45:04Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n5350bdf23f4eb4c5",
    "title": "Oracle Secures Nearly $16 Billion in Additional Debt to Buy AI Chips: Can Cash Flow Withstand Rising Financing Needs?",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2FWNFV5WFJIeHg0SE5iUm9uTzFmMVE2aVBwNzFUYVBhMER6T0pNX1hLMDVoMlJidGd0REswSEdQa2JHMEpLdmNtcFMyVS14UXdRRUlwMEFEaEdvRDBRMThocFVWTkF5RV9ybEpIZVMybmNCZkdwZ1VWenpWdmUtXw?oc=5",
@@ -30647,6 +30724,22 @@
     "oracle"
    ],
    "fetched_at": "2026-12-31T22:45:01Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nd65c080d0688bc55",
+   "title": "Nearly $16 Billion in Additional Debt: Oracle Raises Funds to Buy AI Chips as Rising Financing Demands Challenge Cash Flow!",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WblZYcTkwRjN6ZGpyeGVRS3NVWG1YbFhQUi0tZDI1YjF6QnhjVHNDUHY4c2p5U1Z2Zk4yalpVLXBuel9IZnJSc2c4MGNvX0I0amFvbENwaUVqaXVyclFuLXl4UTlUanE5U2s3cmhVMk9qNnJ0RFNuSC04UDlKUQ?oc=5",
+   "publisher_url": null,
+   "publisher": "www.tmgm.com",
+   "published": "2026-12-31T07:46:52Z",
+   "date": "2026-12-31",
+   "lang": "en-US",
+   "query": "AI data center financing debt when:2d",
+   "entities": [
+    "oracle"
+   ],
+   "fetched_at": "2027-01-01T10:45:04Z",
    "matcher_version": "3.2"
   },
   {
@@ -30736,6 +30829,24 @@
    "matcher_version": "3.2"
   },
   {
+   "id": "nd019cf1371fa4c73",
+   "title": "SpaceX-Anthropic rift over Grok puts US$120.5 billion Nvidia GPU deal in focus",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHNXYTJLVVVpNE9VUVY1QllaaHBVWjBqTnlPOVJQbVNMeFJMZlpteDhYVzFpc1BCM1RFM3hfckd5M0RaV1hnSVZNaGRJOXk3Wk5iaGZSTmRjMkJKZzNVcUVGb0k3VnNISzZrYVotcnRXemh4eHdvY0QxOVhTbjM5ODhudGk1RXg1RFZiZVhheGliWFU?oc=5",
+   "publisher_url": null,
+   "publisher": "digitimes",
+   "published": "2026-12-31T02:31:52Z",
+   "date": "2026-12-31",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "anthropic",
+    "nvidia",
+    "spacex"
+   ],
+   "fetched_at": "2027-01-01T10:45:04Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n0e5244d39f1c8a99",
    "title": "OpenAI may rent its own Jalapeño chips: Inside Oracle's reported $15.7 billion deal with Broadcom",
    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYWRfX013Wl8zMTBhUlZMZXBocG5JQUY4Wld0SDJDQUZRWEsxYWplamxsWlZaNVB2Q1l5X25MYUlPQjNKRGVKZmJnQ09DRElMWnE5UllYRmVQUDVaQ1VSZlBYa3hMYm9ScVNLX3QyVjlscVpid1BkZEtjZTI3bWlWVEdfbVYya0RzZk41NWhXdUVxZk4tZ2lWRXlFZnFtQl8wTk9NS1E3TlNEanl3bWNmdE95VXotaVhUeVRRcGl1dy1tWV9fTnR6Z2w1cUNITEFyRWhyWXkwMnpyMWJhX0oxTndyX1BJZUN4bVdtWHoyMVdZTjZMMEHSAfsBQVVfeXFMUGF0LTA2eHViVUVKVl9EcjNpMmtTMmhTSDdXSTBoWjRLVTBVcUVmdUdCWUVRTUg1eHRQdExydmJqM2tSRDRkS3B2X2hNcDlra1M1cGRpeE1oNFdJRERNQUdXd3I2NTZ5VHljc2FsZVdyZHB6TXFjSUd0V0dvdFBMZkpfVHYxOU5jWjloYnE3T2Vualp2NG5KMDZnMmhEa3FyUm96RmRxS1NpRW51b0NFTGpNM3RsSTZ4TTRrMzVkbE03MFEya1MtbVl5V1hOdUczaFFZek9ZMjVBMElDU2daaVVkYmZ0cHMtMC04N2Vrak03WjRFRGZJc2lMQm8?oc=5",
@@ -30817,6 +30928,24 @@
    "matcher_version": "3.2"
   },
   {
+   "id": "n9d5063d6498a11fb",
+   "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHBpWWZVTEI2amtPMW9UZGhrZGtCU2h1RGptSDU3U2NlaFJ1TUllNnNUUEZhUENyRk10N2RPRUN1dFlwbUNBcUMxWDBVQjJITTJWZ0dwRG80ek9oOGxoQ0J4djZiWlZXQjFIXzBJVlhsajRrZlhhcXhXbzg4UF8xT3RtMVc3eHlpd0JXYXQ5VWlrSjJfSnQtQTk4aHdGalNOLTZSU1V5VVN3V2NzS1Fj?oc=5",
+   "publisher_url": null,
+   "publisher": "SiliconANGLE",
+   "published": "2026-12-30T21:08:00Z",
+   "date": "2026-12-30",
+   "lang": "en-US",
+   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
+   "entities": [
+    "broadcom",
+    "openai",
+    "oracle"
+   ],
+   "fetched_at": "2027-01-01T10:45:04Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n2869f32b3f55f464",
    "title": "Nvidia partner Sharon AI ends $3.2 billion of contracts over US chip rule",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nWGM1cDY2MDNWR25HUU9uOEI0Q0JJYkxqcmszNTdlRmM3LXJuc3lOOUZYQzEydXJQLVBacXNDZ0JqbVhoMEEwOUJWOXFEYUdtY0hqS2xvX1ZDbTMxd1phOEswdE92ajRiQnZhQjZxbzFfWElRM2VF?oc=5",
@@ -30830,6 +30959,28 @@
     "nvidia"
    ],
    "fetched_at": "2026-12-30T22:45:18Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "na11dcebe906504de",
+   "title": "买算力的钱开始按借款计，甲骨文 157 亿美元拟借购芯片|Anthropic|OpenAI|甲骨文|英伟达|博通|谷歌|黑石_新浪新闻",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04S1JCY2UxRFlDblJMM01xYndhdnRwX0JtRVlQYi1IbEZ5a01vR1Z3VHdiLWY4TEtmdDRaUjVuMUdoLWVodjMwMWZxem9iVHNtT0JHZXRqSndlckRwbS1QMUxqRQ?oc=5",
+   "publisher_url": null,
+   "publisher": "新浪网",
+   "published": "2026-12-30T20:32:00Z",
+   "date": "2026-12-30",
+   "lang": "zh-CN",
+   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
+   "entities": [
+    "alphabet",
+    "anthropic",
+    "blackstone",
+    "broadcom",
+    "nvidia",
+    "openai",
+    "oracle"
+   ],
+   "fetched_at": "2027-01-01T10:45:04Z",
    "matcher_version": "3.2"
   },
   {
@@ -30984,6 +31135,23 @@
    "matcher_version": "3.2"
   },
   {
+   "id": "ncc2cdfb13470da81",
+   "title": "Oracle borrowing up to $16B to buy OpenAI’s Jalapeño chips: report",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNE9VTDdqT2czMW15MWttTkJHYnNvQlJmTHg5dGJMNklnUGV3STIxdDRIVENob3cwLV96SWtWcy1SN2I4cER6cjRERjBuMjRiai1hS3ZJS1lJWEd5c3VRVEJIaUZudzJtT09zR0FwZHl2THJJZ2tzRTl0YVRnbXY4eXBxeVVxYTdDX19xNHlBYVBlYlpDbk8td1RYRQ?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-30T18:07:02Z",
+   "date": "2026-12-30",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "openai",
+    "oracle"
+   ],
+   "fetched_at": "2027-01-01T10:45:04Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n85206297d383a6a5",
    "title": "Oracle Stock Slips as Reported $15.7 Billion Broadcom Deal Highlights OpenAI Exposure",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSVhmZG5fTTY3WjhlWUZWVURxMGF3ckRORjZvRFB3NGpfMWdYRWFOMUpWQWo4dzRFX04tdEpPUExKbW9xVjBOX001TGd0Wm1sY1FNWFMzZDdUTkVubG05TnBTb2xaR3owRFEwNW1JMXZFQXBmTVZpMXFDaXVtTmFZS2ZPdmZkTTVRZFFPRFJxWXJ1WHo2d0xWa1NxT0xQOWY4NnBBd3lQdzBNdlppdFhUNnpFcFVtcUs3a21EOTkyUGc2aG0yWS1EQUV4NWRsZHhvXzAw?oc=5",
@@ -31068,154 +31236,6 @@
     "oracle"
    ],
    "fetched_at": "2026-12-30T22:45:18Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n7df2e86fb9f51b80",
-   "title": "'Oracle Is Getting Squeezed by Rising Borrowing Costs,' Says Big Short Investor Steve Eisman. The Stock Is Down 40% This Year as a $16 Billion Broadcom Loan Surfaces",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNWWtKZTE5Sl9veDVZUVFkY3JQNmx3Z2x2RmdGZHc0SHI2dXdQaHh0TE92Vjk4Y194TnBmS1JNMFp0UzMtcjMyNjY4WGJCVlA0cVJpM3YteFF1RXV2T0NZVVpWVnE2NXdrSGY4TTEzYnV0SWl2RzcxWkxFNHphellCZXc2bHJMcXhQajVBSldEZ2lhU1hXMzlfRXZidE1jU20yNGpEbGFlazB4U3VJNXUzQmpLa0Vxc2VPUVNtemRGdzkzd0NtTVA4TDJPV3R0YnBOLTFJcGxEc1ZhQ2RGQ1A5MGo2dXlQQXBNbnpwVFRGRHpUMUYzbm9ta0IyeWplczRkRWdpcmZkR25IaVJkdGEzbHpaY1ItaGVObUtUOVhoaGoxMk5xUEhCVmZPVQ?oc=5",
-   "publisher_url": null,
-   "publisher": "24/7 Wall St.",
-   "published": "2026-12-30T15:56:00Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
-   "entities": [
-    "broadcom",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-30T22:45:18Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nb7eda57f50fd093f",
-   "title": "Broadcom (AVGO) and Oracle (ORCL) Stocks Rise amid Reports of a $15.7B Chip Deal",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa204eTU5OXFoNTNhdkprd3VFWDdzOG5KOFBOM0Z5ZzJpM3Zad25QNjlMZ1dCSDV4ZWxyS0QzZlhhZFpOWkJHNDd4V2lQR2Rib2Y5Z1doWDNKWmM4eWQtamo5TDBmYVBSczJ6TkFMeU9BQVZJSmxzYnU3bVM2eWw5YV9TZmZqOFF3NFc2Smh5eV9fWHpSd1hrT0xraVlYMFBUUU1FUTM2M1I?oc=5",
-   "publisher_url": null,
-   "publisher": "TipRanks",
-   "published": "2026-12-30T15:48:54Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
-   "entities": [
-    "broadcom",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-31T00:02:20Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n5b327b966337472a",
-   "title": "SK Hynix Sends a $7 Billion Signal to ASML Stock Investors",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZlRNQklGRmZzTmEyWjh6dHNkSWQ3aXlzS1h0Mk5DcEVxOVFuYWJoTUh0eW05WWNWY2JubngwdFJmbExlMHczenZSOVRuTGN3dG1OdnNOOTF3ajB1aExuV3hBZVlkRlhhQ0tNYXZvMlcwY21jVnV3WV9ZbFVDMmxaZjdzQV8tencwVWVsNjJOZm53ZGRWZmdaTElFUlpwS003QXBCcEVVNlJVZUpLd1h2SzdBc2NtSnlE?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-30T15:27:39Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
-   "entities": [
-    "asml",
-    "sk-hynix"
-   ],
-   "fetched_at": "2026-12-31T14:54:34Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nd1eeca8b86a9e06f",
-   "title": "Cerebras Is Running Late on a $20 Billion OpenAI Deal, and Its CTO Just Sold Again",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTjZsWFh2SWJ3VWtMTVlVQzRRd1V4UzQ1cGxtcmdRcjNvWTNibWJtd21SNHJHV29ub2hPNUJGZG9tWkJydENMRlZCUlU0aEdrQW1FNnZGNmVEUjZfRmsyUkxDOGM1T0hQM2NCOHpXVGVPdXNvNHNUMzBSVUd1dnFiSXVkWmx1V0FDbGxuYTNTSXoyU0ZuYVE0eWJKRUt5Y19oMXZIRkhBZnQxRXpKRG1Ycy1zd05UQkJCNm5hbi1zODZvZw?oc=5",
-   "publisher_url": null,
-   "publisher": "24/7 Wall St.",
-   "published": "2026-12-30T15:23:00Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "cerebras",
-    "openai"
-   ],
-   "fetched_at": "2026-12-30T22:45:18Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n6d639e164f4f806f",
-   "title": "NRG Stock Climbs 3% as AI Deal Backs $3.2 Billion Texas Plant",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUV9EQWFyNjdINUdzNUhKdVJZUjhuRUV2ZzAxdFZ2MjIxZ1ZxNVBERHVxRjB1OWwzZ3BlOFRBNkdFVVNvOXJlY180N1pzeE00RXNXZ3RxQUZVU2hlOE5pa09ZRjJIWUJLb2tHRFdqd292U1VWZXRHR05lejZmM2V3c3pFdkM3MXRpdXhjRXFXbFJxck9YdXJqbWNPSVRmby1IeElyZk05ZnhicHVIU1VNZGVVXy1mV0VTWjdZ?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-30T15:22:52Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-30T22:45:18Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n732d5ad63ba24fc5",
-   "title": "Broadcom Stock Gets Erste Buy Upgrade on $186B in Contracts",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNV2k1WVVjOVcwYWhZMUJyNS05QVRWaVA3UmUxT3kyZ195aFQ0ZUpVQUdSa2xsOVVXZkdCc0d0d245VHdnQXNzOW9WS0hoREhXNmJ3a0RSSURfSWJrOWhjekUtZkFYWkZwZmJLeXppUTBfYzBJQ04wYm5XWVk4bGZiWVRvdmpSYW5qSUFZaWwtMGtNV2F6UlRscHdrVlVySkZlX09XdHNEeml5Tzg?oc=5",
-   "publisher_url": null,
-   "publisher": "JournalArta",
-   "published": "2026-12-30T14:48:00Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "broadcom"
-   ],
-   "fetched_at": "2026-12-30T22:45:18Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nfc6af34b6fcac11a",
-   "title": "Broadcom loans Oracle $15.7 billion to buy what Broadcom sells | The loan carries a 5.5% fixed interest rate | Inshorts",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbEJGNHh1X3NkMlVoTFBYUF9YMUhBZkRpeGJ3a2p0N01rUk5pYWdkRHBRUi1ULVNSOEx1TWhzNFp4TFdaa1BwNjk3RjhWZ0FxN21ZOE1MMkVJRnpBZGpaMFh0TWh3a2tUbXc4YmxDTmhZanROaHBoYnlqcXBzelNaQ0tYejJSLWJFZkJ2RG9ST1pybUs1Z19yQzlmY19DSFFwSnpUZWNzUGbSAa4BQVVfeXFMTk1nOE41US1iM3dOdGVQMUNvc1BZaGhxYXEyb2ZNWDNJbjh6cHpvVVQwVFhzNW8yYkVDalNBc29IT1c5ajNsNERjMzI3U0pmRjlBN2I5ekdwLU1lMkVBcXdJbl9MY2h1WnJwR3dWWmExYjNKS0M1cXczV1ItalNIeFlfZ2pFcG4xOTdFTTI4TFljLU54VDNjei15WE91RE41VFBWYTZabUt1UThaMGJ3?oc=5",
-   "publisher_url": null,
-   "publisher": "Inshorts",
-   "published": "2026-12-30T14:35:39Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "broadcom",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-30T14:43:18Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n6936f0f5256373f2",
-   "title": "Riot Extends Maturity Of $573M Morgan Stanley Financing For Texas Data Center – Reiterates Project Capex Of Up To $2.3B",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcHBNRWJiU053RWVQaGpFdVZWdjVVOGphVlJuWVhhSkFfczlyVzZnTjA2a2tLU0hEaHVlRXE0X0RfNW1UVk9wWUo5UzZLYi0ycmVxanl6S1pwT0lDY1hld0UzUzlXSmxvb2szdV9pak4zSGZBOWRBMTVCc0trOGZaMHdnVWEwa21OeWxsSVFOQzVnRzNBb08zOXBERF9EV0k?oc=5",
-   "publisher_url": null,
-   "publisher": "Yahoo Finance",
-   "published": "2026-12-30T14:32:16Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "private credit AI data center loan when:2d",
-   "entities": [
-    "morgan-stanley"
-   ],
-   "fetched_at": "2026-12-30T22:45:18Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n60c70a1d63837f79",
-   "title": "Broadcom Stock Takes Center Stage in $15.7 Billion Oracle Chip Deal",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMWJkWnh5OU9RdFF0LTlzRzAtYl9yU2JfVGpYSmNkRHNDd0hxLTB5M0xaaW5PaHJCdzNYZ1daLWVlaDRkclQ3a3pRTWh6Q3pGR0d6VE9rTnNVVURxT0pRT1QyMEpkTGJsQWY0NGNtQlZLVzQ3akRQOWg4ZVpoeEtQMWViRDFRMHUwRGViSGVEY0tnbjlsdzhsaE56S2pBVnY5bW5LZFdsaw?oc=5",
-   "publisher_url": null,
-   "publisher": "GuruFocus",
-   "published": "2026-12-30T14:15:00Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "broadcom",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-30T14:43:18Z",
    "matcher_version": "3.2"
   }
  ],

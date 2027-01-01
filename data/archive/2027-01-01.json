@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01T00:24:15Z",
+ "generated_at": "2027-01-01T10:47:00Z",
  "monitor": {
-  "last_run": "2026-12-31T23:54:06Z",
+  "last_run": "2027-01-01T10:45:04Z",
   "sec_items": 307,
-  "news_items": 3128,
+  "news_items": 3150,
   "candidates": 0,
   "claude_enabled": false,
   "model": null,
@@ -21,17 +21,17 @@
     "errors": []
    },
    "news": {
-    "last_run": "2026-12-31T23:54:06Z",
+    "last_run": "2027-01-01T10:45:04Z",
     "ok": true,
     "feeds": 23,
     "fetched": 23,
-    "items": 649,
-    "added": 18,
-    "evicted": 112,
-    "unread": 128,
+    "items": 638,
+    "added": 132,
+    "evicted": 110,
+    "unread": 150,
     "retagged": 0,
     "matcher_version": "3.2",
-    "total": 3128,
+    "total": 3150,
     "errors": []
    },
    "claude": {
@@ -10025,7 +10025,7 @@
     "confirmed_usd": 0,
     "binding_usd": 20980000000,
     "last_edge": "2026-10-26",
-    "last_source": "2026-10-26",
+    "last_source": "2026-12-15",
     "counterparties": 2,
     "inflow_total_usd": 0,
     "outflow_total_usd": 20980000000,
@@ -10340,7 +10340,7 @@
     "confirmed_usd": 0,
     "binding_usd": 21000000000,
     "last_edge": "2026-09-24",
-    "last_source": "2026-09-24",
+    "last_source": "2026-12-15",
     "counterparties": 2,
     "inflow_total_usd": 21000000000,
     "outflow_total_usd": 0,
@@ -25200,7 +25200,7 @@
   },
   {
    "id": "smbc-stack-2025-11-new-mexico-loan",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-01",
    "kind": "debt",
    "subkind": "construction loan (project finance)",
    "from": "smbc",
@@ -25213,8 +25213,8 @@
    "confidence": "reported",
    "title_en": "$18B bank loan for Oracle-linked Project Jupiter, New Mexico",
    "title_zh": "180 亿美元银团贷款支持甲骨文相关的新墨西哥州 Jupiter 项目",
-   "summary_en": "About 20 banks led by SMBC, BNP Paribas, Goldman Sachs and MUFG lent ~$18B to build the Stargate-linked Project Jupiter campus in Doña Ana County that Oracle will lease, developed by Blue Owl's Stack Infrastructure. By Sept 2026 the loans traded at 89–91 cents after gas-pipeline delays, and Oracle sent a force-majeure notice to defer payments if the 2028 opening slips, while saying the project is on schedule.",
-   "summary_zh": "约 20 家银行（三井住友、法国巴黎银行、高盛、三菱日联为代理行）提供约 180 亿美元贷款，建设由 Blue Owl 旗下 STACK Infrastructure 开发、甲骨文承租的星际之门相关新墨西哥 Jupiter 园区。因天然气管道延误，2026 年 9 月贷款报价跌至 89–91 美分；甲骨文发出不可抗力通知，若 2028 年无法投运可推迟付款，但称项目仍按计划推进。",
+   "summary_en": "About 20 banks led by SMBC, BNP Paribas, Goldman Sachs and MUFG lent ~$18B to build the Stargate-linked Project Jupiter campus in Doña Ana County that Oracle will lease, developed by Blue Owl's Stack Infrastructure. By Sept 2026 the loans traded at 89–91 cents after gas-pipeline delays, and Oracle sent a force-majeure notice to defer payments if the 2028 opening slips, while saying the project is on schedule. Bloomberg reported in mid-November 2026 that HSBC had sold about $300M of the loan at about 85 cents on the dollar, and Semafor reported on 7 December that more of the banks were looking for buyers after a limit on selling the debt lapsed.",
+   "summary_zh": "约 20 家银行（三井住友、法国巴黎银行、高盛、三菱日联为代理行）提供约 180 亿美元贷款，建设由 Blue Owl 旗下 STACK Infrastructure 开发、甲骨文承租的星际之门相关新墨西哥 Jupiter 园区。因天然气管道延误，2026 年 9 月贷款报价跌至 89–91 美分；甲骨文发出不可抗力通知，若 2028 年无法投运可推迟付款，但称项目仍按计划推进。彭博社 2026 年 11 月中旬报道，汇丰已以约 85 美分的价格出售约 3 亿美元该贷款；Semafor 于 12 月 7 日报道，在转让限制到期后，更多银行正在为所持份额寻找买家。",
    "sources": [
     {
      "url": "https://www.bloomberg.com/news/articles/2025-11-07/banks-lend-18-billion-for-oracle-tied-data-center-in-new-mexico",
@@ -25233,6 +25233,20 @@
      "publisher": "Albuquerque Journal",
      "date": "2026-09-01",
      "title": "Oracle invokes force majeure on Project Jupiter but says data center still on track (day not given)"
+    },
+    {
+     "url": "https://www.tikr.com/blog/not-good-some-banks-behind-oracles-18-billion-new-mexico-data-center-loans-are-exploring-sales",
+     "publisher": "TIKR (relaying Semafor and Bloomberg)",
+     "date": "2026-12-15",
+     "title": "Not Good: Some Banks Behind Oracle's $18 Billion New Mexico Data Center Loans Are Exploring Sales",
+     "type": "news"
+    },
+    {
+     "url": "https://cryptobriefing.com/banks-sell-oracle-new-mexico-data-center-loans/",
+     "publisher": "Crypto Briefing",
+     "date": "2026-12-07",
+     "title": "Banks explore selling $18 billion in loans tied to Oracle's New Mexico data center",
+     "type": "news"
     }
    ],
    "origin": "curated"
@@ -25386,7 +25400,7 @@
   },
   {
    "id": "microsoft-iren-2025-11-gpu",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-01",
    "kind": "order",
    "subkind": "GPU cloud services contract",
    "from": "microsoft",
@@ -25449,7 +25463,7 @@
   },
   {
    "id": "openai-amazon-2025-11-aws",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-01",
    "kind": "order",
    "subkind": "cloud compute contract",
    "from": "openai",
@@ -25735,7 +25749,7 @@
   },
   {
    "id": "openai-microsoft-2025-10-azure",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-01",
    "kind": "order",
    "subkind": "cloud compute commitment",
    "from": "openai",
@@ -25770,7 +25784,7 @@
   },
   {
    "id": "jpmorgan-vantage-2025-10-oracle-loans",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-01",
    "kind": "debt",
    "subkind": "construction loans (project finance)",
    "from": "jpmorgan",
@@ -25939,7 +25953,7 @@
   },
   {
    "id": "meta-beignet-2025-10-hyperion-lease",
-   "last_checked": "2026-11-02",
+   "last_checked": "2027-01-01",
    "kind": "lease",
    "subkind": "data-centre lease (off-balance-sheet SPV)",
    "from": "meta",
@@ -26185,7 +26199,7 @@
   },
   {
    "id": "microsoft-nscale-2025-10-gpu",
-   "last_checked": "2026-11-05",
+   "last_checked": "2027-01-01",
    "kind": "order",
    "subkind": "GPU capacity contract",
    "from": "microsoft",
@@ -26238,7 +26252,7 @@
   },
   {
    "id": "oracle-amd-2025-10-mi450",
-   "last_checked": "2026-11-02",
+   "last_checked": "2027-01-01",
    "kind": "order",
    "subkind": "GPU purchase",
    "from": "oracle",
@@ -26366,7 +26380,7 @@
   },
   {
    "id": "openai-amd-2025-10-6gw",
-   "last_checked": "2026-11-02",
+   "last_checked": "2027-01-01",
    "kind": "order",
    "subkind": "GPU supply agreement",
    "from": "openai",
@@ -26393,7 +26407,7 @@
   },
   {
    "id": "openai-amd-2025-10-warrant",
-   "last_checked": "2026-11-02",
+   "last_checked": "2027-01-01",
    "kind": "investment",
    "subkind": "warrant (vendor equity incentive)",
    "from": "openai",
