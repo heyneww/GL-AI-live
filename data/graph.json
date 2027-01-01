@@ -1,41 +1,41 @@
 {
- "generated_at": "2027-01-01T10:47:00Z",
+ "generated_at": "2027-01-01T15:24:51Z",
  "monitor": {
-  "last_run": "2027-01-01T10:45:04Z",
-  "sec_items": 307,
-  "news_items": 3150,
+  "last_run": "2027-01-01T15:23:55Z",
+  "sec_items": 308,
+  "news_items": 3266,
   "candidates": 0,
   "claude_enabled": false,
   "model": null,
   "sources": {
    "sec": {
-    "last_run": "2026-12-31T23:54:06Z",
+    "last_run": "2027-01-01T15:23:55Z",
     "ok": true,
     "tickers": 32,
     "fetched": 32,
-    "matched": 187,
-    "added": 4,
-    "total": 307,
-    "fulltext_hits": 19,
+    "matched": 184,
+    "added": 1,
+    "total": 308,
+    "fulltext_hits": 15,
     "fulltext_errors": [],
     "errors": []
    },
    "news": {
-    "last_run": "2027-01-01T10:45:04Z",
+    "last_run": "2027-01-01T15:23:55Z",
     "ok": true,
     "feeds": 23,
     "fetched": 23,
-    "items": 638,
-    "added": 132,
-    "evicted": 110,
-    "unread": 150,
+    "items": 675,
+    "added": 134,
+    "evicted": 18,
+    "unread": 266,
     "retagged": 0,
     "matcher_version": "3.2",
-    "total": 3150,
+    "total": 3266,
     "errors": []
    },
    "claude": {
-    "last_run": "2026-12-31T23:54:06Z",
+    "last_run": "2027-01-01T15:23:55Z",
     "enabled": false,
     "ok": true,
     "model": "claude-opus-5-5",
@@ -30234,6 +30234,39 @@
  ],
  "news": [
   {
+   "id": "n77bab8ef98de75cf",
+   "title": "Anthropic Won’t Show Its $120B SpaceX Contract. Neither Will SpaceX",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2JXRXZmMk9XcGFDSjQzQ3lkQ3BhN2h6cTNCZ0paNko5RG05dFVkTEtxZFpETmN2RzF5eHhReXBiRVZJdE1JQmQ2Tm5vOWVxMlZULXRlRktJU29RSDRWWFFGaGRkT2VQSWVUMWxINmloVUJGdkNhX0VXUVVvUkhKRnhUSW1obVdB?oc=5",
+   "publisher_url": null,
+   "publisher": "Business Model Analyst",
+   "published": "2027-01-01T13:00:00Z",
+   "date": "2027-01-01",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "anthropic",
+    "spacex"
+   ],
+   "fetched_at": "2027-01-01T15:24:09Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nea84e652f0a7bce4",
+   "title": "OpenAI Faces a $90 Billion Compute Bill in 2027: Can Its IPO Cover the Cost?",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNy1TVHdDYUtMcVc1OERIZjliVzNQRXBuRmxScV91RWlscUZvNE95LUNqempCUHVZOXY2VjlTVHJIU05sY01nSlc5YmRUU29LMXlTblpYemVYZWlKZUNsZGVaTTJQZTRFbUpEUDRNd3drQWNBRDV6S29SSEg4dGdwR3BkVjl0ZW12X0tDb1l0S2VPVG5DNUMzc0gtOVZRZG55blNZZQ?oc=5",
+   "publisher_url": null,
+   "publisher": "Coinpaper",
+   "published": "2027-01-01T11:52:28Z",
+   "date": "2027-01-01",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "openai"
+   ],
+   "fetched_at": "2027-01-01T15:24:09Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n9e073845c2690aa8",
    "title": "Key facts: Oracle's up to $15.7B chip deal; ~$24.4B negative FCF; FY27 capex $90-95B expected",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdDZ2MWQ1MWpDdTFzR1lpUmR5MVJ4bmI5eFJQMWJMQU80d3pfX0NyLWtRa1l4WkdWSHRSWU01N21IY2dZTjZDZlM2dU5GRmdWeEQ0REpBV3M5XzVkaUN1TVJXZ1QyTXdZMUpraVctZ2REcGpXaERJcjNfNTVFRWdIZF9iV0RVdFE3NTlpYVBJUTFmQUlCek50WkoxTncyVGlERUUycjQzZUJBVlZGUDRuakstOUQ3NmRoLXpmOHd3Uy0xZ2ZwT3FycTVjSy0tSmpSRExnNUN4cnhTaGZuQXNYM0dn?oc=5",
@@ -30334,6 +30367,24 @@
    "matcher_version": "3.2"
   },
   {
+   "id": "nbdb564966acbb1cb",
+   "title": "IREN's AI Cloud Pivot: Microsoft and Nvidia Contracts in Hand, but a $6 Billion Funding Gap Keeps Investors at Bay",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uTU5UNzhKdmhWRGJwV1ZWTV9IR3Z0Y1FPVnJGN3dRZzNVYmpndldna2xfMEw3S0wyc2cwc2U5cFpid3ZvWWFBODNNV1F3ZEExU1BUVlRQSzZucVlLTGJudkI1OGhQUUs5UHVjVHB3eUlDRk85MXc?oc=5",
+   "publisher_url": null,
+   "publisher": "BigGo Finance",
+   "published": "2026-12-31T18:05:00Z",
+   "date": "2026-12-31",
+   "lang": "en-US",
+   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
+   "entities": [
+    "iren",
+    "microsoft",
+    "nvidia"
+   ],
+   "fetched_at": "2027-01-01T15:24:09Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n97b9d457f26e7c6d",
    "title": "SpaceX (SPCX) Stock: Falls as $120.5 Billion Anthropic Deal Faces 2027 Uncertainty",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS3lwZFJqdDFTTGhNU1BQNjFpdktZeXpsYnV2elFYemprWFYxcXNDZV9oeUJHY0lPTTFGR2h5OFhhTS1fVC1vQ25PTnFmcC1IY21nNHhoeFMtemdkTDFYMXlZY01FNU42Ul95SXFXUEZZempPWmpLU1pQS3pBeDN3NElDMF9KdW4wSWpmdFQ1ZlNZTnZtcTJTZjBoVnRsYWVNN0RZeg?oc=5",
@@ -30417,6 +30468,23 @@
    "matcher_version": "3.2"
   },
   {
+   "id": "nb23fd0d68e6853ed",
+   "title": "SK hynix’s $15 Billion of ASML Orders This Year Says Korea Isn’t Planning for a Memory Peak",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmY5ZGVLNExLUkpYcDlyVjZaWFc4Z002bkl3dzRSRi1NSUt6SzAxc1ZncDVYZ0N3RlhFUGlNR0ZjZ242bnN0TTI3UUh6YkpVQlZhTVJSVFQyb1VUbGpfMF9iY2ZVUnRyUkwwa2ZhY0RWcEVfdzd2TkpWWnVlLWtNTVZZMGw4Z3pLYU90M1dKMkJPZDZiejlab1RfMjdNT3JRbVhmdC1xMDVJMkJySTg1Zkk1Y2VWQQ?oc=5",
+   "publisher_url": null,
+   "publisher": "TIKR.com",
+   "published": "2026-12-31T17:12:04Z",
+   "date": "2026-12-31",
+   "lang": "en-US",
+   "query": "(SK hynix OR Samsung OR Micron) HBM supply agreement when:2d",
+   "entities": [
+    "asml",
+    "sk-hynix"
+   ],
+   "fetched_at": "2027-01-01T15:24:09Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "nb29dfb4751a03ea2",
    "title": "Xcel Energy Lands 20-Year Data Center Power Deal With Unnamed Hyperscaler, $8B Investment",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SdGJQZXpUbkdscFFsdDlvcHFwUDhyMmJhR2M3eUIza0NrZF9GcDVsUVpyZDBlOEFHRDBNT0pHWXlfbEFJSVR2ZE5mSmszNnRzejZjeVRwN056YUJuTkJYMXZIa0FQSk1XUEh0UGNiVTN3WUtDd2c?oc=5",
@@ -30428,6 +30496,20 @@
    "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
    "entities": [],
    "fetched_at": "2026-12-31T22:45:01Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nc6088ab1493a7c60",
+   "title": "XEL Edges Higher On Deal To Power Data Center For Unnamed Hyperscaler With $8B Investment",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNelZsSkY1Y0JEaDRzY05vQ0JQeV9NRGNxS1BJbEtlT09aVWZYeEx2OVVkS1R3S0t1aG5Bbno0dUZQS2hFQUxHdTVIWnRMOE5tTF81QnMwbWxTWUlBNmV0cEgwRGFpR29fVk01WEwyRzNGVmtYaE5rZW4tUWRQOTFNNTV4MVlmTkVJVEM5bg?oc=5",
+   "publisher_url": null,
+   "publisher": "Yahoo Finance",
+   "published": "2026-12-31T16:43:30Z",
+   "date": "2026-12-31",
+   "lang": "en-US",
+   "query": "private credit AI data center loan when:2d",
+   "entities": [],
+   "fetched_at": "2027-01-01T15:24:09Z",
    "matcher_version": "3.2"
   },
   {
@@ -30463,6 +30545,20 @@
     "spacex"
    ],
    "fetched_at": "2026-12-31T22:45:01Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n171b169dcf0b1dfd",
+   "title": "Commercial Space Raises $160 Billion in Financing as Space Stocks Give Back All Their Year-to-Date Gains",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNR1FmLTZBVUs5TXViMGlfUnlLNHd6RTRDb1BUa3RNUDEwemJZUWh5SG02cXVSVHZlb01ROU9kNHlqSFo5QU1FcVdUTWNCMHdCZ1d0RmY3ODRiT3h3X1ZRcG5zVUw0S3Bwa0FaQ19Vcm9Zc2xYLTRSdlR0LTl1MS1jZlpkb0xGRVd0Z3FtYm4yckg4V0Q4MUhWQzMtZVNQOEpSSUJUemtoNmJ2TndXZTdoQW1nbWs3Q0lzVGotQ3BWRDJqOElLQXJwc3dYNUhyOWZwV3BfdkRFR0kxQm5EMzNMcG9nLTIzYTN0RERYZ2JTNEZxQ2s?oc=5",
+   "publisher_url": null,
+   "publisher": "WEEX",
+   "published": "2026-12-31T13:52:49Z",
+   "date": "2026-12-31",
+   "lang": "en-US",
+   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
+   "entities": [],
+   "fetched_at": "2027-01-01T15:24:09Z",
    "matcher_version": "3.2"
   },
   {
@@ -30547,6 +30643,22 @@
    "matcher_version": "3.2"
   },
   {
+   "id": "n6a275738eb772db4",
+   "title": "Pentagon AI Office Reportedly Awarded Elon Musk's SpaceX a No-Bid Deal Worth Up to $2.84B Through 2031",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQamViTXREUFkzNl9ON0duME51NE9pZ09KNTVLVVJzWkFTR0ZwdFlGZThhWGg5WWJsSEk2clVLTnpXQ2Y1aXRTcFJHQmV1QmEwcXZXLWpoeGg0T29rdGJhbHEwcWNxUENPMDNHS2lXenFxaWhlTE1Od3RLXzJRU2piQmg5ejhyaHRNaDNjSjlweVZUT3AyT05MNldyeTZfYjVnQW10R3hMLVpFR3U0SlVxQ2FOZkdFLUloUUVsX0F3cGU5OGM?oc=5",
+   "publisher_url": null,
+   "publisher": "International Business Times UK",
+   "published": "2026-12-31T12:04:44Z",
+   "date": "2026-12-31",
+   "lang": "en-US",
+   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
+   "entities": [
+    "spacex"
+   ],
+   "fetched_at": "2027-01-01T15:24:09Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n08b94e99f877b903",
    "title": "Bond-market panic fades! After raising more than $7.3 billion, CoreWeave’s credit spread retreats from over 1,200 basis points to 928",
    "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxORjFJX0JuYjRDZWdBeHdIS1R3S2s5MkQwYkdocVVObFFWUGNYbE5VbDljUGFxVGRIMzZfMFpxcDZDeGd4d3BaUEQtNG5vQTIyTklIMS1pUDZIRFhXMmVnLWU1MjdHalU4bW5Balp4WXhsb21Gcm5lSnNSajh4TnZtWFRiMEdPWjRTdlg1U0l0eXFWalJwSWxQWjcwbkE3bUNOX0M5VzdKQWw0cUt0aWZsUk5lc3RMQlJoWjRZZjBjM1NkOFczUlBMZFhyUUc5czhlaUNFN0Qxb0NLSFl2aTBCQUk4MS1vd1NVblBTTTNEQ0g2NGVxNE5Wek9jNFBDYWlXb2cyUzRJUk1GcUJJblpkbk1COA?oc=5",
@@ -30591,6 +30703,20 @@
     "oracle"
    ],
    "fetched_at": "2026-12-31T14:54:34Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n8f85786ac68d7768",
+   "title": "NRG Energy signs USD 3.2 billion Texas power deal to fuel AI data centre boom",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONVRYYjN1WlIxQU1NTmpzdnJMbDROUm5HanVMOVF4RjI1R1hYbUlZVHJGWnlrMlBiNFNkOXJ3NmNhbE5RWV9nb1BqbjdmSlZlV3luNWNXbTRSamhEZWlzYk1VRVFQWU91UFNBRzB1bUJfUkNGZXRpWXU2OVhuQVVvVFVMX01ITXhnOE8xYklsaDBVb1FiRzZMZ2EyVGowWG13UURpWXZOeHdMV3g3cFFRWXR1MWNRV28wcm83Rw?oc=5",
+   "publisher_url": null,
+   "publisher": "https://internationalfinance.com/",
+   "published": "2026-12-31T11:09:53Z",
+   "date": "2026-12-31",
+   "lang": "en-US",
+   "query": "(Constellation OR Vistra OR Talen OR NextEra OR \"GE Vernova\" OR Oklo) power agreement data center (Microsoft OR Amazon OR Google OR Meta) when:2d",
+   "entities": [],
+   "fetched_at": "2027-01-01T15:24:09Z",
    "matcher_version": "3.2"
   },
   {
@@ -31000,6 +31126,40 @@
    "matcher_version": "3.2"
   },
   {
+   "id": "nad7b5b1a0647cad7",
+   "title": "SK hynix’s $7 Billion ASML Deal Raises the Stakes for Micron as AI Memory Race Intensifies",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBiUER6eDJKSlhCSzlaMXpMTm9zSmc2RkNhMGlzMHJhcU5YbDBZemJDVjBMRFNaSWdWeF9ZXzBqblRrTy1JY04zUEpwaDdKTXpmWXc?oc=5",
+   "publisher_url": null,
+   "publisher": "Longbridge",
+   "published": "2026-12-30T20:01:59Z",
+   "date": "2026-12-30",
+   "lang": "en-US",
+   "query": "(SK hynix OR Samsung OR Micron) HBM supply agreement when:2d",
+   "entities": [
+    "asml",
+    "micron",
+    "sk-hynix"
+   ],
+   "fetched_at": "2027-01-01T15:24:09Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n5c17b21e847c7a5b",
+   "title": "Pentagon’s AI Office Handed SpaceX a No-Bid Deal Worth Up to $2.84 Billion",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSWpVclQzQzMzLTJ6QjBUU1FZSGtwZjRaYnFVM3hPMXF4WFJvSFVDdWpUV1ZRak5jQ1hRTzlsT2VzM2hlcm94SE5BV2FXTWtZRWdIWHhwQzJmU05oRG1veXZfc08xWlJXWWFOZjA2UkQ3Wkc4cUU2X3h6VFJ5Q3hJMUFvek1TX0pvRWl2d2tHTDBpSFA2al9RTHZlTnA5UnZWVFVV?oc=5",
+   "publisher_url": null,
+   "publisher": "Gadget Review",
+   "published": "2026-12-30T19:19:58Z",
+   "date": "2026-12-30",
+   "lang": "en-US",
+   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
+   "entities": [
+    "spacex"
+   ],
+   "fetched_at": "2027-01-01T15:24:09Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n9ea672eb66a8b42e",
    "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOVdBLUgtTVBOdkdETU5IQk9DVno5LWNocXBvREt3eXJNRUd4Q25zWXRwc3owcHVuWDdhMnVRVXhVdUNVdFl2Q0VnVFoxWDF2dm04Z2E1cXFScndCRmFDQlJFd0VKYTJocHEzM2NmZTNyVEFUbmJ3NVJmOWctRnNSSmxCXy1BcDUtRXlQVHhBTFJpY3E2LXhCQnV4ai1UVnNXQU5LdnRwN29fV01ObzF1dUVxRVZrYnB6NHBRMlRCVQ?oc=5",
@@ -31064,182 +31224,29 @@
    ],
    "fetched_at": "2026-12-30T22:45:18Z",
    "matcher_version": "3.2"
-  },
-  {
-   "id": "nc0d23356f82549c6",
-   "title": "The AI Race Enters a New Phase as OpenAI Faces $90 Billion Compute Costs, Anthropic Reviews Privacy and Nvidia Expands Its Ambitions",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb0FrSjcyNFV3ZllCbWNsYXluVGowNk1RT3VPekQyTlFBVVdUTWw0dURsVlRNZFU1Mjc5NmRVSUl6ejJfaHRueDZfNEs4eWJVUjNLS201bUVtcHVSSnpCY01zQkhLSHNyWlg5SjE3Rmx5R2xhQTFnOHlKdXpPbFR0cGg5VDNmUzltODJLcDhpQk1TQWhBSTdrdDFCZHpGdmhqS0RqTzJXNTM4X0xJRHFrWlJ3SVVuTEktZmJGdG5Wd3RrVmNqRUg4WTZTZXVNZms5Q3lSVGNlY2kwenBqSUs0VnJ3VzAyRnNHMzZj?oc=5",
-   "publisher_url": null,
-   "publisher": "Tekedia",
-   "published": "2026-12-30T18:23:54Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "anthropic",
-    "nvidia",
-    "openai"
-   ],
-   "fetched_at": "2026-12-31T00:02:20Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n2e7fd3252aa5b183",
-   "title": "Anthropic raises $81 billion in IPO, becomes first publicly listed frontier AI company",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdTFwamREd243Mnl3d2VLV2t3dTJwSHE4ZkdXQjM1ZlNqbURnVG9uZFpWb0Ftc2J2S2NDWUZ0Q0g1YVNCV2hBMEo0VTRBcXlGcmJ0em5JeHNnX1RCTFZzS0tiXzNCVUVZSVR2TVY1TlBNTEF1R3dMendwcnRVNzVNNFU3N0VpTEwyZTQxX0UwS0xtdnl0?oc=5",
-   "publisher_url": null,
-   "publisher": "DD News",
-   "published": "2026-12-30T18:22:04Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
-   "entities": [
-    "anthropic"
-   ],
-   "fetched_at": "2026-12-31T10:45:09Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n8e08c7176f47111d",
-   "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom’s Own Chips",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQdTJ3alhpRzQwMzkzbEZudjY0QmxveDU4ZmZQdlFSUWlCNng3UVo1cFBnRTdsbTlIOEdSTnRUVG1xa0RPZWxjMmVILVlkV0VVX1VfX29wZEpXNGlLeEVveWowSFctX1YyWW5EZVBnbWJpRHE0c0JtdHFTaDFaUjQ1ZHBFQURtZjdBc28xQ3VVVWtwa0k?oc=5",
-   "publisher_url": null,
-   "publisher": "Yahoo Finance",
-   "published": "2026-12-30T18:19:05Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "broadcom",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-30T22:45:18Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n1fe42cf3144d9693",
-   "title": "Oracle Eyes $15.7 Billion Broadcom Loan for OpenAI Chips",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMjN1cGFMMjJhUWZQRThrRnhBZlV1VC1td0FxRHNkOExWZk5EcWFzTjZQX2s4RWx5R2g4RUxMQVlJaVNQbTJ6eHhfZHVqUGw1eVNhOGlMZ3U0TlFBeS0tSXhFR2R2R2trd1hlVVhJNE5SdW9VUEQyTHVfOW1TN19sTFdWVG9NM0lLcExNUkVUUUJfZFVvNGdIM3RuUDFMcFpwcEFNaVVjdGczYzNLeVhWQXF5WEQxdw?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-30T18:11:05Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "broadcom",
-    "openai",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-30T22:45:18Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "ncc2cdfb13470da81",
-   "title": "Oracle borrowing up to $16B to buy OpenAI’s Jalapeño chips: report",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNE9VTDdqT2czMW15MWttTkJHYnNvQlJmTHg5dGJMNklnUGV3STIxdDRIVENob3cwLV96SWtWcy1SN2I4cER6cjRERjBuMjRiai1hS3ZJS1lJWEd5c3VRVEJIaUZudzJtT09zR0FwZHl2THJJZ2tzRTl0YVRnbXY4eXBxeVVxYTdDX19xNHlBYVBlYlpDbk8td1RYRQ?oc=5",
-   "publisher_url": null,
-   "publisher": "Yahoo Finance",
-   "published": "2026-12-30T18:07:02Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
-   "entities": [
-    "openai",
-    "oracle"
-   ],
-   "fetched_at": "2027-01-01T10:45:04Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n85206297d383a6a5",
-   "title": "Oracle Stock Slips as Reported $15.7 Billion Broadcom Deal Highlights OpenAI Exposure",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSVhmZG5fTTY3WjhlWUZWVURxMGF3ckRORjZvRFB3NGpfMWdYRWFOMUpWQWo4dzRFX04tdEpPUExKbW9xVjBOX001TGd0Wm1sY1FNWFMzZDdUTkVubG05TnBTb2xaR3owRFEwNW1JMXZFQXBmTVZpMXFDaXVtTmFZS2ZPdmZkTTVRZFFPRFJxWXJ1WHo2d0xWa1NxT0xQOWY4NnBBd3lQdzBNdlppdFhUNnpFcFVtcUs3a21EOTkyUGc2aG0yWS1EQUV4NWRsZHhvXzAw?oc=5",
-   "publisher_url": null,
-   "publisher": "Benzinga",
-   "published": "2026-12-30T16:50:14Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "broadcom",
-    "openai",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-30T22:45:18Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nd81f5c3d9b34cbe6",
-   "title": "The Information: Oracle taps Broadcom for up to $15.7B to buy OpenAI’s Jalapeño chips",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5tZlFmSFhCRlgzWWtNc2x0OTNWbnA0NHlObVhCYk51Z1JzaERzOXZCM0kxbmw2bE1SbG42SzlKc0JRZw?oc=5",
-   "publisher_url": null,
-   "publisher": "Digg",
-   "published": "2026-12-30T16:44:37Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "broadcom",
-    "openai",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-30T22:45:18Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n10b22e59db652b8a",
-   "title": "Nebius Is Worth $27 Billion and Wants to Spend Up to $45 Billion Next Year. Buy or Sell?",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbnZZTDVZZ3h6STBXdThCN2ZYb2lrVzlTTThsWjYyM2JnVTRlYVlrRmdvSEVaSWg2MEstVWFGOWQ3OW1GXzJIUWd4dWxMZm45N1ZxME5FSlBQbm9MOUNjZ0IwbHAwUm1yek9CN2dnY0hPbDUyMGZlNHBBQmQtVnVLMmt1a3Jyd1B0QVprazY0VHFzWFdKb2pDenJOSWF6c1dod1otdWd0VGVWNk9SOG9DTUt5TjEtVGtYcmY0MExJU09pODlsclIw?oc=5",
-   "publisher_url": null,
-   "publisher": "24/7 Wall St.",
-   "published": "2026-12-30T16:42:00Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
-   "entities": [
-    "nebius"
-   ],
-   "fetched_at": "2026-12-30T22:45:18Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n1e0bb69843f58cec",
-   "title": "TradFi News | US Premarket: SK Hynix Plans $7B ASML Order, Google Expects TPU Output to Match Nvidia's in 2027",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObVVFSENab1MtWXpsbWpBeU9fa2hPSExQanZrWGxfYVMwdGhqcFViNVdpVkhqRlB4ampzZjhRTXBQYjFxaTlVbEI4enh1RzNKZ1FMMTI4QlJSb295ZXFTMXVtOVNZYXhCWUVYV3lXSmlIU3k0UzM1SloxUldFLWYweVA2eTJ4eUI2Vi1DWGRSNHk0NzBWa2pPaWpWT2pnZzFwdHQzX2NBVmJ0SThtVjl3UlRoV1lSYXhucFVYay1MbHhib3hLV29Cb0RoSDRMZFFSNjZ2cjFQUkRHaHdCcXhTVEoyMUc1YU1sUmwyQWVObGY3YXVkYUVjZTlTd1M?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-30T16:39:24Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "alphabet",
-    "asml",
-    "nvidia",
-    "sk-hynix"
-   ],
-   "fetched_at": "2026-12-31T22:45:01Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n3fdcefb0ed49a913",
-   "title": "Oracle Stock Faces a Bigger AI Trap After $16 Billion Deal",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa3J3Mzc1TTVZdk82ZU9BVWh6Sk4yWDlOQ1NEX2w4QUd1THBFc0otd1Rndl9XN3pQcXF3cFZOSUFEQ1UwbC13Vkt3Mm9pMkhBSDRKaXBvMnV6bG1kS1lBUVNEN3J3VFV5RVFmT3U1RjBWQ3hORDltN2Yxc3lNZVJUOHFEU2JQVzJuU2NxaTFHY3BHalh4UTFQSV9sem5xT2Q5N3laM2toZ2NjYnM3Z0doYlhLZGZmRDhB?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-30T16:23:17Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "oracle"
-   ],
-   "fetched_at": "2026-12-30T22:45:18Z",
-   "matcher_version": "3.2"
   }
  ],
  "filings": [
+  {
+   "id": "0001839882-26-062444",
+   "accession": "0001839882-26-062444",
+   "entity": null,
+   "ticker": null,
+   "cik": 72971,
+   "company": "WELLS FARGO & COMPANY/MN  (WFC, WFCNP, WFC-PA, WFC-PC, WFC-PD, WFC-PL, WFC-PY, WFC-PZ)",
+   "form": "424B2",
+   "items": [],
+   "filed": "2026-12-31",
+   "accepted": null,
+   "report_date": null,
+   "description": "PRELIMINARY PRICING SUPPLEMENT NO. 524",
+   "title_en": "WELLS FARGO & COMPANY/MN  (WFC, WFCNP, WFC-PA, WFC-PC, WFC-PD, WFC-PL, WFC-PY, WFC-PZ) 424B2: Prospectus (securities / bond offering)",
+   "title_zh": "WELLS FARGO & COMPANY/MN  (WFC, WFCNP, WFC-PA, WFC-PC, WFC-PD, WFC-PL, WFC-PY, WFC-PZ) 424B2：招股说明书（证券/债券发行）",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000183988226062444/r11512wfc_424b2-43217.htm",
+   "index_url": "https://www.sec.gov/Archives/edgar/data/72971/000183988226062444/0001839882-26-062444-index.htm",
+   "via": "fulltext: \"Anthropic\" (agreement OR notes OR lease OR investment)",
+   "fetched_at": "2027-01-01T15:23:55Z"
+  },
   {
    "id": "0001839882-26-062338",
    "accession": "0001839882-26-062338",
@@ -32454,29 +32461,6 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1874252/000121390026127671/ea031461901ex99-1.htm",
    "index_url": "https://www.sec.gov/Archives/edgar/data/1874252/000121390026127671/0001213900-26-127671-index.htm",
    "via": "fulltext: \"OpenAI\" (agreement OR notes OR lease OR investment)",
-   "fetched_at": "2026-12-08T23:44:47Z"
-  },
-  {
-   "id": "0001140361-26-047409",
-   "accession": "0001140361-26-047409",
-   "entity": null,
-   "ticker": null,
-   "cik": 1383312,
-   "company": "BROADRIDGE FINANCIAL SOLUTIONS, INC.  (BR)",
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "filed": "2026-12-08",
-   "accepted": null,
-   "report_date": "2026-12-08",
-   "description": "EXHIBIT 99.2",
-   "title_en": "BROADRIDGE FINANCIAL SOLUTIONS, INC.  (BR) 8-K: Current report",
-   "title_zh": "BROADRIDGE FINANCIAL SOLUTIONS, INC.  (BR) 8-K：重大事项报告",
-   "url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/ef20087354_ex99-2.htm",
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm",
-   "via": "fulltext: \"Anthropic\" (agreement OR notes OR lease OR investment)",
    "fetched_at": "2026-12-08T23:44:47Z"
   }
  ],
