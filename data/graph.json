@@ -1,41 +1,41 @@
 {
- "generated_at": "2027-01-01T22:48:07Z",
+ "generated_at": "2027-01-02T00:12:17Z",
  "monitor": {
-  "last_run": "2027-01-01T22:46:25Z",
+  "last_run": "2027-01-02T00:11:33Z",
   "sec_items": 308,
-  "news_items": 3262,
+  "news_items": 3159,
   "candidates": 0,
   "claude_enabled": false,
   "model": null,
   "sources": {
    "sec": {
-    "last_run": "2027-01-01T15:23:55Z",
+    "last_run": "2027-01-02T00:11:33Z",
     "ok": true,
     "tickers": 32,
     "fetched": 32,
-    "matched": 184,
-    "added": 1,
+    "matched": 182,
+    "added": 0,
     "total": 308,
-    "fulltext_hits": 15,
+    "fulltext_hits": 13,
     "fulltext_errors": [],
     "errors": []
    },
    "news": {
-    "last_run": "2027-01-01T22:46:25Z",
+    "last_run": "2027-01-02T00:11:33Z",
     "ok": true,
     "feeds": 23,
     "fetched": 23,
-    "items": 665,
-    "added": 128,
-    "evicted": 132,
-    "unread": 262,
+    "items": 661,
+    "added": 31,
+    "evicted": 134,
+    "unread": 159,
     "retagged": 0,
     "matcher_version": "3.2",
-    "total": 3262,
+    "total": 3159,
     "errors": []
    },
    "claude": {
-    "last_run": "2027-01-01T15:23:55Z",
+    "last_run": "2027-01-02T00:11:33Z",
     "enabled": false,
     "ok": true,
     "model": "claude-opus-5-5",
@@ -30234,6 +30234,22 @@
  ],
  "news": [
   {
+   "id": "nfa2968d5ca774455",
+   "title": "SpaceX got a no-bid Pentagon deal worth up to $2.84 billion days before Elon Musk joined war panel",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1pnUFM3dWFwQ3dFM0gwaXZIMkgxNllXN3NnOE1KS0thZ1FjMUJNcG9VWHZacGxyWVdEODV5Yjd2d0FLVzZFMU5tWGc0SzQ2TDF1V1R5d1VveHZzSHNpU3R4al81OEFWVWQzdTNQMWIzcFBlYzk5Z1pzaUtqbDI1UUNFOXAzVmVaZklJ?oc=5",
+   "publisher_url": null,
+   "publisher": "Fortune",
+   "published": "2027-01-01T23:07:00Z",
+   "date": "2027-01-01",
+   "lang": "en-US",
+   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
+   "entities": [
+    "spacex"
+   ],
+   "fetched_at": "2027-01-02T00:11:59Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "ne7c060ac935228ec",
    "title": "Oracle borrowing up to US$16 billion to buy OpenAI’s Jalapeño chips, the ‘Information’ reports",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMmdwTm13SmNEVGFOVWJxUXZobTRkWVk4SG1CYlpuUXN0OEFMdlkwd3B3ZDBveG5kX0MzZWxhOWxaYXU4Z3dEaHBoN1daeDZWanotdlVLeFdZUEVuY1RfbG5CWE04UWN2cDJCOTgyYlVPNk5qZ09zYk9KZTRpR3VhaUJ6WGlkV1FRSWlkNkE4Y085ZWJkZU50TVRKZFF3a1RiYS1feWhqLWJaRnd4ZFFmV2RRRXpkcEZWUng1eUJn?oc=5",
@@ -30265,6 +30281,23 @@
     "spacex"
    ],
    "fetched_at": "2027-01-01T22:46:25Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n82c69e1d3fd49600",
+   "title": "CoreWeave Reportedly Plans $4B Investment-Grade Loan After Strong Earnings Beat — But Shares Fall After-Hours On Nvidia CEO Drama",
+   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQSUpIeXhsWkNGNDZXa1lyTldzRnVDRUVkbGExcUxla0Foazc2aWhlM1RDU1dMUDZsSEpjRGlCQ1hBc1l4RWV2ck5MTjRPOThRdUNPbUtNMEdFanVkcHduWE1PYTQ2OG1aR05ucGZPZFQyamlaRjQ3aU9FTlhiUUI1eXVOeW9mNUlHZFVqNWlidGQyb2h0cTJVLVFKU1JhTlJjbkk4a0IwdVpKRldUR0tORFk5Q3hLZFNZR3FRQ29FZXlQR1h2aEh1SkJBX2JsZTd5TmhTRkQ4ZnlnNy1fN1h3YldZbURycUQ3cjljQS0wZFVXTURZYXFFWkh2VEl3VXVQQ0Z5RU1JTklQX2Jva0NxdlpxejY3bl9BUnpraw?oc=5",
+   "publisher_url": null,
+   "publisher": "Stocktwits",
+   "published": "2027-01-01T14:26:03Z",
+   "date": "2027-01-01",
+   "lang": "en-US",
+   "query": "GPU-backed loan OR convertible notes AI cloud when:2d",
+   "entities": [
+    "coreweave",
+    "nvidia"
+   ],
+   "fetched_at": "2027-01-02T00:11:59Z",
    "matcher_version": "3.2"
   },
   {
@@ -31175,40 +31208,6 @@
    "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
    "entities": [],
    "fetched_at": "2026-12-31T10:45:09Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n9d5063d6498a11fb",
-   "title": "Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOHBpWWZVTEI2amtPMW9UZGhrZGtCU2h1RGptSDU3U2NlaFJ1TUllNnNUUEZhUENyRk10N2RPRUN1dFlwbUNBcUMxWDBVQjJITTJWZ0dwRG80ek9oOGxoQ0J4djZiWlZXQjFIXzBJVlhsajRrZlhhcXhXbzg4UF8xT3RtMVc3eHlpd0JXYXQ5VWlrSjJfSnQtQTk4aHdGalNOLTZSU1V5VVN3V2NzS1Fj?oc=5",
-   "publisher_url": null,
-   "publisher": "SiliconANGLE",
-   "published": "2026-12-30T21:08:00Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "broadcom",
-    "openai",
-    "oracle"
-   ],
-   "fetched_at": "2027-01-01T10:45:04Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n2869f32b3f55f464",
-   "title": "Nvidia partner Sharon AI ends $3.2 billion of contracts over US chip rule",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nWGM1cDY2MDNWR25HUU9uOEI0Q0JJYkxqcmszNTdlRmM3LXJuc3lOOUZYQzEydXJQLVBacXNDZ0JqbVhoMEEwOUJWOXFEYUdtY0hqS2xvX1ZDbTMxd1phOEswdE92ajRiQnZhQjZxbzFfWElRM2VF?oc=5",
-   "publisher_url": null,
-   "publisher": "Techi",
-   "published": "2026-12-30T20:36:17Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "nvidia"
-   ],
-   "fetched_at": "2026-12-30T22:45:18Z",
    "matcher_version": "3.2"
   }
  ],
