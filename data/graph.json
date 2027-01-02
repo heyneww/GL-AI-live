@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-02T00:24:05Z",
+ "generated_at": "2027-01-02T10:50:26Z",
  "monitor": {
-  "last_run": "2027-01-02T00:11:33Z",
+  "last_run": "2027-01-02T10:45:12Z",
   "sec_items": 308,
-  "news_items": 3159,
+  "news_items": 3186,
   "candidates": 0,
   "claude_enabled": false,
   "model": null,
@@ -21,17 +21,17 @@
     "errors": []
    },
    "news": {
-    "last_run": "2027-01-02T00:11:33Z",
+    "last_run": "2027-01-02T10:45:12Z",
     "ok": true,
     "feeds": 23,
     "fetched": 23,
-    "items": 661,
-    "added": 31,
-    "evicted": 134,
-    "unread": 159,
+    "items": 629,
+    "added": 155,
+    "evicted": 128,
+    "unread": 186,
     "retagged": 0,
     "matcher_version": "3.2",
-    "total": 3159,
+    "total": 3186,
     "errors": []
    },
    "claude": {
@@ -7102,7 +7102,7 @@
      "guarantee": 0
     },
     "outflow_count": {
-     "order": 16,
+     "order": 17,
      "investment": 3,
      "debt": 0,
      "lease": 3,
@@ -7111,8 +7111,8 @@
     },
     "guaranteed_out_usd": 28091000000,
     "guaranteed_in_usd": 0,
-    "degree": 31,
-    "degree_curated": 31,
+    "degree": 32,
+    "degree_curated": 32,
     "candidate_edges": 0,
     "by_status_usd": {
      "announced": 3000000000,
@@ -7125,7 +7125,7 @@
     "binding_usd": 178750000000,
     "last_edge": "2026-12-07",
     "last_source": "2026-12-14",
-    "counterparties": 20,
+    "counterparties": 21,
     "inflow_total_usd": 121550000000,
     "outflow_total_usd": 60200000000,
     "top_counterparties": [
@@ -8841,6 +8841,70 @@
      }
     ],
     "concentration_top3": 0.8569391355163113
+   }
+  },
+  {
+   "id": "pembina",
+   "name": "Pembina Pipeline",
+   "name_zh": "彭比纳管道",
+   "group": "energy",
+   "ticker": "PBA",
+   "country": "CA",
+   "origin": "research",
+   "stats": {
+    "inflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_usd": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "inflow_count": {
+     "order": 1,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "outflow_count": {
+     "order": 0,
+     "investment": 0,
+     "debt": 0,
+     "lease": 0,
+     "vendor_financing": 0,
+     "guarantee": 0
+    },
+    "guaranteed_out_usd": 0,
+    "guaranteed_in_usd": 0,
+    "degree": 1,
+    "degree_curated": 1,
+    "candidate_edges": 0,
+    "by_status_usd": {
+     "announced": 0,
+     "signed": 0,
+     "in_progress": 0,
+     "completed": 0,
+     "reported": 0
+    },
+    "confirmed_usd": 0,
+    "binding_usd": 0,
+    "last_edge": "2026-07-08",
+    "last_source": "2026-07-09",
+    "counterparties": 1,
+    "inflow_total_usd": 0,
+    "outflow_total_usd": 0,
+    "top_counterparties": [],
+    "concentration_top3": 0
    }
   },
   {
@@ -18689,6 +18753,53 @@
    "origin": "curated"
   },
   {
+   "id": "meta-pembina-2026-07-greenlight-power",
+   "kind": "order",
+   "subkind": "power supply (tolling) agreement, gas-fired plant for an AI campus",
+   "subkind_zh": "电力供应（代发电）协议，为 AI 园区配套的燃气电厂",
+   "from": "meta",
+   "to": "pembina",
+   "amount_usd": null,
+   "amount_text": "Not disclosed; 932 MW of capacity from the Greenlight Electricity Centre under a long-term tolling agreement (capacity payments plus usage-based payments)",
+   "amount_text_zh": "金额未披露；Greenlight 电力中心按长期代发电协议提供 932 兆瓦容量（容量费加按用量计的费用）",
+   "announced": "2026-07-08",
+   "term": "Long-term (years not disclosed); plant expected in service in the second half of 2030",
+   "term_zh": "长期（年限未披露）；电厂预计 2030 年下半年投运",
+   "status": "signed",
+   "confidence": "confirmed",
+   "last_checked": "2027-01-02",
+   "title_en": "Meta's power supply agreement with Pembina's Greenlight plant for its Alberta AI data centre",
+   "title_zh": "Meta 与彭比纳管道旗下 Greenlight 电厂签订的阿尔伯塔 AI 数据中心供电协议",
+   "summary_en": "Greenlight Electricity Centre Limited Partnership (Pembina Pipeline 47.5%, Morgan Stanley Infrastructure Partners 47.5%, Kineticor 5%) will build a 932 MW gas-fired plant in Sturgeon County, Alberta, and supply all of its capacity to Meta's 1 GW AI data centre next door under a long-term Electrical Energy Supply Agreement, a tolling agreement with capacity and usage-based payments. Pembina announced the agreement and its final investment decision on 2 July 2026 without naming the customer; Meta and Pembina named each other on 8 July, when Meta announced the campus (more than C$13 billion). The contract value and term were not disclosed; Pembina puts the plant's cost at about C$4.6 billion.",
+   "summary_zh": "Greenlight 电力中心有限合伙企业（彭比纳管道持股 47.5%、摩根士丹利基础设施合伙公司 47.5%、Kineticor 5%）将在加拿大阿尔伯塔省斯特金县建设一座 932 兆瓦燃气电厂，并按一份长期电能供应协议向毗邻的 Meta 1 吉瓦 AI 数据中心提供全部容量；该协议属代发电协议，收取容量费和按用量计的费用。彭比纳管道于 2026 年 7 月 2 日公布该协议及最终投资决定，当时未披露客户名称；7 月 8 日 Meta 宣布建设该园区（投资逾 130 亿加元），双方互相确认。合同金额和年限未披露；彭比纳管道称电厂造价约 46 亿加元。",
+   "note_en": "No amount is counted: neither company disclosed the contract's value or term.",
+   "note_zh": "未计入金额：双方均未披露合同金额和年限。",
+   "sources": [
+    {
+     "url": "https://www.pembina.com/media-centre/news/details/3403fb77-2257-466b-a8e2-f043f4cd4650",
+     "publisher": "Pembina Pipeline",
+     "date": "2026-07-02",
+     "title": "Pembina Pipeline Announces Positive Final Investment Decision on the Greenlight Electricity Centre",
+     "type": "official"
+    },
+    {
+     "url": "https://about.fb.com/news/2026/07/breaking-ground-on-meta-s-first-data-center-in-canada/",
+     "publisher": "Meta",
+     "date": "2026-07-08",
+     "title": "Breaking Ground on Meta's First Data Center in Canada",
+     "type": "official"
+    },
+    {
+     "url": "https://thenextweb.com/news/meta-alberta-c13-billion-data-centre",
+     "publisher": "The Next Web",
+     "date": "2026-07-09",
+     "title": "Meta to build C$13 billion Alberta data centre, its first in Canada",
+     "type": "news"
+    }
+   ],
+   "origin": "curated"
+  },
+  {
    "id": "public-equity-investors-zhipu-2026-07-placement",
    "kind": "investment",
    "subkind": "share placement (Hong Kong H shares)",
@@ -22836,7 +22947,7 @@
    "term": "8 years",
    "status": "signed",
    "confidence": "confirmed",
-   "last_checked": "2026-11-16",
+   "last_checked": "2027-01-02",
    "title_en": "OpenAI expands AWS commitment by $100B (Trainium)",
    "title_zh": "OpenAI 追加 1000 亿美元 AWS 承诺（Trainium 芯片）",
    "summary_en": "Alongside Amazon's $50B investment, OpenAI added $100B to its AWS agreement over eight years and committed to about 2 GW of Amazon Trainium capacity; AWS became the exclusive third-party cloud distributor for OpenAI Frontier.",
@@ -24207,7 +24318,7 @@
    "term": null,
    "status": "signed",
    "confidence": "confirmed",
-   "last_checked": "2026-11-16",
+   "last_checked": "2027-01-02",
    "title_en": "Apollo $3.5B financing for xAI GPU vehicle",
    "title_zh": "阿波罗为 xAI 的 GPU 特殊目的实体提供 35 亿美元融资",
    "summary_en": "Apollo funds led $3.5B of financing for Valor Compute Infrastructure, a Valor Equity Partners vehicle with Nvidia as anchor LP, that buys ~$5.4B of Nvidia GB200 systems and leases them to an xAI subsidiary. It is the realised part of the GPU SPV that Bloomberg reported in Oct 2025 (~$7.5B equity, up to $12.5B debt).",
@@ -24457,7 +24568,7 @@
   },
   {
    "id": "nvidia-groq-2025-12-licence",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-02",
    "kind": "order",
    "subkind": "technology licence and acqui-hire",
    "from": "nvidia",
@@ -24544,7 +24655,7 @@
   },
   {
    "id": "alphabet-hut-8-2025-12-river-bend-lease-backstop",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-02",
    "kind": "guarantee",
    "subkind": "lease obligation backstop",
    "from": "alphabet",
@@ -24773,7 +24884,7 @@
   },
   {
    "id": "amazon-nisource-2025-11-indiana-power",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-02",
    "kind": "order",
    "subkind": "utility power supply agreement",
    "subkind_zh": "公用事业供电协议",
@@ -24818,7 +24929,7 @@
   },
   {
    "id": "nvidia-brookfield-2025-11-ai-infrastructure-fund",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-02",
    "kind": "investment",
    "subkind": "fund commitment (LP)",
    "from": "nvidia",
@@ -24860,7 +24971,7 @@
    "amount_text": "At least $47.2B and up to $49.2B of Azure spend from November 2026 to June 2033, regardless of usage, per Anthropic's S-1/A of 10 Nov 2026 (agreement amended between February and November 2026; the 26 Oct S-1 gave at least $44.9B to May 2033); announced as $30B of Azure compute plus additional capacity up to 1 GW in Nov 2025",
    "amount_text_zh": "据 Anthropic 2026 年 11 月 10 日修订版 S-1，2026 年 11 月至 2033 年 6 月间至少 472 亿美元、最多 492 亿美元的 Azure 支出，无论实际用量如何均须支付（协议于 2026 年 2 月至 11 月间修订；10 月 26 日的 S-1 为至少 449 亿美元，至 2033 年 5 月）；2025 年 11 月宣布时为 300 亿美元 Azure 算力及最多 1 吉瓦额外容量",
    "announced": "2025-11-18",
-   "last_checked": "2026-11-10",
+   "last_checked": "2027-01-02",
    "term": "Nov 2026 to June 2033",
    "status": "signed",
    "confidence": "confirmed",
@@ -25111,7 +25222,7 @@
   },
   {
    "id": "anthropic-fluidstack-2025-11-datacenters",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-02",
    "kind": "order",
    "subkind": "custom data-centre build",
    "from": "anthropic",
@@ -25435,7 +25546,7 @@
   },
   {
    "id": "microsoft-lambda-2025-11-gpu",
-   "last_checked": "2026-11-09",
+   "last_checked": "2027-01-02",
    "kind": "order",
    "subkind": "GPU cloud contract",
    "from": "microsoft",
@@ -27325,7 +27436,7 @@
    "term_zh": "提取期至 2026 年 3 月",
    "status": "signed",
    "confidence": "confirmed",
-   "last_checked": "2026-11-16",
+   "last_checked": "2027-01-02",
    "title_en": "CoreWeave $3.0B DDTL 2.1 delayed-draw loan tranche",
    "title_zh": "CoreWeave 30 亿美元 DDTL 2.1 延迟提取贷款档",
    "summary_en": "In September 2025 (day not given) CoreWeave amended its $7.6B DDTL 2.0 facility (its own edge) to add a new delayed-draw tranche of up to $3.0B, the DDTL 2.1 Facility, and extend the draw period for new borrowings to March 2026, according to its Q3 2026 10-Q.",
@@ -30234,6 +30345,72 @@
  ],
  "news": [
   {
+   "id": "ned54a9c4a752209b",
+   "title": "GPU-Backed Loan: How It Works, With $17.6B at CoreWeave",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcXhmZFpITG9JalZTNHVYcUgwbmxtVDVkQ1VGcUFuTnFDYldWZmM3UlNlVW5PZWo0SWpIVldONC1TX0o4MnhDdTJkSTBWaENfQjk4TFEtQkJacTRmMUtORURkVkRoT0JnaGZlOWJQanFFYnc2T2ZPVHp6QQ?oc=5",
+   "publisher_url": null,
+   "publisher": "FourWeekMBA",
+   "published": "2027-01-02T08:41:32Z",
+   "date": "2027-01-02",
+   "lang": "en-US",
+   "query": "GPU-backed loan OR convertible notes AI cloud when:2d",
+   "entities": [
+    "coreweave"
+   ],
+   "fetched_at": "2027-01-02T10:45:12Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n01fa4ac90a025076",
+   "title": "Broadcom's $15.7B Oracle Loan for OpenAI Chips Explained",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jNnZNNzNrR2tTSE5DeENnZnN4QVFOdjVpNkZsZmFsSlNPR19aeHhyRXBTV3hkdDNYdUQ0V3VfNXBjVU5CS2MtY2FCaEFIVWE0NGJWU2lieXhTUFp0X3k4T1czYVRNRXFSQ21tTnVuSmRhT0ktb3pR?oc=5",
+   "publisher_url": null,
+   "publisher": "TechJuice",
+   "published": "2027-01-02T03:19:43Z",
+   "date": "2027-01-02",
+   "lang": "en-US",
+   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
+   "entities": [
+    "broadcom",
+    "openai",
+    "oracle"
+   ],
+   "fetched_at": "2027-01-02T10:45:12Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nddeb2a177b6c802f",
+   "title": "Pentagon Awards SpaceX Noncompetitive Deal Worth $2.84 Billion",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KV0VvVlZBVVhhQWxyR1V5VS1vb1ItV0RKbEJZMVlRVWVfQk93cTV3c24tS2VJalBLMW5LbHRWd0lPbkpReW40T1ZNZjRLZVRTY3dxQWpicU5FQjgyeEdxdlRsTkZ6cmU1M3pMMExXOFIyUQ?oc=5",
+   "publisher_url": null,
+   "publisher": "BeritaJejaring.co.id",
+   "published": "2027-01-02T02:50:10Z",
+   "date": "2027-01-02",
+   "lang": "en-US",
+   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
+   "entities": [
+    "spacex"
+   ],
+   "fetched_at": "2027-01-02T10:45:12Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n970a52ad953c7ee1",
+   "title": "Broadcom raises fiscal 2027 AI revenue forecast to $125 billion, CNBC reports",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBmazdUZS1vbHF2eGJsSmU2WjRjQjdGdlpaa3RLM2FmSllVVjBJV194aElpUElpYmVrUEY1VGRmd2tTcy1R?oc=5",
+   "publisher_url": null,
+   "publisher": "Digg",
+   "published": "2027-01-01T23:13:14Z",
+   "date": "2027-01-01",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "broadcom"
+   ],
+   "fetched_at": "2027-01-02T10:45:12Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "nfa2968d5ca774455",
    "title": "SpaceX got a no-bid Pentagon deal worth up to $2.84 billion days before Elon Musk joined war panel",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1pnUFM3dWFwQ3dFM0gwaXZIMkgxNllXN3NnOE1KS0thZ1FjMUJNcG9VWHZacGxyWVdEODV5Yjd2d0FLVzZFMU5tWGc0SzQ2TDF1V1R5d1VveHZzSHNpU3R4al81OEFWVWQzdTNQMWIzcFBlYzk5Z1pzaUtqbDI1UUNFOXAzVmVaZklJ?oc=5",
@@ -30247,6 +30424,23 @@
     "spacex"
    ],
    "fetched_at": "2027-01-02T00:11:59Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nb61c23d577b4dc0a",
+   "title": "CoreWeave’s Bankers Reportedly Ready $4.5B GPU-Backed Loan Tied To Meta Deal",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ2FUWmNtQ1lrOGFkRFk1Wnc4a0lRLWVGbXhCbjJGa012UGRJckdrTVJmdDRFYjN1QmhDTUgyVE1STVFDSU1mc0N2Zk5pZzNOVzFLQ1hzdFFyMUdrclNMN2RtcWxjOTdnc3ZlbXNKRDFodVUxNDFvMHpmR3NGbTZIaThLeGNuMzd0ZmVtdVJGdElaTFBOem5yUWROY29WM09aWDMzNWgyWm5XVm02UWs4b3o2VUZMaXVnZ09yQWFUN0xkMGhTR3dzeFI4WFdaRmtybE5NVm03ZHY?oc=5",
+   "publisher_url": null,
+   "publisher": "Stocktwits",
+   "published": "2027-01-01T18:56:39Z",
+   "date": "2027-01-01",
+   "lang": "en-US",
+   "query": "private credit AI data center loan when:2d",
+   "entities": [
+    "coreweave",
+    "meta"
+   ],
+   "fetched_at": "2027-01-02T10:45:12Z",
    "matcher_version": "3.2"
   },
   {
@@ -30317,6 +30511,22 @@
    "matcher_version": "3.2"
   },
   {
+   "id": "na019195c0471183d",
+   "title": "“THIS IS A BIG DEAL FOR ALBERTA” - Meta Announces $13 Billion AI Data Centre Investment in Alberta",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSC1CTGkzWjFmRnhOM0xqdWhyUkV1cG1DN0FmN09DcDlWRzlOV0RRUzZkZi0wT0pJcFBuTkZ5RTZJdC1hZDlGMURrY3R1T0dVZHdzSDVsRVluWmVEVHY1UDdJZzRiUzJJRGY5VHY4NnhIY09sOWhsUExHaUx4RTFURjFES3hHRTk0M3g0LWxNckZuMkFjVXJjSWFQVFd4LVdFZ0NKbkZVbUFoenBaUUFMeEV4cFFCUk5iSlN3YlUzNDY?oc=5",
+   "publisher_url": null,
+   "publisher": "EnergyNow",
+   "published": "2027-01-01T13:23:14Z",
+   "date": "2027-01-01",
+   "lang": "en-US",
+   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
+   "entities": [
+    "meta"
+   ],
+   "fetched_at": "2027-01-02T10:45:12Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "n77bab8ef98de75cf",
    "title": "Anthropic Won’t Show Its $120B SpaceX Contract. Neither Will SpaceX",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR2JXRXZmMk9XcGFDSjQzQ3lkQ3BhN2h6cTNCZ0paNko5RG05dFVkTEtxZFpETmN2RzF5eHhReXBiRVZJdE1JQmQ2Tm5vOWVxMlZULXRlRktJU29RSDRWWFFGaGRkT2VQSWVUMWxINmloVUJGdkNhX0VXUVVvUkhKRnhUSW1obVdB?oc=5",
@@ -30331,6 +30541,22 @@
     "spacex"
    ],
    "fetched_at": "2027-01-01T15:24:09Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "ncc8171aa3a897f7f",
+   "title": "Anthropic’s S-1 Draws Reactions: Investor Says $100B ARR Could Be Possible By Year-End",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQMDc1aFJvaDNMUGRTWV8ya2RaVERrRDNPSk1FZm9kb0ZxM1JlTTdMN0Y3c01ZYjE3Z2dYV2lRYlg3S3B4ZV9xeWtUdTVVNFNKWTVJeXhRRW1vTHM2YzJCdzBaLW1oRzBtZ0hydXczM2xLNHcwdWNCOHhXSURudnpEbW82VngtWk9qejFRdGUyTDNZQ3BfdWN3bVYteGh4cUZTMHpzZVlvX0hKZ3pmT3RaZDdmdHE2YW5IMVhFTUN3ZG8wdkdMbWpKYk5ELVNxUWsxZ3hlcGc2eEhLYy12WjNKeU8zZw?oc=5",
+   "publisher_url": null,
+   "publisher": "Stocktwits",
+   "published": "2027-01-01T12:56:34Z",
+   "date": "2027-01-01",
+   "lang": "en-US",
+   "query": "(SpaceX OR xAI OR Anthropic OR OpenAI) (IPO OR S-1 OR prospectus OR \"purchase commitments\") when:2d",
+   "entities": [
+    "anthropic"
+   ],
+   "fetched_at": "2027-01-02T10:45:12Z",
    "matcher_version": "3.2"
   },
   {
@@ -30377,6 +30603,22 @@
     "oracle"
    ],
    "fetched_at": "2027-01-01T10:45:04Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nd1ffea54760866ff",
+   "title": "SPCX Stock In Focus: SpaceX To Reportedly Launch $4B Bond Sale This Week",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMmFmRTJUNWc2bkZORmNtUzJYTTh2d1pBaGhkMDAwYjJWbTMyeExoR2VpSnd0aHJoVU1UMGFnajQ5R3FKY2gwQXNzMl81RnpuMTNjbTZ6ZWNVY2lUOENwTjRIYzdMRVFTUldGZ1lhcWVKRGt5cUFwdmxzcXFjbXdNUndDRmNaNVBQYW5RSUJXY0hlSnlxdENvejRjS2Z1b3JvclF0Nk1qcWhUWVhtdG9MeFFUeFpzVFJmMjhIVHE4aWJpZW9pQzZRRTRTMDRHRGw0?oc=5",
+   "publisher_url": null,
+   "publisher": "Stocktwits",
+   "published": "2027-01-01T03:02:06Z",
+   "date": "2027-01-01",
+   "lang": "en-US",
+   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
+   "entities": [
+    "spacex"
+   ],
+   "fetched_at": "2027-01-02T10:45:12Z",
    "matcher_version": "3.2"
   },
   {
@@ -30625,6 +30867,20 @@
    "matcher_version": "3.2"
   },
   {
+   "id": "n425769af817261ef",
+   "title": "Why Is EchoStar (ECHO) Recasting Its Future With A $20 Billion Spectrum Deal?",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xOUlwTWFxeEVGXzRsWlBVX1NDd21CSEFJQ1MwSWRIc1N5RFdFVVFGdTlsb3NJcmlhWjJiTTg2amFtRExvRjB6bGxVZVpBQnhJU0N2QnJrWFA?oc=5",
+   "publisher_url": null,
+   "publisher": "Webull",
+   "published": "2026-12-31T17:12:07Z",
+   "date": "2026-12-31",
+   "lang": "en-US",
+   "query": "(xAI OR SpaceX OR Mistral) raises OR financing OR debt when:2d",
+   "entities": [],
+   "fetched_at": "2027-01-02T10:45:12Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "nb23fd0d68e6853ed",
    "title": "SK hynix’s $15 Billion of ASML Orders This Year Says Korea Isn’t Planning for a Memory Peak",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmY5ZGVLNExLUkpYcDlyVjZaWFc4Z002bkl3dzRSRi1NSUt6SzAxc1ZncDVYZ0N3RlhFUGlNR0ZjZ242bnN0TTI3UUh6YkpVQlZhTVJSVFQyb1VUbGpfMF9iY2ZVUnRyUkwwa2ZhY0RWcEVfdzd2TkpWWnVlLWtNTVZZMGw4Z3pLYU90M1dKMkJPZDZiejlab1RfMjdNT3JRbVhmdC1xMDVJMkJySTg1Zkk1Y2VWQQ?oc=5",
@@ -30781,6 +31037,23 @@
    "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
    "entities": [],
    "fetched_at": "2026-12-31T14:54:34Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nd9d289f12f87505c",
+   "title": "Broadcom Stock Near $390: The $15.7 Billion Loan Reportedly Tied to OpenAI Chips",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaVcxNm1QS3JNa2JETzlVNmNBelc3UEp4RE5tMm1EancxQktQekJPdWFUTExZTkFZX09CTzdZTUJEZlFrZG5XVjJvaWtsY0E2NDA1Q1IzeDB2OE5IM0xFdjFuNm1WdHF6X0FEUDV3VUZiblRtM041dkxGS09PdVNoVERsSURycUY5T1Y4Ukw0ZlJzQmpRckstUVlia3NmTGs1R2xJWm93?oc=5",
+   "publisher_url": null,
+   "publisher": "FinanceFeeds",
+   "published": "2026-12-31T12:51:28Z",
+   "date": "2026-12-31",
+   "lang": "en-US",
+   "query": "(TSMC OR Intel OR Broadcom) AI chip deal billion when:2d",
+   "entities": [
+    "broadcom",
+    "openai"
+   ],
+   "fetched_at": "2027-01-02T10:45:12Z",
    "matcher_version": "3.2"
   },
   {
@@ -31040,173 +31313,6 @@
     "openai",
     "oracle"
    ],
-   "fetched_at": "2026-12-31T10:45:09Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nce457a208665e62c",
-   "title": "Nvidia to invest $6.8 billion in Samsung Electro-Mechanics’ AI chip substrate expansion",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4UUxyMl8zZGF5bU0xRGVnWFVYaDE5aW90eVdidV90Qmo3cGJ2RWpOQWdySXlPZGpvY3NqZjM4UlJXeW9Ia1YzLWlLU2JhcUdVRjI5TXBHLS01NVhPanZjeGMtSEZibzdJaHRIOXp0czBQSEVTQkJlQm9LMA?oc=5",
-   "publisher_url": null,
-   "publisher": "KED Global",
-   "published": "2026-12-31T06:55:38Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "nvidia",
-    "samsung"
-   ],
-   "fetched_at": "2026-12-31T10:45:09Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nbfcc7fb74ac7a36b",
-   "title": "新华三将采购英伟达芯片授信担保上限减半至10亿美元",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nbmpiZk1HM1E1UHU3SWdpbzVOMUZvWlZHb2xPYkdBRDlKczhsZDhNNTdRLVBrWTljUS1FTDVKdmdaOUVsa3pQX2RfUm9maDJZd18tM3pCSlpQY2s2SFJDaWxmM18wQ2hIVHJ3V3hnNUNVX1ExSHdwVDJoWk9MWHM?oc=5",
-   "publisher_url": null,
-   "publisher": "CryptoRank",
-   "published": "2026-12-31T06:06:29Z",
-   "date": "2026-12-31",
-   "lang": "zh-CN",
-   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
-   "entities": [
-    "nvidia"
-   ],
-   "fetched_at": "2026-12-31T14:54:34Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n8e446ddde22dd1e2",
-   "title": "Oracle taps Broadcom for $15.7 billion loan to fund OpenAI chip purchases",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbFZHRFNCVE14ckhsM1ptWXNNQmk0Sm44WURxVzVsbzEwR0IyVzFZM1BNSGpzWjMzWGJjVnhLNHFBcENFSVN5TjVPZEUxQ0c5MmN3WUVjbmduZDA1QmpxdmFzb0lweVQtelRDdkkyYWZwejdTMWktR1VJb2lSTlQzVEtGcHdTLTBaeTlHQjJYRjVBM3BMRFdhdUZwQng3MXN3VnVvaHY1YmVnYWF0U0t4ZDYxMlRneE3SAbwBQVVfeXFMTng1RVM0R091R3NRRzVpSUxfMVZvXzAta293Z1ZnMUpnajdvdjVlUkVfZXQ3T1MtR0xrWDlmZ0lRTUVTUExNN2hqZnFQWUhHZm1nZloxNUllNVpXTEh0UnpPeE1rNExoR0tZMm5tRWtYZDJnTWRpYjh2V1RFT3dZX3lSLXE1Y0NNWV9FdzZRX1NLN0Nya1hfdFJ4R21md1FEbmJocFVub2xDRkFQd2dHWWo1ZGpONWR4UXd5aFc?oc=5",
-   "publisher_url": null,
-   "publisher": "TechGig",
-   "published": "2026-12-31T04:54:55Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "broadcom",
-    "openai",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-31T10:45:09Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n14337d14933d1242",
-   "title": "Oracle reportedly arranges up to $15.7 billion to finance OpenAI chip purchases",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZFAyT0RSUUpoMDkyTTZDWlhlTmVLZ3BEQ3JKN0lNblhmcFhxZzdqSEEwS2tKSnBPaTNUZ0NyRDlBWHNiMUlyZXRYcTV5M2NzaGRWcmtRNE5TX2Y1N0xCMnM2UzUtQl8xVDBxdlNCblFDaDBacXZKbXRqUnFPQlQxMU91V2V0TzVVUUo2b1Y3VTg5bFJuZC1TNnVZUzdnOWd4TWRfcGpNbw?oc=5",
-   "publisher_url": null,
-   "publisher": "Goa Chronicle",
-   "published": "2026-12-31T04:29:15Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
-   "entities": [
-    "openai",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-31T10:45:09Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nd019cf1371fa4c73",
-   "title": "SpaceX-Anthropic rift over Grok puts US$120.5 billion Nvidia GPU deal in focus",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSHNXYTJLVVVpNE9VUVY1QllaaHBVWjBqTnlPOVJQbVNMeFJMZlpteDhYVzFpc1BCM1RFM3hfckd5M0RaV1hnSVZNaGRJOXk3Wk5iaGZSTmRjMkJKZzNVcUVGb0k3VnNISzZrYVotcnRXemh4eHdvY0QxOVhTbjM5ODhudGk1RXg1RFZiZVhheGliWFU?oc=5",
-   "publisher_url": null,
-   "publisher": "digitimes",
-   "published": "2026-12-31T02:31:52Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "anthropic",
-    "nvidia",
-    "spacex"
-   ],
-   "fetched_at": "2027-01-01T10:45:04Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n0e5244d39f1c8a99",
-   "title": "OpenAI may rent its own Jalapeño chips: Inside Oracle's reported $15.7 billion deal with Broadcom",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYWRfX013Wl8zMTBhUlZMZXBocG5JQUY4Wld0SDJDQUZRWEsxYWplamxsWlZaNVB2Q1l5X25MYUlPQjNKRGVKZmJnQ09DRElMWnE5UllYRmVQUDVaQ1VSZlBYa3hMYm9ScVNLX3QyVjlscVpid1BkZEtjZTI3bWlWVEdfbVYya0RzZk41NWhXdUVxZk4tZ2lWRXlFZnFtQl8wTk9NS1E3TlNEanl3bWNmdE95VXotaVhUeVRRcGl1dy1tWV9fTnR6Z2w1cUNITEFyRWhyWXkwMnpyMWJhX0oxTndyX1BJZUN4bVdtWHoyMVdZTjZMMEHSAfsBQVVfeXFMUGF0LTA2eHViVUVKVl9EcjNpMmtTMmhTSDdXSTBoWjRLVTBVcUVmdUdCWUVRTUg1eHRQdExydmJqM2tSRDRkS3B2X2hNcDlra1M1cGRpeE1oNFdJRERNQUdXd3I2NTZ5VHljc2FsZVdyZHB6TXFjSUd0V0dvdFBMZkpfVHYxOU5jWjloYnE3T2Vualp2NG5KMDZnMmhEa3FyUm96RmRxS1NpRW51b0NFTGpNM3RsSTZ4TTRrMzVkbE03MFEya1MtbVl5V1hOdUczaFFZek9ZMjVBMElDU2daaVVkYmZ0cHMtMC04N2Vrak03WjRFRGZJc2lMQm8?oc=5",
-   "publisher_url": null,
-   "publisher": "Business Today",
-   "published": "2026-12-31T01:30:35Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "broadcom",
-    "openai",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-31T10:45:09Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nc5afa9b7ab7c793a",
-   "title": "Should You Buy Broadcom Stock After It Reportedly Agreed to Lend Oracle Up to $15.7 Billion?",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdDBkR09YVlR3M29RLWsyWFdWWFlRTHJwbExrNGh5T3FyUjF3bm9kb242OU5jc3N6Q0VlMmZ5VEExUHBPZFhxTkRQYWdmX0FVX2VhbHplMUF1RTdYdFlGWGxHSE9xbURVZ3lUOEZQWkZQbVgtMlNPR3J2dXJlY25IMldLbmM5dnhPWF9wQ2k2TXFvRloycmNLTURwdEFaQXNKUFdjYk5QWXhWcnhkWi1rMkNn?oc=5",
-   "publisher_url": null,
-   "publisher": "Nasdaq",
-   "published": "2026-12-31T00:52:00Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "broadcom",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-31T10:45:09Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n95b605566842bc7a",
-   "title": "Xcel Energy 4.4 GW, $8B Data Center Deal: 8-K Explained",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmtIVU9NdkJId1dzNVU3eFZfWVotN2NUMGVZdFFtYUduTFRxS1hTWXBHRFNyVmZEN3dDbDB5bWdLRmVTemNYYlhaWkJUdFBwTG1NazRqZTBqeUUzWnpMalJVYW05OWVmTS1fODhIek5DZkNfOHByczFSX0dlMDVkdWlGOEVQR2JwOG82YmVMYjA2Q0hLTjJKTjI2NG9ZWVFfWlNwbFRfbWZjVjdzOThIOVVIUmlWNWhaZXkzV0dn?oc=5",
-   "publisher_url": null,
-   "publisher": "explainx.ai",
-   "published": "2026-12-31T00:00:00Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
-   "entities": [],
-   "fetched_at": "2026-12-31T22:45:01Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n3f3e4161c581c315",
-   "title": "Oracle borrows $15.7b to buy OpenAI's custom AI chips, cutting reliance on Nvidia",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05alVkNUtqY19MSEljblVaR0xNNllBNTluOFFJYWZucGxrcTFSQmhYd3ZtNnc1LXd0c1ZTMnpTdVRiZGxsbGZOSm5XUUF1RldCRExmaWg5OA?oc=5",
-   "publisher_url": null,
-   "publisher": "헤럴드경제",
-   "published": "2026-12-30T22:58:10Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "nvidia",
-    "openai",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-31T22:45:01Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n6d8e7d463210cfb7",
-   "title": "Cloudflare Stock Rises 7.7%. A $7.9 Billion AI Contract Matters More",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMDFhbzlUVklqeFh5SWtZMzdmZkx2S0FKT1FWOHZuM3pDbzJhQ0xSZmFnSDNfa0VlekNxU0U3YzEwWDdvMGpRSklQQWdGQTJOSXVIMWp5d1AyWl9QM2J6WGFzbGwtaEVrbE1rSVhUeFQ3anZnV2VuTWdWM1p0bmlZb0F4ZlBUdGFMdVQwcDd4UVd1STJQal9fMThZT3UwUDZwUkVGT00wMkdMRFdDNGVSZHFteld0UlRqQjdHb3hVUFJiSzQ?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-30T21:51:12Z",
-   "date": "2026-12-30",
-   "lang": "en-US",
-   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
-   "entities": [],
    "fetched_at": "2026-12-31T10:45:09Z",
    "matcher_version": "3.2"
   }
@@ -32450,15 +32556,15 @@
   }
  ],
  "stats": {
-  "entities": 161,
-  "edges": 489,
-  "curated_edges": 489,
+  "entities": 162,
+  "edges": 490,
+  "curated_edges": 490,
   "candidate_edges": 0,
   "by_kind": {
    "order": {
-    "count": 132,
+    "count": 133,
     "usd": 1302179000000,
-    "undisclosed": 83,
+    "undisclosed": 84,
     "cancelled": 1,
     "superseded": 0
    },
@@ -34728,7 +34834,7 @@
    },
    {
     "month": "2026-07",
-    "count": 29,
+    "count": 30,
     "usd": 134209430000,
     "cumulative_usd": 2803712691259,
     "by_kind": {
