@@ -1,15 +1,15 @@
 {
- "generated_at": "2027-01-02T10:50:26Z",
+ "generated_at": "2027-01-02T14:03:59Z",
  "monitor": {
-  "last_run": "2027-01-02T10:45:12Z",
+  "last_run": "2027-01-02T14:03:27Z",
   "sec_items": 308,
-  "news_items": 3186,
+  "news_items": 3226,
   "candidates": 0,
   "claude_enabled": false,
   "model": null,
   "sources": {
    "sec": {
-    "last_run": "2027-01-02T00:11:33Z",
+    "last_run": "2027-01-02T14:03:27Z",
     "ok": true,
     "tickers": 32,
     "fetched": 32,
@@ -21,21 +21,21 @@
     "errors": []
    },
    "news": {
-    "last_run": "2027-01-02T10:45:12Z",
+    "last_run": "2027-01-02T14:03:27Z",
     "ok": true,
     "feeds": 23,
     "fetched": 23,
-    "items": 629,
-    "added": 155,
-    "evicted": 128,
-    "unread": 186,
+    "items": 610,
+    "added": 71,
+    "evicted": 31,
+    "unread": 226,
     "retagged": 0,
     "matcher_version": "3.2",
-    "total": 3186,
+    "total": 3226,
     "errors": []
    },
    "claude": {
-    "last_run": "2027-01-02T00:11:33Z",
+    "last_run": "2027-01-02T14:03:27Z",
     "enabled": false,
     "ok": true,
     "model": "claude-opus-5-5",
@@ -30345,6 +30345,55 @@
  ],
  "news": [
   {
+   "id": "n3a3a69907bf5a443",
+   "title": "Pentagon Awards SpaceX Deal Worth Up to 2.84 Billion Dollars",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYSFVoXzVTd2xjRUYwcURLajhiR1hBRzhqWGRmRDZpZDJXanFYVl9CbjZRYTJzLWw3eWhuMkpUQTJGcFJCZFlESjdrXzBJeWhaamw5NlBrTTlsemhCN1Q3akFoSFcwQUcyMll2OVl6Vk0?oc=5",
+   "publisher_url": null,
+   "publisher": "Limapagi",
+   "published": "2027-01-02T13:54:27Z",
+   "date": "2027-01-02",
+   "lang": "en-US",
+   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
+   "entities": [
+    "spacex"
+   ],
+   "fetched_at": "2027-01-02T14:03:41Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "na5b4f089faf03b36",
+   "title": "Anthropic’s “Massive Legal Mess” Puts Alphabet’s $121.3 Billion Cloud Deal Under Scrutiny",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVklhd2dvOXVNdkhfRS11MGl4YXZ5Y3lZY2t4dFBfVHJ1UlNNU0VBLXZ0Q0tpaWQ1Y01IQVNiWXF0Q0J2aElXYzhwdXAtRXFseDNPV2k1Vk9DZGNlWUUwOWhVdHpQYVd3dWFYdHh5VFlQSWVFeGVjNkVTNDVraVpnZmpwWEJsNmdOREVZT0dkeGliOEtUemdWU3Q2OWpMdnFkbWhUUU1Ja0d0LVJIV18w?oc=5",
+   "publisher_url": null,
+   "publisher": "TIKR.com",
+   "published": "2027-01-02T13:41:15Z",
+   "date": "2027-01-02",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "alphabet",
+    "anthropic"
+   ],
+   "fetched_at": "2027-01-02T14:03:41Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n05d224235baec861",
+   "title": "What is the Pentagon's no-bid SpaceX deal? Up to $2.84 billion, and it hasn't said what it's buying",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMHZSS3hvM2lsRVlsY3lKX00yV3VmTEM0cFhzZ3l6bnRfRzVUM1daVjhCMy01ZVAyQVVGODFzazNxYXdUcDNfV0J4UWM4bk05dXpicGdWbnlLaGdqOHN6VFAzZllUWGM5anJxMlZWV2JDN3NXaThxTWwzdy0yakd2Zm5DNG9kc2NvNmt5a0syNkJEenFfV3hCRndnN2lOTHd2Sl8zUllmLTQwMzRZbE9Ca05PYzI5YmFSX0VPLWUzMA?oc=5",
+   "publisher_url": null,
+   "publisher": "Nacionale",
+   "published": "2027-01-02T13:28:44Z",
+   "date": "2027-01-02",
+   "lang": "en-US",
+   "query": "(Microsoft OR Google OR Amazon OR Meta) AI infrastructure agreement billion when:2d",
+   "entities": [
+    "spacex"
+   ],
+   "fetched_at": "2027-01-02T14:03:41Z",
+   "matcher_version": "3.2"
+  },
+  {
    "id": "ned54a9c4a752209b",
    "title": "GPU-Backed Loan: How It Works, With $17.6B at CoreWeave",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcXhmZFpITG9JalZTNHVYcUgwbmxtVDVkQ1VGcUFuTnFDYldWZmM3UlNlVW5PZWo0SWpIVldONC1TX0o4MnhDdTJkSTBWaENfQjk4TFEtQkJacTRmMUtORURkVkRoT0JnaGZlOWJQanFFYnc2T2ZPVHp6QQ?oc=5",
@@ -30424,6 +30473,23 @@
     "spacex"
    ],
    "fetched_at": "2027-01-02T00:11:59Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "n757a1fe74da2ab90",
+   "title": "Anthropic, SpaceX: Exit From $120.5B Deal Opens in January",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BTXBhUTdmd1gzZnNWbjY5VjVxc19BY21JM2hmZVF5SlR3ajZYZThRbjVNTzlORlZtdng3NzFMRHNXakdKV28wd1ZxcFZTeHN1d0ZIbWRIUVlYSkQtZHVoQ0lfYS00dlF1WjhCTWVSZHh1cUYy?oc=5",
+   "publisher_url": null,
+   "publisher": "FourWeekMBA",
+   "published": "2027-01-01T21:52:24Z",
+   "date": "2027-01-01",
+   "lang": "en-US",
+   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
+   "entities": [
+    "anthropic",
+    "spacex"
+   ],
+   "fetched_at": "2027-01-02T14:03:41Z",
    "matcher_version": "3.2"
   },
   {
@@ -30557,6 +30623,20 @@
     "anthropic"
    ],
    "fetched_at": "2027-01-02T10:45:12Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nd169379d63bfd9a1",
+   "title": "RBI's cheaper forex swaps help India Inc raise $33.9 billion overseas",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWGpwdHQwSkxNR0pYSXBHdTV2a2tsdHd1T0tKNTBOMFF2VUlab3VhWEUyUmJfSHRyWi1IcHZjQnE4VTlVeFdEd24xR2ZwNGhhUVZKZDJRZnMzMG5JVWd0Y1hIVDNyS25hUkxGRjZIcnVyU0pkUHM3TmJleEVXaW9iMXF0TC1URzA0M3lVOEtyS3hqQWdKV3VZb19GOXFUSUNZUF95cGRtUFRSLTZMQnNBQk9qTWd5eTc3ZGczSVhGZ044M2R3bjZiZkZDdTRiWnpHN09OV1I5QjEzZllwam9FOHZyODRVbF9wemNV0gHrAUFVX3lxTE9YanB0dDBKTE1HSlhJcEd1NXZra2x0d3VPS0o1ME4wUXZVSVpvdWFYRTJSYl9IdHJaLUhwdmNCcThVOVV4V0R3bjFHZnA0aGFRVkpkMlFmczMwbklVZ3RjWEhUM3JLbmFSTEZGNkhydXJTSmRQczdOYmV4RVdpb2IxcXRMLVRHMDQzeVU4S3JLeGpBZ0pXdVlvX0Y5cVRJQ1lQX3lwZG1QVFItNkxCc0FCT2pNZ3l5NzdkZzNJWEZnTjgzZHduNmJmRkN1NGJaekc3T05XUjlCMTNmWXBqb0U4dnI4NFVsX3B6Y1U?oc=5",
+   "publisher_url": null,
+   "publisher": "The Economic Times",
+   "published": "2027-01-01T12:43:00Z",
+   "date": "2027-01-01",
+   "lang": "en-US",
+   "query": "AI data center financing debt when:2d",
+   "entities": [],
+   "fetched_at": "2027-01-02T14:03:41Z",
    "matcher_version": "3.2"
   },
   {
@@ -30816,6 +30896,22 @@
     "oracle"
    ],
    "fetched_at": "2026-12-31T22:45:01Z",
+   "matcher_version": "3.2"
+  },
+  {
+   "id": "nc4d2e5626b3a85a1",
+   "title": "英国金融时报重磅爆料！450亿美元AI合同面临风险，Nscale考虑出售旗舰数据中心项目",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BcUJ1dXVkQy1Tcl9FWUFRcU9MY2swbFlPVVZiOE1LZV9OWUlPNWJMTXlhTGItTklDN3BUcG00VG5PUF92bTl3OHR5N014LUlUazNNWkVnVFBXeFRkcmlIZlpQR0k3MTI2RVNoTUVPdw?oc=5",
+   "publisher_url": null,
+   "publisher": "FX168财经",
+   "published": "2026-12-31T17:51:25Z",
+   "date": "2026-12-31",
+   "lang": "zh-CN",
+   "query": "(英伟达 OR 寒武纪 OR 昆仑芯 OR 华为 OR 中国移动) (订单 OR 采购 OR 合同 OR 算力) 亿 when:2d",
+   "entities": [
+    "nscale"
+   ],
+   "fetched_at": "2027-01-02T14:03:41Z",
    "matcher_version": "3.2"
   },
   {
@@ -31211,107 +31307,6 @@
    "entities": [
     "anthropic",
     "spacex"
-   ],
-   "fetched_at": "2026-12-31T10:45:09Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n34f0f2057f0bb0fb",
-   "title": "Key facts: Anthropic foils attacks; signs SpaceX deal; revenue about $17B, 12 times prior year",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUGlLa2VWMUN0Wll3NjFJQ2xGTFhHNTZWYklOTzUtT2dYYWVNNlNiUEk4a3dCb1JiYlFtQld3WVN3SFY3TFZGc3RIRXF5YzdWTlhmbWpLeVctSkM2b0NCbHBTZDZpMzlWQmNiZkVXQmkxYVJsenZMZVUwdDhtOG1TS19LVG9kVFNzcWVtbTZaa0d4dklMRDhyMHNSRkpUbmZYTXAzOXoydVdmY2U3b256MVVoVURsUmJxaFk1T0U1VUdER0xTVW5xa2ZsU0diYTVpQmp4WFhiemlwS29lTHJiZmxuMlJGdw?oc=5",
-   "publisher_url": null,
-   "publisher": "TradingView",
-   "published": "2026-12-31T08:00:00Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "anthropic",
-    "spacex"
-   ],
-   "fetched_at": "2026-12-31T10:45:09Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n52cbf78022870bb7",
-   "title": "Nearly $16 Billion in Additional Debt Secured by Oracle for AI Chips as Rising Financing Needs Test Cash Flow!",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOXNxXzV3X2JYbkxmemw3em5qWXo2TXZkZm93OXJrUEprbm91ZE1aUHFNU3pCdzg1di1vaDZXaVo1d3ZSVTFoV1JCc2JVZ0psV1hZTm03cmRsM09tSVJyTEFFdjBGck5OZEVubmV5LU1wQzNVTktuVHJKVWVYcmg4YQ?oc=5",
-   "publisher_url": null,
-   "publisher": "www.tmgm.com",
-   "published": "2026-12-31T07:58:57Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "AI data center financing debt when:2d",
-   "entities": [
-    "oracle"
-   ],
-   "fetched_at": "2027-01-01T10:45:04Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n5350bdf23f4eb4c5",
-   "title": "Oracle Secures Nearly $16 Billion in Additional Debt to Buy AI Chips: Can Cash Flow Withstand Rising Financing Needs?",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2FWNFV5WFJIeHg0SE5iUm9uTzFmMVE2aVBwNzFUYVBhMER6T0pNX1hLMDVoMlJidGd0REswSEdQa2JHMEpLdmNtcFMyVS14UXdRRUlwMEFEaEdvRDBRMThocFVWTkF5RV9ybEpIZVMybmNCZkdwZ1VWenpWdmUtXw?oc=5",
-   "publisher_url": null,
-   "publisher": "www.tmgm.com",
-   "published": "2026-12-31T07:56:56Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "(Nvidia OR AMD OR Broadcom) AI chips order billion when:2d",
-   "entities": [
-    "oracle"
-   ],
-   "fetched_at": "2026-12-31T10:45:09Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n5ca8ff099b44eef7",
-   "title": "Broadcom's Reported $15.7B Oracle AI Chip Deal: A New Threat to Nvidia?",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdUJlZDB2QzV2VlY2WTFiNXpXdFZUdWh1MlZ1UXQwZ3Q5NDdQazNUb24wUzVlaG1ydFpQV2RsblBqRzAwbGk5S3VXbHloMHoyV0R6c2h3WjVXY2E3cUJLTlItMTAyUmV2US1NRmp4N3N5aWpEZXJhLXlPT0p5eUdIUks5eVNHRjI5Y21FNDFtWHhhcW16QzNFeFln?oc=5",
-   "publisher_url": null,
-   "publisher": "MEXC",
-   "published": "2026-12-31T07:56:25Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "(CoreWeave OR Nebius OR Oracle OR Crusoe) contract billion when:2d",
-   "entities": [
-    "broadcom",
-    "nvidia",
-    "oracle"
-   ],
-   "fetched_at": "2026-12-31T22:45:01Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "nd65c080d0688bc55",
-   "title": "Nearly $16 Billion in Additional Debt: Oracle Raises Funds to Buy AI Chips as Rising Financing Demands Challenge Cash Flow!",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WblZYcTkwRjN6ZGpyeGVRS3NVWG1YbFhQUi0tZDI1YjF6QnhjVHNDUHY4c2p5U1Z2Zk4yalpVLXBuel9IZnJSc2c4MGNvX0I0amFvbENwaUVqaXVyclFuLXl4UTlUanE5U2s3cmhVMk9qNnJ0RFNuSC04UDlKUQ?oc=5",
-   "publisher_url": null,
-   "publisher": "www.tmgm.com",
-   "published": "2026-12-31T07:46:52Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "AI data center financing debt when:2d",
-   "entities": [
-    "oracle"
-   ],
-   "fetched_at": "2027-01-01T10:45:04Z",
-   "matcher_version": "3.2"
-  },
-  {
-   "id": "n3c86221c5135d4e3",
-   "title": "Broadcom backs Oracle's purchase of OpenAI's Jalapeño chips with up to $16 billion",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMm5ENHVaV2RfRVNSY0N5UTBic1BLQzFTMXVKN3JUbmxjQjNNd3VJT1EzdjlEOVNMVXoyRUJqbFQ0UEx2bXlKMTc3VWszYVpKelNSMGJ0REREdlcwOUNvWEdwYnAtRDgzX1NFZ0FpbHU1UVZMbnVQeF85RzJKczZ0ZkJBUm1VVF91SkNwSTBRcHpKSkpkVWFiNWxyaWJCcE1FLWdRY0FiWGVZZTlhLTQydmhaTDgtUQ?oc=5",
-   "publisher_url": null,
-   "publisher": "Dealroom",
-   "published": "2026-12-31T07:18:16Z",
-   "date": "2026-12-31",
-   "lang": "en-US",
-   "query": "(OpenAI OR Anthropic OR xAI) compute deal billion when:2d",
-   "entities": [
-    "broadcom",
-    "openai",
-    "oracle"
    ],
    "fetched_at": "2026-12-31T10:45:09Z",
    "matcher_version": "3.2"
